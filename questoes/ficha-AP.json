@@ -1,0 +1,659 @@
+[
+ {
+  "id": "AP-001",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Organização administrativa",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um Município ribeirinho contrata, por concessão, uma empresa privada para operar as linhas de barco. Trata-se de:",
+  "alternativas": {
+   "A": "descentralização por delegação, que transfere apenas a execução do serviço.",
+   "B": "descentralização por outorga, que transfere a titularidade e a execução.",
+   "C": "desconcentração, com relação de hierarquia.",
+   "D": "descentralização por outorga, feita por contrato.",
+   "E": "concentração administrativa."
+  },
+  "correta": "A",
+  "explicacao": "Delegação (ou colaboração): por contrato (concessão, permissão) ou ato (autorização) a particular, transfere só a execução. Outorga: por lei, a entidade da administração indireta, transfere titularidade e execução.",
+  "artigo": "Organização administrativa",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-002",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Órgãos públicos",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo a teoria adotada no Brasil, a atuação do agente público é atribuída à pessoa jurídica a que ele pertence. Trata-se da teoria:",
+  "alternativas": {
+   "A": "do mandato.",
+   "B": "da representação.",
+   "C": "da dupla personalidade.",
+   "D": "da tutela.",
+   "E": "do órgão ou da imputação."
+  },
+  "correta": "E",
+  "explicacao": "Teoria do órgão ou da imputação (Otto Gierke): a atuação do agente é imputada à pessoa jurídica. As teorias do mandato e da representação foram rejeitadas.",
+  "artigo": "Órgãos públicos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-003",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Administração indireta",
+  "tags": [
+   "pegadinha",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A sociedade de economia mista:",
+  "alternativas": {
+   "A": "é criada por lei específica e tem personalidade de direito público.",
+   "B": "pode adotar qualquer forma societária e tem capital exclusivamente público.",
+   "C": "tem sua criação autorizada por lei, personalidade de direito privado e forma de sociedade anônima.",
+   "D": "integra a administração direta.",
+   "E": "tem suas causas, quando da União, julgadas na Justiça Federal, como a empresa pública."
+  },
+  "correta": "C",
+  "explicacao": "Sociedade de economia mista: direito privado, autorizada por lei, maioria do capital votante com o poder público, sempre S.A., Justiça Estadual. Capital 100% público e qualquer forma societária é a empresa pública.",
+  "artigo": "CF, art. 37, XIX; Lei 13.303/2016",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-004",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Administração indireta",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre as entidades da administração indireta, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "A autarquia é criada por lei específica e tem personalidade de direito público.",
+   "B": "A agência reguladora é autarquia em regime especial, com dirigentes de mandato fixo.",
+   "C": "A agência executiva é nova entidade criada por lei para receber metas.",
+   "D": "A empresa pública tem capital 100% público e pode adotar qualquer forma societária.",
+   "E": "A fundação pública tem sua criação autorizada por lei, cabendo à lei complementar definir as áreas de atuação."
+  },
+  "correta": "C",
+  "explicacao": "Agência executiva não é nova entidade: é qualificação dada por decreto a autarquia ou fundação que tenha plano estratégico e celebre contrato de gestão.",
+  "artigo": "Administração indireta",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-005",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Terceiro setor",
+  "tags": [
+   "comparação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Organização Social (Lei 9.637/98) se vincula ao poder público por meio de:",
+  "alternativas": {
+   "A": "termo de parceria, com qualificação vinculada.",
+   "B": "contrato de concessão.",
+   "C": "convênio obrigatório.",
+   "D": "contrato de gestão, com qualificação discricionária.",
+   "E": "contrato de rateio anual."
+  },
+  "correta": "D",
+  "explicacao": "OS: contrato de Gestão, qualificação discricionária. OSCIP: termo de Parceria, qualificação vinculada. Contrato de rateio é dos consórcios públicos.",
+  "artigo": "Leis 9.637/98 e 9.790/99",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-006",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Consórcios públicos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre os consórcios públicos (Lei 11.107/2005), é correto afirmar:",
+  "alternativas": {
+   "A": "nascem de protocolo de intenções ratificado por lei de cada ente consorciado.",
+   "B": "só podem assumir personalidade de direito privado.",
+   "C": "os recursos são repassados por termo de parceria.",
+   "D": "a União pode participar de consórcio formado só por Municípios, sem os respectivos Estados.",
+   "E": "não integram a administração indireta em nenhuma hipótese."
+  },
+  "correta": "A",
+  "explicacao": "Consórcio nasce de protocolo de intenções ratificado por lei de cada ente; pode ser associação pública (direito público, integra a indireta de todos) ou pessoa de direito privado; recursos por contrato de rateio anual; a União só participa se os Estados dos Municípios consorciados também participarem.",
+  "artigo": "Lei 11.107/2005",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-007",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Atos administrativos - elementos",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "São elementos sempre vinculados do ato administrativo:",
+  "alternativas": {
+   "A": "motivo, objeto e forma.",
+   "B": "competência, finalidade e forma.",
+   "C": "objeto, finalidade e motivo.",
+   "D": "competência, motivo e objeto.",
+   "E": "forma, motivo e finalidade."
+  },
+  "correta": "B",
+  "explicacao": "CO-FI-FO-M-OB: competência, finalidade e forma são vinculados; motivo e objeto podem ser discricionários (ali está o mérito).",
+  "artigo": "Atos administrativos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-008",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Atos administrativos - atributos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O atributo que permite à administração executar seus atos diretamente, sem necessidade de ordem judicial, como demolir construção que ameaça desabar, é a:",
+  "alternativas": {
+   "A": "autoexecutoriedade.",
+   "B": "tipicidade.",
+   "C": "presunção de legitimidade.",
+   "D": "imperatividade.",
+   "E": "coercibilidade judicial."
+  },
+  "correta": "A",
+  "explicacao": "Autoexecutoriedade: executa sem ordem judicial. Não está em todos os atos: multa não paga é cobrada na Justiça.",
+  "artigo": "Atributos (PATI)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-009",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Teoria dos motivos determinantes",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O Secretário exonera um ocupante de cargo em comissão declarando \"falta de verba\" e, na semana seguinte, nomeia outra pessoa para o mesmo cargo. Pela teoria dos motivos determinantes, a exoneração é:",
+  "alternativas": {
+   "A": "válida, porque o cargo em comissão é de livre exoneração e o motivo declarado é irrelevante.",
+   "B": "válida, porque o Judiciário não controla o mérito administrativo.",
+   "C": "anulável, podendo ser convalidada pela própria administração.",
+   "D": "revogável apenas pelo Judiciário.",
+   "E": "nula, porque o motivo declarado vincula o administrador e se mostrou falso."
+  },
+  "correta": "E",
+  "explicacao": "Declarado o motivo, o administrador fica preso a ele; motivo falso torna o ato nulo. Vício de motivo não se convalida.",
+  "artigo": "Teoria dos motivos determinantes",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-010",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Extinção dos atos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A extinção de ato válido por razões de conveniência e oportunidade, com efeitos ex nunc, denomina-se:",
+  "alternativas": {
+   "A": "anulação.",
+   "B": "cassação.",
+   "C": "revogação.",
+   "D": "contraposição.",
+   "E": "caducidade."
+  },
+  "correta": "C",
+  "explicacao": "Revogação: ato válido, conveniência e oportunidade, só a administração, ex nunc. Anulação: ilegalidade, ex tunc. Cassação: beneficiário descumpriu condições. Caducidade: lei nova incompatível.",
+  "artigo": "Extinção dos atos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-011",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Extinção dos atos",
+  "tags": [
+   "pegadinha",
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Dos atos abaixo, o único que pode ser objeto de revogação é:",
+  "alternativas": {
+   "A": "ato vinculado.",
+   "B": "ato já consumado.",
+   "C": "ato que gerou direito adquirido.",
+   "D": "certidão (ato enunciativo).",
+   "E": "autorização de uso de bem público ainda em vigor."
+  },
+  "correta": "E",
+  "explicacao": "Não se revogam: atos vinculados, consumados, que geraram direito adquirido, enunciativos e os que integram procedimento ultrapassado. A autorização é discricionária e precária, logo pode ser revogada.",
+  "artigo": "Extinção dos atos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-012",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Poderes administrativos",
+  "tags": [
+   "comparação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O poder que permite à administração punir um aluno de escola pública por infração ao regimento escolar é o:",
+  "alternativas": {
+   "A": "poder de polícia.",
+   "B": "poder disciplinar.",
+   "C": "poder regulamentar.",
+   "D": "poder hierárquico.",
+   "E": "poder normativo."
+  },
+  "correta": "B",
+  "explicacao": "Disciplinar alcança servidores e particulares com vínculo especial (contratados, alunos de escola pública). O particular comum é alcançado pelo poder de polícia.",
+  "artigo": "Poderes administrativos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-013",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Abuso de autoridade",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre a Lei 13.869/2019, é correto afirmar:",
+  "alternativas": {
+   "A": "a perda do cargo é efeito automático de qualquer condenação.",
+   "B": "os crimes nela previstos admitem a forma culposa.",
+   "C": "membros do Poder Judiciário e do Ministério Público não podem ser sujeitos ativos.",
+   "D": "a divergência na interpretação da lei, por si só, não configura abuso de autoridade.",
+   "E": "a ação penal é pública condicionada à representação da vítima."
+  },
+  "correta": "D",
+  "explicacao": "Proíbe o crime de hermenêutica. Exige dolo específico (não há forma culposa); alcança juízes, MP e todo agente público; ação penal pública incondicionada; perda do cargo depende de reincidência e deve ser declarada motivadamente.",
+  "artigo": "Lei 13.869/2019, art. 1º, § 2º",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-014",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Princípios",
+  "tags": [
+   "comparação",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo o princípio da legalidade, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O administrador só pode fazer o que a lei autoriza, enquanto o particular pode fazer tudo o que a lei não proíbe.",
+   "B": "O particular só pode fazer o que a lei autoriza.",
+   "C": "O administrador pode fazer tudo o que a lei não proíbe.",
+   "D": "Administrador e particular estão sujeitos à mesma regra de liberdade.",
+   "E": "A legalidade foi incluída na Constituição pela EC 19/1998."
+  },
+  "correta": "A",
+  "explicacao": "Legalidade administrativa: só o que a lei autoriza. Particular: tudo o que a lei não proíbe. Quem veio com a EC 19/1998 foi a eficiência.",
+  "artigo": "Princípios",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-015",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Princípios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Súmula 473 do STF, segundo a qual a administração pode anular seus atos ilegais e revogar os inconvenientes, expressa o princípio da:",
+  "alternativas": {
+   "A": "autotutela.",
+   "B": "impessoalidade.",
+   "C": "publicidade.",
+   "D": "continuidade.",
+   "E": "supremacia do interesse público."
+  },
+  "correta": "A",
+  "explicacao": "Autotutela: a administração revê os próprios atos, anulando os ilegais e revogando os inconvenientes ou inoportunos.",
+  "artigo": "Súmula 473 do STF",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-016",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Princípios",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A obrigatoriedade de licitar e de realizar concurso público decorre, mais diretamente, do princípio da:",
+  "alternativas": {
+   "A": "supremacia do interesse público, que fundamenta as prerrogativas.",
+   "B": "indisponibilidade do interesse público, que fundamenta as restrições.",
+   "C": "autotutela.",
+   "D": "segurança jurídica.",
+   "E": "eficiência, incluída pela EC 19/1998."
+  },
+  "correta": "B",
+  "explicacao": "Supremacia: fundamenta as prerrogativas. Indisponibilidade: o administrador não é dono do interesse público e por isso sofre restrições, como licitar e fazer concurso.",
+  "artigo": "Princípios",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-017",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Órgãos públicos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quanto à posição estatal, as Secretarias de Estado, situadas logo abaixo dos órgãos de cúpula e dotadas de autonomia administrativa e financeira, são órgãos:",
+  "alternativas": {
+   "A": "independentes.",
+   "B": "superiores.",
+   "C": "subalternos.",
+   "D": "autônomos.",
+   "E": "colegiados."
+  },
+  "correta": "D",
+  "explicacao": "Independentes: topo, previstos na CF (Casas Legislativas, Tribunais, MP). Autônomos: Ministérios e Secretarias. Superiores: direção sem autonomia. Subalternos: execução.",
+  "artigo": "Órgãos públicos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-018",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Terceiro setor",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre os serviços sociais autônomos (Sistema S), é correto afirmar:",
+  "alternativas": {
+   "A": "integram a administração indireta.",
+   "B": "são pessoas de direito público.",
+   "C": "devem contratar pessoal mediante concurso público.",
+   "D": "recebem contribuições parafiscais e prestam contas ao TCU.",
+   "E": "são obrigados a seguir integralmente a Lei 14.133/2021."
+  },
+  "correta": "D",
+  "explicacao": "Sistema S: direito privado, sem fins lucrativos, criados com autorização legal; contribuições parafiscais; prestam contas ao TCU; sem concurso; regulamento próprio de compras. É paraestatal, não administração indireta.",
+  "artigo": "Terceiro setor",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-019",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Lei das Estatais",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre a Lei 13.303/2016 (Lei das Estatais), assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "Estabelece requisitos técnicos para dirigentes e conselheiros.",
+   "B": "Prevê conselho de administração, comitê de auditoria e área de compliance.",
+   "C": "Aplica-se a empresas públicas e sociedades de economia mista.",
+   "D": "Determina que as estatais sigam integralmente a Lei 14.133/2021 em suas licitações.",
+   "E": "Prevê vedações à nomeação de políticos e dirigentes partidários recentes."
+  },
+  "correta": "D",
+  "explicacao": "A Lei das Estatais tem regime próprio de licitações e contratos; as estatais não seguem a 14.133.",
+  "artigo": "Lei 13.303/2016",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-020",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Atos administrativos - conceito",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A morte de um servidor e a construção de uma escola, acontecimentos materiais sem manifestação de vontade, são exemplos de:",
+  "alternativas": {
+   "A": "atos administrativos vinculados.",
+   "B": "atos da administração regidos pelo direito privado.",
+   "C": "atos administrativos enunciativos.",
+   "D": "atos normativos.",
+   "E": "fatos administrativos."
+  },
+  "correta": "E",
+  "explicacao": "Fato administrativo: acontecimento material, sem manifestação de vontade. Ato da administração regido pelo direito privado é, por exemplo, a locação de um imóvel.",
+  "artigo": "Atos administrativos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-021",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Atos administrativos - espécies",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre a licença e a autorização, é correto afirmar:",
+  "alternativas": {
+   "A": "ambas são discricionárias e precárias.",
+   "B": "a licença é vinculada e definitiva; a autorização é discricionária e precária.",
+   "C": "a licença é discricionária; a autorização é vinculada.",
+   "D": "a autorização para construir é o exemplo típico de ato vinculado.",
+   "E": "o porte de arma é exemplo de licença."
+  },
+  "correta": "B",
+  "explicacao": "Licença: vinculada e definitiva (licença para construir). Autorização: discricionária e precária (porte de arma, uso de bem público para evento).",
+  "artigo": "Atos administrativos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-022",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Atos administrativos - atributos",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O atributo da imperatividade NÃO está presente:",
+  "alternativas": {
+   "A": "nas multas de trânsito.",
+   "B": "nas interdições de estabelecimentos.",
+   "C": "nos atos que conferem direitos solicitados pelo particular, como licenças e permissões.",
+   "D": "nas ordens de demolição de construção irregular.",
+   "E": "nos atos punitivos em geral."
+  },
+  "correta": "C",
+  "explicacao": "Imperatividade impõe obrigações independentemente de concordância. Não existe nos atos que conferem direitos pedidos pelo particular.",
+  "artigo": "Atributos (PATI)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-023",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Extinção dos atos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A licença de funcionamento de um bar é extinta porque o proprietário passou a vender bebidas a menores, descumprindo as condições impostas. Trata-se de:",
+  "alternativas": {
+   "A": "revogação.",
+   "B": "anulação.",
+   "C": "caducidade.",
+   "D": "contraposição.",
+   "E": "cassação."
+  },
+  "correta": "E",
+  "explicacao": "Cassação: o beneficiário descumpriu condições (ex nunc). Caducidade: lei nova incompatível. Contraposição: ato novo de efeitos opostos (exoneração extingue nomeação).",
+  "artigo": "Extinção dos atos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-024",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Poderes administrativos",
+  "tags": [
+   "conceito",
+   "regra-exceção"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o poder de polícia, é correto afirmar:",
+  "alternativas": {
+   "A": "seus atributos são a vinculação, a tipicidade e a imperatividade.",
+   "B": "pode ser integralmente delegado a particulares, inclusive a fase de ordem.",
+   "C": "seu ciclo compreende ordem, consentimento, fiscalização e sanção, sendo a ordem indelegável.",
+   "D": "alcança apenas os servidores públicos.",
+   "E": "dispensa qualquer limite de proporcionalidade."
+  },
+  "correta": "C",
+  "explicacao": "Atributos: discricionariedade, autoexecutoriedade e coercibilidade. Ciclo: ordem, consentimento, fiscalização e sanção. Consentimento, fiscalização e sanção podem ser delegados a estatal de capital majoritariamente público que preste só serviço público em regime não concorrencial; a ordem é indelegável.",
+  "artigo": "Poderes administrativos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-025",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Responsabilidade civil - omissão específica",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Um aluno se fere numa briga entre colegas dentro de uma escola estadual, durante o horário de aula. Quanto à responsabilidade civil do Estado, é correto afirmar:",
+  "alternativas": {
+   "A": "É subjetiva, por se tratar de omissão genérica, exigindo-se prova da culpa do serviço.",
+   "B": "É objetiva, por se tratar de omissão específica, já que o Estado tinha o dever especial de guarda do aluno.",
+   "C": "Não existe, pois o dano decorreu de fato exclusivo de terceiro.",
+   "D": "Segue a teoria do risco integral, que não admite excludentes.",
+   "E": "Deve ser cobrada diretamente do professor responsável pela turma, e não do Estado."
+  },
+  "correta": "B",
+  "explicacao": "Na omissão específica, quando o Estado tem dever especial de guarda (preso na cadeia, aluno dentro da escola pública), a responsabilidade é objetiva. A omissão genérica é que é, em regra, subjetiva (A). O risco integral fica para casos excepcionais, como dano nuclear e ambiental (D). Pela dupla garantia (STF, Tema 940), a vítima processa o Estado, não o agente, que responde depois em ação de regresso se houver dolo ou culpa (E).",
+  "artigo": "CF, art. 37, § 6º",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-026",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Agentes públicos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Jurados e mesários eleitorais são classificados como:",
+  "alternativas": {
+   "A": "agentes políticos.",
+   "B": "servidores estatutários.",
+   "C": "empregados públicos.",
+   "D": "particulares em colaboração (honoríficos).",
+   "E": "servidores temporários."
+  },
+  "correta": "D",
+  "explicacao": "Particulares em colaboração: honoríficos (jurados, mesários), delegados (concessionários, tabeliães), credenciados e gestores de negócio.",
+  "artigo": "Agentes públicos",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "AP-027",
+  "ficha": "AP",
+  "bloco": "Gestão Pública",
+  "assunto": "Controle e responsabilidade",
+  "tags": [
+   "comparação",
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O Tribunal de Contas julga as contas do chefe do Executivo.",
+   "B": "O controle judicial alcança o mérito do ato administrativo.",
+   "C": "Pela tese da dupla garantia, a vítima deve processar o Estado ou a prestadora, e não diretamente o agente.",
+   "D": "A teoria do risco integral, sem excludentes, é a regra no Brasil.",
+   "E": "A concessionária responde objetivamente apenas perante os usuários do serviço."
+  },
+  "correta": "C",
+  "explicacao": "Tema 940 do STF: vítima processa o Estado; ele cobra do agente em regresso, se houver dolo ou culpa. O TC só aprecia (com parecer prévio) as contas do chefe do Executivo; o Judiciário controla só a legalidade; a regra é o risco administrativo; a concessionária responde também perante não usuários.",
+  "artigo": "CF, arts. 37, § 6º, e 71",
+  "cargo": "comum",
+  "_alepa": true
+ }
+]

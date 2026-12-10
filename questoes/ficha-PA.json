@@ -1,0 +1,562 @@
+[
+ {
+  "id": "PA-001",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Abrangência",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A Lei 9.784/1999 aplica-se:",
+  "alternativas": {
+   "A": "a todos os Estados e Municípios, obrigatoriamente.",
+   "B": "somente à Administração direta do Poder Executivo federal.",
+   "C": "à Administração federal direta e indireta e também aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa.",
+   "D": "apenas às autarquias e fundações federais.",
+   "E": "ao Poder Judiciário em sua função jurisdicional."
+  },
+  "correta": "C",
+  "explicacao": "Art. 1º, caput e § 1º.",
+  "artigo": "Lei 9.784/1999, art. 1º"
+ },
+ {
+  "id": "PA-002",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Conceitos",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para a Lei 9.784/1999, \"unidade de atuação dotada de personalidade jurídica\" é o conceito de:",
+  "alternativas": {
+   "A": "órgão.",
+   "B": "entidade.",
+   "C": "autoridade.",
+   "D": "agente público.",
+   "E": "repartição."
+  },
+  "correta": "B",
+  "explicacao": "Art. 1º, § 2º: órgão é unidade sem personalidade jurídica; entidade tem personalidade; autoridade é o agente com poder de decisão.",
+  "artigo": "Lei 9.784/1999, art. 1º, § 2º"
+ },
+ {
+  "id": "PA-003",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Princípios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "NÃO está entre os princípios expressos no art. 2º da Lei 9.784/1999:",
+  "alternativas": {
+   "A": "interesse público.",
+   "B": "razoabilidade.",
+   "C": "segurança jurídica.",
+   "D": "motivação.",
+   "E": "publicidade irrestrita, sem ressalva de sigilo."
+  },
+  "correta": "E",
+  "explicacao": "O art. 2º traz legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência. A divulgação oficial ressalva o sigilo previsto na Constituição (parágrafo único, V).",
+  "artigo": "Lei 9.784/1999, art. 2º"
+ },
+ {
+  "id": "PA-004",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Direitos do administrado",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "É direito do administrado, segundo a Lei 9.784/1999:",
+  "alternativas": {
+   "A": "fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação por força de lei.",
+   "B": "ser obrigatoriamente representado por advogado.",
+   "C": "não prestar informações solicitadas.",
+   "D": "ter vista dos autos apenas após a decisão final.",
+   "E": "dispensar a apresentação de documentos em qualquer caso."
+  },
+  "correta": "A",
+  "explicacao": "Art. 3º, IV. Prestar informações é dever (art. 4º, IV); vista dos autos é direito durante o processo (art. 3º, II).",
+  "artigo": "Lei 9.784/1999, arts. 3º e 4º"
+ },
+ {
+  "id": "PA-005",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Capacidade",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "São capazes, para fins de processo administrativo na Lei 9.784/1999, os maiores de:",
+  "alternativas": {
+   "A": "14 anos, assistidos.",
+   "B": "16 anos.",
+   "C": "21 anos.",
+   "D": "18 anos, ressalvada previsão especial em ato normativo próprio.",
+   "E": "18 anos, sem exceção."
+  },
+  "correta": "D",
+  "explicacao": "Art. 10.",
+  "artigo": "Lei 9.784/1999, art. 10"
+ },
+ {
+  "id": "PA-006",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Delegação",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a Lei 9.784/1999, NÃO podem ser objeto de delegação:",
+  "alternativas": {
+   "A": "a decisão em primeira instância de qualquer matéria.",
+   "B": "a instrução de processos e a emissão de pareceres.",
+   "C": "a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva.",
+   "D": "a intimação dos interessados.",
+   "E": "a realização de audiência pública."
+  },
+  "correta": "C",
+  "explicacao": "Art. 13, I a III.",
+  "artigo": "Lei 9.784/1999, art. 13"
+ },
+ {
+  "id": "PA-007",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Avocação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A avocação, na Lei 9.784/1999, é:",
+  "alternativas": {
+   "A": "o mesmo que delegação.",
+   "B": "sempre proibida.",
+   "C": "permitida de forma permanente, sem justificativa.",
+   "D": "a transferência de competência a órgão superior por lei.",
+   "E": "permitida em caráter excepcional e por motivos relevantes devidamente justificados, temporariamente, de competência de órgão hierarquicamente inferior."
+  },
+  "correta": "E",
+  "explicacao": "Art. 15.",
+  "artigo": "Lei 9.784/1999, art. 15"
+ },
+ {
+  "id": "PA-008",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Impedimento",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 9.784/1999, é causa de SUSPEIÇÃO (e não de impedimento):",
+  "alternativas": {
+   "A": "ter interesse direto ou indireto na matéria.",
+   "B": "amizade íntima ou inimizade notória com algum dos interessados.",
+   "C": "ter participado como perito ou testemunha no processo.",
+   "D": "estar litigando judicialmente com o interessado.",
+   "E": "ter o cônjuge atuado como representante no processo."
+  },
+  "correta": "B",
+  "explicacao": "Suspeição: art. 20. As demais são impedimento (art. 18).",
+  "artigo": "Lei 9.784/1999, arts. 18 e 20"
+ },
+ {
+  "id": "PA-009",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Impedimento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O servidor que incorrer em impedimento e deixar de comunicar o fato à autoridade competente:",
+  "alternativas": {
+   "A": "comete falta grave, para efeitos disciplinares.",
+   "B": "não sofre consequência, se a decisão for correta.",
+   "C": "comete crime de responsabilidade.",
+   "D": "tem o processo automaticamente arquivado.",
+   "E": "fica apenas advertido verbalmente."
+  },
+  "correta": "A",
+  "explicacao": "Art. 19, parágrafo único.",
+  "artigo": "Lei 9.784/1999, art. 19"
+ },
+ {
+  "id": "PA-010",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Prazos",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo devem ser praticados, segundo a Lei 9.784/1999, no prazo de:",
+  "alternativas": {
+   "A": "30 dias.",
+   "B": "10 dias, improrrogáveis.",
+   "C": "15 dias, prorrogáveis por igual período.",
+   "D": "5 dias, salvo motivo de força maior, podendo ser dilatado até o dobro mediante comprovada justificação.",
+   "E": "3 dias úteis."
+  },
+  "correta": "D",
+  "explicacao": "Art. 24 e parágrafo único.",
+  "artigo": "Lei 9.784/1999, art. 24"
+ },
+ {
+  "id": "PA-011",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Intimação",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A intimação deve observar antecedência mínima, quanto à data de comparecimento, de:",
+  "alternativas": {
+   "A": "5 dias corridos.",
+   "B": "3 dias úteis.",
+   "C": "10 dias.",
+   "D": "24 horas.",
+   "E": "15 dias."
+  },
+  "correta": "B",
+  "explicacao": "Art. 26, § 2º (e art. 41 para provas e diligências).",
+  "artigo": "Lei 9.784/1999, art. 26, § 2º"
+ },
+ {
+  "id": "PA-012",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Intimação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre a intimação no processo administrativo federal, assinale a correta.",
+  "alternativas": {
+   "A": "A intimação só pode ser feita por via postal.",
+   "B": "O desatendimento importa confissão ficta.",
+   "C": "A intimação irregular é sempre válida.",
+   "D": "Interessados desconhecidos não precisam ser intimados.",
+   "E": "O desatendimento da intimação não importa reconhecimento da verdade dos fatos nem renúncia a direito."
+  },
+  "correta": "E",
+  "explicacao": "Art. 27. Intimação irregular é nula, mas o comparecimento supre a falta (art. 26, § 5º); desconhecidos: publicação oficial (§ 4º).",
+  "artigo": "Lei 9.784/1999, arts. 26 e 27"
+ },
+ {
+  "id": "PA-013",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Instrução",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O parecer de órgão consultivo, quando obrigatório, deve ser emitido no prazo máximo de:",
+  "alternativas": {
+   "A": "15 dias, salvo norma especial ou comprovada necessidade de maior prazo.",
+   "B": "5 dias.",
+   "C": "10 dias.",
+   "D": "30 dias.",
+   "E": "60 dias."
+  },
+  "correta": "A",
+  "explicacao": "Art. 42. Se vinculante e não emitido, o processo para; se não vinculante, pode prosseguir.",
+  "artigo": "Lei 9.784/1999, art. 42"
+ },
+ {
+  "id": "PA-014",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Instrução",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Encerrada a instrução, o interessado tem direito de manifestar-se no prazo máximo de:",
+  "alternativas": {
+   "A": "30 dias.",
+   "B": "5 dias.",
+   "C": "15 dias.",
+   "D": "10 dias, salvo se outro prazo for legalmente fixado.",
+   "E": "3 dias úteis."
+  },
+  "correta": "D",
+  "explicacao": "Art. 44.",
+  "artigo": "Lei 9.784/1999, art. 44"
+ },
+ {
+  "id": "PA-015",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Dever de decidir",
+  "tags": [
+   "prazo",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Concluída a instrução, a Administração tem o prazo de até:",
+  "alternativas": {
+   "A": "10 dias.",
+   "B": "60 dias, improrrogáveis.",
+   "C": "30 dias para decidir, salvo prorrogação por igual período expressamente motivada.",
+   "D": "15 dias, prorrogáveis por mais 15.",
+   "E": "5 dias."
+  },
+  "correta": "C",
+  "explicacao": "Art. 49.",
+  "artigo": "Lei 9.784/1999, art. 49"
+ },
+ {
+  "id": "PA-016",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Motivação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 9.784/1999, os atos administrativos devem ser motivados, com indicação dos fatos e fundamentos jurídicos, quando, entre outros casos:",
+  "alternativas": {
+   "A": "dispensem ou declarem a inexigibilidade de processo licitatório.",
+   "B": "concedam férias a pedido do servidor.",
+   "C": "apenas informem horário de atendimento.",
+   "D": "tratem de rotinas internas sem efeito para terceiros.",
+   "E": "forem praticados por autoridade de alto escalão, em qualquer caso."
+  },
+  "correta": "A",
+  "explicacao": "Art. 50, IV. A lista inclui também atos que neguem direitos, imponham sanções, decidam concursos, recursos, anulação e revogação.",
+  "artigo": "Lei 9.784/1999, art. 50"
+ },
+ {
+  "id": "PA-017",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Anulação e decadência",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em:",
+  "alternativas": {
+   "A": "5 anos, inclusive havendo má-fé.",
+   "B": "2 anos, contados da ciência.",
+   "C": "10 anos, em qualquer caso.",
+   "D": "5 anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+   "E": "120 dias."
+  },
+  "correta": "D",
+  "explicacao": "Art. 54. Efeitos patrimoniais contínuos: conta-se do primeiro pagamento (§ 1º).",
+  "artigo": "Lei 9.784/1999, art. 54"
+ },
+ {
+  "id": "PA-018",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Anulação x revogação",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 9.784/1999, a Administração:",
+  "alternativas": {
+   "A": "não pode anular os próprios atos, só o Judiciário.",
+   "B": "pode anular atos por conveniência e deve revogar atos ilegais.",
+   "C": "deve anular seus próprios atos quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
+   "D": "deve revogar todo ato com vício de legalidade.",
+   "E": "pode convalidar qualquer ato, mesmo com prejuízo a terceiros."
+  },
+  "correta": "C",
+  "explicacao": "Art. 53. Convalidação só sem lesão ao interesse público nem prejuízo a terceiros (art. 55).",
+  "artigo": "Lei 9.784/1999, arts. 53 e 55"
+ },
+ {
+  "id": "PA-019",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Recurso",
+  "tags": [
+   "prazo",
+   "federal-x-pará"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Salvo disposição legal específica, o prazo para interposição de recurso administrativo na Lei 9.784/1999 é de:",
+  "alternativas": {
+   "A": "30 dias.",
+   "B": "10 dias, contado a partir da ciência ou divulgação oficial da decisão recorrida.",
+   "C": "15 dias.",
+   "D": "5 dias úteis.",
+   "E": "20 dias."
+  },
+  "correta": "B",
+  "explicacao": "Art. 59. Atenção: na Lei 8.112 o recurso do servidor é em 30 dias (art. 108).",
+  "artigo": "Lei 9.784/1999, art. 59"
+ },
+ {
+  "id": "PA-020",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Recurso",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o recurso administrativo na Lei 9.784/1999, analise:\nI. É dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar em 5 dias, o encaminha à autoridade superior.\nII. Tramita no máximo por três instâncias administrativas, salvo disposição legal diversa.\nIII. Em regra, tem efeito suspensivo.\nIV. Deve ser decidido em 30 dias do recebimento dos autos, prorrogável por igual período com justificativa explícita.\nEstão corretas:",
+  "alternativas": {
+   "A": "Apenas I, II e IV.",
+   "B": "Apenas I e III.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I, II e III.",
+   "E": "I, II, III e IV."
+  },
+  "correta": "A",
+  "explicacao": "III errada: salvo disposição legal em contrário, o recurso não tem efeito suspensivo (art. 61).",
+  "artigo": "Lei 9.784/1999, arts. 56, 57, 59 e 61"
+ },
+ {
+  "id": "PA-021",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Recurso",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O recurso administrativo NÃO será conhecido quando interposto, EXCETO:",
+  "alternativas": {
+   "A": "por quem tenha direitos indiretamente afetados pela decisão.",
+   "B": "fora do prazo.",
+   "C": "perante órgão incompetente.",
+   "D": "por quem não seja legitimado.",
+   "E": "após exaurida a esfera administrativa."
+  },
+  "correta": "A",
+  "explicacao": "Quem tem direitos indiretamente afetados é legitimado (art. 58, II). As demais são hipóteses de não conhecimento (art. 63).",
+  "artigo": "Lei 9.784/1999, arts. 58 e 63"
+ },
+ {
+  "id": "PA-022",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Reformatio in pejus",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Se da decisão do recurso puder decorrer gravame à situação do recorrente, a Lei 9.784/1999 determina que:",
+  "alternativas": {
+   "A": "o processo vá ao Judiciário.",
+   "B": "o recurso seja automaticamente arquivado.",
+   "C": "a autoridade fique proibida de modificar a decisão.",
+   "D": "o gravame seja aplicado sem aviso prévio.",
+   "E": "ele seja cientificado para que formule alegações antes da decisão."
+  },
+  "correta": "E",
+  "explicacao": "Art. 64, parágrafo único. Já na revisão de sanções, não pode haver agravamento (art. 65, parágrafo único).",
+  "artigo": "Lei 9.784/1999, arts. 64 e 65"
+ },
+ {
+  "id": "PA-023",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Contagem de prazos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na contagem dos prazos da Lei 9.784/1999:",
+  "alternativas": {
+   "A": "os prazos se suspendem nos feriados.",
+   "B": "inclui-se o dia do começo e exclui-se o do vencimento.",
+   "C": "contam-se apenas os dias úteis.",
+   "D": "exclui-se o dia do começo e inclui-se o do vencimento, e os prazos em dias contam-se de modo contínuo.",
+   "E": "os prazos em meses contam-se sempre como 30 dias."
+  },
+  "correta": "D",
+  "explicacao": "Art. 66, caput e § 2º.",
+  "artigo": "Lei 9.784/1999, art. 66"
+ },
+ {
+  "id": "PA-024",
+  "ficha": "PA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Prioridade",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Têm prioridade na tramitação dos processos administrativos, segundo a Lei 9.784/1999:",
+  "alternativas": {
+   "A": "servidores públicos.",
+   "B": "apenas pessoas com mais de 65 anos.",
+   "C": "pessoa com idade igual ou superior a 60 anos, pessoa com deficiência e portador de doença grave listada na lei.",
+   "D": "gestantes e lactantes, exclusivamente.",
+   "E": "quem pagar taxa de urgência."
+  },
+  "correta": "C",
+  "explicacao": "Art. 69-A. O interessado deve requerer e provar a condição.",
+  "artigo": "Lei 9.784/1999, art. 69-A"
+ }
+]

@@ -1,0 +1,398 @@
+[
+ {
+  "id": "IF-001",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Natureza jurídica",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a Lei 11.892/2008, os Institutos Federais possuem natureza jurídica de:",
+  "alternativas": {
+   "A": "órgão da administração direta do MEC.",
+   "B": "fundação pública de direito privado.",
+   "C": "empresa pública.",
+   "D": "autarquia, com autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar.",
+   "E": "sociedade de economia mista."
+  },
+  "correta": "D",
+  "explicacao": "Art. 1º, parágrafo único.",
+  "artigo": "Lei 11.892/2008, art. 1º"
+ },
+ {
+  "id": "IF-002",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Conceito de IF",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Os Institutos Federais são definidos na Lei 11.892/2008 como instituições:",
+  "alternativas": {
+   "A": "de educação básica, vinculadas aos Estados.",
+   "B": "exclusivamente de educação superior.",
+   "C": "de ensino médio regular, monocurriculares.",
+   "D": "de pesquisa sem atividade de ensino.",
+   "E": "de educação superior, básica e profissional, pluricurriculares e multicampi, especializadas na oferta de educação profissional e tecnológica."
+  },
+  "correta": "E",
+  "explicacao": "Art. 2º.",
+  "artigo": "Lei 11.892/2008, art. 2º"
+ },
+ {
+  "id": "IF-003",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Equiparação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para efeito de regulação, avaliação e supervisão das instituições e dos cursos de educação superior, os Institutos Federais são:",
+  "alternativas": {
+   "A": "equiparados aos centros universitários privados.",
+   "B": "equiparados às faculdades isoladas.",
+   "C": "equiparados às universidades federais.",
+   "D": "subordinados às universidades da mesma região.",
+   "E": "excluídos da avaliação do MEC."
+  },
+  "correta": "C",
+  "explicacao": "Art. 2º, § 1º. Também são acreditadores e certificadores de competências profissionais (§ 2º).",
+  "artigo": "Lei 11.892/2008, art. 2º, § 1º"
+ },
+ {
+  "id": "IF-004",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Finalidades",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "NÃO é finalidade ou característica dos Institutos Federais, segundo o art. 6º da Lei 11.892/2008:",
+  "alternativas": {
+   "A": "concentrar a oferta em cursos de bacharelado de áreas não tecnológicas.",
+   "B": "promover a integração e a verticalização da educação básica à educação profissional e superior.",
+   "C": "orientar a oferta formativa em benefício dos arranjos produtivos, sociais e culturais locais.",
+   "D": "constituir-se em centro de excelência no ensino de ciências.",
+   "E": "desenvolver programas de extensão e de divulgação científica e tecnológica."
+  },
+  "correta": "A",
+  "explicacao": "As demais estão no art. 6º, III, IV, V e VII.",
+  "artigo": "Lei 11.892/2008, art. 6º"
+ },
+ {
+  "id": "IF-005",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Objetivos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a Lei 11.892/2008, a educação profissional técnica de nível médio nos IFs deve ser ministrada:",
+  "alternativas": {
+   "A": "exclusivamente na forma subsequente.",
+   "B": "prioritariamente na forma de cursos integrados, para os concluintes do ensino fundamental e para o público da EJA.",
+   "C": "somente a distância.",
+   "D": "apenas na forma concomitante.",
+   "E": "só para quem já concluiu o ensino médio."
+  },
+  "correta": "B",
+  "explicacao": "Art. 7º, I.",
+  "artigo": "Lei 11.892/2008, art. 7º, I"
+ },
+ {
+  "id": "IF-006",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Percentuais de vagas",
+  "tags": [
+   "números",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Em cada exercício, o Instituto Federal deve garantir o mínimo de:",
+  "alternativas": {
+   "A": "10% para o PROEJA e 20% para licenciaturas.",
+   "B": "20% para o técnico de nível médio e 50% para licenciaturas.",
+   "C": "30% para o técnico e 30% para licenciaturas.",
+   "D": "50% para cursos superiores de tecnologia.",
+   "E": "50% de suas vagas para a educação profissional técnica de nível médio e 20% para licenciaturas e formação de professores."
+  },
+  "correta": "E",
+  "explicacao": "Art. 8º. Os percentuais observam o conceito de aluno-equivalente (§ 1º).",
+  "artigo": "Lei 11.892/2008, art. 8º"
+ },
+ {
+  "id": "IF-007",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Órgãos superiores",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na Lei 11.892/2008, os órgãos superiores dos Institutos Federais são:",
+  "alternativas": {
+   "A": "a Assembleia Geral e o Conselho Fiscal.",
+   "B": "o Conselho Universitário e a Reitoria.",
+   "C": "o Conselho Superior, apenas consultivo, e o Colégio de Dirigentes, deliberativo.",
+   "D": "o Colégio de Dirigentes, consultivo, e o Conselho Superior, consultivo e deliberativo, ambos presididos pelo Reitor.",
+   "E": "o Conselho de Ensino e a Pró-Reitoria."
+  },
+  "correta": "D",
+  "explicacao": "Art. 10, §§ 1º a 3º.",
+  "artigo": "Lei 11.892/2008, art. 10"
+ },
+ {
+  "id": "IF-008",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Conselho Superior",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O Conselho Superior dos Institutos Federais é composto por representantes:",
+  "alternativas": {
+   "A": "dos docentes, dos estudantes, dos técnico-administrativos, dos egressos, da sociedade civil, do MEC e do Colégio de Dirigentes, com representação paritária dos segmentos da comunidade acadêmica.",
+   "B": "apenas dos docentes e do Reitor.",
+   "C": "do Reitor, dos Pró-Reitores e dos Diretores-Gerais, apenas.",
+   "D": "dos estudantes e dos pais, exclusivamente.",
+   "E": "do MEC e da sociedade civil, apenas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 10, § 3º. O Colégio de Dirigentes é que tem Reitor, Pró-Reitores e Diretores-Gerais (§ 2º).",
+  "artigo": "Lei 11.892/2008, art. 10"
+ },
+ {
+  "id": "IF-009",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Reitoria",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A reitoria dos Institutos Federais é composta por:",
+  "alternativas": {
+   "A": "1 Reitor, 1 Vice-Reitor e 3 Pró-Reitores.",
+   "B": "1 Reitor e 5 Pró-Reitores.",
+   "C": "1 Reitor e 7 Pró-Reitores.",
+   "D": "1 Reitor e os Diretores-Gerais de campus.",
+   "E": "1 Reitor e 4 Pró-Reitores."
+  },
+  "correta": "B",
+  "explicacao": "Art. 11. Pró-Reitor: docente efetivo ou TAE de nível superior com no mínimo 5 anos em IFE de EPT (§ 1º).",
+  "artigo": "Lei 11.892/2008, art. 11"
+ },
+ {
+  "id": "IF-010",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Reitor",
+  "tags": [
+   "números",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O Reitor do Instituto Federal é nomeado pelo:",
+  "alternativas": {
+   "A": "Conselho Superior, para mandato de 4 anos, sem recondução.",
+   "B": "Ministro da Educação, para mandato de 2 anos.",
+   "C": "Presidente da República, para mandato de 4 anos, permitida uma recondução, após consulta à comunidade escolar.",
+   "D": "Governador do Estado, para mandato de 4 anos.",
+   "E": "Presidente da República, para mandato de 5 anos, sem recondução."
+  },
+  "correta": "C",
+  "explicacao": "Art. 12, caput.",
+  "artigo": "Lei 11.892/2008, art. 12"
+ },
+ {
+  "id": "IF-011",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Consulta para Reitor",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na consulta à comunidade para escolha do Reitor, os pesos são:",
+  "alternativas": {
+   "A": "1/3 para docentes, 1/3 para técnico-administrativos e 1/3 para discentes.",
+   "B": "70% para docentes, 15% para técnicos e 15% para discentes.",
+   "C": "50% para docentes e 50% para os demais.",
+   "D": "1/2 para discentes e 1/4 para cada outro segmento.",
+   "E": "peso igual por pessoa, sem divisão por segmento."
+  },
+  "correta": "A",
+  "explicacao": "Art. 12, caput. O mesmo vale para Diretor-Geral de campus (art. 13).",
+  "artigo": "Lei 11.892/2008, arts. 12 e 13"
+ },
+ {
+  "id": "IF-012",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Requisitos para Reitor",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Para candidatar-se a Reitor de Instituto Federal, o docente deve ter, entre outros requisitos:",
+  "alternativas": {
+   "A": "no mínimo 3 anos de exercício, sem exigência de titulação.",
+   "B": "no mínimo 10 anos de exercício e mestrado.",
+   "C": "no mínimo 5 anos de efetivo exercício em IFE de EPT e título de doutor ou posicionamento na Classe C, nível 4, ou na Classe Titular da carreira do EBTT.",
+   "D": "título de doutor, independentemente de tempo de exercício.",
+   "E": "ser técnico-administrativo de nível superior com 2 anos de gestão."
+  },
+  "correta": "C",
+  "explicacao": "Art. 12, § 1º, I e II.",
+  "artigo": "Lei 11.892/2008, art. 12, § 1º"
+ },
+ {
+  "id": "IF-013",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Diretor-Geral de campus",
+  "tags": [
+   "números",
+   "situação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Uma técnica em assuntos educacionais do IFPA, com nível superior e 6 anos de efetivo exercício em IFE de EPT, quer se candidatar a Diretora-Geral de campus. Pela Lei 11.892/2008, ela pode candidatar-se se, além disso:",
+  "alternativas": {
+   "A": "for indicada pelo Reitor, sem consulta à comunidade.",
+   "B": "for docente, pois TAE não pode ser Diretor-Geral.",
+   "C": "tiver título de doutor, obrigatoriamente.",
+   "D": "tiver 10 anos de exercício.",
+   "E": "tiver no mínimo 2 anos de exercício em cargo ou função de gestão na instituição, ou curso de formação para gestão pública concluído com aproveitamento, ou os requisitos para Reitor."
+  },
+  "correta": "E",
+  "explicacao": "Art. 13, § 1º: TAE de nível superior pode; exige 5 anos em IFE de EPT e uma das situações dos incisos I a III.",
+  "artigo": "Lei 11.892/2008, art. 13, § 1º"
+ },
+ {
+  "id": "IF-014",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Mandato e extinção",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O mandato do Reitor extingue-se, antes do prazo, por:",
+  "alternativas": {
+   "A": "decisão do Conselho Superior por maioria simples, apenas.",
+   "B": "aposentadoria voluntária ou compulsória, renúncia, destituição ou vacância do cargo.",
+   "C": "término do exercício financeiro.",
+   "D": "nomeação de novo Ministro da Educação.",
+   "E": "pedido de um terço dos estudantes."
+  },
+  "correta": "B",
+  "explicacao": "Art. 12, § 2º.",
+  "artigo": "Lei 11.892/2008, art. 12, § 2º"
+ },
+ {
+  "id": "IF-015",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "IFPA",
+  "tags": [
+   "conceito",
+   "datas"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 11.892/2008, o Instituto Federal do Pará foi criado mediante integração:",
+  "alternativas": {
+   "A": "do CEFET-PA e da Escola Agrotécnica de Abaetetuba, apenas.",
+   "B": "da Universidade Federal do Pará e da UFRA.",
+   "C": "das Escolas Técnicas de Belém e Santarém.",
+   "D": "do Centro Federal de Educação Tecnológica do Pará e das Escolas Agrotécnicas Federais de Castanhal e de Marabá.",
+   "E": "da Escola Técnica Federal do Pará e do Colégio Pedro II."
+  },
+  "correta": "D",
+  "explicacao": "Art. 5º, XX. A reitoria fica em Belém (Anexo I).",
+  "artigo": "Lei 11.892/2008, art. 5º, XX"
+ },
+ {
+  "id": "IF-016",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Patrimônio",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Os bens e direitos dos Institutos Federais:",
+  "alternativas": {
+   "A": "dependem de aprovação dos estudantes para uso.",
+   "B": "podem ser livremente alienados pelo Reitor.",
+   "C": "pertencem à União e não integram o patrimônio do IF.",
+   "D": "só podem ser doados a outros IFs.",
+   "E": "são utilizados ou aplicados exclusivamente para a consecução de seus objetivos e não podem ser alienados, exceto nos casos e condições permitidos em lei."
+  },
+  "correta": "E",
+  "explicacao": "Art. 17, parágrafo único.",
+  "artigo": "Lei 11.892/2008, art. 17"
+ },
+ {
+  "id": "IF-017",
+  "ficha": "IF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Remoção entre campi",
+  "tags": [
+   "federal-x-pará"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A mudança de lotação de servidor entre campi de um mesmo Instituto Federal observa:",
+  "alternativas": {
+   "A": "a redistribuição do art. 37 da Lei 8.112/1990.",
+   "B": "o instituto da remoção, nos termos do art. 36 da Lei 8.112/1990.",
+   "C": "a cessão a outro órgão.",
+   "D": "as regras da Lei 5.810/1994.",
+   "E": "a transferência por concurso interno."
+  },
+  "correta": "B",
+  "explicacao": "Art. 16, § 2º. Lembre: no IFPA vale a lei federal (8.112), não a lei do Pará.",
+  "artigo": "Lei 11.892/2008, art. 16, § 2º"
+ }
+]

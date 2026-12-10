@@ -1,0 +1,446 @@
+[
+ {
+  "id": "E7-001",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Vigência",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a Lei 13.005/2014, o Plano Nacional de Educação tem vigência de:",
+  "alternativas": {
+   "A": "prazo indeterminado, até a aprovação do próximo plano.",
+   "B": "5 anos, a contar da publicação.",
+   "C": "4 anos, coincidindo com o PPA.",
+   "D": "8 anos, a contar de 2015.",
+   "E": "10 anos, a contar da publicação da Lei."
+  },
+  "correta": "E",
+  "explicacao": "Art. 1º: vigência de dez anos a partir da publicação.",
+  "artigo": "Lei 13.005/2014, art. 1º"
+ },
+ {
+  "id": "E7-002",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Diretrizes",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "NÃO consta entre as diretrizes do PNE (art. 2º da Lei 13.005/2014):",
+  "alternativas": {
+   "A": "a priorização do ensino privado na expansão da educação superior.",
+   "B": "a promoção do princípio da gestão democrática da educação pública.",
+   "C": "a valorização dos(as) profissionais da educação.",
+   "D": "a promoção dos princípios do respeito aos direitos humanos, à diversidade e à sustentabilidade socioambiental.",
+   "E": "a erradicação do analfabetismo."
+  },
+  "correta": "A",
+  "explicacao": "As diretrizes estão nos incisos I a X do art. 2º; priorizar o ensino privado não é uma delas (a Meta 12, aliás, quer pelo menos 40% das novas matrículas no segmento público).",
+  "artigo": "Lei 13.005/2014, art. 2º"
+ },
+ {
+  "id": "E7-003",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Monitoramento",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "São instâncias de monitoramento contínuo e avaliação periódica do PNE, segundo o art. 5º da Lei 13.005/2014, EXCETO:",
+  "alternativas": {
+   "A": "o Conselho Nacional de Educação.",
+   "B": "o Ministério da Educação.",
+   "C": "a Comissão de Educação da Câmara dos Deputados e a Comissão de Educação, Cultura e Esporte do Senado.",
+   "D": "o Tribunal de Contas da União.",
+   "E": "o Fórum Nacional de Educação."
+  },
+  "correta": "D",
+  "explicacao": "As quatro instâncias do art. 5º são MEC, comissões de educação da Câmara e do Senado, CNE e Fórum Nacional de Educação. O TCU não está na lista.",
+  "artigo": "Lei 13.005/2014, art. 5º, I a IV"
+ },
+ {
+  "id": "E7-004",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Monitoramento",
+  "tags": [
+   "números",
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 13.005/2014, o INEP publica estudos para aferir a evolução no cumprimento das metas do PNE:",
+  "alternativas": {
+   "A": "a cada 4 anos.",
+   "B": "todo ano.",
+   "C": "a cada 2 anos.",
+   "D": "somente no quinto ano de vigência.",
+   "E": "a cada 3 anos."
+  },
+  "correta": "C",
+  "explicacao": "Art. 5º, § 2º: a cada dois anos, ao longo da vigência.",
+  "artigo": "Lei 13.005/2014, art. 5º, § 2º"
+ },
+ {
+  "id": "E7-005",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Conferências",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quanto às conferências nacionais de educação, a Lei 13.005/2014 estabelece que a União promoverá:",
+  "alternativas": {
+   "A": "uma conferência por ano, coordenada pelo MEC.",
+   "B": "pelo menos 2 conferências até o final do decênio, com intervalo de até 4 anos entre elas.",
+   "C": "pelo menos 3 conferências, com intervalo de 2 anos.",
+   "D": "uma única conferência, no último ano de vigência.",
+   "E": "conferências a cada 5 anos, coordenadas pelo CNE."
+  },
+  "correta": "B",
+  "explicacao": "Art. 6º: pelo menos duas, precedidas das etapas distrital, municipais e estaduais, coordenadas pelo Fórum Nacional de Educação, com intervalo de até quatro anos.",
+  "artigo": "Lei 13.005/2014, art. 6º, caput e § 2º"
+ },
+ {
+  "id": "E7-006",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 20: financiamento",
+  "tags": [
+   "números",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A Meta 20 do PNE prevê investimento público em educação de, no mínimo:",
+  "alternativas": {
+   "A": "25% da receita de impostos dos estados e municípios.",
+   "B": "10% do PIB no 5º ano e 7% ao final do decênio.",
+   "C": "5% do PIB no 5º ano e 7% ao final.",
+   "D": "18% da receita de impostos da União.",
+   "E": "7% do PIB no 5º ano de vigência e 10% do PIB ao final do decênio."
+  },
+  "correta": "E",
+  "explicacao": "Meta 20: 7% do PIB no quinto ano e 10% do PIB ao final do decênio. Os 18% e 25% são vinculações da Constituição, não a Meta 20.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 20"
+ },
+ {
+  "id": "E7-007",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Planos subnacionais",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 13.005/2014, os Estados, o Distrito Federal e os Municípios deveriam elaborar seus planos de educação, ou adequar os já aprovados, no prazo de:",
+  "alternativas": {
+   "A": "4 anos.",
+   "B": "2 anos contados da publicação.",
+   "C": "6 meses.",
+   "D": "1 ano contado da publicação da Lei.",
+   "E": "10 anos."
+  },
+  "correta": "D",
+  "explicacao": "Art. 8º: um ano. Já a lei específica de gestão democrática dos sistemas tinha prazo de dois anos (art. 9º).",
+  "artigo": "Lei 13.005/2014, art. 8º"
+ },
+ {
+  "id": "E7-008",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Gestão democrática",
+  "tags": [
+   "prazo",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Lei 13.005/2014 determina que Estados, DF e Municípios aprovem leis específicas disciplinando a gestão democrática da educação pública em seus sistemas no prazo de:",
+  "alternativas": {
+   "A": "2 anos contados da publicação da Lei.",
+   "B": "1 ano contado da publicação.",
+   "C": "5 anos.",
+   "D": "180 dias.",
+   "E": "até o final do decênio."
+  },
+  "correta": "A",
+  "explicacao": "Art. 9º: dois anos.",
+  "artigo": "Lei 13.005/2014, art. 9º"
+ },
+ {
+  "id": "E7-009",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Avaliação da educação básica",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o Sistema Nacional de Avaliação da Educação Básica, previsto no art. 11 da Lei 13.005/2014, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Produzirá indicadores a cada 5 anos, e o cálculo do Ideb cabe ao CNE.",
+   "B": "Produzirá, no máximo a cada 2 anos, indicadores de rendimento escolar e de avaliação institucional, e o cálculo do Ideb cabe ao Inep.",
+   "C": "É coordenado pelos Estados, sem participação da União.",
+   "D": "Seus indicadores de rendimento dispensam participação mínima de alunos.",
+   "E": "O Ideb substitui a divulgação separada de cada indicador."
+  },
+  "correta": "B",
+  "explicacao": "Art. 11, §§ 1º, 2º e 4º: no máximo a cada dois anos; participação de pelo menos 80% dos alunos; o Ideb agrega sem elidir a divulgação em separado; Inep calcula.",
+  "artigo": "Lei 13.005/2014, art. 11"
+ },
+ {
+  "id": "E7-010",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Avaliação da educação básica",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para os indicadores de rendimento escolar do sistema de avaliação, a Lei 13.005/2014 exige participação de pelo menos:",
+  "alternativas": {
+   "A": "70% dos alunos de cada turma.",
+   "B": "50% dos alunos da escola.",
+   "C": "80% dos alunos de cada ano escolar avaliado em cada escola.",
+   "D": "90% dos alunos da rede.",
+   "E": "100% dos alunos matriculados."
+  },
+  "correta": "C",
+  "explicacao": "Art. 11, § 1º, I.",
+  "artigo": "Lei 13.005/2014, art. 11, § 1º, I"
+ },
+ {
+  "id": "E7-011",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 10: EJA integrada",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A Meta 10 do PNE é oferecer, no mínimo, qual percentual das matrículas de EJA, nos ensinos fundamental e médio, na forma integrada à educação profissional?",
+  "alternativas": {
+   "A": "50%.",
+   "B": "25%.",
+   "C": "10%.",
+   "D": "33%.",
+   "E": "40%."
+  },
+  "correta": "B",
+  "explicacao": "Meta 10: no mínimo 25% das matrículas de EJA integradas à educação profissional.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 10"
+ },
+ {
+  "id": "E7-012",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 11: EPT de nível médio",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A Meta 11 do PNE prevê:",
+  "alternativas": {
+   "A": "triplicar as matrículas da educação superior tecnológica.",
+   "B": "duplicar as matrículas da educação profissional, com 25% da expansão no segmento público.",
+   "C": "triplicar as matrículas da educação profissional técnica de nível médio, com pelo menos 50% da expansão no segmento público.",
+   "D": "universalizar a educação profissional para jovens de 15 a 17 anos.",
+   "E": "oferecer educação profissional em 50% das escolas públicas."
+  },
+  "correta": "C",
+  "explicacao": "Meta 11: triplicar as matrículas da EPT técnica de nível médio, assegurando qualidade e pelo menos 50% da expansão no segmento público.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 11"
+ },
+ {
+  "id": "E7-013",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 11: estratégias",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A estratégia 11.11 do PNE, voltada à Rede Federal, prevê elevar gradualmente:",
+  "alternativas": {
+   "A": "a taxa de evasão para no máximo 10%.",
+   "B": "a taxa de conclusão para 75% e a relação alunos por professor para 30.",
+   "C": "a taxa de aprovação no ENEM para 80%.",
+   "D": "a relação alunos por professor para 12, nos cursos a distância.",
+   "E": "a taxa de conclusão média dos cursos técnicos para 90% e, nos cursos presenciais, a relação alunos por professor para 20."
+  },
+  "correta": "E",
+  "explicacao": "Estratégia 11.11: conclusão média de 90% e relação de 20 alunos por professor nos cursos presenciais.",
+  "artigo": "Lei 13.005/2014, Anexo, estratégia 11.11"
+ },
+ {
+  "id": "E7-014",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Metas: comparação",
+  "tags": [
+   "comparação",
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Relacione corretamente meta e conteúdo, de acordo com o PNE:",
+  "alternativas": {
+   "A": "Meta 5: alfabetizar todas as crianças, no máximo, até o final do 3º ano do ensino fundamental.",
+   "B": "Meta 5: universalizar a pré-escola para crianças de 4 e 5 anos.",
+   "C": "Meta 9: oferecer educação em tempo integral em 50% das escolas públicas.",
+   "D": "Meta 6: elevar a taxa de alfabetização da população de 15 anos ou mais para 93,5%.",
+   "E": "Meta 1: alfabetizar todas as crianças até o final do 2º ano."
+  },
+  "correta": "A",
+  "explicacao": "Meta 5 é alfabetização até o fim do 3º ano. A pré-escola é a Meta 1; tempo integral é a Meta 6; alfabetização de 15 anos ou mais (93,5%) é a Meta 9.",
+  "artigo": "Lei 13.005/2014, Anexo, Metas 1, 5, 6 e 9"
+ },
+ {
+  "id": "E7-015",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 6: tempo integral",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Meta 6 do PNE trata de educação em tempo integral em, no mínimo:",
+  "alternativas": {
+   "A": "50% das escolas públicas, atendendo 50% dos alunos.",
+   "B": "25% das escolas públicas, atendendo 50% dos alunos.",
+   "C": "100% das escolas de ensino médio.",
+   "D": "50% das escolas públicas, atendendo pelo menos 25% dos alunos da educação básica.",
+   "E": "30% das escolas, atendendo 10% dos alunos."
+  },
+  "correta": "D",
+  "explicacao": "Meta 6: 50% das escolas e 25% dos alunos.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 6"
+ },
+ {
+  "id": "E7-016",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 16: formação",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Meta 16 do PNE, até o último ano de vigência, deve-se formar em nível de pós-graduação:",
+  "alternativas": {
+   "A": "50% dos professores da educação básica, garantindo formação continuada a todos os profissionais da educação básica.",
+   "B": "75% dos professores da educação básica, sendo 35% doutores.",
+   "C": "todos os professores da educação básica em licenciatura.",
+   "D": "25% dos professores, com mestrado obrigatório.",
+   "E": "90% dos profissionais do magistério."
+  },
+  "correta": "A",
+  "explicacao": "Meta 16: 50% em pós-graduação e formação continuada para todos. Os 75%/35% são da Meta 13 (docentes da educação superior); licenciatura na área é a Meta 15.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 16"
+ },
+ {
+  "id": "E7-017",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 13: docentes do superior",
+  "tags": [
+   "números",
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A Meta 13 do PNE busca ampliar a proporção de mestres e doutores do corpo docente da educação superior para:",
+  "alternativas": {
+   "A": "50%, sendo no mínimo 25% doutores.",
+   "B": "75%, sendo no mínimo 35% doutores.",
+   "C": "90%, sendo no mínimo 50% doutores.",
+   "D": "60.000 mestres e 25.000 doutores por ano.",
+   "E": "33%, sendo no mínimo 20% doutores."
+  },
+  "correta": "B",
+  "explicacao": "Meta 13: 75%, com no mínimo 35% doutores. Os números 60 mil mestres e 25 mil doutores por ano são da Meta 14.",
+  "artigo": "Lei 13.005/2014, Anexo, Metas 13 e 14"
+ },
+ {
+  "id": "E7-018",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 18 e 19",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Analise, de acordo com o PNE:\nI. A Meta 18 prevê, no prazo de 2 anos, planos de carreira para os profissionais da educação básica e superior pública.\nII. A Meta 18 prevê que, até o início do terceiro ano de vigência, 90% dos profissionais do magistério e 50% dos não docentes ocupem cargos efetivos.\nIII. A Meta 19 prevê, no prazo de 2 anos, condições para a gestão democrática, associada a critérios técnicos de mérito e desempenho e à consulta pública à comunidade escolar.\nIV. A Meta 17 prevê equiparar o rendimento do magistério público ao dos demais profissionais com escolaridade equivalente até o final do décimo ano.\nEstão corretas:",
+  "alternativas": {
+   "A": "Apenas I, II e III.",
+   "B": "Apenas I e II.",
+   "C": "Apenas III e IV.",
+   "D": "Apenas I, III e IV.",
+   "E": "I, II, III e IV."
+  },
+  "correta": "A",
+  "explicacao": "IV está errada: a Meta 17 fala em até o final do SEXTO ano de vigência.",
+  "artigo": "Lei 13.005/2014, Anexo, Metas 17, 18 e 19"
+ },
+ {
+  "id": "E7-019",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 3: ensino médio",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Meta 3 do PNE prevê universalizar, até 2016, o atendimento escolar para a população de 15 a 17 anos e elevar, até o final da vigência, a taxa líquida de matrículas no ensino médio para:",
+  "alternativas": {
+   "A": "100%.",
+   "B": "95%.",
+   "C": "75%.",
+   "D": "85%.",
+   "E": "50%."
+  },
+  "correta": "D",
+  "explicacao": "Meta 3: taxa líquida de 85%. Os 95% são da Meta 2 (conclusão do fundamental na idade recomendada).",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 3"
+ }
+]

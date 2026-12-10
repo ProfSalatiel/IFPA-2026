@@ -1,0 +1,425 @@
+[
+ {
+  "id": "LA-001",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Diretrizes",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "É diretriz da Lei de Acesso à Informação:",
+  "alternativas": {
+   "A": "observância da publicidade como preceito geral e do sigilo como exceção.",
+   "B": "observância do sigilo como preceito geral.",
+   "C": "divulgação de informações apenas mediante requerimento.",
+   "D": "vedação do uso da tecnologia da informação.",
+   "E": "restrição do controle social da administração."
+  },
+  "correta": "A",
+  "explicacao": "Art. 3º, I a V.",
+  "artigo": "Lei 12.527/2011, art. 3º"
+ },
+ {
+  "id": "LA-002",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Abrangência",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Às entidades privadas sem fins lucrativos que recebam recursos públicos, a LAI se aplica:",
+  "alternativas": {
+   "A": "integralmente, inclusive quanto aos recursos privados.",
+   "B": "no que couber, referindo-se a publicidade à parcela dos recursos públicos recebidos e à sua destinação.",
+   "C": "de forma nenhuma, por serem entidades privadas.",
+   "D": "somente se tiverem mais de cem empregados.",
+   "E": "apenas quanto aos salários de seus dirigentes."
+  },
+  "correta": "B",
+  "explicacao": "Art. 2º e parágrafo único.",
+  "artigo": "Lei 12.527/2011, art. 2º"
+ },
+ {
+  "id": "LA-003",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Conceitos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LAI, informação pessoal é aquela:",
+  "alternativas": {
+   "A": "submetida temporariamente a restrição por segurança do Estado.",
+   "B": "relativa a qualquer pessoa jurídica.",
+   "C": "classificada como ultrassecreta.",
+   "D": "produzida por servidor público no exercício do cargo.",
+   "E": "relacionada à pessoa natural identificada ou identificável."
+  },
+  "correta": "E",
+  "explicacao": "Art. 4º, IV. A última alternativa define informação sigilosa (III).",
+  "artigo": "Lei 12.527/2011, art. 4º"
+ },
+ {
+  "id": "LA-004",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Pedido de acesso",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Não sendo possível conceder o acesso imediato, o órgão deverá responder ao pedido em prazo não superior a:",
+  "alternativas": {
+   "A": "30 dias, improrrogável.",
+   "B": "10 dias, prorrogável por mais 5 dias.",
+   "C": "20 dias, prorrogável por mais 10 dias, mediante justificativa expressa.",
+   "D": "15 dias, prorrogável por igual período.",
+   "E": "20 dias, prorrogável por mais 20 dias."
+  },
+  "correta": "C",
+  "explicacao": "Art. 11, §§ 1º e 2º.",
+  "artigo": "Lei 12.527/2011, art. 11"
+ },
+ {
+  "id": "LA-005",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Pedido de acesso",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre o pedido de acesso a informações de interesse público, é correto afirmar:",
+  "alternativas": {
+   "A": "só pode ser feito presencialmente.",
+   "B": "o requerente deve justificar o motivo do pedido.",
+   "C": "o pedido dispensa a identificação do requerente.",
+   "D": "são vedadas quaisquer exigências relativas aos motivos determinantes da solicitação.",
+   "E": "o serviço de busca é sempre cobrado."
+  },
+  "correta": "D",
+  "explicacao": "Art. 10, § 3º. O pedido contém identificação do requerente (caput) e o serviço de busca é gratuito, cobrando-se só o custo de reprodução (art. 12).",
+  "artigo": "Lei 12.527/2011, arts. 10 e 12"
+ },
+ {
+  "id": "LA-006",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Recurso",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Negado o acesso à informação, o interessado pode recorrer no prazo de:",
+  "alternativas": {
+   "A": "15 dias, diretamente à CGU.",
+   "B": "5 dias, à própria autoridade que negou, que decide em 10 dias.",
+   "C": "10 dias da ciência, à autoridade hierarquicamente superior, que se manifestará em 5 dias.",
+   "D": "20 dias, à Comissão Mista de Reavaliação de Informações.",
+   "E": "30 dias, ao Ministro de Estado."
+  },
+  "correta": "C",
+  "explicacao": "Art. 15 e parágrafo único.",
+  "artigo": "Lei 12.527/2011, art. 15"
+ },
+ {
+  "id": "LA-007",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Classificação",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Os prazos máximos de restrição de acesso à informação classificada como ultrassecreta, secreta e reservada são, respectivamente:",
+  "alternativas": {
+   "A": "100, 50 e 25 anos.",
+   "B": "50, 25 e 10 anos.",
+   "C": "30, 20 e 10 anos.",
+   "D": "25, 10 e 5 anos.",
+   "E": "25, 15 e 5 anos."
+  },
+  "correta": "E",
+  "explicacao": "Art. 24, § 1º.",
+  "artigo": "Lei 12.527/2011, art. 24"
+ },
+ {
+  "id": "LA-008",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Competência para classificar",
+  "tags": [
+   "competência"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A classificação de informação no grau reservado é de competência, entre outros:",
+  "alternativas": {
+   "A": "das autoridades competentes para ultrassecreto e secreto e dos dirigentes com DAS 101.5 ou superior.",
+   "B": "exclusivamente do Presidente da República.",
+   "C": "de qualquer servidor do órgão.",
+   "D": "apenas dos Ministros de Estado.",
+   "E": "somente dos titulares de empresas públicas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 27, III. A delegação para ultrassecreta e secreta é possível, vedada a subdelegação (§ 1º).",
+  "artigo": "Lei 12.527/2011, art. 27"
+ },
+ {
+  "id": "LA-009",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Informações pessoais",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "As informações pessoais relativas à intimidade, vida privada, honra e imagem terão acesso restrito pelo prazo máximo de:",
+  "alternativas": {
+   "A": "15 anos a contar da produção.",
+   "B": "25 anos a contar do pedido.",
+   "C": "50 anos a contar da morte do titular.",
+   "D": "100 anos a contar da data de produção.",
+   "E": "prazo indeterminado."
+  },
+  "correta": "D",
+  "explicacao": "Art. 31, § 1º, I.",
+  "artigo": "Lei 12.527/2011, art. 31"
+ },
+ {
+  "id": "LA-010",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Responsabilidades",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "As condutas ilícitas previstas na LAI, quando praticadas por servidor regido pela Lei 8.112/1990, serão consideradas infrações administrativas punidas, no mínimo, com:",
+  "alternativas": {
+   "A": "advertência.",
+   "B": "suspensão.",
+   "C": "demissão.",
+   "D": "censura.",
+   "E": "multa."
+  },
+  "correta": "B",
+  "explicacao": "Art. 32, § 1º, II.",
+  "artigo": "Lei 12.527/2011, art. 32"
+ },
+ {
+  "id": "LA-011",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Transparência ativa",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quanto à divulgação obrigatória na internet prevista na LAI, ficam dispensados:",
+  "alternativas": {
+   "A": "os Municípios com população de até 10.000 habitantes, mantida a divulgação em tempo real da execução orçamentária e financeira.",
+   "B": "os Estados com menos de 1 milhão de habitantes.",
+   "C": "as autarquias federais.",
+   "D": "os órgãos do Poder Judiciário.",
+   "E": "as universidades públicas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 8º, § 4º.",
+  "artigo": "Lei 12.527/2011, art. 8º"
+ },
+ {
+  "id": "LA-012",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "assunto": "LGPD - controlador, operador e encarregado",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Secretaria de Educação decide cadastrar os alunos da rede estadual num sistema. Para isso, contrata uma empresa que hospeda o sistema e processa os cadastros seguindo as ordens da Secretaria, e indica um servidor para responder às dúvidas dos pais e da ANPD. Segundo a LGPD, a Secretaria, a empresa e o servidor são, respectivamente:",
+  "alternativas": {
+   "A": "operadora, controladora e titular.",
+   "B": "controladora, encarregada e operador.",
+   "C": "titular, operadora e controlador.",
+   "D": "encarregada, operadora e controlador.",
+   "E": "controladora, operadora e encarregado."
+  },
+  "correta": "E",
+  "explicacao": "Controlador é quem toma as decisões sobre o tratamento (a Secretaria). Operador é quem trata os dados em nome do controlador (a empresa contratada). Encarregado é o canal de comunicação entre controlador, titulares e ANPD (o servidor indicado). O aluno é o titular.",
+  "artigo": "LGPD (Lei 13.709/2018), art. 5º",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LA-013",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "assunto": "LGPD - dado pessoal sensível",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LGPD, é exemplo de dado pessoal sensível:",
+  "alternativas": {
+   "A": "o número do CPF.",
+   "B": "a filiação a sindicato.",
+   "C": "o endereço IP do computador.",
+   "D": "o endereço de e-mail.",
+   "E": "o endereço residencial."
+  },
+  "correta": "B",
+  "explicacao": "São sensíveis: origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização religiosa, filosófica ou política, dado de saúde ou vida sexual, dado genético ou biométrico. CPF, IP, e-mail e endereço são dados pessoais comuns.",
+  "artigo": "LGPD, art. 5º, II",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LA-014",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "assunto": "LGPD - conceitos do art. 5º",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre os conceitos da LGPD, é INCORRETO afirmar:",
+  "alternativas": {
+   "A": "O dado anonimizado não é considerado dado pessoal, salvo se a anonimização puder ser revertida.",
+   "B": "Titular é a pessoa natural a quem se referem os dados pessoais.",
+   "C": "A ANPD é autarquia de natureza especial, responsável por fiscalizar e aplicar sanções.",
+   "D": "São agentes de tratamento o controlador, o operador e o encarregado.",
+   "E": "Tratamento abrange toda operação com dados, como coleta, armazenamento, compartilhamento e eliminação."
+  },
+  "correta": "D",
+  "explicacao": "Agentes de tratamento são só o controlador e o operador. O encarregado (DPO) é o canal de comunicação, mas NÃO é agente de tratamento. As demais afirmações reproduzem os conceitos da lei.",
+  "artigo": "LGPD, art. 5º",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LA-015",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "assunto": "LGPD - bases legais e consentimento",
+  "tags": [
+   "conceito",
+   "pegadinha-absoluta"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quanto às bases legais para o tratamento de dados pessoais na LGPD, é correto afirmar:",
+  "alternativas": {
+   "A": "O consentimento é uma das bases legais, deve ser livre, informado e inequívoco, e pode ser revogado a qualquer momento.",
+   "B": "O tratamento de dados pessoais depende sempre do consentimento do titular.",
+   "C": "Uma vez dado, o consentimento é irrevogável.",
+   "D": "A administração pública precisa do consentimento dos pais para tratar os dados de matrícula dos alunos da rede estadual.",
+   "E": "O cumprimento de obrigação legal ou regulatória não autoriza o tratamento de dados."
+  },
+  "correta": "A",
+  "explicacao": "Consentimento é só UMA das bases legais (B errada) e é revogável a qualquer momento (C errada). O poder público trata dados para executar políticas públicas previstas em lei, sem precisar de consentimento (D errada). Cumprimento de obrigação legal ou regulatória é base legal expressa (E errada).",
+  "artigo": "LGPD, art. 7º",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LA-016",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "assunto": "LGPD - sanções da ANPD",
+  "tags": [
+   "valores",
+   "sanções"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre as sanções administrativas aplicáveis pela ANPD, é correto afirmar:",
+  "alternativas": {
+   "A": "A multa simples é de até 2% do faturamento, limitada a R$ 60 milhões por infração.",
+   "B": "Órgãos e entidades públicas não estão sujeitos a nenhuma sanção da LGPD.",
+   "C": "Órgãos e entidades públicas podem sofrer as sanções da LGPD, exceto as multas.",
+   "D": "A multa simples é de até 20% do faturamento bruto.",
+   "E": "A multa simples não tem limite de valor."
+  },
+  "correta": "C",
+  "explicacao": "Órgãos públicos levam as sanções (advertência, publicização, bloqueio e eliminação dos dados etc.), menos as multas. A multa simples é de até 2% do faturamento, limitada a R$ 50 milhões por infração. 'R$ 60 milhões' e '20%' são números da Lei Anticorrupção (12.846), que a banca usa para confundir.",
+  "artigo": "LGPD, art. 52",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LA-017",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "assunto": "LGPD - dados de crianças",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LGPD, o tratamento de dados pessoais de crianças deve ser realizado no seu melhor interesse e exige:",
+  "alternativas": {
+   "A": "consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal.",
+   "B": "consentimento conjunto de ambos os pais, com firma reconhecida.",
+   "C": "consentimento da própria criança, a partir dos sete anos.",
+   "D": "dispensa de qualquer consentimento, por se tratar de pessoa incapaz.",
+   "E": "autorização prévia do Conselho Tutelar."
+  },
+  "correta": "A",
+  "explicacao": "Dados de crianças exigem consentimento específico e em destaque de pelo menos UM dos pais ou do responsável legal, sempre no melhor interesse da criança. Não se exige a assinatura dos dois pais nem autorização do Conselho Tutelar.",
+  "artigo": "LGPD, art. 14",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LA-018",
+  "ficha": "LA",
+  "bloco": "Legislação e Ética",
+  "assunto": "LGPD - incidente de segurança",
+  "tags": [
+   "competência"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Ocorrendo um incidente de segurança (vazamento de dados) que possa causar risco relevante aos titulares, a LGPD determina que o controlador comunique o fato:",
+  "alternativas": {
+   "A": "somente à ANPD.",
+   "B": "somente aos titulares atingidos.",
+   "C": "ao Ministério Público, que notificará os titulares.",
+   "D": "ao operador, que fica responsável pelas providências.",
+   "E": "à ANPD e ao titular."
+  },
+  "correta": "E",
+  "explicacao": "Em incidente que possa causar risco relevante, o controlador comunica à ANPD E ao titular. Quem comunica é o controlador, não o operador.",
+  "artigo": "LGPD (incidente de segurança)",
+  "cargo": "comum",
+  "_alepa": true
+ }
+]

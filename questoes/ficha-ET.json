@@ -1,0 +1,520 @@
+[
+ {
+  "id": "ET-001",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Regras deontológicas",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Código de Ética do Servidor Público Civil do Poder Executivo Federal, o servidor deverá decidir:",
+  "alternativas": {
+   "A": "entre o interesse próprio e o do órgão, prevalecendo o próprio.",
+   "B": "apenas entre o legal e o ilegal, pois a moral não integra o Direito.",
+   "C": "entre o conveniente e o inconveniente, conforme a vontade do superior.",
+   "D": "somente entre o lícito e o ilícito penal.",
+   "E": "não somente entre o legal e o ilegal, mas principalmente entre o honesto e o desonesto."
+  },
+  "correta": "E",
+  "explicacao": "Item II do Código.",
+  "artigo": "Decreto 1.171/1994, item II"
+ },
+ {
+  "id": "ET-002",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Publicidade",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Conforme o Código de Ética, a publicidade de qualquer ato administrativo constitui requisito de eficácia e moralidade, ressalvados os casos de:",
+  "alternativas": {
+   "A": "atos de mero expediente.",
+   "B": "qualquer pedido do servidor interessado.",
+   "C": "segurança nacional, investigações policiais ou interesse superior do Estado e da Administração Pública.",
+   "D": "atos praticados fora do horário de expediente.",
+   "E": "decisão discricionária do chefe imediato."
+  },
+  "correta": "C",
+  "explicacao": "Item VII.",
+  "artigo": "Decreto 1.171/1994, item VII"
+ },
+ {
+  "id": "ET-003",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Dano moral",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um servidor deixa o cidadão esperando em fila sem motivo, atrasando a prestação do serviço. Segundo o Código de Ética, essa conduta:",
+  "alternativas": {
+   "A": "configura automaticamente crime de prevaricação.",
+   "B": "é mera falta de cortesia, sem relevância ética.",
+   "C": "só é relevante se causar prejuízo financeiro.",
+   "D": "caracteriza grave dano moral aos usuários dos serviços públicos.",
+   "E": "é permitida, se o servidor estiver sobrecarregado de trabalho interno."
+  },
+  "correta": "D",
+  "explicacao": "Item X.",
+  "artigo": "Decreto 1.171/1994, item X"
+ },
+ {
+  "id": "ET-004",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Deveres",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "É dever fundamental do servidor público, segundo o Código de Ética:",
+  "alternativas": {
+   "A": "cumprir qualquer ordem do superior, ainda que ilegal.",
+   "B": "resistir a todas as pressões de superiores, contratantes e interessados que visem obter vantagens indevidas, e denunciá-las.",
+   "C": "manter sigilo sobre ato contrário ao interesse público.",
+   "D": "exercer suas prerrogativas funcionais sem qualquer moderação.",
+   "E": "dificultar a fiscalização para proteger o órgão."
+  },
+  "correta": "B",
+  "explicacao": "Item XIV, alínea i. Também são deveres comunicar ato contrário ao interesse público (m), facilitar a fiscalização (s) e exercer com moderação as prerrogativas (t).",
+  "artigo": "Decreto 1.171/1994, item XIV"
+ },
+ {
+  "id": "ET-005",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Vedações",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "É vedado ao servidor público, segundo o Código de Ética:",
+  "alternativas": {
+   "A": "usar informações privilegiadas obtidas no serviço em benefício próprio, de parentes, de amigos ou de terceiros.",
+   "B": "ser assíduo e frequente ao serviço.",
+   "C": "divulgar o Código de Ética aos colegas.",
+   "D": "comunicar aos superiores fato contrário ao interesse público.",
+   "E": "tratar o público com cortesia e urbanidade."
+  },
+  "correta": "A",
+  "explicacao": "Item XV, alínea m. As demais alternativas são deveres (item XIV).",
+  "artigo": "Decreto 1.171/1994, item XV"
+ },
+ {
+  "id": "ET-006",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Vedações",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma servidora, por espírito de solidariedade, deixa de relatar erro grave cometido por colega contra as normas do Código. Essa conduta:",
+  "alternativas": {
+   "A": "só é vedada se houver ordem expressa da chefia.",
+   "B": "é dever de lealdade previsto no Código.",
+   "C": "é permitida se o erro não causar prejuízo financeiro.",
+   "D": "é vedada, por configurar conivência com erro ou infração ao Código de Ética.",
+   "E": "é indiferente para o Código de Ética."
+  },
+  "correta": "D",
+  "explicacao": "Item XV, alínea c.",
+  "artigo": "Decreto 1.171/1994, item XV, c"
+ },
+ {
+  "id": "ET-007",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Comissão de Ética: pena",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A pena aplicável ao servidor público pela Comissão de Ética, segundo o Decreto 1.171/1994, é a de:",
+  "alternativas": {
+   "A": "advertência.",
+   "B": "censura.",
+   "C": "suspensão.",
+   "D": "demissão.",
+   "E": "multa."
+  },
+  "correta": "B",
+  "explicacao": "Item XXII. Advertência, suspensão e demissão são penas disciplinares da Lei 8.112.",
+  "artigo": "Decreto 1.171/1994, item XXII"
+ },
+ {
+  "id": "ET-008",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Conceito de servidor",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para fins de apuração do comprometimento ético, o Código de Ética entende por servidor público:",
+  "alternativas": {
+   "A": "somente o ocupante de cargo em comissão.",
+   "B": "apenas o ocupante de cargo efetivo estável.",
+   "C": "somente quem recebe remuneração dos cofres públicos.",
+   "D": "apenas o servidor da administração direta.",
+   "E": "todo aquele que preste serviços de natureza permanente, temporária ou excepcional, ainda que sem retribuição financeira, ligado a órgão do poder estatal."
+  },
+  "correta": "E",
+  "explicacao": "Item XXIV, que abrange também autarquias, fundações, paraestatais, empresas públicas e sociedades de economia mista.",
+  "artigo": "Decreto 1.171/1994, item XXIV"
+ },
+ {
+  "id": "ET-009",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "CEP",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Comissão de Ética Pública (CEP) é integrada por:",
+  "alternativas": {
+   "A": "sete brasileiros designados pelo Presidente da República, com mandato de três anos, não coincidentes, permitida uma única recondução.",
+   "B": "cinco membros eleitos pelos servidores, com mandato de dois anos.",
+   "C": "três servidores efetivos, com mandato de três anos, sem recondução.",
+   "D": "sete membros designados pelo Ministro da Casa Civil, com mandato de quatro anos.",
+   "E": "nove brasileiros, com mandatos coincidentes de três anos."
+  },
+  "correta": "A",
+  "explicacao": "Art. 3º, caput. A atuação não é remunerada (§ 1º).",
+  "artigo": "Decreto 6.029/2007, art. 3º"
+ },
+ {
+  "id": "ET-010",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Comissões setoriais",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "As Comissões de Ética de que trata o Decreto 1.171/1994 são compostas, segundo o Decreto 6.029/2007, por:",
+  "alternativas": {
+   "A": "cinco membros titulares, eleitos pelos servidores, com mandato de dois anos.",
+   "B": "sete membros titulares, designados pelo Presidente da República.",
+   "C": "três membros titulares e três suplentes, do quadro permanente, designados pelo dirigente máximo, com mandatos não coincidentes de três anos.",
+   "D": "três membros titulares, sem suplentes, com mandato de quatro anos.",
+   "E": "dois titulares e dois suplentes, ocupantes de cargo em comissão."
+  },
+  "correta": "C",
+  "explicacao": "Art. 5º.",
+  "artigo": "Decreto 6.029/2007, art. 5º"
+ },
+ {
+  "id": "ET-011",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Procedimento",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No processo de apuração de infração ética, o investigado será notificado para manifestar-se, por escrito, no prazo de:",
+  "alternativas": {
+   "A": "dez dias.",
+   "B": "cinco dias.",
+   "C": "quinze dias.",
+   "D": "vinte dias.",
+   "E": "trinta dias."
+  },
+  "correta": "A",
+  "explicacao": "Art. 12, caput. Novos elementos de prova também abrem prazo de dez dias (§ 3º).",
+  "artigo": "Decreto 6.029/2007, art. 12"
+ },
+ {
+  "id": "ET-012",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Sigilo do procedimento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o procedimento de apuração nas Comissões de Ética, é correto afirmar que:",
+  "alternativas": {
+   "A": "é público desde a instauração.",
+   "B": "terá a chancela de \"reservado\" até que esteja concluído.",
+   "C": "permanece sigiloso mesmo após a decisão.",
+   "D": "impede o investigado de obter cópia dos autos antes da decisão.",
+   "E": "autoriza a autoridade a alegar sigilo para negar informações à comissão."
+  },
+  "correta": "B",
+  "explicacao": "Art. 13, caput e § 1º; o investigado pode obter cópia (art. 14); não cabe alegar sigilo contra a comissão (art. 20, § 2º).",
+  "artigo": "Decreto 6.029/2007, arts. 13 e 14"
+ },
+ {
+  "id": "ET-013",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Providências",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Concluindo pela existência de falta ética, a Comissão de Ética poderá, além das providências do Código de Ética:",
+  "alternativas": {
+   "A": "impor multa civil ao servidor.",
+   "B": "aplicar diretamente a pena de demissão.",
+   "C": "aplicar suspensão de até 90 dias.",
+   "D": "cassar a aposentadoria do servidor.",
+   "E": "sugerir a exoneração de cargo ou função de confiança e encaminhar sugestão de exame de eventuais transgressões disciplinares à CGU ou ao Sistema de Correição."
+  },
+  "correta": "E",
+  "explicacao": "Art. 12, § 5º, I a III.",
+  "artigo": "Decreto 6.029/2007, art. 12, § 5º"
+ },
+ {
+  "id": "ET-014",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "assunto": "Assédio sexual - Código Penal",
+  "tags": [
+   "fração",
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o crime de assédio sexual previsto no art. 216-A do Código Penal, é correto afirmar:",
+  "alternativas": {
+   "A": "A pena é de reclusão de 2 a 4 anos.",
+   "B": "Exige, para sua configuração, a repetição da conduta por período prolongado.",
+   "C": "Dispensa qualquer relação de superioridade hierárquica ou ascendência entre agente e vítima.",
+   "D": "A pena é de detenção de 1 a 2 anos, aumentada em até um terço se a vítima é menor de 18 anos.",
+   "E": "A pena é aumentada até a metade se a vítima é menor de 18 anos."
+  },
+  "correta": "D",
+  "explicacao": "Assédio sexual (CP, art. 216-A): constranger alguém para obter vantagem ou favorecimento sexual, prevalecendo-se de superioridade hierárquica ou ascendência do cargo (C errada). Detenção de 1 a 2 anos, aumentada em até 1/3 se a vítima é menor de 18. Um único ato pode bastar (B errada). O assédio sexual por intimidação (ambiental), sem hierarquia, é reconhecido nas esferas trabalhista e administrativa, não como o crime do art. 216-A.",
+  "artigo": "Código Penal, art. 216-A",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "ET-015",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "assunto": "Assédio moral - tipos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Um grupo de servidores de um setor passa a boicotar e humilhar, de forma reiterada, a nova chefe imediata, espalhando boatos e desqualificando suas orientações. Trata-se de assédio moral:",
+  "alternativas": {
+   "A": "vertical descendente.",
+   "B": "vertical ascendente.",
+   "C": "horizontal.",
+   "D": "organizacional.",
+   "E": "sexual por intimidação."
+  },
+  "correta": "B",
+  "explicacao": "Subordinados contra o chefe: vertical ascendente. Vertical descendente é chefe contra subordinado (o mais comum). Horizontal é entre colegas do mesmo nível. Organizacional é quando a própria gestão usa a pressão abusiva como método.",
+  "artigo": "Assédio moral (tipos)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "ET-016",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "assunto": "Assédio moral - o que não é assédio",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "NÃO configura assédio moral no trabalho:",
+  "alternativas": {
+   "A": "a cobrança de metas razoáveis, acompanhada de feedback respeitoso.",
+   "B": "isolar o servidor e retirar suas tarefas.",
+   "C": "atribuir ao servidor, de forma reiterada, tarefas impossíveis de cumprir.",
+   "D": "humilhar o servidor em público.",
+   "E": "espalhar boatos sobre o servidor."
+  },
+  "correta": "A",
+  "explicacao": "Cobrança de metas razoáveis, feedback respeitoso, conflito pontual e transferência por necessidade do serviço não são assédio. Isolar, retirar tarefas, dar tarefas impossíveis, humilhar em público, espalhar boatos e vigiar de forma excessiva são exemplos de assédio moral.",
+  "artigo": "Assédio moral (exemplos)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "ET-017",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "assunto": "Ética e moral",
+  "tags": [
+   "conceito",
+   "pegadinha-absoluta"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre ética e moral no serviço público, é INCORRETO afirmar:",
+  "alternativas": {
+   "A": "A ética é a reflexão teórica, filosófica, sobre o certo e o errado.",
+   "B": "A moral é o conjunto de regras e costumes praticados por um grupo e varia conforme a época e a cultura.",
+   "C": "Basta cumprir a lei para que o servidor aja de forma ética.",
+   "D": "Na administração pública, o ato legal mas imoral é inválido, pois a moralidade é princípio constitucional.",
+   "E": "Princípios são valores transformados em regras de conduta."
+  },
+  "correta": "C",
+  "explicacao": "Nem tudo que é legal é ético: a lei é o mínimo e a ética vai além. Desconfie de 'basta', 'sempre' e 'nunca'. As demais afirmações estão corretas: ética é reflexão e tende à universalidade; moral é prática e varia; a moralidade é princípio constitucional (art. 37).",
+  "artigo": "Ética no serviço público; CF, art. 37",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "ET-018",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "assunto": "Ética e lei",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre a relação entre ética e lei, é correto afirmar:",
+  "alternativas": {
+   "A": "tudo o que é legal é, necessariamente, ético.",
+   "B": "basta cumprir a lei para que a conduta do servidor seja ética.",
+   "C": "a lei representa o mínimo exigido, e a ética vai além dela.",
+   "D": "toda exigência ética está prevista em lei.",
+   "E": "a ética é igual em todas as culturas e épocas, tal como a moral."
+  },
+  "correta": "C",
+  "explicacao": "A lei é o mínimo; a ética vai além. Nem tudo que é legal é ético, nem toda exigência ética está na lei. Desconfie de \"basta\", \"sempre\" e \"toda\".",
+  "artigo": "Ficha 10, item 4 (Ética no serviço público)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "ET-019",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "assunto": "Moralidade",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na administração pública, o ato praticado em conformidade com a lei, mas contrário à moralidade administrativa, é:",
+  "alternativas": {
+   "A": "válido, pois a legalidade basta.",
+   "B": "inválido, pois a moralidade é princípio constitucional da administração.",
+   "C": "válido, se praticado por autoridade competente.",
+   "D": "inválido apenas se houver dano ao erário.",
+   "E": "válido, desde que publicado."
+  },
+  "correta": "B",
+  "explicacao": "A moralidade é princípio constitucional (CF, art. 37): o ato legal mas imoral é inválido.",
+  "artigo": "Ficha 10, item 4 (Ética no serviço público)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "ET-020",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "assunto": "Valores e princípios",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Aquilo que orienta as escolhas das pessoas, como honestidade, respeito e justiça, e que, transformado em regras de conduta, dá origem aos princípios, corresponde aos:",
+  "alternativas": {
+   "A": "costumes.",
+   "B": "deveres funcionais.",
+   "C": "direitos fundamentais.",
+   "D": "códigos disciplinares.",
+   "E": "valores."
+  },
+  "correta": "E",
+  "explicacao": "Valores orientam as escolhas; princípios são os valores transformados em regras de conduta.",
+  "artigo": "Ficha 10, item 4 (Ética no serviço público)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "ET-021",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "assunto": "Ética e função pública",
+  "tags": [
+   "interpretação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um servidor deixa de atender um cidadão porque discorda de suas opiniões políticas. Considerando a ética na função pública, essa conduta:",
+  "alternativas": {
+   "A": "viola a impessoalidade, pois os valores pessoais do servidor não podem se sobrepor ao interesse público.",
+   "B": "é legítima, pois o servidor tem liberdade de consciência no exercício do cargo.",
+   "C": "é antiética apenas se ocorrer fora do horário de serviço.",
+   "D": "não tem relevância ética, por não envolver dinheiro público.",
+   "E": "é permitida, desde que o servidor informe a chefia."
+  },
+  "correta": "A",
+  "explicacao": "O servidor age em nome do Estado e para o interesse público; seus valores pessoais não podem se sobrepor a esse interesse. Impessoalidade e cortesia são deveres típicos.",
+  "artigo": "Ficha 10, item 4 (Ética no serviço público)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "ET-022",
+  "ficha": "ET",
+  "bloco": "Legislação e Ética",
+  "assunto": "Ética, democracia e responsabilidade social",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Analise as afirmativas.\nI. Cidadania envolve participar, fiscalizar e exigir transparência.\nII. Responsabilidade social é agir considerando o impacto das decisões sobre a sociedade e o meio ambiente.\nIII. A conduta do servidor fora do serviço nunca afeta a imagem do serviço público.\nEstá correto o que se afirma APENAS em:",
+  "alternativas": {
+   "A": "I.",
+   "B": "II.",
+   "C": "III.",
+   "D": "I e II.",
+   "E": "II e III."
+  },
+  "correta": "D",
+  "explicacao": "I e II estão corretas. III é falsa: a conduta fora do serviço também pode afetar a imagem do serviço público.",
+  "artigo": "Ficha 10, item 4 (Ética no serviço público)",
+  "cargo": "comum",
+  "_alepa": true
+ }
+]

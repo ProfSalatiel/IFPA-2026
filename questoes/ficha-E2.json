@@ -1,0 +1,397 @@
+[
+ {
+  "id": "E2-001",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Cursos e programas da EP",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com o Decreto 5.154/2004, a educação profissional será desenvolvida por meio de cursos e programas de:",
+  "alternativas": {
+   "A": "educação básica profissionalizante; licenciaturas; e cursos sequenciais.",
+   "B": "aprendizagem industrial; ensino médio regular; e cursos livres de curta duração.",
+   "C": "formação inicial; ensino técnico subsequente; e pós-graduação stricto sensu exclusivamente.",
+   "D": "qualificação profissional, inclusive formação inicial e continuada de trabalhadores; educação profissional técnica de nível médio; e educação profissional tecnológica de graduação e de pós-graduação.",
+   "E": "qualificação profissional e educação profissional técnica de nível médio, apenas, ficando a graduação tecnológica a cargo das universidades."
+  },
+  "correta": "D",
+  "explicacao": "O art. 1º lista três tipos: qualificação profissional (incluindo FIC), técnica de nível médio e tecnológica de graduação e pós-graduação.",
+  "artigo": "Decreto 5.154/2004, art. 1º, caput"
+ },
+ {
+  "id": "E2-002",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Premissas da EP",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 5.154/2004, NÃO é premissa da educação profissional:",
+  "alternativas": {
+   "A": "a organização por áreas profissionais, em função da estrutura sócio-ocupacional e tecnológica.",
+   "B": "a articulação de esforços das áreas da educação, do trabalho e emprego, e da ciência e tecnologia.",
+   "C": "a centralidade do trabalho como princípio educativo.",
+   "D": "a indissociabilidade entre teoria e prática.",
+   "E": "a separação entre formação geral e formação técnica, para garantir a especialização precoce."
+  },
+  "correta": "E",
+  "explicacao": "As premissas do art. 2º são: áreas profissionais, articulação educação/trabalho/C&T, trabalho como princípio educativo e indissociabilidade teoria e prática. Separar formação geral e técnica não está lá.",
+  "artigo": "Decreto 5.154/2004, art. 2º, I a IV"
+ },
+ {
+  "id": "E2-003",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formas de articulação",
+  "tags": [
+   "comparação",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Seu Raimundo, de Soure, já concluiu o ensino médio e quer fazer um curso técnico em Agropecuária no campus do IFPA. Pelo Decreto 5.154/2004, a forma de oferta adequada para ele é a:",
+  "alternativas": {
+   "A": "concomitante na mesma instituição.",
+   "B": "integrada.",
+   "C": "subsequente.",
+   "D": "concomitante intercomplementar.",
+   "E": "PROEJA FIC."
+  },
+  "correta": "C",
+  "explicacao": "A forma subsequente é oferecida somente a quem já concluiu o ensino médio.",
+  "artigo": "Decreto 5.154/2004, art. 4º, § 1º, III"
+ },
+ {
+  "id": "E2-004",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formas de articulação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com o Decreto 5.154/2004, a forma integrada da educação profissional técnica de nível médio é oferecida:",
+  "alternativas": {
+   "A": "somente a quem já tenha concluído o ensino fundamental, na mesma instituição, com matrícula única para cada aluno.",
+   "B": "a quem esteja cursando o ensino médio, com matrículas distintas para cada curso.",
+   "C": "somente a quem já tenha concluído o ensino médio.",
+   "D": "a qualquer pessoa, independentemente de escolaridade, com matrícula única.",
+   "E": "a quem tenha concluído o ensino fundamental, obrigatoriamente em instituições distintas, mediante convênio."
+  },
+  "correta": "A",
+  "explicacao": "Integrada: concluiu o fundamental, mesma instituição, matrícula única.",
+  "artigo": "Decreto 5.154/2004, art. 4º, § 1º, I"
+ },
+ {
+  "id": "E2-005",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formas de articulação",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre a forma concomitante (Decreto 5.154/2004), analise:\nI. É oferecida a quem já concluiu o ensino fundamental ou está cursando o ensino médio.\nII. Exige matrícula única para os dois cursos.\nIII. Pode ocorrer em instituições distintas, mediante convênios de intercomplementaridade, com projetos pedagógicos unificados.\nIV. Pode ocorrer na mesma instituição, aproveitando as oportunidades educacionais disponíveis.\nEstão corretas:",
+  "alternativas": {
+   "A": "Apenas I, III e IV.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e IV.",
+   "E": "I, II, III e IV."
+  },
+  "correta": "A",
+  "explicacao": "Na concomitante as matrículas são distintas para cada curso (II está errada). As demais estão no art. 4º, § 1º, II, alíneas a a c.",
+  "artigo": "Decreto 5.154/2004, art. 4º, § 1º, II"
+ },
+ {
+  "id": "E2-006",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Carga horária na integrada",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na forma integrada, para assegurar ao mesmo tempo a formação geral e a preparação para profissões técnicas, o Decreto 5.154/2004 determina que a instituição deve:",
+  "alternativas": {
+   "A": "manter a mesma carga horária do ensino médio regular.",
+   "B": "reduzir a carga horária da formação geral pela metade.",
+   "C": "dispensar o estágio supervisionado.",
+   "D": "oferecer a parte técnica somente a distância.",
+   "E": "ampliar a carga horária total do curso."
+  },
+  "correta": "E",
+  "explicacao": "O § 2º do art. 4º manda ampliar a carga horária total do curso na forma integrada.",
+  "artigo": "Decreto 5.154/2004, art. 4º, § 2º"
+ },
+ {
+  "id": "E2-007",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Itinerários formativos",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quando organizados em trajetórias de formação, os cursos de formação inicial e continuada terão carga horária mínima, para a formação inicial, de:",
+  "alternativas": {
+   "A": "800 horas.",
+   "B": "200 horas.",
+   "C": "400 horas.",
+   "D": "160 horas.",
+   "E": "1.200 horas."
+  },
+  "correta": "D",
+  "explicacao": "O decreto fixa mínimo de cento e sessenta horas para a formação inicial (redação do Decreto 8.268/2014).",
+  "artigo": "Decreto 5.154/2004, art. 3º, § 1º"
+ },
+ {
+  "id": "E2-008",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Saídas intermediárias",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No Decreto 5.154/2004, \"etapa com terminalidade\" é:",
+  "alternativas": {
+   "A": "a conclusão intermediária de curso técnico de nível médio ou tecnológico de graduação que caracterize uma qualificação para o trabalho, claramente definida e com identidade própria.",
+   "B": "o último semestre do curso técnico, obrigatoriamente dedicado ao estágio.",
+   "C": "a etapa em que o aluno conclui o ensino médio antes do curso técnico.",
+   "D": "o trancamento definitivo da matrícula com direito a certificado.",
+   "E": "a certificação de conhecimentos adquiridos fora da escola."
+  },
+  "correta": "A",
+  "explicacao": "Definição do art. 6º, § 1º. Essas etapas dão direito a certificados de qualificação para o trabalho.",
+  "artigo": "Decreto 5.154/2004, art. 6º, § 1º"
+ },
+ {
+  "id": "E2-009",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Diplomação",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para obter o diploma de técnico de nível médio, segundo o Decreto 5.154/2004, o aluno deve:",
+  "alternativas": {
+   "A": "apenas concluir a parte técnica, mesmo sem o ensino médio.",
+   "B": "concluir a educação profissional técnica de nível médio e o ensino médio.",
+   "C": "concluir a parte técnica e um estágio de 400 horas.",
+   "D": "ser aprovado em exame nacional do MEC.",
+   "E": "concluir todas as saídas intermediárias e o ENEM."
+  },
+  "correta": "B",
+  "explicacao": "O parágrafo único do art. 7º exige as duas conclusões: técnica e ensino médio.",
+  "artigo": "Decreto 5.154/2004, art. 7º, parágrafo único"
+ },
+ {
+  "id": "E2-010",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: abrangência",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com o Decreto 5.840/2006, o PROEJA abrange cursos e programas de:",
+  "alternativas": {
+   "A": "ensino fundamental regular e ensino médio regular, sem formação profissional.",
+   "B": "graduação tecnológica e pós-graduação lato sensu.",
+   "C": "formação inicial e continuada de trabalhadores e educação profissional técnica de nível médio.",
+   "D": "apenas educação profissional técnica de nível médio subsequente.",
+   "E": "alfabetização de adultos e cursos livres."
+  },
+  "correta": "C",
+  "explicacao": "Art. 1º, § 1º: FIC e técnica de nível médio.",
+  "artigo": "Decreto 5.840/2006, art. 1º, § 1º"
+ },
+ {
+  "id": "E2-011",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: carga horária",
+  "tags": [
+   "números",
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Nos cursos técnicos de nível médio do PROEJA, o Decreto 5.840/2006 exige carga horária mínima de:",
+  "alternativas": {
+   "A": "2.400 horas, com no mínimo 1.200 horas para a formação geral.",
+   "B": "1.400 horas, com no mínimo 1.200 horas para a formação geral.",
+   "C": "2.400 horas, com no mínimo 200 horas para a formação profissional.",
+   "D": "1.200 horas, sem mínimo para a formação geral.",
+   "E": "3.000 horas, com no mínimo 1.600 horas para a formação geral."
+  },
+  "correta": "A",
+  "explicacao": "Técnico PROEJA: 2.400 h, sendo no mínimo 1.200 h de formação geral, mais a carga mínima da habilitação técnica. As 1.400 h (1.200 geral + 200 profissional) são dos cursos FIC.",
+  "artigo": "Decreto 5.840/2006, arts. 3º e 4º"
+ },
+ {
+  "id": "E2-012",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: carga horária",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Os cursos de formação inicial e continuada do PROEJA devem ter carga horária mínima de 1.400 horas, assegurando, no mínimo:",
+  "alternativas": {
+   "A": "700 horas para cada formação.",
+   "B": "1.000 horas para formação geral e 400 horas para formação profissional.",
+   "C": "1.200 horas para formação geral e 200 horas para formação profissional.",
+   "D": "200 horas para formação geral e 1.200 horas para formação profissional.",
+   "E": "1.400 horas só de formação profissional."
+  },
+  "correta": "C",
+  "explicacao": "Art. 3º, I e II.",
+  "artigo": "Decreto 5.840/2006, art. 3º"
+ },
+ {
+  "id": "E2-013",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: vagas na rede federal",
+  "tags": [
+   "números",
+   "datas"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pelo Decreto 5.840/2006, em 2006 as instituições federais de educação profissional deveriam disponibilizar ao PROEJA, no mínimo:",
+  "alternativas": {
+   "A": "30% das vagas dos cursos subsequentes.",
+   "B": "20% das vagas de ingresso.",
+   "C": "50% das vagas de ingresso.",
+   "D": "5% das vagas totais da instituição.",
+   "E": "10% do total das vagas de ingresso, tendo como referência as matrículas do ano anterior."
+  },
+  "correta": "E",
+  "explicacao": "Mínimo de dez por cento das vagas de ingresso em 2006, ampliando a partir de 2007.",
+  "artigo": "Decreto 5.840/2006, art. 2º, § 1º"
+ },
+ {
+  "id": "E2-014",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: projeto pedagógico",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 5.840/2006, os cursos e programas do PROEJA devem ser oferecidos a partir de:",
+  "alternativas": {
+   "A": "projetos pedagógicos separados para a formação geral e a profissional.",
+   "B": "construção prévia de projeto pedagógico integrado único, inclusive quando houver articulação entre instituições.",
+   "C": "adesão a material didático padronizado pelo MEC.",
+   "D": "autorização prévia do Conselho Nacional de Educação para cada turma.",
+   "E": "convênio obrigatório com o Sistema S."
+  },
+  "correta": "B",
+  "explicacao": "Art. 1º, § 4º: projeto pedagógico integrado único, em qualquer caso.",
+  "artigo": "Decreto 5.840/2006, art. 1º, § 4º"
+ },
+ {
+  "id": "E2-015",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: certificação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Dona Benedita concluiu, com aproveitamento, um curso técnico de nível médio do PROEJA no campus de Breves. Pelo Decreto 5.840/2006, ela:",
+  "alternativas": {
+   "A": "só pode seguir para curso superior após mais um ano de estudos.",
+   "B": "recebe apenas certificado de qualificação, sem conclusão do ensino médio.",
+   "C": "precisa fazer o ENCCEJA para ter o ensino médio reconhecido.",
+   "D": "faz jus a diploma com validade nacional, que habilita na área profissional e atesta a conclusão do ensino médio.",
+   "E": "recebe diploma válido apenas no estado do Pará."
+  },
+  "correta": "D",
+  "explicacao": "Art. 6º: diploma com validade nacional, habilitação profissional e conclusão do ensino médio, permitindo seguir para o nível superior.",
+  "artigo": "Decreto 5.840/2006, art. 6º"
+ },
+ {
+  "id": "E2-016",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: saberes extraescolares",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre conhecimentos que o aluno do PROEJA adquiriu fora da escola, o Decreto 5.840/2006 prevê que as instituições:",
+  "alternativas": {
+   "A": "podem reconhecê-los apenas nos cursos FIC.",
+   "B": "devem desconsiderá-los, pois só vale a formação escolar.",
+   "C": "só podem reconhecê-los com autorização do MEC.",
+   "D": "devem reconhecê-los automaticamente, sem avaliação.",
+   "E": "podem aferi-los e reconhecê-los mediante avaliação individual."
+  },
+  "correta": "E",
+  "explicacao": "Art. 7º: aferir e reconhecer, mediante avaliação individual.",
+  "artigo": "Decreto 5.840/2006, art. 7º"
+ },
+ {
+  "id": "E2-017",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Decreto revogado",
+  "tags": [
+   "lei-antiga-x-nova",
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O Decreto 5.154/2004 revogou o Decreto:",
+  "alternativas": {
+   "A": "5.840/2006.",
+   "B": "2.208/1997.",
+   "C": "5.478/2005.",
+   "D": "8.268/2014.",
+   "E": "2.494/1998."
+  },
+  "correta": "B",
+  "explicacao": "Art. 9º revoga o Decreto 2.208/1997. O 5.840/2006 é posterior e revogou o 5.478/2005; o 8.268/2014 alterou o 5.154.",
+  "artigo": "Decreto 5.154/2004, art. 9º"
+ }
+]

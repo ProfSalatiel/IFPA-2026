@@ -1,0 +1,1238 @@
+[
+ {
+  "id": "SV-001",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Conceitos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a Lei 8.112/1990, servidor é:",
+  "alternativas": {
+   "A": "a pessoa legalmente investida em cargo público.",
+   "B": "qualquer pessoa que preste serviço ao Estado, ainda que gratuito.",
+   "C": "o empregado público regido pela CLT.",
+   "D": "o ocupante de mandato eletivo.",
+   "E": "apenas o ocupante de cargo em comissão."
+  },
+  "correta": "A",
+  "explicacao": "Art. 2º.",
+  "artigo": "Lei 8.112/1990, art. 2º"
+ },
+ {
+  "id": "SV-002",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Requisitos",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "São requisitos básicos para investidura em cargo público, segundo a Lei 8.112/1990, EXCETO:",
+  "alternativas": {
+   "A": "aptidão física e mental.",
+   "B": "nacionalidade brasileira.",
+   "C": "gozo dos direitos políticos.",
+   "D": "quitação com as obrigações militares e eleitorais.",
+   "E": "idade mínima de 21 anos."
+  },
+  "correta": "E",
+  "explicacao": "Art. 5º: a idade mínima é 18 anos.",
+  "artigo": "Lei 8.112/1990, art. 5º"
+ },
+ {
+  "id": "SV-003",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Reserva para PcD",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Lei 8.112/1990 assegura às pessoas com deficiência a reserva de:",
+  "alternativas": {
+   "A": "exatamente 10% das vagas.",
+   "B": "no mínimo 5% das vagas, em qualquer cargo.",
+   "C": "até 20% das vagas oferecidas no concurso, em cargos com atribuições compatíveis.",
+   "D": "até 30% das vagas.",
+   "E": "no mínimo 20% das vagas."
+  },
+  "correta": "C",
+  "explicacao": "Art. 5º, § 2º: até 20%.",
+  "artigo": "Lei 8.112/1990, art. 5º, § 2º"
+ },
+ {
+  "id": "SV-004",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Formas de provimento",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "NÃO é forma de provimento de cargo público prevista na Lei 8.112/1990:",
+  "alternativas": {
+   "A": "aproveitamento.",
+   "B": "readaptação.",
+   "C": "reversão.",
+   "D": "redistribuição.",
+   "E": "recondução."
+  },
+  "correta": "D",
+  "explicacao": "Formas do art. 8º: nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução. Redistribuição é deslocamento de cargo (art. 37).",
+  "artigo": "Lei 8.112/1990, arts. 8º e 37"
+ },
+ {
+  "id": "SV-005",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Concurso",
+  "tags": [
+   "prazo",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 8.112/1990, o concurso público terá validade de:",
+  "alternativas": {
+   "A": "2 anos, prorrogável sucessivas vezes.",
+   "B": "até 2 anos, prorrogável uma única vez por igual período.",
+   "C": "até 4 anos, improrrogável.",
+   "D": "1 ano, prorrogável por mais 2.",
+   "E": "até 2 anos, improrrogável."
+  },
+  "correta": "B",
+  "explicacao": "Art. 12.",
+  "artigo": "Lei 8.112/1990, art. 12"
+ },
+ {
+  "id": "SV-006",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Posse e exercício",
+  "tags": [
+   "prazo",
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 8.112/1990, os prazos para posse e para entrar em exercício são, respectivamente:",
+  "alternativas": {
+   "A": "30 dias da nomeação e 30 dias da posse.",
+   "B": "15 dias da publicação e 30 dias da posse.",
+   "C": "30 dias da publicação do ato de provimento e 15 dias da posse.",
+   "D": "15 dias da publicação e 15 dias da posse.",
+   "E": "45 dias da publicação e 15 dias da posse."
+  },
+  "correta": "C",
+  "explicacao": "Posse: 30 dias (art. 13, § 1º). Exercício: 15 dias da posse (art. 15, § 1º).",
+  "artigo": "Lei 8.112/1990, arts. 13 e 15"
+ },
+ {
+  "id": "SV-007",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Posse e exercício",
+  "tags": [
+   "regra-exceção",
+   "federal-x-pará"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Maria foi nomeada para o IFPA, tomou posse, mas não entrou em exercício no prazo legal. Pela Lei 8.112/1990, ela será:",
+  "alternativas": {
+   "A": "exonerada.",
+   "B": "demitida.",
+   "C": "advertida.",
+   "D": "reconduzida.",
+   "E": "posta em disponibilidade."
+  },
+  "correta": "A",
+  "explicacao": "Art. 15, § 2º: quem não entra em exercício no prazo é exonerado. Se não toma posse no prazo, o ato de provimento é tornado sem efeito (art. 13, § 6º).",
+  "artigo": "Lei 8.112/1990, art. 15, § 2º"
+ },
+ {
+  "id": "SV-008",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Posse",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre a posse na Lei 8.112/1990, é correto afirmar:",
+  "alternativas": {
+   "A": "Pode ocorrer por procuração genérica.",
+   "B": "Pode ocorrer mediante procuração específica, e só há posse no provimento por nomeação.",
+   "C": "Ocorre em todas as formas de provimento.",
+   "D": "Dispensa declaração de bens.",
+   "E": "Independe de inspeção médica oficial."
+  },
+  "correta": "B",
+  "explicacao": "Art. 13, §§ 3º e 4º; declaração de bens (§ 5º); inspeção médica (art. 14).",
+  "artigo": "Lei 8.112/1990, arts. 13 e 14"
+ },
+ {
+  "id": "SV-009",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Jornada",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Lei 8.112/1990 fixa a jornada do servidor respeitando:",
+  "alternativas": {
+   "A": "duração máxima de 36 horas semanais.",
+   "B": "duração máxima de 44 horas semanais.",
+   "C": "duração mínima de 30 horas semanais.",
+   "D": "jornada de 12 horas diárias, com folga.",
+   "E": "duração máxima de 40 horas semanais e limites de 6 e 8 horas diárias."
+  },
+  "correta": "E",
+  "explicacao": "Art. 19.",
+  "artigo": "Lei 8.112/1990, art. 19"
+ },
+ {
+  "id": "SV-010",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Estágio probatório",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "São fatores avaliados no estágio probatório, segundo a Lei 8.112/1990:",
+  "alternativas": {
+   "A": "disciplina, filiação partidária e responsabilidade.",
+   "B": "pontualidade, titulação, antiguidade e simpatia.",
+   "C": "assiduidade, idade, escolaridade e produtividade.",
+   "D": "assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade.",
+   "E": "produtividade e antiguidade, apenas."
+  },
+  "correta": "D",
+  "explicacao": "Art. 20, I a V.",
+  "artigo": "Lei 8.112/1990, art. 20"
+ },
+ {
+  "id": "SV-011",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Estágio probatório",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O servidor estável que, em estágio probatório de outro cargo, for inabilitado, será:",
+  "alternativas": {
+   "A": "reconduzido ao cargo anteriormente ocupado.",
+   "B": "exonerado de ambos os cargos.",
+   "C": "demitido.",
+   "D": "readaptado.",
+   "E": "posto em disponibilidade sem remuneração."
+  },
+  "correta": "A",
+  "explicacao": "Art. 20, § 2º e art. 29, I: recondução.",
+  "artigo": "Lei 8.112/1990, arts. 20, § 2º e 29"
+ },
+ {
+  "id": "SV-012",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Readaptação x reversão",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O retorno à atividade de servidor aposentado chama-se, na Lei 8.112/1990:",
+  "alternativas": {
+   "A": "readaptação.",
+   "B": "reversão.",
+   "C": "reintegração.",
+   "D": "recondução.",
+   "E": "aproveitamento."
+  },
+  "correta": "B",
+  "explicacao": "Art. 25. Readaptação é investidura em cargo compatível com limitação física ou mental (art. 24).",
+  "artigo": "Lei 8.112/1990, arts. 24 e 25"
+ },
+ {
+  "id": "SV-013",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Reintegração",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Invalidada por decisão judicial a demissão de servidor estável, ele volta ao cargo anterior com ressarcimento de todas as vantagens. Isso é:",
+  "alternativas": {
+   "A": "redistribuição.",
+   "B": "reversão.",
+   "C": "recondução.",
+   "D": "readaptação.",
+   "E": "reintegração."
+  },
+  "correta": "E",
+  "explicacao": "Art. 28.",
+  "artigo": "Lei 8.112/1990, art. 28"
+ },
+ {
+  "id": "SV-014",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Reversão",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 8.112/1990, não poderá reverter o aposentado que:",
+  "alternativas": {
+   "A": "tiver se aposentado há mais de 2 anos, em qualquer caso.",
+   "B": "tiver mais de 60 anos.",
+   "C": "já tiver completado 70 anos de idade.",
+   "D": "tiver se aposentado por invalidez.",
+   "E": "for estável."
+  },
+  "correta": "C",
+  "explicacao": "Art. 27.",
+  "artigo": "Lei 8.112/1990, art. 27"
+ },
+ {
+  "id": "SV-015",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Remoção",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Remoção, na Lei 8.112/1990, é:",
+  "alternativas": {
+   "A": "a passagem para cargo de maior responsabilidade.",
+   "B": "o deslocamento do cargo para outro órgão do mesmo Poder.",
+   "C": "o retorno do servidor aposentado.",
+   "D": "o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede.",
+   "E": "a cessão para outro ente federativo."
+  },
+  "correta": "D",
+  "explicacao": "Art. 36. Deslocar o cargo para outro órgão é redistribuição (art. 37).",
+  "artigo": "Lei 8.112/1990, arts. 36 e 37"
+ },
+ {
+  "id": "SV-016",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Remoção",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Servidora do IFPA pede remoção para outro campus, em outra cidade, por motivo de saúde do filho dependente, comprovado por junta médica oficial. Pela Lei 8.112/1990, essa remoção é:",
+  "alternativas": {
+   "A": "a pedido, a critério da Administração.",
+   "B": "de ofício, no interesse da Administração.",
+   "C": "a pedido, para outra localidade, independentemente do interesse da Administração.",
+   "D": "proibida, pois só vale para saúde do próprio servidor.",
+   "E": "possível apenas por permuta."
+  },
+  "correta": "C",
+  "explicacao": "Art. 36, parágrafo único, III, b.",
+  "artigo": "Lei 8.112/1990, art. 36, parágrafo único, III"
+ },
+ {
+  "id": "SV-017",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Substituição",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O substituto de cargo de chefia recebe a retribuição correspondente nos afastamentos ou impedimentos do titular:",
+  "alternativas": {
+   "A": "superiores a sessenta dias, pelo período integral.",
+   "B": "de qualquer duração, desde o primeiro dia.",
+   "C": "superiores a quinze dias.",
+   "D": "superiores a trinta dias consecutivos, paga na proporção dos dias que excederem esse período.",
+   "E": "nunca, pois a substituição é gratuita."
+  },
+  "correta": "D",
+  "explicacao": "Art. 38, § 2º.",
+  "artigo": "Lei 8.112/1990, art. 38, § 2º"
+ },
+ {
+  "id": "SV-018",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Remuneração",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na Lei 8.112/1990, remuneração é:",
+  "alternativas": {
+   "A": "o vencimento do cargo efetivo acrescido das vantagens pecuniárias permanentes estabelecidas em lei.",
+   "B": "apenas o vencimento básico.",
+   "C": "o vencimento mais as indenizações.",
+   "D": "a soma de todas as parcelas, inclusive diárias.",
+   "E": "o valor pago aos aposentados."
+  },
+  "correta": "A",
+  "explicacao": "Art. 41.",
+  "artigo": "Lei 8.112/1990, arts. 40 e 41"
+ },
+ {
+  "id": "SV-019",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Reposição ao erário",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Nas reposições e indenizações ao erário parceladas a pedido do servidor, cada parcela não pode ser inferior a:",
+  "alternativas": {
+   "A": "um salário mínimo.",
+   "B": "5% da remuneração.",
+   "C": "20% da remuneração.",
+   "D": "30% da remuneração.",
+   "E": "10% da remuneração, provento ou pensão."
+  },
+  "correta": "E",
+  "explicacao": "Art. 46, § 1º.",
+  "artigo": "Lei 8.112/1990, art. 46"
+ },
+ {
+  "id": "SV-020",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Indenizações",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "São indenizações previstas na Lei 8.112/1990, EXCETO:",
+  "alternativas": {
+   "A": "ajuda de custo.",
+   "B": "gratificação natalina.",
+   "C": "diárias.",
+   "D": "transporte.",
+   "E": "auxílio-moradia."
+  },
+  "correta": "B",
+  "explicacao": "Indenizações: ajuda de custo, diárias, transporte e auxílio-moradia (art. 51). A gratificação natalina é gratificação (art. 61).",
+  "artigo": "Lei 8.112/1990, arts. 51 e 61"
+ },
+ {
+  "id": "SV-021",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Diárias",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O servidor do campus Castanhal vai a Belém a serviço, mas volta no mesmo dia, sem pernoitar. Pela Lei 8.112/1990, a diária:",
+  "alternativas": {
+   "A": "não é devida.",
+   "B": "é devida pela metade.",
+   "C": "é devida integralmente.",
+   "D": "é devida em dobro.",
+   "E": "é substituída por ajuda de custo."
+  },
+  "correta": "B",
+  "explicacao": "Art. 58, § 1º: metade quando não houver pernoite fora da sede.",
+  "artigo": "Lei 8.112/1990, art. 58, § 1º"
+ },
+ {
+  "id": "SV-022",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Adicionais",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 8.112/1990, o serviço extraordinário é remunerado com acréscimo de:",
+  "alternativas": {
+   "A": "50% em relação à hora normal, limitado a 2 horas por jornada.",
+   "B": "25% sobre a hora normal, limitado a 4 horas por jornada.",
+   "C": "100% sobre a hora normal, sem limite.",
+   "D": "50% sobre a hora normal, limitado a 4 horas por jornada.",
+   "E": "30% sobre a hora normal, limitado a 2 horas."
+  },
+  "correta": "A",
+  "explicacao": "Arts. 73 e 74.",
+  "artigo": "Lei 8.112/1990, arts. 73 e 74"
+ },
+ {
+  "id": "SV-023",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Adicionais",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O adicional noturno, na Lei 8.112/1990, é devido pelo serviço prestado entre:",
+  "alternativas": {
+   "A": "22 horas e 6 horas, com acréscimo de 50%.",
+   "B": "20 horas e 6 horas, com acréscimo de 20%.",
+   "C": "22 horas de um dia e 5 horas do dia seguinte, com acréscimo de 25% e hora de 52 minutos e 30 segundos.",
+   "D": "21 horas e 5 horas, com acréscimo de 25% e hora de 60 minutos.",
+   "E": "23 horas e 5 horas, com acréscimo de 30%."
+  },
+  "correta": "C",
+  "explicacao": "Art. 75.",
+  "artigo": "Lei 8.112/1990, art. 75"
+ },
+ {
+  "id": "SV-024",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Férias",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre férias na Lei 8.112/1990, assinale a correta.",
+  "alternativas": {
+   "A": "Faltas ao serviço podem ser descontadas das férias.",
+   "B": "São 30 dias, acumuláveis por até 3 períodos.",
+   "C": "Para o primeiro período aquisitivo bastam 6 meses de exercício.",
+   "D": "São 30 dias, que podem ser acumuladas até o máximo de 2 períodos por necessidade do serviço, e parceladas em até três etapas.",
+   "E": "Só podem ser parceladas em duas etapas."
+  },
+  "correta": "D",
+  "explicacao": "Art. 77, caput, §§ 1º, 2º e 3º: 12 meses para o primeiro período; faltas não vão à conta das férias.",
+  "artigo": "Lei 8.112/1990, art. 77"
+ },
+ {
+  "id": "SV-025",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Licenças",
+  "tags": [
+   "números",
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A licença por motivo de doença em pessoa da família pode ser concedida, a cada período de doze meses, por até:",
+  "alternativas": {
+   "A": "60 dias, sempre sem remuneração.",
+   "B": "30 dias com remuneração e 60 sem remuneração.",
+   "C": "90 dias com remuneração.",
+   "D": "120 dias sem remuneração, apenas.",
+   "E": "60 dias com remuneração e 90 dias sem remuneração."
+  },
+  "correta": "E",
+  "explicacao": "Art. 83, § 2º, I e II.",
+  "artigo": "Lei 8.112/1990, art. 83, § 2º"
+ },
+ {
+  "id": "SV-026",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Licença capacitação",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Após cada quinquênio de efetivo exercício, o servidor pode afastar-se, no interesse da Administração e com remuneração, para capacitação profissional, por até:",
+  "alternativas": {
+   "A": "3 meses, sem acumulação dos períodos.",
+   "B": "6 meses, acumuláveis.",
+   "C": "1 mês por ano.",
+   "D": "3 meses, acumuláveis.",
+   "E": "12 meses."
+  },
+  "correta": "A",
+  "explicacao": "Art. 87 e parágrafo único.",
+  "artigo": "Lei 8.112/1990, art. 87"
+ },
+ {
+  "id": "SV-027",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Licença para interesses particulares",
+  "tags": [
+   "números",
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A licença para tratar de interesses particulares, na Lei 8.112/1990:",
+  "alternativas": {
+   "A": "pode durar até 2 anos, com remuneração.",
+   "B": "pode durar até 3 anos consecutivos, sem remuneração, e não é concedida a quem está em estágio probatório.",
+   "C": "é concedida inclusive no estágio probatório.",
+   "D": "não pode ser interrompida antes do fim.",
+   "E": "é direito do servidor, sem análise da Administração."
+  },
+  "correta": "B",
+  "explicacao": "Art. 91.",
+  "artigo": "Lei 8.112/1990, art. 91"
+ },
+ {
+  "id": "SV-028",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Afastamento para mandato",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Servidor do IFPA eleito vereador, havendo compatibilidade de horário:",
+  "alternativas": {
+   "A": "será exonerado.",
+   "B": "será afastado do cargo, obrigatoriamente.",
+   "C": "deverá optar pela remuneração.",
+   "D": "perceberá as vantagens de seu cargo, sem prejuízo da remuneração do cargo eletivo.",
+   "E": "ficará em licença sem remuneração."
+  },
+  "correta": "D",
+  "explicacao": "Art. 94, III, a. Sem compatibilidade, afasta-se e opta pela remuneração (alínea b).",
+  "artigo": "Lei 8.112/1990, art. 94"
+ },
+ {
+  "id": "SV-029",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Pós-graduação stricto sensu",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Para afastamento para mestrado no País, a Lei 8.112/1990 exige que o servidor seja titular de cargo efetivo há pelo menos:",
+  "alternativas": {
+   "A": "2 anos, fora do estágio probatório.",
+   "B": "4 anos, sem licença nos 4 anos anteriores.",
+   "C": "3 anos, sem licença para assuntos particulares ou capacitação nos 2 anos anteriores.",
+   "D": "5 anos.",
+   "E": "1 ano."
+  },
+  "correta": "C",
+  "explicacao": "Art. 96-A, § 2º: mestrado 3 anos; doutorado 4 anos.",
+  "artigo": "Lei 8.112/1990, art. 96-A, § 2º"
+ },
+ {
+  "id": "SV-030",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Concessões",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Sem qualquer prejuízo, o servidor pode ausentar-se do serviço por 8 dias consecutivos em razão de:",
+  "alternativas": {
+   "A": "mudança de residência.",
+   "B": "doação de sangue.",
+   "C": "alistamento eleitoral.",
+   "D": "aniversário.",
+   "E": "casamento."
+  },
+  "correta": "E",
+  "explicacao": "Art. 97, III. Doação de sangue: 1 dia; alistamento: até 2 dias.",
+  "artigo": "Lei 8.112/1990, art. 97"
+ },
+ {
+  "id": "SV-031",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Direito de petição",
+  "tags": [
+   "prazo",
+   "federal-x-pará"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a Lei 8.112/1990, o prazo para interposição de pedido de reconsideração ou de recurso é de:",
+  "alternativas": {
+   "A": "10 dias, a contar da ciência.",
+   "B": "30 dias, a contar da publicação ou da ciência da decisão.",
+   "C": "15 dias.",
+   "D": "5 dias úteis.",
+   "E": "120 dias."
+  },
+  "correta": "B",
+  "explicacao": "Art. 108. Atenção: no processo administrativo geral da Lei 9.784, o recurso é em 10 dias.",
+  "artigo": "Lei 8.112/1990, art. 108"
+ },
+ {
+  "id": "SV-032",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Prescrição do direito de requerer",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O direito de requerer prescreve, nos atos de demissão e de cassação de aposentadoria, em:",
+  "alternativas": {
+   "A": "5 anos.",
+   "B": "120 dias.",
+   "C": "2 anos.",
+   "D": "1 ano.",
+   "E": "30 dias."
+  },
+  "correta": "A",
+  "explicacao": "Art. 110, I. Nos demais casos, 120 dias (II).",
+  "artigo": "Lei 8.112/1990, art. 110"
+ },
+ {
+  "id": "SV-033",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Deveres",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "É dever do servidor, segundo a Lei 8.112/1990:",
+  "alternativas": {
+   "A": "atender ao público apenas com agendamento.",
+   "B": "cumprir todas as ordens superiores, inclusive as ilegais.",
+   "C": "manifestar apreço ou desapreço no recinto da repartição.",
+   "D": "guardar sigilo sobre irregularidades que presenciar.",
+   "E": "cumprir as ordens superiores, exceto quando manifestamente ilegais."
+  },
+  "correta": "E",
+  "explicacao": "Art. 116, IV. Manifestar apreço é proibição (art. 117, V); irregularidades devem ser levadas à autoridade (art. 116, VI).",
+  "artigo": "Lei 8.112/1990, arts. 116 e 117"
+ },
+ {
+  "id": "SV-034",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Proibições",
+  "tags": [
+   "conceito",
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O chefe de um setor do campus Abaetetuba nomeia o próprio irmão para uma função de confiança sob sua chefia imediata. Pela Lei 8.112/1990, essa conduta:",
+  "alternativas": {
+   "A": "é permitida, se o irmão for concursado.",
+   "B": "é permitida, pois irmão é parente de terceiro grau.",
+   "C": "é proibida, pois veda-se manter sob chefia imediata cônjuge, companheiro ou parente até o segundo grau civil.",
+   "D": "só é proibida para parentes até o primeiro grau.",
+   "E": "é permitida em funções de confiança, proibida só em cargos em comissão."
+  },
+  "correta": "C",
+  "explicacao": "Art. 117, VIII. Irmão é parente de segundo grau.",
+  "artigo": "Lei 8.112/1990, art. 117, VIII"
+ },
+ {
+  "id": "SV-035",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Proibições",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A Lei 8.112/1990 proíbe o servidor de participar de gerência ou administração de sociedade privada e de exercer o comércio, EXCETO:",
+  "alternativas": {
+   "A": "durante o estágio probatório.",
+   "B": "como sócio-administrador, se fora do horário.",
+   "C": "se a empresa não contratar com a Administração.",
+   "D": "na qualidade de acionista, cotista ou comanditário.",
+   "E": "se autorizado pelo chefe imediato."
+  },
+  "correta": "D",
+  "explicacao": "Art. 117, X. O parágrafo único afasta a vedação também em conselhos de empresas com participação da União e na licença para interesses particulares.",
+  "artigo": "Lei 8.112/1990, art. 117, X"
+ },
+ {
+  "id": "SV-036",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Responsabilidades",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre as responsabilidades do servidor, de acordo com a Lei 8.112/1990, é correto afirmar:",
+  "alternativas": {
+   "A": "O servidor responde diretamente ao terceiro prejudicado, sem ação regressiva.",
+   "B": "A absolvição criminal por falta de provas sempre afasta a responsabilidade administrativa.",
+   "C": "A responsabilidade civil depende sempre de dolo.",
+   "D": "Os sucessores nunca respondem pelo dano.",
+   "E": "As sanções civis, penais e administrativas podem cumular-se, sendo independentes entre si."
+  },
+  "correta": "E",
+  "explicacao": "Art. 125. Só a absolvição que nega o fato ou a autoria afasta a responsabilidade administrativa (art. 126); responsabilidade civil por dolo ou culpa (art. 122); sucessores até o limite da herança (art. 122, § 3º); ação regressiva (art. 122, § 2º).",
+  "artigo": "Lei 8.112/1990, arts. 122 a 126"
+ },
+ {
+  "id": "SV-037",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Penalidades",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "São penalidades disciplinares previstas na Lei 8.112/1990, EXCETO:",
+  "alternativas": {
+   "A": "demissão.",
+   "B": "advertência.",
+   "C": "suspensão.",
+   "D": "multa autônoma de até 10 vencimentos.",
+   "E": "destituição de função comissionada."
+  },
+  "correta": "D",
+  "explicacao": "Art. 127. A multa só aparece como conversão da suspensão (art. 130, § 2º).",
+  "artigo": "Lei 8.112/1990, art. 127"
+ },
+ {
+  "id": "SV-038",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Suspensão",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A suspensão, na Lei 8.112/1990, não pode exceder:",
+  "alternativas": {
+   "A": "30 dias.",
+   "B": "90 dias.",
+   "C": "60 dias.",
+   "D": "120 dias.",
+   "E": "15 dias."
+  },
+  "correta": "B",
+  "explicacao": "Art. 130. Recusa injustificada a inspeção médica: suspensão de até 15 dias (§ 1º).",
+  "artigo": "Lei 8.112/1990, art. 130"
+ },
+ {
+  "id": "SV-039",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Suspensão convertida em multa",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Havendo conveniência para o serviço, a suspensão pode ser convertida em multa na base de:",
+  "alternativas": {
+   "A": "25% por dia de remuneração.",
+   "B": "100% por dia de vencimento, com afastamento do servidor.",
+   "C": "50% por dia de vencimento ou remuneração, ficando o servidor obrigado a permanecer em serviço.",
+   "D": "50% do vencimento mensal, em parcela única.",
+   "E": "30% por dia, sem obrigação de trabalhar."
+  },
+  "correta": "C",
+  "explicacao": "Art. 130, § 2º.",
+  "artigo": "Lei 8.112/1990, art. 130, § 2º"
+ },
+ {
+  "id": "SV-040",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Cancelamento de registros",
+  "tags": [
+   "números",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "As penalidades de advertência e de suspensão têm seus registros cancelados, se o servidor não praticar nova infração, após, respectivamente:",
+  "alternativas": {
+   "A": "3 e 5 anos de efetivo exercício.",
+   "B": "5 e 3 anos.",
+   "C": "2 e 4 anos.",
+   "D": "1 e 2 anos.",
+   "E": "3 e 10 anos."
+  },
+  "correta": "A",
+  "explicacao": "Art. 131. O cancelamento não tem efeito retroativo.",
+  "artigo": "Lei 8.112/1990, art. 131"
+ },
+ {
+  "id": "SV-041",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Abandono x inassiduidade",
+  "tags": [
+   "números",
+   "comparação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 8.112/1990, configura inassiduidade habitual:",
+  "alternativas": {
+   "A": "a falta por 30 dias interpolados em 6 meses.",
+   "B": "a ausência intencional por mais de 30 dias consecutivos.",
+   "C": "a falta ao serviço, sem causa justificada, por 60 dias, interpoladamente, durante 12 meses.",
+   "D": "a ausência por mais de 60 dias consecutivos.",
+   "E": "três atrasos no mesmo mês."
+  },
+  "correta": "C",
+  "explicacao": "Art. 139. Ausência intencional por mais de 30 dias consecutivos é abandono de cargo (art. 138).",
+  "artigo": "Lei 8.112/1990, arts. 138 e 139"
+ },
+ {
+  "id": "SV-042",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Demissão",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "É hipótese de demissão na Lei 8.112/1990:",
+  "alternativas": {
+   "A": "manifestação de desapreço no recinto da repartição.",
+   "B": "recusa a atualizar dados cadastrais.",
+   "C": "ausência ao serviço sem autorização do chefe, uma única vez.",
+   "D": "insubordinação grave em serviço.",
+   "E": "retirada de documento da repartição sem anuência."
+  },
+  "correta": "D",
+  "explicacao": "Art. 132, VI. As demais são proibições punidas com advertência (art. 117, I, II, V e XIX, combinado com o art. 129).",
+  "artigo": "Lei 8.112/1990, arts. 129 e 132"
+ },
+ {
+  "id": "SV-043",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Competência",
+  "tags": [
+   "competência"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 8.112/1990, a advertência e a suspensão de até 30 dias são aplicadas:",
+  "alternativas": {
+   "A": "exclusivamente pelo Presidente da República.",
+   "B": "pelos chefes de repartição e outras autoridades, na forma dos regimentos ou regulamentos.",
+   "C": "pelo Ministro de Estado, em qualquer caso.",
+   "D": "pela comissão de processo disciplinar.",
+   "E": "pelo Conselho Superior do órgão."
+  },
+  "correta": "B",
+  "explicacao": "Art. 141, III. Suspensão acima de 30 dias: autoridade imediatamente inferior às do inciso I (II). Demissão: Presidente da República e equivalentes (I).",
+  "artigo": "Lei 8.112/1990, art. 141"
+ },
+ {
+  "id": "SV-044",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Prescrição",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A ação disciplinar prescreve, quanto à advertência, em:",
+  "alternativas": {
+   "A": "180 dias.",
+   "B": "2 anos.",
+   "C": "5 anos.",
+   "D": "120 dias.",
+   "E": "1 ano."
+  },
+  "correta": "A",
+  "explicacao": "Art. 142: 5 anos (demissão, cassação, destituição), 2 anos (suspensão), 180 dias (advertência). Conta-se da data em que o fato se tornou conhecido.",
+  "artigo": "Lei 8.112/1990, art. 142"
+ },
+ {
+  "id": "SV-045",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Prescrição",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre a prescrição da ação disciplinar na Lei 8.112/1990, assinale a correta.",
+  "alternativas": {
+   "A": "Extinta a punibilidade pela prescrição, nada é registrado nos assentamentos.",
+   "B": "O prazo começa a correr da data do fato, em qualquer caso.",
+   "C": "A instauração do PAD suspende, mas não interrompe, a prescrição.",
+   "D": "Infrações também capituladas como crime prescrevem sempre em 5 anos.",
+   "E": "O prazo começa a correr da data em que o fato se tornou conhecido, e a abertura de sindicância ou a instauração de PAD a interrompe."
+  },
+  "correta": "E",
+  "explicacao": "Art. 142, §§ 1º a 4º; art. 170.",
+  "artigo": "Lei 8.112/1990, arts. 142 e 170"
+ },
+ {
+  "id": "SV-046",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Sindicância",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Da sindicância pode resultar, segundo a Lei 8.112/1990:",
+  "alternativas": {
+   "A": "demissão, desde que assegurada ampla defesa.",
+   "B": "arquivamento, advertência ou suspensão de até 30 dias, ou instauração de processo disciplinar.",
+   "C": "suspensão de até 90 dias.",
+   "D": "cassação de aposentadoria.",
+   "E": "destituição de cargo em comissão."
+  },
+  "correta": "B",
+  "explicacao": "Art. 145. Prazo: 30 dias, prorrogável por igual período.",
+  "artigo": "Lei 8.112/1990, art. 145"
+ },
+ {
+  "id": "SV-047",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Afastamento preventivo",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Como medida cautelar, a autoridade instauradora do PAD pode afastar o servidor do exercício do cargo:",
+  "alternativas": {
+   "A": "por prazo indeterminado, até o fim do processo.",
+   "B": "por até 30 dias, sem remuneração.",
+   "C": "por até 120 dias, com remuneração, improrrogável.",
+   "D": "por até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo.",
+   "E": "por até 90 dias, com metade da remuneração."
+  },
+  "correta": "D",
+  "explicacao": "Art. 147 e parágrafo único.",
+  "artigo": "Lei 8.112/1990, art. 147"
+ },
+ {
+  "id": "SV-048",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Comissão do PAD",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O processo disciplinar é conduzido por comissão composta de:",
+  "alternativas": {
+   "A": "três servidores estáveis designados pela autoridade competente.",
+   "B": "dois servidores estáveis e um representante sindical.",
+   "C": "três servidores, estáveis ou não.",
+   "D": "cinco servidores estáveis.",
+   "E": "dois servidores estáveis, apenas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 149. Dois servidores estáveis compõem a comissão do rito sumário (art. 133, I).",
+  "artigo": "Lei 8.112/1990, arts. 133 e 149"
+ },
+ {
+  "id": "SV-049",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Prazos do PAD",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O prazo para conclusão do processo disciplinar, na Lei 8.112/1990, é de:",
+  "alternativas": {
+   "A": "60 dias, improrrogável.",
+   "B": "30 dias, prorrogável por igual prazo.",
+   "C": "120 dias, improrrogável.",
+   "D": "90 dias, prorrogável por 30.",
+   "E": "60 dias, contados da publicação do ato que constituir a comissão, prorrogável por igual prazo."
+  },
+  "correta": "E",
+  "explicacao": "Art. 152.",
+  "artigo": "Lei 8.112/1990, art. 152"
+ },
+ {
+  "id": "SV-050",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Defesa no PAD",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No PAD, o prazo para apresentar defesa escrita é de:",
+  "alternativas": {
+   "A": "15 dias em qualquer caso.",
+   "B": "5 dias para um indiciado e 10 para dois ou mais.",
+   "C": "10 dias, havendo um indiciado, e 20 dias comum, havendo dois ou mais.",
+   "D": "10 dias em qualquer caso.",
+   "E": "20 dias para um indiciado e 30 para dois ou mais."
+  },
+  "correta": "C",
+  "explicacao": "Art. 161, §§ 1º e 2º. Prorrogável pelo dobro (§ 3º); citação por edital: 15 dias (art. 163).",
+  "artigo": "Lei 8.112/1990, arts. 161 e 163"
+ },
+ {
+  "id": "SV-051",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Julgamento",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A autoridade julgadora proferirá sua decisão no prazo de:",
+  "alternativas": {
+   "A": "60 dias.",
+   "B": "10 dias.",
+   "C": "30 dias.",
+   "D": "20 dias, contados do recebimento do processo.",
+   "E": "5 dias."
+  },
+  "correta": "D",
+  "explicacao": "Art. 167. No rito sumário, o julgamento é em 5 dias (art. 133, § 4º).",
+  "artigo": "Lei 8.112/1990, art. 167"
+ },
+ {
+  "id": "SV-052",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Rito sumário",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No rito sumário para apurar acumulação ilegal, a Lei 8.112/1990 prevê:",
+  "alternativas": {
+   "A": "demissão automática, sem defesa.",
+   "B": "comissão de três servidores e prazo de 60 dias.",
+   "C": "defesa em 10 dias e julgamento em 20 dias.",
+   "D": "prazo de 10 dias para opção, prorrogável.",
+   "E": "prazo de 30 dias para conclusão, prorrogável por até 15 dias, e opção até o último dia do prazo de defesa como boa-fé."
+  },
+  "correta": "E",
+  "explicacao": "Art. 133, §§ 5º e 7º. A notificação para opção tem prazo improrrogável de 10 dias.",
+  "artigo": "Lei 8.112/1990, art. 133"
+ },
+ {
+  "id": "SV-053",
+  "ficha": "SV",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Revisão",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre a revisão do processo disciplinar, a Lei 8.112/1990 estabelece que:",
+  "alternativas": {
+   "A": "a simples alegação de injustiça basta para a revisão.",
+   "B": "só pode ser pedida em até 5 anos.",
+   "C": "pode ocorrer a qualquer tempo, a pedido ou de ofício, com fatos novos, e não pode resultar em agravamento da penalidade.",
+   "D": "o ônus da prova cabe à Administração.",
+   "E": "pode agravar a penalidade, se houver novas provas."
+  },
+  "correta": "C",
+  "explicacao": "Arts. 174, 175, 176 e 182, parágrafo único.",
+  "artigo": "Lei 8.112/1990, arts. 174 a 182"
+ }
+]

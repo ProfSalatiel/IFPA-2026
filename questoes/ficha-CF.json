@@ -1,0 +1,512 @@
+[
+ {
+  "id": "CF-001",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Princípios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "São princípios expressos no caput do art. 37 da Constituição Federal:",
+  "alternativas": {
+   "A": "legalidade, moralidade, ampla defesa, contraditório e eficiência.",
+   "B": "legalidade, finalidade, motivação, razoabilidade e eficiência.",
+   "C": "legalidade, supremacia do interesse público, moralidade e economicidade.",
+   "D": "impessoalidade, proporcionalidade, segurança jurídica e publicidade.",
+   "E": "legalidade, impessoalidade, moralidade, publicidade e eficiência."
+  },
+  "correta": "E",
+  "explicacao": "Art. 37, caput (LIMPE). Finalidade, motivação, razoabilidade etc. estão na Lei 9.784 (art. 2º).",
+  "artigo": "CF/1988, art. 37, caput"
+ },
+ {
+  "id": "CF-002",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Acesso a cargos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o art. 37 da CF, os cargos, empregos e funções públicas são acessíveis:",
+  "alternativas": {
+   "A": "somente aos brasileiros natos.",
+   "B": "aos brasileiros que preencham os requisitos da lei, assim como aos estrangeiros, na forma da lei.",
+   "C": "somente aos brasileiros, natos ou naturalizados.",
+   "D": "a qualquer pessoa, independentemente de lei.",
+   "E": "aos estrangeiros apenas em universidades."
+  },
+  "correta": "B",
+  "explicacao": "Art. 37, I.",
+  "artigo": "CF/1988, art. 37, I"
+ },
+ {
+  "id": "CF-003",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Concurso",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O prazo de validade do concurso público, segundo a CF, é de:",
+  "alternativas": {
+   "A": "um ano, prorrogável duas vezes.",
+   "B": "dois anos, improrrogável.",
+   "C": "até quatro anos, prorrogável uma vez.",
+   "D": "até dois anos, prorrogável uma vez, por igual período.",
+   "E": "até dois anos, prorrogável sucessivas vezes."
+  },
+  "correta": "D",
+  "explicacao": "Art. 37, III.",
+  "artigo": "CF/1988, art. 37, III"
+ },
+ {
+  "id": "CF-004",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Cargo em comissão x função de confiança",
+  "tags": [
+   "comparação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Conforme o art. 37, V, da CF:",
+  "alternativas": {
+   "A": "as funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo, e ambos se destinam apenas a direção, chefia e assessoramento.",
+   "B": "os cargos em comissão são exercidos exclusivamente por servidores efetivos.",
+   "C": "as funções de confiança podem ser exercidas por qualquer pessoa.",
+   "D": "os cargos em comissão destinam-se a atribuições técnicas e operacionais.",
+   "E": "as funções de confiança dispensam vínculo com a Administração."
+  },
+  "correta": "A",
+  "explicacao": "Art. 37, V. Cargos em comissão: preenchidos por servidores de carreira nos percentuais mínimos da lei.",
+  "artigo": "CF/1988, art. 37, V"
+ },
+ {
+  "id": "CF-005",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Greve e sindicalização",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quanto aos direitos do servidor público civil, a CF estabelece que:",
+  "alternativas": {
+   "A": "a associação sindical depende de autorização do chefe do Poder.",
+   "B": "a greve é proibida.",
+   "C": "é garantida a livre associação sindical, e o direito de greve será exercido nos termos e limites de lei específica.",
+   "D": "a greve é exercida livremente, sem limites legais.",
+   "E": "a sindicalização é proibida, mas a greve é livre."
+  },
+  "correta": "C",
+  "explicacao": "Art. 37, VI e VII.",
+  "artigo": "CF/1988, art. 37, VI e VII"
+ },
+ {
+  "id": "CF-006",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Teto",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No âmbito dos Estados, o teto remuneratório no Poder Judiciário é o subsídio dos Desembargadores, limitado a:",
+  "alternativas": {
+   "A": "90,25% do subsídio mensal dos Ministros do STF.",
+   "B": "80% do subsídio dos Ministros do STF.",
+   "C": "100% do subsídio do Governador.",
+   "D": "95% do subsídio dos Ministros do STJ.",
+   "E": "75% do subsídio dos Deputados Federais."
+  },
+  "correta": "A",
+  "explicacao": "Art. 37, XI.",
+  "artigo": "CF/1988, art. 37, XI"
+ },
+ {
+  "id": "CF-007",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Acumulação",
+  "tags": [
+   "regra-exceção",
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Admite-se a acumulação remunerada de cargos públicos, havendo compatibilidade de horários, no caso de:",
+  "alternativas": {
+   "A": "dois cargos técnicos de nível médio.",
+   "B": "um cargo de professor com outro técnico ou científico.",
+   "C": "dois cargos de assistente em administração.",
+   "D": "um cargo em comissão com dois cargos efetivos.",
+   "E": "três cargos de professor."
+  },
+  "correta": "B",
+  "explicacao": "Art. 37, XVI: dois de professor; um de professor com outro técnico ou científico; dois privativos de profissionais de saúde.",
+  "artigo": "CF/1988, art. 37, XVI"
+ },
+ {
+  "id": "CF-008",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Improbidade",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o art. 37, § 4º, da CF, os atos de improbidade administrativa importarão:",
+  "alternativas": {
+   "A": "perda da nacionalidade.",
+   "B": "cassação dos direitos políticos e prisão administrativa.",
+   "C": "suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal.",
+   "D": "apenas multa civil.",
+   "E": "suspensão dos direitos políticos, excluída a ação penal."
+  },
+  "correta": "C",
+  "explicacao": "Art. 37, § 4º. A CF não admite cassação de direitos políticos.",
+  "artigo": "CF/1988, art. 37, § 4º"
+ },
+ {
+  "id": "CF-009",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Responsabilidade civil do Estado",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros:",
+  "alternativas": {
+   "A": "somente nos danos materiais.",
+   "B": "somente se comprovada a culpa do agente.",
+   "C": "sem direito de regresso.",
+   "D": "apenas se o agente for servidor efetivo.",
+   "E": "assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
+  },
+  "correta": "E",
+  "explicacao": "Art. 37, § 6º.",
+  "artigo": "CF/1988, art. 37, § 6º"
+ },
+ {
+  "id": "CF-010",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Estabilidade",
+  "tags": [
+   "números",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Pela Constituição, são estáveis os servidores nomeados para cargo efetivo em virtude de concurso público após:",
+  "alternativas": {
+   "A": "três anos, sem necessidade de avaliação.",
+   "B": "dois anos de efetivo exercício, sem avaliação.",
+   "C": "cinco anos de exercício.",
+   "D": "três anos de efetivo exercício, sendo condição obrigatória a avaliação especial de desempenho por comissão.",
+   "E": "a posse, imediatamente."
+  },
+  "correta": "D",
+  "explicacao": "Art. 41, caput e § 4º.",
+  "artigo": "CF/1988, art. 41"
+ },
+ {
+  "id": "CF-011",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Perda do cargo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O servidor estável só perderá o cargo, segundo a CF:",
+  "alternativas": {
+   "A": "em virtude de sentença judicial transitada em julgado, mediante processo administrativo com ampla defesa ou mediante avaliação periódica de desempenho, na forma de lei complementar.",
+   "B": "por decisão do chefe imediato.",
+   "C": "apenas por sentença judicial transitada em julgado.",
+   "D": "por extinção do cargo, com exoneração imediata.",
+   "E": "por condenação criminal em primeira instância."
+  },
+  "correta": "A",
+  "explicacao": "Art. 41, § 1º. Extinto o cargo, o estável vai para disponibilidade (§ 3º).",
+  "artigo": "CF/1988, art. 41"
+ },
+ {
+  "id": "CF-012",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Disponibilidade",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Extinto o cargo ou declarada a sua desnecessidade, o servidor estável:",
+  "alternativas": {
+   "A": "ficará em disponibilidade sem remuneração.",
+   "B": "será exonerado sem indenização.",
+   "C": "ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.",
+   "D": "será aposentado compulsoriamente.",
+   "E": "será demitido, com direito a indenização."
+  },
+  "correta": "C",
+  "explicacao": "Art. 41, § 3º.",
+  "artigo": "CF/1988, art. 41, § 3º"
+ },
+ {
+  "id": "CF-013",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Mandato eletivo",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Ao servidor investido no mandato de Prefeito, a CF determina que:",
+  "alternativas": {
+   "A": "ficará afastado sem direito a optar pela remuneração.",
+   "B": "acumulará cargo e mandato, se houver compatibilidade de horário.",
+   "C": "perderá o cargo efetivo.",
+   "D": "será afastado do cargo, sendo-lhe facultado optar pela sua remuneração.",
+   "E": "terá o tempo de afastamento desconsiderado para todos os efeitos."
+  },
+  "correta": "D",
+  "explicacao": "Art. 38, II. O tempo conta para todos os efeitos, exceto promoção por merecimento (IV).",
+  "artigo": "CF/1988, art. 38"
+ },
+ {
+  "id": "CF-014",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Aposentadoria",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No âmbito da União, a aposentadoria voluntária do servidor exige idade mínima de:",
+  "alternativas": {
+   "A": "62 anos para ambos.",
+   "B": "60 anos, se mulher, e 65, se homem.",
+   "C": "55 anos, se mulher, e 60, se homem.",
+   "D": "65 anos para ambos.",
+   "E": "62 anos, se mulher, e 65 anos, se homem, observados o tempo de contribuição e os demais requisitos."
+  },
+  "correta": "E",
+  "explicacao": "Art. 40, § 1º, III. Compulsória: 70 anos, ou 75 na forma de lei complementar (II).",
+  "artigo": "CF/1988, art. 40, § 1º"
+ },
+ {
+  "id": "CF-015",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Educação: direito",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com o art. 205 da CF, a educação é:",
+  "alternativas": {
+   "A": "dever exclusivo do Estado.",
+   "B": "direito de todos e dever do Estado e da família, promovida e incentivada com a colaboração da sociedade.",
+   "C": "direito apenas das crianças e adolescentes.",
+   "D": "dever exclusivo da família.",
+   "E": "direito de todos e dever exclusivo da escola."
+  },
+  "correta": "B",
+  "explicacao": "Art. 205.",
+  "artigo": "CF/1988, art. 205"
+ },
+ {
+  "id": "CF-016",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Princípios do ensino",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "É princípio do ensino previsto no art. 206 da CF:",
+  "alternativas": {
+   "A": "uniformidade de concepções pedagógicas.",
+   "B": "ingresso de professores nas redes públicas por indicação.",
+   "C": "gratuidade do ensino em todas as instituições, inclusive privadas.",
+   "D": "gestão centralizada do ensino público.",
+   "E": "valorização dos profissionais da educação escolar, com ingresso nas redes públicas exclusivamente por concurso público de provas e títulos."
+  },
+  "correta": "E",
+  "explicacao": "Art. 206, V. Gratuidade é do ensino público em estabelecimentos oficiais (IV); gestão democrática (VI); pluralismo (III).",
+  "artigo": "CF/1988, art. 206"
+ },
+ {
+  "id": "CF-017",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Autonomia universitária",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "As universidades gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial e obedecem ao princípio da:",
+  "alternativas": {
+   "A": "gratuidade apenas nos cursos de licenciatura.",
+   "B": "exclusividade da pesquisa sobre o ensino.",
+   "C": "subordinação ao Ministério da Educação em todas as decisões.",
+   "D": "indissociabilidade entre ensino, pesquisa e extensão.",
+   "E": "separação entre ensino e extensão."
+  },
+  "correta": "D",
+  "explicacao": "Art. 207.",
+  "artigo": "CF/1988, art. 207"
+ },
+ {
+  "id": "CF-018",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Competências na educação",
+  "tags": [
+   "competência",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela CF, os Municípios atuarão prioritariamente:",
+  "alternativas": {
+   "A": "na educação superior.",
+   "B": "no ensino fundamental e médio.",
+   "C": "no ensino fundamental e na educação infantil.",
+   "D": "no ensino médio e na educação profissional.",
+   "E": "apenas na educação infantil."
+  },
+  "correta": "C",
+  "explicacao": "Art. 211, § 2º. Estados e DF: fundamental e médio (§ 3º).",
+  "artigo": "CF/1988, art. 211"
+ },
+ {
+  "id": "CF-019",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Financiamento",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre o financiamento da educação na CF, assinale a correta.",
+  "alternativas": {
+   "A": "A União aplica no mínimo 25% da receita de impostos.",
+   "B": "A complementação da União ao Fundeb será de, no mínimo, 23% do total de recursos dos fundos.",
+   "C": "O salário-educação pode pagar aposentadorias.",
+   "D": "Os programas de alimentação escolar são financiados pelo percentual de impostos do art. 212.",
+   "E": "Os Estados aplicam no mínimo 18% da receita de impostos."
+  },
+  "correta": "B",
+  "explicacao": "Art. 212-A, V. União 18%, Estados/DF/Municípios 25% (art. 212); salário-educação não paga aposentadorias (§ 7º); alimentação via contribuições sociais (§ 4º).",
+  "artigo": "CF/1988, arts. 212 e 212-A"
+ },
+ {
+  "id": "CF-020",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Fundeb",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Do total de cada fundo do Fundeb, a CF destina ao pagamento dos profissionais da educação básica em efetivo exercício proporção não inferior a:",
+  "alternativas": {
+   "A": "70%.",
+   "B": "60%.",
+   "C": "50%.",
+   "D": "80%.",
+   "E": "40%."
+  },
+  "correta": "A",
+  "explicacao": "Art. 212-A, XI.",
+  "artigo": "CF/1988, art. 212-A, XI"
+ },
+ {
+  "id": "CF-021",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "PNE na CF",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O art. 214 da CF prevê que o plano nacional de educação:",
+  "alternativas": {
+   "A": "fixará no próprio texto constitucional 10% do PIB para a educação.",
+   "B": "terá duração quadrienal, coincidente com o PPA.",
+   "C": "terá duração decenal e incluirá meta de aplicação de recursos públicos em educação como proporção do PIB.",
+   "D": "será elaborado pelos Estados.",
+   "E": "não trata de formação para o trabalho."
+  },
+  "correta": "C",
+  "explicacao": "Art. 214, caput e VI. O percentual não está na CF (está na Lei 13.005, Meta 20).",
+  "artigo": "CF/1988, art. 214"
+ },
+ {
+  "id": "CF-022",
+  "ficha": "CF",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Ciência e tecnologia",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o art. 218 da CF, a pesquisa tecnológica voltar-se-á preponderantemente:",
+  "alternativas": {
+   "A": "para a exportação de tecnologia.",
+   "B": "para a solução dos problemas brasileiros e para o desenvolvimento do sistema produtivo nacional e regional.",
+   "C": "exclusivamente para a defesa nacional.",
+   "D": "para a pesquisa básica, sem aplicação.",
+   "E": "para o atendimento de empresas estrangeiras."
+  },
+  "correta": "B",
+  "explicacao": "Art. 218, § 2º. A pesquisa científica básica e tecnológica recebe tratamento prioritário (§ 1º).",
+  "artigo": "CF/1988, art. 218"
+ }
+]

@@ -1,0 +1,614 @@
+[
+ {
+  "id": "OR-001",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Leis orçamentárias",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A lei que estabelece, de forma regionalizada, as diretrizes, objetivos e metas para as despesas de capital e para as relativas aos programas de duração continuada é a:",
+  "alternativas": {
+   "A": "LOA.",
+   "B": "LDO.",
+   "C": "Lei 4.320/1964.",
+   "D": "LRF.",
+   "E": "PPA."
+  },
+  "correta": "E",
+  "explicacao": "PPA: 4 anos, regionalizado, despesas de capital e programas de duração continuada. LDO: metas e prioridades do ano seguinte. LOA: estima receita e fixa despesa.",
+  "artigo": "CF, art. 165, § 1º",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-002",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Leis orçamentárias",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre as leis orçamentárias, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "O PPA vigora do 2º ano do mandato até o 1º ano do mandato seguinte.",
+   "B": "A LDO traz, pela LRF, os Anexos de Metas Fiscais e de Riscos Fiscais.",
+   "C": "A LOA contém os orçamentos fiscal, de investimento das estatais e da seguridade social.",
+   "D": "A LOA estima a despesa e fixa a receita.",
+   "E": "As três leis são de iniciativa do Poder Executivo."
+  },
+  "correta": "D",
+  "explicacao": "É o contrário: a LOA estima a receita e fixa a despesa. As demais estão corretas.",
+  "artigo": "CF, art. 165",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-003",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Princípios orçamentários",
+  "tags": [
+   "conceito",
+   "regra-exceção"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O princípio segundo o qual a lei orçamentária não conterá dispositivo estranho à previsão da receita e à fixação da despesa, ressalvadas a autorização para créditos suplementares e operações de crédito, é o da:",
+  "alternativas": {
+   "A": "universalidade.",
+   "B": "unidade.",
+   "C": "exclusividade.",
+   "D": "anualidade.",
+   "E": "não afetação."
+  },
+  "correta": "C",
+  "explicacao": "Exclusividade (CF, art. 165, § 8º), com exceção para créditos suplementares e operações de crédito, inclusive por antecipação de receita.",
+  "artigo": "CF, art. 165, § 8º",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-004",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Vedações orçamentárias",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A chamada \"regra de ouro\" veda:",
+  "alternativas": {
+   "A": "a realização de operações de crédito que excedam o montante das despesas de capital, salvo créditos suplementares ou especiais aprovados por maioria absoluta.",
+   "B": "a vinculação de receita de impostos a órgão, fundo ou despesa.",
+   "C": "o início de programas não incluídos na LOA.",
+   "D": "a instituição de fundos sem autorização legislativa.",
+   "E": "a concessão de créditos ilimitados."
+  },
+  "correta": "A",
+  "explicacao": "Regra de ouro: não se pega empréstimo para pagar despesa corrente. As outras alternativas também são vedações, mas não são a regra de ouro.",
+  "artigo": "CF, art. 167",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-005",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Créditos adicionais",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Uma enchente destrói escolas federais e a União precisa reconstruí-las com urgência. O crédito adicional adequado é o:",
+  "alternativas": {
+   "A": "suplementar, aberto por decreto com prévia indicação de recursos.",
+   "B": "especial, autorizado por lei específica.",
+   "C": "ordinário.",
+   "D": "extraordinário, destinado a despesas imprevisíveis e urgentes, como as decorrentes de calamidade pública.",
+   "E": "extraordinário, aberto por lei específica com prévia indicação de recursos."
+  },
+  "correta": "D",
+  "explicacao": "Extraordinário: despesa imprevisível e urgente (guerra, comoção interna, calamidade). Na União, é aberto por medida provisória e dispensa indicação prévia de recursos.",
+  "artigo": "Lei 4.320, arts. 40 a 46",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-006",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Créditos adicionais",
+  "tags": [
+   "regra-exceção",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "NÃO é fonte de recursos para abertura de créditos suplementares e especiais:",
+  "alternativas": {
+   "A": "superávit financeiro do exercício anterior.",
+   "B": "excesso de arrecadação.",
+   "C": "anulação de dotações.",
+   "D": "operações de crédito.",
+   "E": "receita prevista para o exercício seguinte."
+  },
+  "correta": "E",
+  "explicacao": "Fontes: superávit financeiro do exercício anterior, excesso de arrecadação, anulação de dotações e operações de crédito.",
+  "artigo": "Lei 4.320, art. 43, § 1º",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-007",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Receita e despesa",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 4.320/1964, pertencem ao exercício financeiro:",
+  "alternativas": {
+   "A": "as receitas lançadas e as despesas pagas.",
+   "B": "as receitas previstas e as despesas liquidadas.",
+   "C": "as receitas nele arrecadadas e as despesas nele legalmente empenhadas.",
+   "D": "as receitas e despesas efetivamente pagas.",
+   "E": "as receitas arrecadadas e as despesas pagas."
+  },
+  "correta": "C",
+  "explicacao": "Regime misto: receita pelo regime de caixa (arrecadada) e despesa pelo de competência (empenhada).",
+  "artigo": "Lei 4.320, art. 35",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-008",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Estágios da despesa",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O estágio da despesa que consiste na verificação do direito adquirido pelo credor, com base nos documentos comprobatórios, é a:",
+  "alternativas": {
+   "A": "liquidação.",
+   "B": "fixação.",
+   "C": "empenho.",
+   "D": "pagamento.",
+   "E": "arrecadação."
+  },
+  "correta": "A",
+  "explicacao": "Estágios: empenho (cria a obrigação), liquidação (verifica o direito do credor com nota fiscal e atesto) e pagamento (só depois da liquidação).",
+  "artigo": "Lei 4.320, art. 63",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-009",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Restos a pagar e empenho",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Restos a pagar processados são despesas empenhadas e ainda não liquidadas.",
+   "B": "O empenho estimativo é usado para valor certo pago em parcelas, como um aluguel.",
+   "C": "É permitida a realização de despesa sem prévio empenho em casos de urgência.",
+   "D": "Restos a pagar são despesas empenhadas e não pagas até 31 de dezembro.",
+   "E": "A ordem de pagamento pode ser dada antes da liquidação."
+  },
+  "correta": "D",
+  "explicacao": "Restos a pagar: empenhadas e não pagas até 31/12; processados já foram liquidados. Empenho global: valor certo em parcelas; estimativo: valor incerto, como conta de luz. É vedada despesa sem prévio empenho.",
+  "artigo": "Lei 4.320, art. 36",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-010",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Classificação econômica",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A construção de uma escola e a compra de um barco escolar classificam-se como:",
+  "alternativas": {
+   "A": "investimentos (despesas de capital).",
+   "B": "transferências correntes.",
+   "C": "inversões financeiras.",
+   "D": "despesas de custeio.",
+   "E": "despesas correntes."
+  },
+  "correta": "A",
+  "explicacao": "Obras e equipamentos são investimentos, despesa de capital. Inversão financeira é, por exemplo, comprar imóvel já pronto ou participar de empresa.",
+  "artigo": "Lei 4.320",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-011",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "LRF - transparência e ARO",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Analise os itens sobre a LRF.\nI. O RREO é bimestral e o RGF é quadrimestral.\nII. A ARO é proibida no último ano de mandato.\nIII. O limite prudencial corresponde a 90% do limite de despesa com pessoal.\nEstá correto o que se afirma em:",
+  "alternativas": {
+   "A": "I, apenas.",
+   "B": "I e II, apenas.",
+   "C": "II e III, apenas.",
+   "D": "I e III, apenas.",
+   "E": "I, II e III."
+  },
+  "correta": "B",
+  "explicacao": "RREO bimestral, RGF quadrimestral, ambos até 30 dias depois. ARO: a partir do 10º dia do exercício, quitada até 10/12 e proibida no último ano de mandato. Alerta é 90%; prudencial é 95%.",
+  "artigo": "LRF (LC 101/2000)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-012",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Leis orçamentárias",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Define metas e prioridades para o exercício seguinte, orienta a elaboração da LOA, dispõe sobre alterações na legislação tributária e, pela LRF, traz os Anexos de Metas Fiscais e de Riscos Fiscais. Trata-se da:",
+  "alternativas": {
+   "A": "LDO.",
+   "B": "LOA.",
+   "C": "PPA.",
+   "D": "Lei 4.320/1964.",
+   "E": "lei de créditos adicionais."
+  },
+  "correta": "A",
+  "explicacao": "LDO: a ponte entre PPA e LOA, anual, com os anexos de metas e riscos fiscais.",
+  "artigo": "CF, art. 165; LRF",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-013",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Princípios orçamentários",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Associe corretamente o princípio à sua ideia central.",
+  "alternativas": {
+   "A": "Orçamento bruto: receitas e despesas pelo valor total, sem deduções.",
+   "B": "Universalidade: um só orçamento por ente, por exercício.",
+   "C": "Unidade: todas as receitas e despesas entram na LOA.",
+   "D": "Anualidade: vedação de vincular receita de impostos a órgão ou fundo.",
+   "E": "Não afetação: a LOA vale de 1º de janeiro a 31 de dezembro."
+  },
+  "correta": "A",
+  "explicacao": "Unidade: um só orçamento. Universalidade: todas as receitas e despesas. Anualidade: um exercício. Não afetação: vedado vincular receita de impostos, salvo exceções da CF. Orçamento bruto: valores totais, sem deduções.",
+  "artigo": "Princípios orçamentários",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-014",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Princípios orçamentários",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O princípio da não afetação veda a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas as exceções constitucionais. NÃO é uma dessas exceções:",
+  "alternativas": {
+   "A": "a repartição com Estados e Municípios.",
+   "B": "as ações de saúde.",
+   "C": "a manutenção do ensino.",
+   "D": "a administração tributária.",
+   "E": "o pagamento de pessoal do Legislativo."
+  },
+  "correta": "E",
+  "explicacao": "Exceções constitucionais: repartição com Estados e Municípios, saúde, educação, administração tributária e garantias. Pessoal do Legislativo não está entre elas.",
+  "artigo": "Ficha 08, item 2",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-015",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Emendas à LOA",
+  "tags": [
+   "regra-exceção",
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "As emendas ao projeto de LOA somente podem ser aprovadas se indicarem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, EXCLUÍDAS as que incidam sobre:",
+  "alternativas": {
+   "A": "material de consumo e diárias.",
+   "B": "obras e equipamentos.",
+   "C": "publicidade institucional.",
+   "D": "dotações de pessoal e encargos, serviço da dívida e transferências constitucionais.",
+   "E": "investimentos das estatais."
+  },
+  "correta": "D",
+  "explicacao": "Além de compatíveis com o PPA e a LDO, as emendas precisam indicar recursos de anulação de despesa, excluídas as dotações de pessoal e encargos, serviço da dívida e transferências constitucionais.",
+  "artigo": "Ficha 08, item 3",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-016",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Vedações orçamentárias",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A transposição, o remanejamento ou a transferência de recursos de uma programação para outra exigem prévia autorização legislativa, salvo no âmbito de:",
+  "alternativas": {
+   "A": "saúde.",
+   "B": "segurança pública.",
+   "C": "assistência social.",
+   "D": "educação básica.",
+   "E": "ciência, tecnologia e inovação, por ato do Executivo."
+  },
+  "correta": "E",
+  "explicacao": "A exceção constitucional é ciência, tecnologia e inovação, que pode ser feita por ato do Poder Executivo.",
+  "artigo": "CF, art. 167",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-017",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Créditos adicionais",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A escola tem verba para merenda, mas ela acabou em outubro. Para reforçar essa dotação, utiliza-se crédito:",
+  "alternativas": {
+   "A": "especial, autorizado por lei específica.",
+   "B": "extraordinário, aberto por medida provisória.",
+   "C": "suplementar, autorizado por lei (que pode ser a própria LOA) e aberto por decreto do Executivo.",
+   "D": "especial, aberto por decreto sem autorização legislativa.",
+   "E": "suplementar, aberto por lei específica sem decreto."
+  },
+  "correta": "C",
+  "explicacao": "Suplementar soma ao que já existe: autorizado por lei, que pode ser a própria LOA, e aberto por decreto. Especial é para despesa nova, com lei específica.",
+  "artigo": "Lei 4.320, arts. 40 a 46",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-018",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Créditos adicionais",
+  "tags": [
+   "prazo",
+   "regra-exceção"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Quanto à vigência dos créditos adicionais, é correto afirmar:",
+  "alternativas": {
+   "A": "vigoram no exercício em que forem abertos, mas os especiais e extraordinários autorizados nos últimos 4 meses podem ser reabertos no exercício seguinte, pelo saldo.",
+   "B": "os suplementares autorizados nos últimos 4 meses do ano podem ser reabertos no exercício seguinte.",
+   "C": "todos podem ser reabertos no exercício seguinte, pelo saldo.",
+   "D": "vigoram por 4 anos, acompanhando o PPA.",
+   "E": "os extraordinários nunca podem ser reabertos."
+  },
+  "correta": "A",
+  "explicacao": "Regra: vigência no exercício da abertura. Exceção: especiais e extraordinários autorizados nos últimos 4 meses, reabertos no ano seguinte pelo saldo. Suplementar não tem essa exceção.",
+  "artigo": "Lei 4.320, arts. 40 a 46",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-019",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Receita e despesa",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "São estágios da receita pública:",
+  "alternativas": {
+   "A": "empenho, liquidação e pagamento.",
+   "B": "previsão, lançamento, arrecadação e recolhimento.",
+   "C": "fixação, empenho e pagamento.",
+   "D": "previsão, empenho e recolhimento.",
+   "E": "lançamento, liquidação e inscrição em dívida ativa."
+  },
+  "correta": "B",
+  "explicacao": "Receita: previsão, lançamento, arrecadação e recolhimento. Despesa: empenho, liquidação e pagamento.",
+  "artigo": "Lei 4.320",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-020",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Empenho",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O empenho utilizado para despesa de valor certo paga em parcelas, como um contrato de aluguel, é o:",
+  "alternativas": {
+   "A": "ordinário.",
+   "B": "estimativo.",
+   "C": "global.",
+   "D": "extraordinário.",
+   "E": "por estimativa de receita."
+  },
+  "correta": "C",
+  "explicacao": "Ordinário: valor exato, pagamento único. Estimativo: valor incerto, como conta de luz. Global: valor certo, em parcelas.",
+  "artigo": "Lei 4.320",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-021",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Classificação econômica",
+  "tags": [
+   "comparação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "São receitas de capital:",
+  "alternativas": {
+   "A": "receita tributária e de contribuições.",
+   "B": "receita patrimonial e de serviços.",
+   "C": "receita industrial e tributária.",
+   "D": "transferências correntes e receita agropecuária.",
+   "E": "operações de crédito e alienação de bens."
+  },
+  "correta": "E",
+  "explicacao": "Capital: operações de crédito, alienação de bens, amortização de empréstimos concedidos e transferências de capital. As demais listadas são correntes.",
+  "artigo": "Lei 4.320",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-022",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "LRF - pessoal",
+  "tags": [
+   "prazo",
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Ultrapassado o limite de despesa com pessoal, o excesso deve ser eliminado:",
+  "alternativas": {
+   "A": "no quadrimestre seguinte, integralmente.",
+   "B": "nos dois quadrimestres seguintes, sendo pelo menos 1/3 no primeiro.",
+   "C": "nos três quadrimestres seguintes, em partes iguais.",
+   "D": "até o fim do mandato.",
+   "E": "nos dois semestres seguintes, sendo metade no primeiro."
+  },
+  "correta": "B",
+  "explicacao": "Dois quadrimestres seguintes, pelo menos 1/3 no primeiro. Medidas da CF: cortar ao menos 20% dos cargos em comissão e funções de confiança, exonerar não estáveis e, por último, estáveis.",
+  "artigo": "LRF; CF, art. 169",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-023",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "LRF - fim de mandato",
+  "tags": [
+   "prazo",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela LRF, é nulo o ato que provoque aumento da despesa com pessoal expedido nos:",
+  "alternativas": {
+   "A": "90 dias anteriores ao fim do mandato.",
+   "B": "120 dias anteriores ao fim do mandato.",
+   "C": "dois últimos anos do mandato.",
+   "D": "180 dias anteriores ao fim do mandato.",
+   "E": "dois últimos quadrimestres do mandato, apenas se não houver caixa."
+  },
+  "correta": "D",
+  "explicacao": "Art. 21: 180 dias anteriores ao fim do mandato. Os dois últimos quadrimestres são a regra do art. 42 (não contrair obrigação sem caixa para pagá-la).",
+  "artigo": "LRF, arts. 21 e 42",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-024",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "LRF - despesa continuada",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A despesa corrente derivada de lei que fixe para o ente a obrigação legal de sua execução por período superior a dois exercícios denomina-se:",
+  "alternativas": {
+   "A": "despesa de capital.",
+   "B": "renúncia de receita.",
+   "C": "restos a pagar não processados.",
+   "D": "despesa obrigatória de caráter continuado.",
+   "E": "inversão financeira."
+  },
+  "correta": "D",
+  "explicacao": "Despesa obrigatória de caráter continuado: exige estimativa de impacto e compensação.",
+  "artigo": "LRF",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "OR-025",
+  "ficha": "OR",
+  "bloco": "Gestão Pública",
+  "assunto": "Duodécimos",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Os recursos correspondentes às dotações dos Poderes Legislativo e Judiciário, do MP e da Defensoria são entregues até o dia:",
+  "alternativas": {
+   "A": "10 de cada mês.",
+   "B": "15 de cada mês.",
+   "C": "20 de cada mês.",
+   "D": "30 de cada mês.",
+   "E": "5 de cada mês."
+  },
+  "correta": "C",
+  "explicacao": "Duodécimos: até o dia 20 de cada mês.",
+  "artigo": "CF, art. 168",
+  "cargo": "comum",
+  "_alepa": true
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "SE-001",
+  "ficha": "SE",
+  "bloco": "Informática",
+  "assunto": "Segurança da informação - assinatura digital",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A assinatura digital é um mecanismo de segurança da informação que NÃO garante, por si só, a:",
+  "alternativas": {
+   "A": "autenticidade.",
+   "B": "integridade.",
+   "C": "irretratabilidade (não repúdio).",
+   "D": "confidencialidade.",
+   "E": "comprovação da origem da mensagem."
+  },
+  "correta": "D",
+  "explicacao": "A assinatura digital garante autenticidade (origem), integridade e não repúdio, mas NÃO garante confidencialidade: quem assina não esconde o conteúdo. Para esconder, é preciso criptografar. 'Comprovação da origem' é a própria autenticidade.",
+  "artigo": "Segurança da informação (princípios CID + A)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "SE-002",
+  "ficha": "SE",
+  "bloco": "Informática",
+  "assunto": "Segurança da informação - ameaças e mecanismos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Considere as afirmações sobre segurança da informação:\nI. O vírus precisa de um hospedeiro (arquivo ou programa) e de ser executado para se espalhar.\nII. O firewall é um tipo de antivírus que detecta e remove programas maliciosos.\nIII. O ataque DoS ou DDoS sobrecarrega um serviço para derrubá-lo, atingindo a disponibilidade.\nEstá correto o que se afirma em:",
+  "alternativas": {
+   "A": "I, apenas.",
+   "B": "II, apenas.",
+   "C": "I e III, apenas.",
+   "D": "II e III, apenas.",
+   "E": "I, II e III."
+  },
+  "correta": "C",
+  "explicacao": "I e III estão corretas. II está errada: o firewall filtra o tráfego de rede segundo regras, bloqueando conexões não autorizadas; ele NÃO é antivírus. Quem detecta e remove programas maliciosos é o antimalware ou antivírus.",
+  "artigo": "Segurança da informação (ameaças e mecanismos)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "SE-003",
+  "ficha": "SE",
+  "bloco": "Informática",
+  "assunto": "Segurança da informação - tipos de backup",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O tipo de backup que copia apenas os arquivos alterados desde o último backup completo, sendo mais rápido de restaurar do que o incremental, é o backup:",
+  "alternativas": {
+   "A": "completo.",
+   "B": "incremental.",
+   "C": "espelhado.",
+   "D": "de sistema.",
+   "E": "diferencial."
+  },
+  "correta": "E",
+  "explicacao": "Diferencial: copia o que mudou desde o último backup COMPLETO; é mais rápido de restaurar. Incremental: copia só o que mudou desde o último backup de QUALQUER tipo; é mais rápido de fazer. Completo: copia tudo.",
+  "artigo": "Segurança da informação (backup)",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "SE-004",
+  "ficha": "SE",
+  "bloco": "Informática",
+  "assunto": "Segurança da informação - criptografia assimétrica",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Na criptografia assimétrica, para enviar uma mensagem sigilosa que só o destinatário consiga ler, o remetente deve cifrá-la com a:",
+  "alternativas": {
+   "A": "chave privada do destinatário.",
+   "B": "chave pública do destinatário.",
+   "C": "chave pública do remetente.",
+   "D": "chave privada do remetente.",
+   "E": "mesma chave secreta, compartilhada previamente entre as partes."
+  },
+  "correta": "B",
+  "explicacao": "Para sigilo, cifra-se com a chave PÚBLICA do destinatário, e só a chave privada dele decifra. Para ASSINAR, usa-se a chave privada do remetente (D). A mesma chave para cifrar e decifrar é a criptografia simétrica (E).",
+  "artigo": "Segurança da informação (criptografia)",
+  "cargo": "comum",
+  "_alepa": true
+ }
+]

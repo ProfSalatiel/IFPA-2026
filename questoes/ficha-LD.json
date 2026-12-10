@@ -1,0 +1,770 @@
+[
+ {
+  "id": "LD-001",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Princípios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a LDB, a educação tem por finalidade:",
+  "alternativas": {
+   "A": "exclusivamente a qualificação para o mercado de trabalho.",
+   "B": "o pleno desenvolvimento do educando, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.",
+   "C": "a formação religiosa e moral do educando.",
+   "D": "a preparação para o ingresso na educação superior.",
+   "E": "a formação de quadros especiais para a administração pública."
+  },
+  "correta": "B",
+  "explicacao": "Art. 2º.",
+  "artigo": "Lei 9.394/1996, art. 2º"
+ },
+ {
+  "id": "LD-002",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Princípios",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "NÃO é princípio do ensino previsto no art. 3º da LDB:",
+  "alternativas": {
+   "A": "obrigatoriedade do ensino religioso confessional nas escolas públicas.",
+   "B": "pluralismo de ideias e de concepções pedagógicas.",
+   "C": "valorização da experiência extraescolar.",
+   "D": "vinculação entre a educação escolar, o trabalho e as práticas sociais.",
+   "E": "consideração com a diversidade étnico-racial."
+  },
+  "correta": "A",
+  "explicacao": "O ensino religioso tem matrícula facultativa e é vedado o proselitismo (art. 33). Os demais itens estão no art. 3º.",
+  "artigo": "Lei 9.394/1996, arts. 3º e 33"
+ },
+ {
+  "id": "LD-003",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Dever do Estado",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, a educação básica é obrigatória e gratuita:",
+  "alternativas": {
+   "A": "dos 4 aos 14 anos de idade.",
+   "B": "dos 6 aos 14 anos de idade.",
+   "C": "dos 0 aos 17 anos de idade.",
+   "D": "dos 4 aos 17 anos de idade.",
+   "E": "dos 6 aos 17 anos de idade."
+  },
+  "correta": "D",
+  "explicacao": "Art. 4º, I: dos 4 aos 17 anos, em pré-escola, fundamental e médio.",
+  "artigo": "Lei 9.394/1996, art. 4º, I"
+ },
+ {
+  "id": "LD-004",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Direito público subjetivo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela LDB, o acesso à educação básica obrigatória é direito público subjetivo e pode ser exigido:",
+  "alternativas": {
+   "A": "somente pelo Ministério Público.",
+   "B": "apenas pelos pais ou responsáveis do estudante.",
+   "C": "por qualquer cidadão, grupo de cidadãos, associação comunitária, organização sindical, entidade de classe e pelo Ministério Público.",
+   "D": "apenas pelo Conselho Tutelar.",
+   "E": "somente pela Defensoria Pública."
+  },
+  "correta": "C",
+  "explicacao": "Art. 5º, caput.",
+  "artigo": "Lei 9.394/1996, art. 5º"
+ },
+ {
+  "id": "LD-005",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Incumbências",
+  "tags": [
+   "competência",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a LDB, cabe à União:",
+  "alternativas": {
+   "A": "autorizar e supervisionar os estabelecimentos do sistema municipal.",
+   "B": "oferecer, com prioridade, o ensino médio a todos que o demandarem.",
+   "C": "oferecer a educação infantil em creches e pré-escolas.",
+   "D": "assumir o transporte escolar dos alunos da rede municipal.",
+   "E": "elaborar o Plano Nacional de Educação, em colaboração com os demais entes."
+  },
+  "correta": "E",
+  "explicacao": "União: PNE (art. 9º, I). Ensino médio com prioridade é dos Estados (art. 10, VI); educação infantil e transporte da rede municipal são dos Municípios (art. 11).",
+  "artigo": "Lei 9.394/1996, arts. 9º, 10 e 11"
+ },
+ {
+  "id": "LD-006",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Incumbências da escola",
+  "tags": [
+   "números",
+   "prazo"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, os estabelecimentos de ensino devem notificar ao Conselho Tutelar a relação dos alunos que apresentem quantidade de faltas acima de:",
+  "alternativas": {
+   "A": "10 faltas consecutivas.",
+   "B": "50% do percentual permitido em lei.",
+   "C": "25% das aulas do bimestre.",
+   "D": "30% do percentual permitido em lei.",
+   "E": "75% das horas letivas."
+  },
+  "correta": "D",
+  "explicacao": "Art. 12, VIII, a, na redação da Lei 15.231/2025.",
+  "artigo": "Lei 9.394/1996, art. 12, VIII"
+ },
+ {
+  "id": "LD-007",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Gestão democrática",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "São princípios da gestão democrática do ensino público na educação básica, segundo o art. 14 da LDB:",
+  "alternativas": {
+   "A": "participação apenas dos professores nas decisões da escola.",
+   "B": "escolha do diretor exclusivamente por indicação política.",
+   "C": "participação dos profissionais da educação na elaboração do projeto pedagógico e participação das comunidades escolar e local em Conselhos Escolares e Fóruns.",
+   "D": "eleição direta para todos os cargos da secretaria de educação.",
+   "E": "centralização das decisões pedagógicas no MEC."
+  },
+  "correta": "C",
+  "explicacao": "Art. 14, I e II.",
+  "artigo": "Lei 9.394/1996, art. 14"
+ },
+ {
+  "id": "LD-008",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Gestão democrática",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o Conselho Escolar, na LDB, é correto afirmar:",
+  "alternativas": {
+   "A": "É facultativo e só existe nas escolas privadas.",
+   "B": "É órgão apenas consultivo, presidido pelo secretário municipal.",
+   "C": "É composto apenas por professores eleitos.",
+   "D": "Tem o diretor como membro eleito pelos estudantes.",
+   "E": "É órgão deliberativo, com o diretor como membro nato e representantes eleitos de profissionais, estudantes, pais e comunidade local."
+  },
+  "correta": "E",
+  "explicacao": "Art. 14, § 1º.",
+  "artigo": "Lei 9.394/1996, art. 14, § 1º"
+ },
+ {
+  "id": "LD-009",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Autonomia das escolas",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pelo art. 15 da LDB, as unidades escolares públicas de educação básica têm:",
+  "alternativas": {
+   "A": "progressivos graus de autonomia pedagógica, administrativa e de gestão financeira.",
+   "B": "autonomia plena para cobrar mensalidades.",
+   "C": "autonomia apenas pedagógica, nunca financeira.",
+   "D": "autonomia para criar cursos superiores.",
+   "E": "nenhuma autonomia, dependendo sempre da secretaria."
+  },
+  "correta": "A",
+  "explicacao": "Art. 15.",
+  "artigo": "Lei 9.394/1996, art. 15"
+ },
+ {
+  "id": "LD-010",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Carga horária",
+  "tags": [
+   "números",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, a carga horária mínima anual no ensino médio é de:",
+  "alternativas": {
+   "A": "800 horas, em no mínimo 200 dias.",
+   "B": "1.000 horas, distribuídas por no mínimo 200 dias de efetivo trabalho escolar.",
+   "C": "1.400 horas, em no mínimo 180 dias.",
+   "D": "1.200 horas, em no mínimo 220 dias.",
+   "E": "800 horas, em no mínimo 180 dias."
+  },
+  "correta": "B",
+  "explicacao": "Art. 24, I: 800 h no fundamental e 1.000 h no médio, em no mínimo 200 dias. As 1.400 h são a meta de ampliação progressiva (§ 1º).",
+  "artigo": "Lei 9.394/1996, art. 24, I e § 1º"
+ },
+ {
+  "id": "LD-011",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Frequência",
+  "tags": [
+   "números",
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Para aprovação no ensino fundamental e médio, a LDB exige frequência mínima de:",
+  "alternativas": {
+   "A": "90% dos dias letivos.",
+   "B": "60% do total de horas.",
+   "C": "50% das aulas.",
+   "D": "80% das aulas de cada disciplina.",
+   "E": "75% do total de horas letivas."
+  },
+  "correta": "E",
+  "explicacao": "Art. 24, VI: 75%. Os 60% são da educação infantil (art. 31, IV).",
+  "artigo": "Lei 9.394/1996, arts. 24, VI e 31, IV"
+ },
+ {
+  "id": "LD-012",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Verificação do rendimento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A verificação do rendimento escolar, na LDB, observa:",
+  "alternativas": {
+   "A": "avaliação apenas quantitativa, por notas de 0 a 10.",
+   "B": "prevalência das provas finais sobre o desempenho ao longo do ano.",
+   "C": "avaliação contínua e cumulativa, com prevalência dos aspectos qualitativos sobre os quantitativos e dos resultados ao longo do período sobre os de eventuais provas finais.",
+   "D": "proibição de estudos de recuperação.",
+   "E": "proibição de aproveitamento de estudos concluídos com êxito."
+  },
+  "correta": "C",
+  "explicacao": "Art. 24, V, a. A lei prevê ainda aceleração, avanço, aproveitamento de estudos e recuperação, de preferência paralela.",
+  "artigo": "Lei 9.394/1996, art. 24, V"
+ },
+ {
+  "id": "LD-013",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Educação infantil",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na educação infantil, a LDB prevê:",
+  "alternativas": {
+   "A": "avaliação com notas para promoção ao ensino fundamental.",
+   "B": "avaliação mediante acompanhamento e registro do desenvolvimento, sem objetivo de promoção, e frequência mínima de 60%.",
+   "C": "frequência mínima de 75% e reprovação ao final da pré-escola.",
+   "D": "carga horária mínima de 1.000 horas anuais.",
+   "E": "atendimento mínimo de 2 horas diárias no turno parcial."
+  },
+  "correta": "B",
+  "explicacao": "Art. 31, I e IV. Carga mínima: 800 h; turno parcial de no mínimo 4 h e integral de 7 h.",
+  "artigo": "Lei 9.394/1996, art. 31"
+ },
+ {
+  "id": "LD-014",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Currículo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A LDB torna obrigatório, nos estabelecimentos de ensino fundamental e médio, públicos e privados, o estudo de:",
+  "alternativas": {
+   "A": "educação física sem nenhuma hipótese de dispensa.",
+   "B": "língua espanhola desde o 1º ano.",
+   "C": "ensino religioso confessional.",
+   "D": "história e cultura afro-brasileira e indígena.",
+   "E": "história do Pará como disciplina autônoma."
+  },
+  "correta": "D",
+  "explicacao": "Art. 26-A, ministrado em todo o currículo.",
+  "artigo": "Lei 9.394/1996, art. 26-A"
+ },
+ {
+  "id": "LD-015",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Currículo",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "É facultativa a prática da educação física, segundo a LDB, ao aluno que:",
+  "alternativas": {
+   "A": "cumpra jornada de trabalho igual ou superior a seis horas, ou seja maior de trinta anos, ou tenha prole.",
+   "B": "tenha mais de dezoito anos de idade.",
+   "C": "estude no turno noturno, em qualquer caso.",
+   "D": "esteja no ensino médio integrado.",
+   "E": "tenha nota acima de oito nas demais disciplinas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 26, § 3º, I, II e VI (entre outras hipóteses, como o serviço militar).",
+  "artigo": "Lei 9.394/1996, art. 26, § 3º"
+ },
+ {
+  "id": "LD-016",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Ensino fundamental",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a LDB, o ensino fundamental obrigatório tem duração de:",
+  "alternativas": {
+   "A": "9 anos, iniciando-se aos 7 anos.",
+   "B": "8 anos, iniciando-se aos 7 anos.",
+   "C": "9 anos, iniciando-se aos 6 anos de idade.",
+   "D": "10 anos, iniciando-se aos 5 anos.",
+   "E": "8 anos, iniciando-se aos 6 anos."
+  },
+  "correta": "C",
+  "explicacao": "Art. 32 (redação da Lei 11.274/2006).",
+  "artigo": "Lei 9.394/1996, art. 32"
+ },
+ {
+  "id": "LD-017",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Ensino fundamental",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre o ensino fundamental, a LDB determina que:",
+  "alternativas": {
+   "A": "não admite organização em ciclos.",
+   "B": "será obrigatoriamente bilíngue em todas as escolas.",
+   "C": "será a distância como regra.",
+   "D": "será ministrado em língua portuguesa, assegurada às comunidades indígenas a utilização de suas línguas maternas.",
+   "E": "proíbe a progressão continuada."
+  },
+  "correta": "D",
+  "explicacao": "Art. 32, § 3º. Admite ciclos (§ 1º) e progressão continuada (§ 2º); é presencial, com EaD só como complementação ou emergência (§ 4º).",
+  "artigo": "Lei 9.394/1996, art. 32"
+ },
+ {
+  "id": "LD-018",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Ensino médio",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Na redação dada pela Lei 14.945/2024, a carga horária mínima total da formação geral básica do ensino médio é de:",
+  "alternativas": {
+   "A": "1.200 horas, no máximo.",
+   "B": "1.800 horas em qualquer caso.",
+   "C": "3.000 horas, das quais 1.200 de itinerários.",
+   "D": "2.100 horas, ou 2.400 na formação técnica.",
+   "E": "2.400 horas, ou 2.100 horas na formação técnica e profissional, com até 300 horas de aprofundamento."
+  },
+  "correta": "E",
+  "explicacao": "Art. 35-C e parágrafo único.",
+  "artigo": "Lei 9.394/1996, art. 35-C"
+ },
+ {
+  "id": "LD-019",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Ensino médio: itinerários",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Analise sobre o ensino médio (LDB, redação da Lei 14.945/2024):\nI. Os itinerários formativos têm carga horária mínima de 600 horas, ressalvadas as especificidades da formação técnica.\nII. As escolas de ensino médio devem ofertar, no mínimo, 2 itinerários com ênfases distintas, exceto as que oferecem formação técnica.\nIII. O ensino médio tem duração mínima de três anos.\nIV. A língua estrangeira preferencial, além do inglês, é o francês.\nEstão corretas:",
+  "alternativas": {
+   "A": "Apenas I, II e III.",
+   "B": "Apenas I e II.",
+   "C": "Apenas III e IV.",
+   "D": "Apenas II, III e IV.",
+   "E": "I, II, III e IV."
+  },
+  "correta": "A",
+  "explicacao": "IV errada: a LDB indica preferencialmente o espanhol (art. 35-D, § 3º).",
+  "artigo": "Lei 9.394/1996, arts. 35, 35-D e 36"
+ },
+ {
+  "id": "LD-020",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "EPT técnica de nível médio",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, a educação profissional técnica de nível médio é desenvolvida nas formas:",
+  "alternativas": {
+   "A": "articulada com o ensino médio e subsequente, esta destinada a quem já concluiu o ensino médio.",
+   "B": "integrada e a distância, apenas.",
+   "C": "concomitante e livre.",
+   "D": "subsequente, destinada a quem cursa o ensino fundamental.",
+   "E": "sequencial e modular, apenas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 36-B. A articulada pode ser integrada ou concomitante (art. 36-C).",
+  "artigo": "Lei 9.394/1996, arts. 36-B e 36-C"
+ },
+ {
+  "id": "LD-021",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "EJA",
+  "tags": [
+   "números",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a LDB, os exames supletivos de conclusão do ensino fundamental e do ensino médio são destinados, respectivamente, aos maiores de:",
+  "alternativas": {
+   "A": "14 e 17 anos.",
+   "B": "15 e 18 anos.",
+   "C": "18 e 21 anos.",
+   "D": "16 e 18 anos.",
+   "E": "15 e 17 anos."
+  },
+  "correta": "B",
+  "explicacao": "Art. 38, § 1º, I e II.",
+  "artigo": "Lei 9.394/1996, art. 38, § 1º"
+ },
+ {
+  "id": "LD-022",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "EJA",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A LDB estabelece que a educação de jovens e adultos deverá articular-se, preferencialmente, com:",
+  "alternativas": {
+   "A": "a educação infantil.",
+   "B": "a educação superior.",
+   "C": "o ensino religioso.",
+   "D": "a educação a distância exclusivamente.",
+   "E": "a educação profissional."
+  },
+  "correta": "E",
+  "explicacao": "Art. 37, § 3º.",
+  "artigo": "Lei 9.394/1996, art. 37, § 3º"
+ },
+ {
+  "id": "LD-023",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "EPT",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A educação profissional e tecnológica, conforme a LDB, abrange os cursos de:",
+  "alternativas": {
+   "A": "graduação tecnológica apenas.",
+   "B": "ensino médio regular e licenciaturas.",
+   "C": "aprendizagem e estágio supervisionado.",
+   "D": "formação inicial e continuada ou qualificação profissional; educação profissional técnica de nível médio; e educação profissional tecnológica de graduação e pós-graduação.",
+   "E": "cursos livres sem certificação."
+  },
+  "correta": "D",
+  "explicacao": "Art. 39, § 2º, I a III.",
+  "artigo": "Lei 9.394/1996, art. 39, § 2º"
+ },
+ {
+  "id": "LD-024",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "EPT",
+  "tags": [
+   "conceito",
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um pescador de Curralinho domina técnicas de manejo de pescado aprendidas no trabalho. Pela LDB, esse conhecimento:",
+  "alternativas": {
+   "A": "pode ser objeto de avaliação, reconhecimento e certificação para prosseguimento ou conclusão de estudos.",
+   "B": "não pode ser reconhecido, pois não foi adquirido na escola.",
+   "C": "só vale se ele refizer todo o curso técnico.",
+   "D": "é certificado automaticamente, sem avaliação.",
+   "E": "só pode ser reconhecido no ensino superior."
+  },
+  "correta": "A",
+  "explicacao": "Art. 41: o conhecimento adquirido, inclusive no trabalho, pode ser avaliado, reconhecido e certificado.",
+  "artigo": "Lei 9.394/1996, art. 41"
+ },
+ {
+  "id": "LD-025",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Catálogos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, orientam a organização dos cursos e itinerários por eixos tecnológicos:",
+  "alternativas": {
+   "A": "os planos municipais de educação.",
+   "B": "a BNCC do ensino fundamental.",
+   "C": "o Catálogo Nacional de Cursos Técnicos (CNCT) e o Catálogo Nacional de Cursos Superiores de Tecnologia (CNCST), mantidos e atualizados pelo MEC.",
+   "D": "as resoluções do Conselho Tutelar.",
+   "E": "os regimentos internos de cada campus, exclusivamente."
+  },
+  "correta": "C",
+  "explicacao": "Art. 42-A, §§ 3º e 4º.",
+  "artigo": "Lei 9.394/1996, art. 42-A"
+ },
+ {
+  "id": "LD-026",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Educação superior",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na educação superior, a LDB fixa ano letivo regular de, no mínimo:",
+  "alternativas": {
+   "A": "220 dias letivos.",
+   "B": "180 dias, incluídos os exames.",
+   "C": "200 dias, incluídos os exames finais.",
+   "D": "200 dias de trabalho acadêmico efetivo, excluído o tempo reservado aos exames finais.",
+   "E": "100 dias por semestre, incluídos os exames."
+  },
+  "correta": "D",
+  "explicacao": "Art. 47, caput.",
+  "artigo": "Lei 9.394/1996, art. 47"
+ },
+ {
+  "id": "LD-027",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Educação superior",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Nas instituições públicas de educação superior, a LDB determina que:",
+  "alternativas": {
+   "A": "a frequência de alunos é facultativa nos cursos presenciais.",
+   "B": "o professor deve ministrar no mínimo vinte horas semanais de aulas.",
+   "C": "os docentes ocupam 50% dos assentos dos órgãos colegiados.",
+   "D": "os cursos noturnos são facultativos.",
+   "E": "o professor fica obrigado ao mínimo de oito horas semanais de aulas."
+  },
+  "correta": "E",
+  "explicacao": "Art. 57. Docentes ocupam 70% dos assentos (art. 56, parágrafo único); noturno é obrigatório nas públicas (art. 47, § 4º).",
+  "artigo": "Lei 9.394/1996, arts. 47, 56 e 57"
+ },
+ {
+  "id": "LD-028",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Educação especial",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A LDB define a educação especial como modalidade de educação escolar oferecida:",
+  "alternativas": {
+   "A": "exclusivamente em escolas especiais.",
+   "B": "preferencialmente na rede regular de ensino, para educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação.",
+   "C": "apenas na educação infantil.",
+   "D": "somente a partir do ensino fundamental.",
+   "E": "apenas a alunos com deficiência física."
+  },
+  "correta": "B",
+  "explicacao": "Art. 58, caput. Começa na educação infantil e se estende ao longo da vida (§ 3º).",
+  "artigo": "Lei 9.394/1996, art. 58"
+ },
+ {
+  "id": "LD-029",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Educação bilíngue de surdos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A educação bilíngue de surdos, na LDB, é oferecida:",
+  "alternativas": {
+   "A": "somente em escolas especiais para surdos.",
+   "B": "em português oral como primeira língua e Libras como segunda.",
+   "C": "em Libras como primeira língua e em português escrito como segunda língua.",
+   "D": "apenas a partir do ensino fundamental.",
+   "E": "em Libras exclusivamente, sem português."
+  },
+  "correta": "C",
+  "explicacao": "Art. 60-A. Começa na educação infantil, a partir de zero ano (§ 2º).",
+  "artigo": "Lei 9.394/1996, art. 60-A"
+ },
+ {
+  "id": "LD-030",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Profissionais da educação",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, a formação de docentes, exceto para a educação superior, incluirá prática de ensino de, no mínimo:",
+  "alternativas": {
+   "A": "300 horas.",
+   "B": "400 horas.",
+   "C": "200 horas.",
+   "D": "800 horas.",
+   "E": "100 horas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 65.",
+  "artigo": "Lei 9.394/1996, art. 65"
+ },
+ {
+  "id": "LD-031",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Profissionais da educação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para a LDB, consideram-se funções de magistério as exercidas por professores e especialistas em educação, incluídas:",
+  "alternativas": {
+   "A": "a direção de unidade escolar e as de coordenação e assessoramento pedagógico.",
+   "B": "as de vigilância e limpeza da escola.",
+   "C": "apenas as de regência de classe.",
+   "D": "as funções administrativas da secretaria de educação, em qualquer caso.",
+   "E": "as de merendeira e motorista escolar."
+  },
+  "correta": "A",
+  "explicacao": "Art. 67, § 2º.",
+  "artigo": "Lei 9.394/1996, art. 67, § 2º"
+ },
+ {
+  "id": "LD-032",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Recursos financeiros",
+  "tags": [
+   "números",
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Pela LDB, a União e os Estados, DF e Municípios aplicarão anualmente na manutenção e desenvolvimento do ensino, respectivamente, nunca menos de:",
+  "alternativas": {
+   "A": "20% e 25% da receita corrente líquida.",
+   "B": "25% e 18% da receita de impostos.",
+   "C": "10% e 15% do PIB.",
+   "D": "18% e 18% da receita total.",
+   "E": "18% e 25% da receita de impostos."
+  },
+  "correta": "E",
+  "explicacao": "Art. 69, caput.",
+  "artigo": "Lei 9.394/1996, art. 69"
+ },
+ {
+  "id": "LD-033",
+  "ficha": "LD",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Recursos financeiros",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a LDB, NÃO constitui despesa de manutenção e desenvolvimento do ensino:",
+  "alternativas": {
+   "A": "aquisição de material didático-escolar.",
+   "B": "remuneração e aperfeiçoamento do pessoal docente.",
+   "C": "programa suplementar de alimentação escolar.",
+   "D": "manutenção de transporte escolar.",
+   "E": "concessão de bolsas de estudo a alunos de escolas públicas e privadas."
+  },
+  "correta": "C",
+  "explicacao": "Art. 71, IV: alimentação e assistência social não entram. Os demais estão no art. 70.",
+  "artigo": "Lei 9.394/1996, arts. 70 e 71"
+ }
+]

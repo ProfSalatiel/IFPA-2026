@@ -1,0 +1,462 @@
+[
+ {
+  "id": "PC-001",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Abrangência",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 11.091/2005, o regime jurídico dos integrantes do Plano de Carreira dos Cargos Técnico-Administrativos em Educação é:",
+  "alternativas": {
+   "A": "o da Lei 8.112/1990, observadas as disposições da Lei 11.091/2005.",
+   "B": "o da CLT.",
+   "C": "o da Lei 9.784/1999.",
+   "D": "o estatuto próprio de cada instituição federal de ensino.",
+   "E": "o regime especial dos servidores do magistério."
+  },
+  "correta": "A",
+  "explicacao": "Art. 1º, § 2º.",
+  "artigo": "Lei 11.091/2005, art. 1º"
+ },
+ {
+  "id": "PC-002",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Princípios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "É princípio e diretriz da gestão dos cargos do PCCTAE, nos termos do art. 3º da Lei 11.091/2005:",
+  "alternativas": {
+   "A": "a vedação de acesso a atividades de direção e chefia.",
+   "B": "a investidura nos cargos por livre nomeação do dirigente.",
+   "C": "a avaliação de desempenho como processo punitivo.",
+   "D": "a desvinculação entre desenvolvimento do servidor e objetivos institucionais.",
+   "E": "o reconhecimento do saber não instituído resultante da atuação profissional na dinâmica de ensino, de pesquisa e de extensão."
+  },
+  "correta": "E",
+  "explicacao": "Art. 3º, IV. A investidura depende de concurso (VI) e a avaliação é processo pedagógico (IX).",
+  "artigo": "Lei 11.091/2005, art. 3º"
+ },
+ {
+  "id": "PC-003",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Conceitos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Nos termos da Lei 11.091/2005, ambiente organizacional é:",
+  "alternativas": {
+   "A": "a posição do servidor na escala de vencimentos.",
+   "B": "o conjunto de cargos de mesma hierarquia classificados por escolaridade.",
+   "C": "a área específica de atuação do servidor, integrada por atividades afins ou complementares, que orienta a política de desenvolvimento de pessoal.",
+   "D": "o conjunto de princípios que regulam o desenvolvimento profissional.",
+   "E": "o conjunto de pessoas que usufruem dos serviços da instituição."
+  },
+  "correta": "C",
+  "explicacao": "Art. 5º, VI. As outras definem nível de classificação (II), padrão de vencimento (III), plano de carreira (I) e usuários (VII).",
+  "artigo": "Lei 11.091/2005, art. 5º"
+ },
+ {
+  "id": "PC-004",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Conceitos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 11.091/2005, o conjunto de cargos de mesma hierarquia, classificados a partir de requisitos de escolaridade, nível de responsabilidade, conhecimentos, habilidades, formação especializada, experiência, risco e esforço físico, denomina-se:",
+  "alternativas": {
+   "A": "plano de carreira.",
+   "B": "padrão de vencimento.",
+   "C": "ambiente organizacional.",
+   "D": "nível de classificação.",
+   "E": "cargo."
+  },
+  "correta": "D",
+  "explicacao": "Art. 5º, II.",
+  "artigo": "Lei 11.091/2005, art. 5º, II"
+ },
+ {
+  "id": "PC-005",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Estrutura",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na redação vigente da Lei 11.091/2005, os cargos do PCCTAE são organizados em:",
+  "alternativas": {
+   "A": "quatro níveis de classificação, com dezesseis padrões.",
+   "B": "cinco níveis de classificação (A, B, C, D e E), cada um estruturado em dezenove padrões de vencimento.",
+   "C": "três níveis de classificação, com dez padrões.",
+   "D": "cinco níveis de classificação, com dez padrões.",
+   "E": "seis níveis de classificação, com dezenove padrões."
+  },
+  "correta": "B",
+  "explicacao": "Arts. 7º e 7º-A (Lei 15.141/2025).",
+  "artigo": "Lei 11.091/2005, arts. 7º e 7º-A"
+ },
+ {
+  "id": "PC-006",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Ingresso",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O ingresso nos cargos do PCCTAE ocorre:",
+  "alternativas": {
+   "A": "no padrão inicial do nível E, para todos os cargos.",
+   "B": "em qualquer padrão, conforme a experiência comprovada.",
+   "C": "no último padrão do nível, se houver pós-graduação.",
+   "D": "por processo seletivo simplificado.",
+   "E": "no padrão inicial do respectivo nível de classificação, mediante concurso público de provas ou de provas e títulos."
+  },
+  "correta": "E",
+  "explicacao": "Art. 9º, caput. O concurso pode ter mais de uma fase e incluir curso de formação (§ 1º).",
+  "artigo": "Lei 11.091/2005, art. 9º"
+ },
+ {
+  "id": "PC-007",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Progressão por mérito",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A partir de 1º/1/2025, a progressão por mérito profissional no PCCTAE consiste na mudança para o padrão imediatamente subsequente:",
+  "alternativas": {
+   "A": "a cada dois anos, independentemente de avaliação.",
+   "B": "a cada doze meses de efetivo exercício, desde que o servidor apresente o resultado fixado em programa de avaliação de desempenho.",
+   "C": "a cada dezoito meses, mediante certificação em curso.",
+   "D": "a cada cinco anos de efetivo exercício.",
+   "E": "a cada três anos, após o estágio probatório."
+  },
+  "correta": "B",
+  "explicacao": "Art. 10-B, § 1º. A regra de dois anos (art. 10, § 2º) foi revogada.",
+  "artigo": "Lei 11.091/2005, art. 10-B"
+ },
+ {
+  "id": "PC-008",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Aceleração por capacitação",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A aceleração da progressão por capacitação, na redação atual da Lei 11.091/2005, exige certificação em programa compatível com o cargo e o interstício de:",
+  "alternativas": {
+   "A": "cinco anos de efetivo exercício, cumprida a carga horária mínima em ações de desenvolvimento.",
+   "B": "doze meses de efetivo exercício.",
+   "C": "dezoito meses de efetivo exercício.",
+   "D": "três anos de efetivo exercício.",
+   "E": "dez anos de efetivo exercício."
+  },
+  "correta": "A",
+  "explicacao": "Art. 10-B, § 3º. Cada evento de capacitação é computado uma única vez (§ 5º).",
+  "artigo": "Lei 11.091/2005, art. 10-B"
+ },
+ {
+  "id": "PC-009",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Incentivo à Qualificação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O Incentivo à Qualificação, previsto na Lei 11.091/2005, é devido ao servidor:",
+  "alternativas": {
+   "A": "que completar dez anos de efetivo exercício.",
+   "B": "que concluir o estágio probatório.",
+   "C": "que ocupar cargo de direção.",
+   "D": "que possuir educação formal superior ao exigido para o cargo de que é titular.",
+   "E": "que obtiver nota máxima na avaliação de desempenho."
+  },
+  "correta": "D",
+  "explicacao": "Art. 11 e art. 12-A, § 2º.",
+  "artigo": "Lei 11.091/2005, arts. 11 e 12-A"
+ },
+ {
+  "id": "PC-010",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Incentivo à Qualificação",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre os percentuais do Incentivo à Qualificação, a Lei 11.091/2005 estabelece que:",
+  "alternativas": {
+   "A": "não se incorporam à aposentadoria.",
+   "B": "são acumuláveis entre si.",
+   "C": "não são acumuláveis e serão incorporados aos respectivos proventos de aposentadoria e pensão.",
+   "D": "incidem sobre a remuneração total do servidor.",
+   "E": "dependem do nível de classificação do cargo."
+  },
+  "correta": "C",
+  "explicacao": "Art. 12-A, §§ 2º e 3º.",
+  "artigo": "Lei 11.091/2005, art. 12-A"
+ },
+ {
+  "id": "PC-011",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "RSC-PCCTAE",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O Reconhecimento de Saberes e Competências (RSC-PCCTAE), introduzido na Lei 11.091/2005:",
+  "alternativas": {
+   "A": "é concedido a aposentados e pensionistas.",
+   "B": "é concedido pelo MEC, para fins de progressão por mérito.",
+   "C": "substitui a avaliação de desempenho.",
+   "D": "é concedido pela instituição de lotação, em seis níveis de complexidade crescente, exclusivamente para fins de Incentivo à Qualificação.",
+   "E": "dá direito a mudança de nível de classificação."
+  },
+  "correta": "D",
+  "explicacao": "Art. 12-B, §§ 1º a 3º, e art. 12-C.",
+  "artigo": "Lei 11.091/2005, arts. 12-B e 12-C"
+ },
+ {
+  "id": "PC-012",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "PDP",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 9.991/2019, o Plano de Desenvolvimento de Pessoas (PDP) de cada órgão ou entidade:",
+  "alternativas": {
+   "A": "é elaborado anualmente, para vigorar no exercício seguinte, e encaminhado ao órgão central do SIPEC até 30 de setembro.",
+   "B": "é elaborado a cada quatro anos, junto com o PPA.",
+   "C": "é aprovado pelo órgão central até 30 de junho.",
+   "D": "é dispensado nas autarquias e fundações.",
+   "E": "é elaborado pela Enap para todos os órgãos."
+  },
+  "correta": "A",
+  "explicacao": "Arts. 3º e 5º, § 1º.",
+  "artigo": "Decreto 9.991/2019, arts. 3º e 5º"
+ },
+ {
+  "id": "PC-013",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Afastamentos",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Conforme o Decreto 9.991/2019, os prazos máximos de afastamento para pós-graduação são:",
+  "alternativas": {
+   "A": "mestrado até 36 meses, doutorado até 60 meses e pós-doutorado até 24 meses.",
+   "B": "mestrado até 12 meses, doutorado até 24 meses e pós-doutorado até 6 meses.",
+   "C": "mestrado até 24 meses, doutorado até 48 meses e pós-doutorado até 12 meses.",
+   "D": "mestrado até 24 meses, doutorado até 36 meses e pós-doutorado até 24 meses.",
+   "E": "mestrado e doutorado até 48 meses."
+  },
+  "correta": "C",
+  "explicacao": "Art. 21. Estudo no exterior: até quatro anos.",
+  "artigo": "Decreto 9.991/2019, art. 21"
+ },
+ {
+  "id": "PC-014",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Licença para capacitação",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A licença para capacitação, segundo o Decreto 9.991/2019, poderá ser parcelada em:",
+  "alternativas": {
+   "A": "no máximo três períodos, nenhum inferior a trinta dias.",
+   "B": "no máximo seis períodos, nenhum inferior a quinze dias.",
+   "C": "até dois períodos de quarenta e cinco dias.",
+   "D": "quantos períodos o servidor desejar.",
+   "E": "no máximo quatro períodos, nenhum inferior a dez dias."
+  },
+  "correta": "B",
+  "explicacao": "Art. 25, § 3º.",
+  "artigo": "Decreto 9.991/2019, art. 25"
+ },
+ {
+  "id": "PC-015",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Licença para capacitação",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O número de servidores em gozo simultâneo de licença para capacitação não poderá ser superior a:",
+  "alternativas": {
+   "A": "um terço dos servidores do setor.",
+   "B": "dez por cento dos servidores, arredondado para baixo.",
+   "C": "dois por cento dos servidores.",
+   "D": "vinte por cento dos servidores da unidade.",
+   "E": "cinco por cento dos servidores em exercício no órgão, arredondado para o inteiro imediatamente superior."
+  },
+  "correta": "E",
+  "explicacao": "Art. 27, parágrafo único.",
+  "artigo": "Decreto 9.991/2019, art. 27"
+ },
+ {
+  "id": "PC-016",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Afastamento e gratificações",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Um servidor que ocupa função de confiança obtém afastamento de 60 dias consecutivos para ação de desenvolvimento. Pelo Decreto 9.991/2019, ele:",
+  "alternativas": {
+   "A": "tem a remuneração integral suspensa.",
+   "B": "mantém a função e todas as gratificações.",
+   "C": "perde o cargo efetivo.",
+   "D": "deve requerer a dispensa da função, e ficam suspensos os adicionais vinculados à atividade ou ao local, exceto parcelas ligadas ao desempenho.",
+   "E": "só pode se afastar se renunciar ao cargo efetivo."
+  },
+  "correta": "D",
+  "explicacao": "Art. 18, §§ 1º e 2º (afastamento superior a trinta dias).",
+  "artigo": "Decreto 9.991/2019, art. 18"
+ },
+ {
+  "id": "PC-017",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "PGD",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No Programa de Gestão e Desempenho (PGD) do Decreto 11.072/2022:",
+  "alternativas": {
+   "A": "só podem participar servidores efetivos estáveis.",
+   "B": "o controle de frequência é mantido por ponto eletrônico.",
+   "C": "o controle de assiduidade e pontualidade é substituído pelo controle de entregas e resultados.",
+   "D": "a adesão é direito subjetivo do servidor.",
+   "E": "os militares das Forças Armadas estão incluídos."
+  },
+  "correta": "C",
+  "explicacao": "Art. 3º, § 1º. A instituição é discricionária (art. 3º, § 2º); participam efetivos, comissionados, empregados, temporários e estagiários (art. 2º).",
+  "artigo": "Decreto 11.072/2022, arts. 2º e 3º"
+ },
+ {
+  "id": "PC-018",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Teletrabalho",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre o teletrabalho no PGD, é correto afirmar:",
+  "alternativas": {
+   "A": "a administração custeia internet e energia do servidor.",
+   "B": "a estrutura física e tecnológica necessária é providenciada e custeada pelo próprio agente público.",
+   "C": "é vedado o regime de execução parcial.",
+   "D": "o teletrabalhador recebe adicional de insalubridade em regime integral.",
+   "E": "depende apenas da vontade do servidor."
+  },
+  "correta": "B",
+  "explicacao": "Art. 9º, II, IV e I (acordo mútuo); vedação de insalubridade no integral (art. 15).",
+  "artigo": "Decreto 11.072/2022, arts. 9º e 15"
+ },
+ {
+  "id": "PC-019",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Teletrabalho no exterior",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O teletrabalho com residência no exterior, segundo o Decreto 11.072/2022, é admitido:",
+  "alternativas": {
+   "A": "sem prazo determinado.",
+   "B": "para qualquer agente público, inclusive estagiários.",
+   "C": "para servidor em estágio probatório, em regime parcial.",
+   "D": "apenas para ocupantes de cargo em comissão.",
+   "E": "somente para servidor efetivo que tenha concluído o estágio probatório, em regime de execução integral."
+  },
+  "correta": "E",
+  "explicacao": "Art. 12, I a VI.",
+  "artigo": "Decreto 11.072/2022, art. 12"
+ },
+ {
+  "id": "PC-020",
+  "ficha": "PC",
+  "bloco": "Legislação e Ética",
+  "cargo": "comum",
+  "assunto": "Retorno ao presencial",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Excluído do PGD ou suspenso o programa, o teletrabalhador deverá retornar ao trabalho presencial no prazo de:",
+  "alternativas": {
+   "A": "trinta dias.",
+   "B": "dez dias.",
+   "C": "cinco dias.",
+   "D": "sessenta dias.",
+   "E": "noventa dias."
+  },
+  "correta": "A",
+  "explicacao": "Art. 10, I e II. O servidor pode voltar a qualquer momento por iniciativa própria (§ 2º).",
+  "artigo": "Decreto 11.072/2022, art. 10"
+ }
+]

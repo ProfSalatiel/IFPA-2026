@@ -1,0 +1,469 @@
+[
+ {
+  "id": "E6-001",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Prioridade de atendimento",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a Lei 10.048/2000, têm atendimento prioritário, EXCETO:",
+  "alternativas": {
+   "A": "estudantes de escola pública, durante o período letivo.",
+   "B": "pessoas idosas com idade igual ou superior a 60 anos.",
+   "C": "gestantes e lactantes.",
+   "D": "pessoas com criança de colo.",
+   "E": "pessoas com transtorno do espectro autista."
+  },
+  "correta": "A",
+  "explicacao": "O art. 1º lista pessoas com deficiência, com TEA, idosos 60+, gestantes, lactantes, pessoas com criança de colo, obesos, pessoas com mobilidade reduzida e doadores de sangue. Estudantes não estão na lista.",
+  "artigo": "Lei 10.048/2000, art. 1º"
+ },
+ {
+  "id": "E6-002",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Prioridade de atendimento",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 10.048/2000, os doadores de sangue:",
+  "alternativas": {
+   "A": "só têm prioridade em hospitais públicos.",
+   "B": "têm prioridade sobre todos os demais beneficiários.",
+   "C": "não têm direito a atendimento prioritário.",
+   "D": "são atendidos com comprovante válido por 60 dias.",
+   "E": "são atendidos após os demais beneficiários, com comprovante de doação válido por 120 dias."
+  },
+  "correta": "E",
+  "explicacao": "Art. 1º, § 2º: depois dos demais beneficiários, comprovante com validade de 120 dias.",
+  "artigo": "Lei 10.048/2000, art. 1º, § 2º"
+ },
+ {
+  "id": "E6-003",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Atendimento imediato",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na secretaria do campus não há guichê específico para atendimento prioritário. Chega uma gestante enquanto o servidor atende um aluno. Pela Lei 10.048/2000 e pelo Decreto 5.296/2004, a gestante deve ser atendida:",
+  "alternativas": {
+   "A": "na ordem normal da fila, pois não há guichê específico.",
+   "B": "interrompendo-se o atendimento em andamento.",
+   "C": "imediatamente após o atendimento em andamento, antes de qualquer outra pessoa.",
+   "D": "somente se houver senha preferencial impressa.",
+   "E": "após todos os idosos presentes na fila comum."
+  },
+  "correta": "C",
+  "explicacao": "Sem posto específico, o beneficiário é atendido logo após o atendimento em andamento, antes de qualquer outra pessoa.",
+  "artigo": "Lei 10.048/2000, art. 1º, § 4º; Decreto 5.296/2004, art. 6º, § 2º"
+ },
+ {
+  "id": "E6-004",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Penalidades",
+  "tags": [
+   "números",
+   "valores"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 10.048/2000, a concessionária de serviço público que mantiver veículo sem as condições de acessibilidade e de assentos reservados fica sujeita a multa de:",
+  "alternativas": {
+   "A": "R$ 2.500,00 fixos, sem agravamento na reincidência.",
+   "B": "R$ 1.000,00 a R$ 5.000,00 por veículo.",
+   "C": "R$ 500,00 por dia de atraso.",
+   "D": "R$ 500,00 a R$ 2.500,00 por veículo, elevada ao dobro na reincidência.",
+   "E": "10% do faturamento mensal."
+  },
+  "correta": "D",
+  "explicacao": "Art. 6º, II e parágrafo único.",
+  "artigo": "Lei 10.048/2000, art. 6º"
+ },
+ {
+  "id": "E6-005",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Conceitos: barreiras",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Lei 10.098/2000 classifica as barreiras em:",
+  "alternativas": {
+   "A": "físicas, morais, econômicas e sociais.",
+   "B": "urbanísticas, arquitetônicas, nos transportes e nas comunicações e na informação.",
+   "C": "naturais, artificiais e tecnológicas.",
+   "D": "internas e externas.",
+   "E": "permanentes e temporárias."
+  },
+  "correta": "B",
+  "explicacao": "Art. 2º, II, alíneas a a d.",
+  "artigo": "Lei 10.098/2000, art. 2º, II"
+ },
+ {
+  "id": "E6-006",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Conceitos: barreiras",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma escada sem rampa na entrada do prédio administrativo de um campus é exemplo de barreira:",
+  "alternativas": {
+   "A": "atitudinal.",
+   "B": "urbanística.",
+   "C": "nos transportes.",
+   "D": "nas comunicações e na informação.",
+   "E": "arquitetônica."
+  },
+  "correta": "E",
+  "explicacao": "Barreiras arquitetônicas são as existentes nos edifícios públicos e privados. Urbanísticas ficam nas vias e espaços abertos ao público.",
+  "artigo": "Lei 10.098/2000, art. 2º, II, b"
+ },
+ {
+  "id": "E6-007",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Conceitos: mobilidade reduzida",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 10.098/2000, considera-se pessoa com mobilidade reduzida aquela que tem dificuldade de movimentação, permanente ou temporária, incluindo:",
+  "alternativas": {
+   "A": "apenas pessoas com deficiência física permanente.",
+   "B": "idoso, gestante, lactante, pessoa com criança de colo e obeso.",
+   "C": "somente idosos acima de 80 anos.",
+   "D": "pessoas com deficiência visual ou auditiva.",
+   "E": "apenas quem usa cadeira de rodas."
+  },
+  "correta": "B",
+  "explicacao": "Art. 2º, IV, inclui idoso, gestante, lactante, pessoa com criança de colo e obeso.",
+  "artigo": "Lei 10.098/2000, art. 2º, IV"
+ },
+ {
+  "id": "E6-008",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Conceitos: desenho universal",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "\"Concepção de produtos, ambientes, programas e serviços a serem usados por todas as pessoas, sem necessidade de adaptação ou de projeto específico\". Esse é o conceito, na Lei 10.098/2000, de:",
+  "alternativas": {
+   "A": "desenho universal.",
+   "B": "tecnologia assistiva.",
+   "C": "elemento de urbanização.",
+   "D": "mobiliário urbano.",
+   "E": "comunicação aumentativa."
+  },
+  "correta": "A",
+  "explicacao": "Art. 2º, X.",
+  "artigo": "Lei 10.098/2000, art. 2º, X"
+ },
+ {
+  "id": "E6-009",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Conceitos: mobiliário urbano",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a Lei 10.098/2000, semáforos, postes de sinalização, lixeiras, bancos e quiosques são exemplos de:",
+  "alternativas": {
+   "A": "barreiras urbanísticas.",
+   "B": "elementos de urbanização.",
+   "C": "ajudas técnicas.",
+   "D": "mobiliário urbano.",
+   "E": "passeio público."
+  },
+  "correta": "D",
+  "explicacao": "Art. 2º, VII. Elementos de urbanização são pavimentação, saneamento, energia, iluminação, água, paisagismo (art. 2º, VI).",
+  "artigo": "Lei 10.098/2000, art. 2º, VI e VII"
+ },
+ {
+  "id": "E6-010",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Vagas de estacionamento",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Nos estacionamentos de uso público, a Lei 10.098/2000 e o Decreto 5.296/2004 reservam, para veículos que transportem pessoas com deficiência:",
+  "alternativas": {
+   "A": "10% das vagas.",
+   "B": "5% das vagas, com no mínimo duas.",
+   "C": "2% do total de vagas, com no mínimo uma vaga.",
+   "D": "1% das vagas, sem mínimo.",
+   "E": "uma vaga a cada 50."
+  },
+  "correta": "C",
+  "explicacao": "2% com no mínimo uma (Lei, art. 7º, parágrafo único; Decreto, art. 25).",
+  "artigo": "Lei 10.098/2000, art. 7º; Decreto 5.296/2004, art. 25"
+ },
+ {
+  "id": "E6-011",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Banheiros e brinquedos",
+  "tags": [
+   "números",
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Analise de acordo com a Lei 10.098/2000:\nI. Em eventos com banheiros químicos, 10% devem ser acessíveis, com no mínimo uma unidade.\nII. Parques de diversões devem adaptar no mínimo 5% de cada brinquedo e equipamento de lazer, tanto quanto tecnicamente possível.\nIII. Edifícios de uso coletivo devem ter pelo menos um banheiro acessível.\nIV. A lei fixa em 3% o percentual mínimo de habitações acessíveis.\nEstão corretas:",
+  "alternativas": {
+   "A": "Apenas I, II e III.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e IV.",
+   "D": "Apenas I, III e IV.",
+   "E": "I, II, III e IV."
+  },
+  "correta": "A",
+  "explicacao": "IV está errada: o percentual de habitações é fixado pelo órgão federal de habitação; a lei não fixa número.",
+  "artigo": "Lei 10.098/2000, arts. 4º, 6º, 11 e 15"
+ },
+ {
+  "id": "E6-012",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Edifícios de uso coletivo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na construção, ampliação ou reforma de edifícios públicos ou privados de uso coletivo, a Lei 10.098/2000 exige, entre os requisitos mínimos de acessibilidade:",
+  "alternativas": {
+   "A": "pelo menos um acesso ao interior livre de barreiras e pelo menos um itinerário que comunique horizontal e verticalmente as dependências.",
+   "B": "elevador em todas as edificações, inclusive térreas.",
+   "C": "todas as entradas livres de barreiras.",
+   "D": "dois banheiros acessíveis por pavimento.",
+   "E": "rampas em todas as salas, independentemente do projeto."
+  },
+  "correta": "A",
+  "explicacao": "Art. 11, parágrafo único, II e III: pelo menos um acesso e pelo menos um itinerário acessíveis.",
+  "artigo": "Lei 10.098/2000, art. 11, parágrafo único"
+ },
+ {
+  "id": "E6-013",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Comunicação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para eliminar barreiras na comunicação, a Lei 10.098/2000 determina que o Poder Público:",
+  "alternativas": {
+   "A": "exija que pessoas surdas levem intérprete próprio.",
+   "B": "proíba o uso de Libras em repartições públicas.",
+   "C": "implemente a formação de profissionais intérpretes de escrita em braile, de Libras e de guias-intérpretes.",
+   "D": "ofereça Libras apenas em escolas especiais.",
+   "E": "substitua a Libras por legendas em todos os casos."
+  },
+  "correta": "C",
+  "explicacao": "Art. 18.",
+  "artigo": "Lei 10.098/2000, art. 18"
+ },
+ {
+  "id": "E6-014",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Deficiência auditiva",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Pelo Decreto 5.296/2004, considera-se deficiência auditiva a perda bilateral, parcial ou total, de:",
+  "alternativas": {
+   "A": "20 decibéis ou mais, em qualquer frequência.",
+   "B": "41 decibéis ou mais, aferida por audiograma nas frequências de 500Hz, 1.000Hz, 2.000Hz e 3.000Hz.",
+   "C": "60 decibéis ou mais, apenas no melhor ouvido.",
+   "D": "41 decibéis ou mais, unilateral.",
+   "E": "30 decibéis, aferida por exame clínico."
+  },
+  "correta": "B",
+  "explicacao": "Art. 5º, § 1º, I, b.",
+  "artigo": "Decreto 5.296/2004, art. 5º, § 1º, I, b"
+ },
+ {
+  "id": "E6-015",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Deficiência visual",
+  "tags": [
+   "números",
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No Decreto 5.296/2004, a baixa visão corresponde a acuidade visual, no melhor olho e com a melhor correção óptica:",
+  "alternativas": {
+   "A": "menor que 60 graus.",
+   "B": "igual ou menor que 0,05.",
+   "C": "entre 0,5 e 0,3.",
+   "D": "igual ou menor que 0,1.",
+   "E": "entre 0,3 e 0,05."
+  },
+  "correta": "E",
+  "explicacao": "Baixa visão: entre 0,3 e 0,05. Cegueira: igual ou menor que 0,05. Os 60 graus se referem ao campo visual.",
+  "artigo": "Decreto 5.296/2004, art. 5º, § 1º, I, c"
+ },
+ {
+  "id": "E6-016",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Deficiência mental",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O Decreto 5.296/2004 define deficiência mental como funcionamento intelectual significativamente inferior à média, com limitações associadas a duas ou mais áreas de habilidades adaptativas, manifestado:",
+  "alternativas": {
+   "A": "antes dos vinte e um anos.",
+   "B": "antes dos doze anos.",
+   "C": "em qualquer idade.",
+   "D": "antes dos dezoito anos.",
+   "E": "somente na primeira infância."
+  },
+  "correta": "D",
+  "explicacao": "Art. 5º, § 1º, I, d.",
+  "artigo": "Decreto 5.296/2004, art. 5º, § 1º, I, d"
+ },
+ {
+  "id": "E6-017",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Estabelecimentos de ensino",
+  "tags": [
+   "conceito",
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O IFPA pede autorização para abrir um novo curso em um campus. Pelo art. 24 do Decreto 5.296/2004, o estabelecimento deve comprovar, entre outros pontos:",
+  "alternativas": {
+   "A": "que não há alunos com deficiência matriculados.",
+   "B": "apenas a existência de rampa na entrada principal.",
+   "C": "acessibilidade arquitetônica, urbanística e na comunicação, ajudas técnicas para quem tem deficiência ou mobilidade reduzida e normas internas contra discriminação, com sanções.",
+   "D": "convênio com escola especial da região.",
+   "E": "laudo de todos os alunos com deficiência."
+  },
+  "correta": "C",
+  "explicacao": "Art. 24, § 1º, I a III.",
+  "artigo": "Decreto 5.296/2004, art. 24, § 1º"
+ },
+ {
+  "id": "E6-018",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Estabelecimentos de ensino",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Para adaptar edificações de uso público e de uso coletivo já existentes, inclusive estabelecimentos de ensino, o Decreto 5.296/2004 fixa os prazos de, respectivamente:",
+  "alternativas": {
+   "A": "12 meses e 24 meses.",
+   "B": "30 meses e 48 meses.",
+   "C": "48 meses e 30 meses.",
+   "D": "24 meses e 36 meses.",
+   "E": "6 meses e 12 meses."
+  },
+  "correta": "B",
+  "explicacao": "Art. 24, § 2º (e art. 23, § 8º): 30 meses para uso público e 48 para uso coletivo.",
+  "artigo": "Decreto 5.296/2004, art. 24, § 2º"
+ },
+ {
+  "id": "E6-019",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Atendimento prioritário: tratamento diferenciado",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 5.296/2004, o tratamento diferenciado no atendimento prioritário inclui, EXCETO:",
+  "alternativas": {
+   "A": "divulgação, em lugar visível, do direito de atendimento prioritário.",
+   "B": "assentos de uso preferencial sinalizados.",
+   "C": "serviços de atendimento para pessoas com deficiência auditiva prestados por intérpretes de Libras.",
+   "D": "admissão de entrada e permanência de cão-guia.",
+   "E": "dispensa de documentos de identificação para o atendimento."
+  },
+  "correta": "E",
+  "explicacao": "Os itens do art. 6º, § 1º incluem assentos, Libras, cão-guia, divulgação do direito, entre outros. Dispensa de documentos não está.",
+  "artigo": "Decreto 5.296/2004, art. 6º, § 1º"
+ },
+ {
+  "id": "E6-020",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Locais de espetáculo e aula",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Em auditório com lotação de até 1.000 lugares, o Decreto 5.296/2004 exige:",
+  "alternativas": {
+   "A": "2% de espaços para cadeira de rodas e 2% de assentos para pessoas com deficiência ou mobilidade reduzida, com no mínimo um de cada.",
+   "B": "1% de espaços para cadeira de rodas, sem mínimo.",
+   "C": "20 espaços para cadeira de rodas, fixos.",
+   "D": "5% de assentos reservados para obesos.",
+   "E": "10% de espaços para cadeira de rodas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 23, § 1º, I. Acima de 1.000: 20 espaços mais 1% do que exceder.",
+  "artigo": "Decreto 5.296/2004, art. 23, § 1º"
+ }
+]

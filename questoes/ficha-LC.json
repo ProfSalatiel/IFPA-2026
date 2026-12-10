@@ -1,0 +1,197 @@
+[
+ {
+  "id": "LC-001",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "assunto": "Concessão - formas de extinção",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A empresa concessionária da linha fluvial Belém-Ponta de Pedras deixa os barcos sem coletes salva-vidas e atrasa as viagens repetidamente, descumprindo o contrato. A extinção da concessão por falta da concessionária, declarada por decreto do poder concedente após processo administrativo, denomina-se:",
+  "alternativas": {
+   "A": "encampação.",
+   "B": "rescisão.",
+   "C": "caducidade.",
+   "D": "reversão.",
+   "E": "advento do termo contratual."
+  },
+  "correta": "C",
+  "explicacao": "Caducidade é a extinção por falta da concessionária, declarada por decreto após processo administrativo. Encampação é a retomada por interesse público, com lei autorizativa específica e indenização prévia, sem culpa da empresa. Rescisão é por iniciativa da concessionária, sempre por via judicial. Reversão é a volta dos bens reversíveis ao poder concedente na extinção. Advento do termo é o fim do prazo.",
+  "artigo": "Lei 8.987/1995",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LC-002",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "assunto": "PPP - Lei 11.079",
+  "tags": [
+   "valores",
+   "prazo"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre as parcerias público-privadas (Lei 11.079/2004), é INCORRETO afirmar:",
+  "alternativas": {
+   "A": "Na concessão patrocinada, há cobrança de tarifa dos usuários somada à contraprestação pública.",
+   "B": "Na concessão administrativa, a administração é a usuária direta ou indireta do serviço.",
+   "C": "É obrigatória a constituição de sociedade de propósito específico.",
+   "D": "A contraprestação pública só pode ser paga depois que o serviço estiver disponível.",
+   "E": "O contrato deve ter valor mínimo de R$ 10 milhões e prazo de 5 a 30 anos, incluída a prorrogação."
+  },
+  "correta": "E",
+  "explicacao": "O valor mínimo de R$ 10 milhões está certo, mas o prazo é de 5 a 35 anos, incluída a prorrogação. As demais estão corretas. Também é vedado o contrato que tenha por objeto único fornecer mão de obra, equipamentos ou executar obra.",
+  "artigo": "Lei 11.079/2004",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LC-003",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "assunto": "MROSC - Lei 13.019",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Secretaria de Assistência Social elabora uma proposta de parceria com uma organização da sociedade civil para atender famílias ribeirinhas, com repasse de recursos públicos. Segundo a Lei 13.019/2014, o instrumento adequado é o:",
+  "alternativas": {
+   "A": "termo de colaboração.",
+   "B": "termo de fomento.",
+   "C": "acordo de cooperação.",
+   "D": "contrato de concessão.",
+   "E": "termo de permissão."
+  },
+  "correta": "A",
+  "explicacao": "Termo de colaboração: proposta da administração, com repasse de recursos. Termo de fomento: proposta da OSC, com repasse. Acordo de cooperação: sem repasse de recursos. A seleção é, em regra, por chamamento público.",
+  "artigo": "Lei 13.019/2014",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LC-004",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "assunto": "Licitações - modalidades (Lei 14.133)",
+  "tags": [
+   "lei-antiga-x-nova"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "NÃO é modalidade de licitação prevista na Lei 14.133/2021:",
+  "alternativas": {
+   "A": "pregão.",
+   "B": "concorrência.",
+   "C": "diálogo competitivo.",
+   "D": "tomada de preços.",
+   "E": "leilão."
+  },
+  "correta": "D",
+  "explicacao": "As modalidades da Lei 14.133 são pregão, concorrência, concurso, leilão e diálogo competitivo. A tomada de preços e o convite (e o RDC) acabaram. Lembre também: leilão é para alienação, pelo maior lance; pregão é para bens e serviços comuns.",
+  "artigo": "Lei 14.133/2021",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LC-005",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "assunto": "Concessão x permissão",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Comparando concessão e permissão de serviço público, é correto afirmar:",
+  "alternativas": {
+   "A": "a concessão é formalizada por ato unilateral e dispensa licitação.",
+   "B": "a permissão exige concorrência ou diálogo competitivo.",
+   "C": "a concessão pode ser outorgada a pessoa física.",
+   "D": "a permissão é formalizada por contrato de adesão, é precária e revogável e pode ser outorgada a pessoa física ou jurídica.",
+   "E": "ambas são precárias e discricionárias, como a autorização."
+  },
+  "correta": "D",
+  "explicacao": "Concessão: contrato, concorrência ou diálogo competitivo, PJ ou consórcio, prazo determinado. Permissão: contrato de adesão, qualquer modalidade cabível, PF ou PJ, precária e revogável. Autorização: ato unilateral, sem licitação.",
+  "artigo": "Lei 8.987/95",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LC-006",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "assunto": "Licitações - fases",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na Lei 14.133/2021, como regra, a fase de julgamento:",
+  "alternativas": {
+   "A": "ocorre depois da habilitação.",
+   "B": "ocorre antes da habilitação.",
+   "C": "é dispensada no pregão.",
+   "D": "ocorre depois da homologação.",
+   "E": "é realizada simultaneamente com a fase recursal."
+  },
+  "correta": "B",
+  "explicacao": "Fases: preparatória, edital, propostas e lances, julgamento, habilitação, recursal, homologação. Regra: julga antes de habilitar.",
+  "artigo": "Lei 14.133/2021, art. 17",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LC-007",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "assunto": "Contratação direta",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A contratação de artista consagrado pela crítica para um show, em razão da inviabilidade de competição, é hipótese de:",
+  "alternativas": {
+   "A": "dispensa de licitação.",
+   "B": "inexigibilidade de licitação.",
+   "C": "licitação na modalidade concurso.",
+   "D": "licitação na modalidade leilão.",
+   "E": "diálogo competitivo."
+  },
+  "correta": "B",
+  "explicacao": "Inexigibilidade: competição inviável (fornecedor exclusivo, artista consagrado). Dispensa: competição possível, mas a lei permite não licitar (pequeno valor, emergência).",
+  "artigo": "Lei 14.133/2021",
+  "cargo": "comum",
+  "_alepa": true
+ },
+ {
+  "id": "LC-008",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "assunto": "Contratos - Lei 14.133",
+  "tags": [
+   "números",
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Analise as afirmativas sobre a Lei 14.133/2021.\nI. Os acréscimos ou supressões unilaterais podem chegar a 25%, e a 50% nos acréscimos em reforma de edifício ou equipamento.\nII. A declaração de inidoneidade varia de 3 a 6 anos e vale para todos os entes.\nIII. O impedimento de licitar e contratar pode durar até 5 anos, em todos os entes.\nEstá correto o que se afirma APENAS em:",
+  "alternativas": {
+   "A": "I.",
+   "B": "II.",
+   "C": "I e II.",
+   "D": "II e III.",
+   "E": "I e III."
+  },
+  "correta": "C",
+  "explicacao": "O impedimento é de até 3 anos e vale só no âmbito do ente que aplicou; por isso o item III está errado.",
+  "artigo": "Lei 14.133/2021, art. 156",
+  "cargo": "comum",
+  "_alepa": true
+ }
+]
