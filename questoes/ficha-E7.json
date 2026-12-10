@@ -442,5 +442,293 @@
   "correta": "D",
   "explicacao": "Meta 3: taxa líquida de 85%. Os 95% são da Meta 2 (conclusão do fundamental na idade recomendada).",
   "artigo": "Lei 13.005/2014, Anexo, Meta 3"
+ },
+ {
+  "id": "E7-020",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Regime de colaboração",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 13.005/2014, a União, os Estados, o DF e os Municípios atuarão para alcançar as metas do PNE em regime de:",
+  "alternativas": {
+   "A": "concorrência entre os entes.",
+   "B": "subordinação dos Municípios à União.",
+   "C": "colaboração.",
+   "D": "exclusividade da União.",
+   "E": "delegação total aos Estados."
+  },
+  "correta": "C",
+  "explicacao": "Art. 7º, caput.",
+  "artigo": "Lei 13.005/2014, art. 7º",
+  "_lote2": true
+ },
+ {
+  "id": "E7-021",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Próximo PNE",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 13.005/2014, o Poder Executivo encaminharia ao Congresso o projeto de lei do PNE seguinte:",
+  "alternativas": {
+   "A": "até o final do primeiro semestre do nono ano de vigência.",
+   "B": "no primeiro ano de vigência.",
+   "C": "no último dia de vigência.",
+   "D": "no quinto ano de vigência.",
+   "E": "dois anos após o fim da vigência."
+  },
+  "correta": "A",
+  "explicacao": "Art. 12.",
+  "artigo": "Lei 13.005/2014, art. 12",
+  "_lote2": true
+ },
+ {
+  "id": "E7-022",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Sistema Nacional de Educação",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Lei 13.005/2014 determina que o poder público institua, em lei específica, o Sistema Nacional de Educação, no prazo de:",
+  "alternativas": {
+   "A": "10 anos contados da publicação.",
+   "B": "1 ano contado da publicação.",
+   "C": "5 anos contados da publicação.",
+   "D": "2 anos contados da publicação da Lei.",
+   "E": "6 meses contados da publicação."
+  },
+  "correta": "D",
+  "explicacao": "Art. 13.",
+  "artigo": "Lei 13.005/2014, art. 13",
+  "_lote2": true
+ },
+ {
+  "id": "E7-023",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Orçamento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 13.005/2014, o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais dos entes federados:",
+  "alternativas": {
+   "A": "são substituídos pelo PNE.",
+   "B": "não têm relação com o PNE.",
+   "C": "podem contrariar as metas do PNE.",
+   "D": "dependem de aprovação do Fórum Nacional de Educação.",
+   "E": "serão formulados de maneira a assegurar a consignação de dotações orçamentárias compatíveis com as diretrizes, metas e estratégias do PNE."
+  },
+  "correta": "E",
+  "explicacao": "Art. 10.",
+  "artigo": "Lei 13.005/2014, art. 10",
+  "_lote2": true
+ },
+ {
+  "id": "E7-024",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 4",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Meta 4 do PNE trata de universalizar, para a população de 4 a 17 anos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação:",
+  "alternativas": {
+   "A": "o acesso apenas a escolas especiais.",
+   "B": "o acesso à educação básica e ao atendimento educacional especializado, preferencialmente na rede regular de ensino.",
+   "C": "a educação superior.",
+   "D": "o ensino em tempo integral.",
+   "E": "a educação profissional técnica, exclusivamente."
+  },
+  "correta": "B",
+  "explicacao": "Meta 4.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 4",
+  "_lote2": true
+ },
+ {
+  "id": "E7-025",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 8",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A Meta 8 do PNE prevê elevar a escolaridade média da população de 18 a 29 anos para, no mínimo:",
+  "alternativas": {
+   "A": "12 anos de estudo apenas para a população do campo, sem metas de igualdade racial.",
+   "B": "9 anos de estudo até 2016.",
+   "C": "15 anos de estudo.",
+   "D": "8 anos de estudo para a população urbana.",
+   "E": "12 anos de estudo no último ano de vigência, igualando a escolaridade média entre negros e não negros."
+  },
+  "correta": "E",
+  "explicacao": "Meta 8.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 8",
+  "_lote2": true
+ },
+ {
+  "id": "E7-026",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 12",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A Meta 12 do PNE prevê elevar a taxa bruta de matrícula na educação superior para 50% e a taxa líquida para 33% da população de 18 a 24 anos, assegurando no segmento público pelo menos:",
+  "alternativas": {
+   "A": "25% das novas matrículas.",
+   "B": "50% das novas matrículas.",
+   "C": "40% das novas matrículas.",
+   "D": "75% das novas matrículas.",
+   "E": "33% das novas matrículas."
+  },
+  "correta": "C",
+  "explicacao": "Meta 12. Os 50% da expansão no segmento público são da Meta 11 (técnico de nível médio).",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 12",
+  "_lote2": true
+ },
+ {
+  "id": "E7-027",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 15",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Meta 15 do PNE busca assegurar que todos os professores da educação básica possuam:",
+  "alternativas": {
+   "A": "formação específica de nível superior, obtida em curso de licenciatura na área de conhecimento em que atuam.",
+   "B": "pós-graduação stricto sensu.",
+   "C": "formação em nível médio na modalidade normal.",
+   "D": "especialização em gestão escolar.",
+   "E": "qualquer curso superior, independentemente da área."
+  },
+  "correta": "A",
+  "explicacao": "Meta 15. A pós-graduação para 50% dos professores é a Meta 16.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 15",
+  "_lote2": true
+ },
+ {
+  "id": "E7-028",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 17",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Meta 17 do PNE prevê equiparar o rendimento médio dos profissionais do magistério das redes públicas de educação básica ao dos demais profissionais com escolaridade equivalente:",
+  "alternativas": {
+   "A": "até o final do décimo ano de vigência.",
+   "B": "até o final do segundo ano de vigência.",
+   "C": "no primeiro ano de vigência.",
+   "D": "até o final do sexto ano de vigência do PNE.",
+   "E": "sem prazo definido."
+  },
+  "correta": "D",
+  "explicacao": "Meta 17.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 17",
+  "_lote2": true
+ },
+ {
+  "id": "E7-029",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Meta 9",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A Meta 9 do PNE prevê, até o final da vigência:",
+  "alternativas": {
+   "A": "reduzir em 25% o analfabetismo absoluto.",
+   "B": "erradicar o analfabetismo absoluto e reduzir em 50% a taxa de analfabetismo funcional.",
+   "C": "erradicar o analfabetismo funcional.",
+   "D": "alfabetizar todas as crianças até o 2º ano do ensino fundamental.",
+   "E": "elevar a taxa de alfabetização para 85%."
+  },
+  "correta": "B",
+  "explicacao": "Meta 9. A meta intermediária era elevar a alfabetização de 15 anos ou mais para 93,5% até 2015.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 9",
+  "_lote2": true
+ },
+ {
+  "id": "E7-030",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Estratégias da Meta 11",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Entre as estratégias da Meta 11 do PNE (educação profissional técnica de nível médio), está:",
+  "alternativas": {
+   "A": "estimular a expansão do estágio, preservando-se seu caráter pedagógico integrado ao itinerário formativo do aluno.",
+   "B": "reduzir a oferta na Rede Federal.",
+   "C": "vedar a oferta na modalidade a distância.",
+   "D": "eliminar a assistência estudantil.",
+   "E": "desvincular a expansão dos arranjos produtivos locais."
+  },
+  "correta": "A",
+  "explicacao": "Estratégias 11.4, 11.1, 11.3 e 11.12.",
+  "artigo": "Lei 13.005/2014, Anexo, Meta 11",
+  "_lote2": true
+ },
+ {
+  "id": "E7-031",
+  "ficha": "E7",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Estratégias da Meta 10",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A estratégia 10.11 do PNE, ligada à EJA integrada à educação profissional, prevê:",
+  "alternativas": {
+   "A": "substituir a EJA por exames supletivos.",
+   "B": "extinguir os cursos de EJA a distância.",
+   "C": "limitar a EJA ao ensino fundamental.",
+   "D": "vedar a assistência ao estudante da EJA.",
+   "E": "implementar mecanismos de reconhecimento de saberes dos jovens e adultos trabalhadores."
+  },
+  "correta": "E",
+  "explicacao": "Estratégia 10.11. Há também programa de assistência ao estudante (10.9) e oferta a distância (10.3).",
+  "artigo": "Lei 13.005/2014, Anexo, estratégia 10.11",
+  "_lote2": true
  }
 ]

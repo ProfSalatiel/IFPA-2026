@@ -393,5 +393,389 @@
   "correta": "B",
   "explicacao": "Art. 9º revoga o Decreto 2.208/1997. O 5.840/2006 é posterior e revogou o 5.478/2005; o 8.268/2014 alterou o 5.154.",
   "artigo": "Decreto 5.154/2004, art. 9º"
+ },
+ {
+  "id": "E2-018",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Itinerários formativos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No Decreto 5.154/2004, as unidades curriculares de cursos e programas, em determinada área, que possibilitem o aproveitamento contínuo e articulado dos estudos são denominadas:",
+  "alternativas": {
+   "A": "saídas intermediárias.",
+   "B": "itinerários formativos ou trajetórias de formação.",
+   "C": "etapas com terminalidade.",
+   "D": "cursos experimentais.",
+   "E": "convênios de intercomplementaridade."
+  },
+  "correta": "B",
+  "explicacao": "Art. 1º, § 2º.",
+  "artigo": "Decreto 5.154/2004, art. 1º, § 2º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-019",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Cursos experimentais",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 5.154/2004, a proposição de projetos de cursos experimentais com carga horária diferenciada:",
+  "alternativas": {
+   "A": "é permitida, conforme parâmetros definidos em ato do Ministro de Estado da Educação.",
+   "B": "é vedada em qualquer hipótese.",
+   "C": "depende de lei específica.",
+   "D": "é permitida apenas na educação tecnológica de pós-graduação.",
+   "E": "depende de aprovação do Congresso Nacional."
+  },
+  "correta": "A",
+  "explicacao": "Art. 1º, § 3º.",
+  "artigo": "Decreto 5.154/2004, art. 1º, § 3º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-020",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formação inicial e continuada",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quando organizados em trajetórias de formação, os cursos de formação inicial e continuada terão, para a formação inicial, carga horária mínima de:",
+  "alternativas": {
+   "A": "800 horas.",
+   "B": "200 horas.",
+   "C": "400 horas.",
+   "D": "160 horas.",
+   "E": "1.200 horas."
+  },
+  "correta": "D",
+  "explicacao": "Art. 3º, § 1º (redação do Decreto 8.268/2014).",
+  "artigo": "Decreto 5.154/2004, art. 3º, § 1º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-021",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formação inicial e continuada",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Os cursos de formação inicial e continuada de trabalhadores, segundo o Decreto 5.154/2004, articular-se-ão preferencialmente com:",
+  "alternativas": {
+   "A": "os cursos de licenciatura.",
+   "B": "os cursos de pós-graduação stricto sensu.",
+   "C": "os cursos de educação de jovens e adultos.",
+   "D": "a educação infantil.",
+   "E": "os cursos tecnológicos de graduação, exclusivamente."
+  },
+  "correta": "C",
+  "explicacao": "Art. 3º, § 2º. O concluinte com aproveitamento recebe certificado de formação inicial ou continuada para o trabalho.",
+  "artigo": "Decreto 5.154/2004, art. 3º, § 2º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-022",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Forma concomitante",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Duas instituições distintas firmam convênio para planejar e desenvolver projeto pedagógico unificado, cada aluno com matrículas distintas em cada uma. Pelo Decreto 5.154/2004, trata-se da forma:",
+  "alternativas": {
+   "A": "concomitante, na mesma instituição.",
+   "B": "integrada, com matrícula única.",
+   "C": "subsequente.",
+   "D": "integrada, em instituições distintas.",
+   "E": "concomitante, mediante convênio de intercomplementaridade."
+  },
+  "correta": "E",
+  "explicacao": "Art. 4º, § 1º, II, c.",
+  "artigo": "Decreto 5.154/2004, art. 4º, § 1º, II, c",
+  "_lote2": true
+ },
+ {
+  "id": "E2-023",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Etapas com terminalidade",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 5.154/2004, as etapas com terminalidade deverão:",
+  "alternativas": {
+   "A": "conduzir sempre ao diploma de técnico de nível médio.",
+   "B": "ser independentes, sem relação com o itinerário formativo.",
+   "C": "estar articuladas entre si, compondo os itinerários formativos e os respectivos perfis profissionais de conclusão.",
+   "D": "existir apenas nos cursos de formação inicial e continuada.",
+   "E": "dispensar a conclusão com aproveitamento."
+  },
+  "correta": "C",
+  "explicacao": "Art. 6º, § 2º. Elas geram certificados de qualificação para o trabalho (art. 6º, caput); o diploma depende da conclusão do curso (art. 7º).",
+  "artigo": "Decreto 5.154/2004, art. 6º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-024",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: quem pode adotar",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Além da rede federal, o PROEJA pode ser adotado, segundo o Decreto 5.840/2006:",
+  "alternativas": {
+   "A": "pelas instituições públicas dos sistemas estaduais e municipais e pelas entidades privadas nacionais de serviço social, aprendizagem e formação profissional vinculadas ao sistema sindical.",
+   "B": "somente por escolas privadas com fins lucrativos.",
+   "C": "apenas por universidades federais.",
+   "D": "exclusivamente pelos Institutos Federais.",
+   "E": "apenas por escolas municipais de educação infantil."
+  },
+  "correta": "A",
+  "explicacao": "Art. 1º, § 3º.",
+  "artigo": "Decreto 5.840/2006, art. 1º, § 3º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-025",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: articulação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No PROEJA, os cursos de educação profissional técnica de nível médio podem ser articulados ao ensino médio de forma:",
+  "alternativas": {
+   "A": "concomitante, exclusivamente.",
+   "B": "subsequente, exclusivamente.",
+   "C": "integrada, exclusivamente.",
+   "D": "integrada ou concomitante.",
+   "E": "a distância, exclusivamente."
+  },
+  "correta": "D",
+  "explicacao": "Art. 1º, § 2º, II, remetendo ao art. 4º, § 1º, I e II, do Decreto 5.154/2004.",
+  "artigo": "Decreto 5.840/2006, art. 1º, § 2º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-026",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: PDI",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 5.840/2006, a ampliação da oferta do PROEJA pelas instituições federais deverá estar incluída:",
+  "alternativas": {
+   "A": "no Plano Plurianual da União.",
+   "B": "no plano de desenvolvimento institucional da instituição federal de ensino.",
+   "C": "no regimento interno do Conselho Nacional de Educação.",
+   "D": "no estatuto do servidor.",
+   "E": "no plano de carreira dos docentes."
+  },
+  "correta": "B",
+  "explicacao": "Art. 2º, § 2º.",
+  "artigo": "Decreto 5.840/2006, art. 2º, § 2º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-027",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: conclusão",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quanto à conclusão dos cursos e programas do PROEJA, o Decreto 5.840/2006 determina que:",
+  "alternativas": {
+   "A": "não conferem diploma com validade nacional.",
+   "B": "só podem ser concluídos após o prazo mínimo de quatro anos.",
+   "C": "a conclusão antecipada é vedada.",
+   "D": "a conclusão depende de exame nacional aplicado pelo MEC.",
+   "E": "devem prever a possibilidade de conclusão a qualquer tempo, desde que demonstrado aproveitamento e atingidos os objetivos do nível de ensino."
+  },
+  "correta": "E",
+  "explicacao": "Art. 6º, parágrafo único, e art. 8º.",
+  "artigo": "Decreto 5.840/2006, art. 6º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-028",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PROEJA: áreas e controle social",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o PROEJA, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O comitê nacional de acompanhamento tem função deliberativa e executiva.",
+   "B": "As áreas profissionais escolhidas serão, preferencialmente, as de maior sintonia com as demandas de nível local e regional.",
+   "C": "A expedição de diplomas cabe exclusivamente ao MEC.",
+   "D": "As áreas profissionais são definidas pelo Ministério do Trabalho, sem participação das instituições.",
+   "E": "O programa é restrito ao ensino fundamental."
+  },
+  "correta": "B",
+  "explicacao": "Art. 5º, parágrafo único. O comitê é consultivo (art. 9º) e os certificados e diplomas são expedidos pelas instituições ofertantes (art. 5º).",
+  "artigo": "Decreto 5.840/2006, arts. 5º e 9º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-029",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "LDB: forma subsequente",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Pela LDB, a educação profissional técnica de nível médio na forma subsequente destina-se a quem:",
+  "alternativas": {
+   "A": "já tenha concluído o ensino médio.",
+   "B": "esteja cursando o ensino fundamental.",
+   "C": "tenha concluído apenas o ensino fundamental, com matrícula única.",
+   "D": "ingresse no ensino médio, com matrículas distintas.",
+   "E": "não tenha concluído o ensino fundamental."
+  },
+  "correta": "A",
+  "explicacao": "Art. 36-B, II.",
+  "artigo": "Lei 9.394/1996, art. 36-B",
+  "_lote2": true
+ },
+ {
+  "id": "E2-030",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "LDB: eixos tecnológicos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, os cursos de educação profissional e tecnológica:",
+  "alternativas": {
+   "A": "não podem ser articulados ao ensino regular.",
+   "B": "devem ser organizados exclusivamente por disciplinas isoladas.",
+   "C": "poderão ser organizados por eixos tecnológicos, possibilitando a construção de diferentes itinerários formativos.",
+   "D": "não admitem certificação de conhecimentos adquiridos no trabalho.",
+   "E": "são ofertados apenas por instituições federais."
+  },
+  "correta": "C",
+  "explicacao": "Art. 39, § 1º; arts. 40 e 41.",
+  "artigo": "Lei 9.394/1996, art. 39, § 1º",
+  "_lote2": true
+ },
+ {
+  "id": "E2-031",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "LDB: cursos especiais",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a LDB, as instituições de educação profissional e tecnológica oferecerão, além dos seus cursos regulares, cursos especiais abertos à comunidade, condicionada a matrícula:",
+  "alternativas": {
+   "A": "à indicação de empresa conveniada.",
+   "B": "à conclusão do ensino médio.",
+   "C": "à aprovação em concurso público.",
+   "D": "ao pagamento de taxa de matrícula.",
+   "E": "à capacidade de aproveitamento, e não necessariamente ao nível de escolaridade."
+  },
+  "correta": "E",
+  "explicacao": "Art. 42, caput.",
+  "artigo": "Lei 9.394/1996, art. 42",
+  "_lote2": true
+ },
+ {
+  "id": "E2-032",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "LDB: diplomas técnicos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Os diplomas de cursos de educação profissional técnica de nível médio, quando registrados, segundo a LDB:",
+  "alternativas": {
+   "A": "dependem de revalidação pelo CNE.",
+   "B": "terão validade apenas no Estado em que foram expedidos.",
+   "C": "não habilitam ao prosseguimento de estudos.",
+   "D": "terão validade nacional e habilitarão ao prosseguimento de estudos na educação superior.",
+   "E": "valem apenas para o mercado de trabalho local."
+  },
+  "correta": "D",
+  "explicacao": "Art. 36-D, caput.",
+  "artigo": "Lei 9.394/1996, art. 36-D",
+  "_lote2": true
+ },
+ {
+  "id": "E2-033",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "LDB: aproveitamento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A LDB prevê que as instituições de educação superior deverão:",
+  "alternativas": {
+   "A": "recusar o aproveitamento de estudos técnicos.",
+   "B": "aproveitar experiências e conhecimentos desenvolvidos na educação profissional técnica de nível médio, nos termos do regulamento.",
+   "C": "aceitar apenas diplomas de cursos tecnológicos.",
+   "D": "exigir novo ensino médio do técnico egresso.",
+   "E": "aproveitar apenas disciplinas de formação geral."
+  },
+  "correta": "B",
+  "explicacao": "Art. 39, § 4º.",
+  "artigo": "Lei 9.394/1996, art. 39, § 4º",
+  "_lote2": true
  }
 ]

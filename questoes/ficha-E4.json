@@ -1,0 +1,232 @@
+[
+ {
+  "id": "E4-001",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Classificação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na LDB, a classificação em qualquer série ou etapa, exceto a primeira do ensino fundamental, pode ser feita:",
+  "alternativas": {
+   "A": "somente por transferência entre escolas públicas.",
+   "B": "somente por promoção.",
+   "C": "por promoção, por transferência ou, independentemente de escolarização anterior, mediante avaliação feita pela escola.",
+   "D": "apenas por exame nacional.",
+   "E": "por idade, exclusivamente."
+  },
+  "correta": "C",
+  "explicacao": "Art. 24, II.",
+  "artigo": "Lei 9.394/1996, art. 24, II"
+ },
+ {
+  "id": "E4-002",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Progressão parcial",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, nos estabelecimentos que adotam a progressão regular por série:",
+  "alternativas": {
+   "A": "o regimento escolar pode admitir formas de progressão parcial, desde que preservada a sequência do currículo.",
+   "B": "é vedada a progressão parcial.",
+   "C": "a progressão parcial é obrigatória em todas as séries.",
+   "D": "a progressão depende de autorização do MEC.",
+   "E": "a progressão parcial elimina a recuperação."
+  },
+  "correta": "A",
+  "explicacao": "Art. 24, III.",
+  "artigo": "Lei 9.394/1996, art. 24, III"
+ },
+ {
+  "id": "E4-003",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Verificação do rendimento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Entre os critérios de verificação do rendimento escolar previstos na LDB, está:",
+  "alternativas": {
+   "A": "a prevalência das provas finais sobre o desempenho ao longo do período.",
+   "B": "a possibilidade de avanço nos cursos e nas séries mediante verificação do aprendizado.",
+   "C": "a vedação do aproveitamento de estudos concluídos com êxito.",
+   "D": "a recuperação realizada apenas após o término do ano letivo.",
+   "E": "a proibição de aceleração de estudos."
+  },
+  "correta": "B",
+  "explicacao": "Art. 24, V, b a e: aceleração, avanço, aproveitamento e recuperação, de preferência paralela.",
+  "artigo": "Lei 9.394/1996, art. 24, V"
+ },
+ {
+  "id": "E4-004",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Verificação do rendimento",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma escola decide que a nota final do aluno será apenas a da prova do último bimestre. Diante do art. 24, V, a, da LDB, essa prática:",
+  "alternativas": {
+   "A": "é obrigatória no ensino médio.",
+   "B": "está correta, pois a LDB privilegia as provas finais.",
+   "C": "está correta, pois cabe à escola escolher livremente.",
+   "D": "só é vedada na educação infantil.",
+   "E": "contraria a avaliação contínua e cumulativa, com prevalência dos aspectos qualitativos e dos resultados ao longo do período."
+  },
+  "correta": "E",
+  "explicacao": "Art. 24, V, a.",
+  "artigo": "Lei 9.394/1996, art. 24, V, a"
+ },
+ {
+  "id": "E4-005",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Avaliação na educação infantil",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Na educação infantil, a avaliação, segundo a LDB:",
+  "alternativas": {
+   "A": "exige frequência mínima de 75%.",
+   "B": "tem por objetivo a promoção para o ensino fundamental.",
+   "C": "é feita por provas bimestrais.",
+   "D": "far-se-á mediante acompanhamento e registro do desenvolvimento das crianças, sem o objetivo de promoção, mesmo para o acesso ao ensino fundamental.",
+   "E": "é realizada por exame nacional."
+  },
+  "correta": "D",
+  "explicacao": "Art. 31, I. A frequência mínima na educação infantil é de 60% (art. 31, IV).",
+  "artigo": "Lei 9.394/1996, art. 31"
+ },
+ {
+  "id": "E4-006",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Progressão continuada",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Os estabelecimentos que utilizam progressão regular por série no ensino fundamental, segundo a LDB:",
+  "alternativas": {
+   "A": "devem reprovar automaticamente quem não atingir média.",
+   "B": "estão proibidos de adotar a progressão continuada.",
+   "C": "devem abolir a avaliação.",
+   "D": "só podem adotar a progressão continuada com autorização do Congresso.",
+   "E": "podem adotar o regime de progressão continuada, sem prejuízo da avaliação do processo de ensino-aprendizagem."
+  },
+  "correta": "E",
+  "explicacao": "Art. 32, § 2º.",
+  "artigo": "Lei 9.394/1996, art. 32, § 2º"
+ },
+ {
+  "id": "E4-007",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Conhecimentos informais",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, os conhecimentos e habilidades adquiridos pelos educandos por meios informais:",
+  "alternativas": {
+   "A": "serão aferidos e reconhecidos mediante exames.",
+   "B": "não podem ser considerados pela escola.",
+   "C": "dependem de diploma de curso livre.",
+   "D": "só valem para a educação superior.",
+   "E": "são reconhecidos automaticamente, sem avaliação."
+  },
+  "correta": "A",
+  "explicacao": "Art. 38, § 2º. Na EPT, o conhecimento adquirido inclusive no trabalho pode ser avaliado, reconhecido e certificado (art. 41).",
+  "artigo": "Lei 9.394/1996, arts. 38 e 41"
+ },
+ {
+  "id": "E4-008",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Resultados das avaliações",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, compete ao poder público, em relação aos resultados das avaliações de qualidade e de rendimento escolar:",
+  "alternativas": {
+   "A": "divulgá-los apenas aos professores.",
+   "B": "mantê-los sob sigilo.",
+   "C": "garantir aos pais, responsáveis e estudantes o acesso a esses resultados.",
+   "D": "utilizá-los somente para fins de financiamento.",
+   "E": "divulgá-los apenas a cada dez anos."
+  },
+  "correta": "C",
+  "explicacao": "Art. 5º, § 1º, V; art. 5º-A.",
+  "artigo": "Lei 9.394/1996, art. 5º"
+ },
+ {
+  "id": "E4-009",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Avaliação pela União",
+  "tags": [
+   "competência"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela LDB, cabe à União, em colaboração com os sistemas de ensino:",
+  "alternativas": {
+   "A": "avaliar exclusivamente as escolas privadas.",
+   "B": "avaliar apenas a educação infantil.",
+   "C": "delegar a avaliação aos Municípios, sem participação federal.",
+   "D": "assegurar processo nacional de avaliação do rendimento escolar no ensino fundamental, médio e superior.",
+   "E": "dispensar a avaliação da educação profissional."
+  },
+  "correta": "D",
+  "explicacao": "Art. 9º, VI; a avaliação da EPT está no art. 9º, VII-A.",
+  "artigo": "Lei 9.394/1996, art. 9º"
+ },
+ {
+  "id": "E4-010",
+  "ficha": "E4",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indicadores do PNE",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 13.005/2014, o Índice de Desenvolvimento da Educação Básica (Ideb):",
+  "alternativas": {
+   "A": "substitui todos os indicadores, que não podem ser divulgados isoladamente.",
+   "B": "agrega os indicadores do sistema de avaliação, sem elidir a divulgação em separado de cada um deles, cabendo ao Inep sua elaboração e cálculo.",
+   "C": "é calculado pelo Conselho Nacional de Educação.",
+   "D": "é calculado a cada dez anos.",
+   "E": "é calculado pelos Municípios."
+  },
+  "correta": "B",
+  "explicacao": "Art. 11, §§ 2º e 4º.",
+  "artigo": "Lei 13.005/2014, art. 11"
+ }
+]

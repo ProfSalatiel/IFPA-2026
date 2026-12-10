@@ -1,0 +1,232 @@
+[
+ {
+  "id": "E3-001",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Incumbências da escola",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, é incumbência dos estabelecimentos de ensino, respeitadas as normas comuns e as do seu sistema:",
+  "alternativas": {
+   "A": "autorizar o funcionamento de cursos de educação superior.",
+   "B": "elaborar o Plano Nacional de Educação.",
+   "C": "elaborar e executar sua proposta pedagógica.",
+   "D": "definir a base nacional comum curricular.",
+   "E": "coordenar a política nacional de educação."
+  },
+  "correta": "C",
+  "explicacao": "Art. 12, I. O PNE cabe à União (art. 9º, I).",
+  "artigo": "Lei 9.394/1996, art. 12"
+ },
+ {
+  "id": "E3-002",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Incumbências dos docentes",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "De acordo com a LDB, os docentes incumbir-se-ão de:",
+  "alternativas": {
+   "A": "participar da elaboração da proposta pedagógica do estabelecimento de ensino e elaborar e cumprir plano de trabalho.",
+   "B": "administrar o pessoal e os recursos materiais e financeiros da escola.",
+   "C": "instituir os Conselhos Escolares do sistema.",
+   "D": "definir as normas da gestão democrática.",
+   "E": "organizar o sistema estadual de ensino."
+  },
+  "correta": "A",
+  "explicacao": "Art. 13, I e II. Administrar pessoal e recursos é incumbência do estabelecimento (art. 12, II).",
+  "artigo": "Lei 9.394/1996, art. 13"
+ },
+ {
+  "id": "E3-003",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Incumbências dos docentes",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o art. 13 da LDB, os docentes devem participar integralmente:",
+  "alternativas": {
+   "A": "apenas das aulas, sem atividades de planejamento.",
+   "B": "dos períodos dedicados ao planejamento, à avaliação e ao desenvolvimento profissional.",
+   "C": "das reuniões do Conselho Nacional de Educação.",
+   "D": "da elaboração do orçamento do sistema de ensino.",
+   "E": "do recenseamento escolar."
+  },
+  "correta": "B",
+  "explicacao": "Art. 13, V.",
+  "artigo": "Lei 9.394/1996, art. 13, V"
+ },
+ {
+  "id": "E3-004",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Recuperação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quanto aos alunos de menor rendimento, a LDB atribui:",
+  "alternativas": {
+   "A": "a recuperação apenas ao final do ano letivo, vedados estudos paralelos.",
+   "B": "exclusivamente às famílias a responsabilidade pela recuperação.",
+   "C": "ao Conselho Tutelar a organização da recuperação.",
+   "D": "à União a execução direta da recuperação nas escolas.",
+   "E": "aos estabelecimentos, prover meios para a recuperação, e aos docentes, estabelecer estratégias de recuperação."
+  },
+  "correta": "E",
+  "explicacao": "Art. 12, V, e art. 13, IV. Os estudos de recuperação são de preferência paralelos ao período letivo (art. 24, V, e).",
+  "artigo": "Lei 9.394/1996, arts. 12 e 13"
+ },
+ {
+  "id": "E3-005",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Informação às famílias",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, os estabelecimentos de ensino devem informar sobre a frequência e o rendimento dos alunos:",
+  "alternativas": {
+   "A": "somente o aluno maior de idade.",
+   "B": "somente o responsável que detém a guarda.",
+   "C": "apenas o Conselho Tutelar.",
+   "D": "pai e mãe, conviventes ou não com seus filhos.",
+   "E": "apenas o órgão do sistema de ensino."
+  },
+  "correta": "D",
+  "explicacao": "Art. 12, VII.",
+  "artigo": "Lei 9.394/1996, art. 12, VII"
+ },
+ {
+  "id": "E3-006",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Organização da educação básica",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, a educação básica poderá organizar-se em:",
+  "alternativas": {
+   "A": "grupos não seriados, apenas na educação infantil.",
+   "B": "séries anuais, exclusivamente.",
+   "C": "ciclos, exclusivamente, vedada a seriação.",
+   "D": "períodos semestrais, apenas no ensino médio.",
+   "E": "séries anuais, períodos semestrais, ciclos, alternância regular de períodos de estudos, grupos não seriados ou outra forma, sempre que o interesse do processo de aprendizagem recomendar."
+  },
+  "correta": "E",
+  "explicacao": "Art. 23, caput.",
+  "artigo": "Lei 9.394/1996, art. 23"
+ },
+ {
+  "id": "E3-007",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Proposta pedagógica do ensino médio",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Na redação da Lei 14.945/2024, a LDB determina que a proposta pedagógica do ensino médio assegure aos estudantes:",
+  "alternativas": {
+   "A": "a construção de seus projetos de vida.",
+   "B": "a escolha de um único componente curricular.",
+   "C": "a dispensa da formação geral básica.",
+   "D": "o ensino exclusivamente a distância.",
+   "E": "a substituição da BNCC pela parte diversificada."
+  },
+  "correta": "A",
+  "explicacao": "Art. 35-B, § 2º. O ensino médio é presencial, admitido excepcionalmente o ensino mediado por tecnologia (§ 3º).",
+  "artigo": "Lei 9.394/1996, art. 35-B"
+ },
+ {
+  "id": "E3-008",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Valorização docente",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Entre as medidas de valorização dos profissionais da educação, a LDB prevê:",
+  "alternativas": {
+   "A": "progressão funcional baseada apenas no tempo de serviço.",
+   "B": "ingresso por indicação da comunidade escolar.",
+   "C": "período reservado a estudos, planejamento e avaliação, incluído na carga de trabalho.",
+   "D": "planejamento fora da carga de trabalho, sem remuneração.",
+   "E": "dispensa de formação continuada após o estágio probatório."
+  },
+  "correta": "C",
+  "explicacao": "Art. 67, V. O ingresso é exclusivamente por concurso de provas e títulos (I) e a progressão considera titulação e avaliação de desempenho (IV).",
+  "artigo": "Lei 9.394/1996, art. 67"
+ },
+ {
+  "id": "E3-009",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Funções de magistério",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para a LDB, a experiência docente é:",
+  "alternativas": {
+   "A": "vedada como critério de seleção.",
+   "B": "dispensável para a direção de escola.",
+   "C": "exigida apenas para professores da educação superior.",
+   "D": "pré-requisito para o exercício profissional de quaisquer outras funções de magistério, nos termos das normas de cada sistema.",
+   "E": "substituída por curso de gestão escolar."
+  },
+  "correta": "D",
+  "explicacao": "Art. 67, parágrafo único.",
+  "artigo": "Lei 9.394/1996, art. 67, parágrafo único"
+ },
+ {
+  "id": "E3-010",
+  "ficha": "E3",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Autonomia da escola",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pelo art. 15 da LDB, os sistemas de ensino assegurarão às unidades escolares públicas de educação básica:",
+  "alternativas": {
+   "A": "autonomia plena, sem sujeição às normas financeiras.",
+   "B": "progressivos graus de autonomia pedagógica e administrativa e de gestão financeira, observadas as normas gerais de direito financeiro público.",
+   "C": "autonomia apenas pedagógica.",
+   "D": "autonomia para criar cursos superiores.",
+   "E": "autonomia para definir o calendário nacional."
+  },
+  "correta": "B",
+  "explicacao": "Art. 15.",
+  "artigo": "Lei 9.394/1996, art. 15"
+ }
+]

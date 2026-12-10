@@ -465,5 +465,461 @@
   "correta": "A",
   "explicacao": "Art. 23, § 1º, I. Acima de 1.000: 20 espaços mais 1% do que exceder.",
   "artigo": "Decreto 5.296/2004, art. 23, § 1º"
+ },
+ {
+  "id": "E6-021",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Lei 10.048: acompanhantes",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 10.048/2000, os acompanhantes ou atendentes pessoais das pessoas com prioridade de atendimento:",
+  "alternativas": {
+   "A": "são atendidos após todos os demais usuários.",
+   "B": "não têm qualquer direito de atendimento junto ao titular.",
+   "C": "têm prioridade própria, mesmo desacompanhados.",
+   "D": "serão atendidos junto e acessoriamente aos titulares da prioridade.",
+   "E": "devem apresentar laudo médico próprio."
+  },
+  "correta": "D",
+  "explicacao": "Art. 1º, § 1º.",
+  "artigo": "Lei 10.048/2000, art. 1º, § 1º",
+  "_lote2": true
+ },
+ {
+  "id": "E6-022",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Lei 10.048: penalidades",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Na Lei 10.048/2000, em caso de reincidência no descumprimento da lei, as penalidades:",
+  "alternativas": {
+   "A": "serão elevadas ao dobro.",
+   "B": "serão reduzidas à metade.",
+   "C": "serão convertidas em advertência.",
+   "D": "serão triplicadas.",
+   "E": "ficarão suspensas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 6º, parágrafo único.",
+  "artigo": "Lei 10.048/2000, art. 6º",
+  "_lote2": true
+ },
+ {
+  "id": "E6-023",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Lei 10.098: pessoa com deficiência",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Lei 10.098/2000 considera pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que:",
+  "alternativas": {
+   "A": "é sempre temporário.",
+   "B": "impede, por si só, qualquer participação social.",
+   "C": "em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições.",
+   "D": "decorre apenas de doença congênita.",
+   "E": "dispensa qualquer relação com o ambiente."
+  },
+  "correta": "C",
+  "explicacao": "Art. 2º, III.",
+  "artigo": "Lei 10.098/2000, art. 2º, III",
+  "_lote2": true
+ },
+ {
+  "id": "E6-024",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Lei 10.098: tecnologia assistiva",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 10.098/2000, produtos, equipamentos, dispositivos, recursos, metodologias, estratégias, práticas e serviços que promovam a funcionalidade, a autonomia e a inclusão social constituem:",
+  "alternativas": {
+   "A": "desenho universal.",
+   "B": "tecnologia assistiva ou ajuda técnica.",
+   "C": "mobiliário urbano.",
+   "D": "elemento de urbanização.",
+   "E": "barreira tecnológica."
+  },
+  "correta": "B",
+  "explicacao": "Art. 2º, VIII.",
+  "artigo": "Lei 10.098/2000, art. 2º, VIII",
+  "_lote2": true
+ },
+ {
+  "id": "E6-025",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Lei 10.098: comunicação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para a Lei 10.098/2000, a comunicação abrange, entre outras formas:",
+  "alternativas": {
+   "A": "exclusivamente os sistemas informatizados.",
+   "B": "apenas a língua portuguesa escrita.",
+   "C": "somente a linguagem oral.",
+   "D": "apenas os meios de radiodifusão.",
+   "E": "a Língua Brasileira de Sinais, o Braille, a sinalização tátil, os caracteres ampliados e a comunicação aumentativa e alternativa."
+  },
+  "correta": "E",
+  "explicacao": "Art. 2º, IX.",
+  "artigo": "Lei 10.098/2000, art. 2º, IX",
+  "_lote2": true
+ },
+ {
+  "id": "E6-026",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Lei 10.098: espetáculos e aulas",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 10.098/2000, os locais de espetáculos, conferências e aulas devem dispor de:",
+  "alternativas": {
+   "A": "apenas rampas de acesso.",
+   "B": "espaços reservados para pessoas em cadeira de rodas e lugares específicos para pessoas com deficiência auditiva e visual, inclusive acompanhante.",
+   "C": "somente assentos para obesos.",
+   "D": "intérprete de Libras em todas as atividades, obrigatoriamente.",
+   "E": "apenas estacionamento reservado."
+  },
+  "correta": "B",
+  "explicacao": "Art. 12.",
+  "artigo": "Lei 10.098/2000, art. 12",
+  "_lote2": true
+ },
+ {
+  "id": "E6-027",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Lei 10.098: dotação federal",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Quanto aos edifícios de uso público, a Lei 10.098/2000 determina que a Administração Pública federal direta e indireta:",
+  "alternativas": {
+   "A": "destine, anualmente, dotação orçamentária para adaptações, eliminações e supressões de barreiras arquitetônicas existentes nos edifícios de sua propriedade ou administração.",
+   "B": "está dispensada de adaptar edifícios antigos.",
+   "C": "só deve adaptar edifícios construídos após 2015.",
+   "D": "transfira aos Municípios a obrigação de adaptar seus prédios.",
+   "E": "adapte apenas prédios com mais de dez pavimentos."
+  },
+  "correta": "A",
+  "explicacao": "Art. 23.",
+  "artigo": "Lei 10.098/2000, art. 23",
+  "_lote2": true
+ },
+ {
+  "id": "E6-028",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Lei 10.098: parques",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Os parques de diversões, públicos e privados, devem adaptar e identificar, tanto quanto tecnicamente possível, no mínimo:",
+  "alternativas": {
+   "A": "20% dos brinquedos aquáticos.",
+   "B": "2% de cada brinquedo.",
+   "C": "10% do total de brinquedos do parque.",
+   "D": "1% de cada equipamento.",
+   "E": "5% de cada brinquedo e equipamento de lazer."
+  },
+  "correta": "E",
+  "explicacao": "Art. 4º, parágrafo único.",
+  "artigo": "Lei 10.098/2000, art. 4º",
+  "_lote2": true
+ },
+ {
+  "id": "E6-029",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Decreto 5.296: deficiência física",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No conceito de deficiência física do Decreto 5.296/2004:",
+  "alternativas": {
+   "A": "exige-se sempre a perda total de um membro.",
+   "B": "incluem-se todas as deformidades estéticas.",
+   "C": "não se incluem o nanismo e a paralisia cerebral.",
+   "D": "não se incluem as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções.",
+   "E": "incluem-se apenas as deficiências adquiridas após os 18 anos."
+  },
+  "correta": "D",
+  "explicacao": "Art. 5º, § 1º, I, a.",
+  "artigo": "Decreto 5.296/2004, art. 5º, § 1º, I, a",
+  "_lote2": true
+ },
+ {
+  "id": "E6-030",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Decreto 5.296: emergências",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em uma unidade de saúde, chegam ao mesmo tempo uma idosa de 70 anos com dor leve e um jovem com ferimento grave. Pelo Decreto 5.296/2004:",
+  "alternativas": {
+   "A": "o atendimento deve seguir a ordem de chegada.",
+   "B": "a idosa tem prioridade absoluta, independentemente da gravidade.",
+   "C": "nos serviços de emergência, a prioridade fica condicionada à avaliação médica em face da gravidade dos casos.",
+   "D": "o jovem só é atendido após todos os prioritários.",
+   "E": "a prioridade é decidida por sorteio."
+  },
+  "correta": "C",
+  "explicacao": "Art. 6º, § 3º.",
+  "artigo": "Decreto 5.296/2004, art. 6º, § 3º",
+  "_lote2": true
+ },
+ {
+  "id": "E6-031",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Decreto 5.296: acessos",
+  "tags": [
+   "prazo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pelo Decreto 5.296/2004, as edificações de uso público já existentes tinham prazo para garantir acessibilidade em pelo menos um acesso de:",
+  "alternativas": {
+   "A": "30 meses.",
+   "B": "12 meses.",
+   "C": "48 meses.",
+   "D": "6 meses.",
+   "E": "60 meses."
+  },
+  "correta": "A",
+  "explicacao": "Art. 19, § 1º.",
+  "artigo": "Decreto 5.296/2004, art. 19, § 1º",
+  "_lote2": true
+ },
+ {
+  "id": "E6-032",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Decreto 5.296: sanitários",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Nas edificações de uso público a serem construídas, o Decreto 5.296/2004 exige sanitários acessíveis com:",
+  "alternativas": {
+   "A": "uma única cabine por edifício.",
+   "B": "no mínimo uma cabine para cada sexo em cada pavimento, com entrada independente.",
+   "C": "uma cabine a cada três pavimentos.",
+   "D": "cabines apenas no térreo.",
+   "E": "uma cabine por sexo em todo o prédio, sem entrada independente."
+  },
+  "correta": "B",
+  "explicacao": "Art. 22, § 1º.",
+  "artigo": "Decreto 5.296/2004, art. 22, § 1º",
+  "_lote2": true
+ },
+ {
+  "id": "E6-033",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Decreto 5.296: grandes plateias",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Em local de espetáculos com lotação acima de 1.000 lugares, o Decreto 5.296/2004 exige espaços para pessoas em cadeira de rodas em número de:",
+  "alternativas": {
+   "A": "1% do total de lugares.",
+   "B": "2% do total de lugares.",
+   "C": "10 espaços fixos.",
+   "D": "20 espaços, mais 1% do que exceder 1.000 lugares.",
+   "E": "50 espaços, mais 2% do que exceder 1.000 lugares."
+  },
+  "correta": "D",
+  "explicacao": "Art. 23, § 1º, II, a (redação do Decreto 9.404/2018).",
+  "artigo": "Decreto 5.296/2004, art. 23, § 1º",
+  "_lote2": true
+ },
+ {
+  "id": "E6-034",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Decreto 5.296: obesos",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Dos assentos reservados em locais de espetáculo, o Decreto 5.296/2004 determina que tenham dimensões para pessoa obesa:",
+  "alternativas": {
+   "A": "2% do total de assentos do local.",
+   "B": "10%, garantido no mínimo um.",
+   "C": "50%, garantido no mínimo um.",
+   "D": "25%, sem mínimo garantido.",
+   "E": "100% dos assentos reservados."
+  },
+  "correta": "C",
+  "explicacao": "Art. 23, § 2º.",
+  "artigo": "Decreto 5.296/2004, art. 23, § 2º",
+  "_lote2": true
+ },
+ {
+  "id": "E6-035",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Decreto 5.296: elevadores",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Nas edificações de uso público ou coletivo, em caso de instalação de elevador novo, o Decreto 5.296/2004 exige:",
+  "alternativas": {
+   "A": "apenas sinalização sonora.",
+   "B": "que todos os elevadores tenham ascensorista.",
+   "C": "elevador acessível apenas em prédios com mais de dez andares.",
+   "D": "elevador panorâmico.",
+   "E": "pelo menos um elevador com cabine acessível e informação em braile nas botoeiras externas indicando o andar."
+  },
+  "correta": "E",
+  "explicacao": "Art. 27, caput e §§ 1º e 2º.",
+  "artigo": "Decreto 5.296/2004, art. 27",
+  "_lote2": true
+ },
+ {
+  "id": "E6-036",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "LDB: AEE",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB, o atendimento educacional especializado gratuito aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação é:",
+  "alternativas": {
+   "A": "restrito ao ensino fundamental.",
+   "B": "transversal a todos os níveis, etapas e modalidades, preferencialmente na rede regular de ensino.",
+   "C": "oferecido exclusivamente em escolas especiais.",
+   "D": "facultativo para o poder público.",
+   "E": "oferecido apenas a partir dos 6 anos."
+  },
+  "correta": "B",
+  "explicacao": "Art. 4º, III. A oferta de educação especial começa na educação infantil e se estende ao longo da vida (art. 58, § 3º).",
+  "artigo": "Lei 9.394/1996, arts. 4º e 58",
+  "_lote2": true
+ },
+ {
+  "id": "E6-037",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "LDB: educação especial",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A LDB prevê que o atendimento educacional será feito em classes, escolas ou serviços especializados:",
+  "alternativas": {
+   "A": "sempre que, em função das condições específicas dos alunos, não for possível a sua integração nas classes comuns de ensino regular.",
+   "B": "como regra para todos os alunos com deficiência.",
+   "C": "apenas por escolha da escola, sem considerar o aluno.",
+   "D": "somente na educação superior.",
+   "E": "nunca, pois é vedado."
+  },
+  "correta": "A",
+  "explicacao": "Art. 58, § 2º. Quando necessário, há serviços de apoio especializado na escola regular (§ 1º).",
+  "artigo": "Lei 9.394/1996, art. 58",
+  "_lote2": true
+ },
+ {
+  "id": "E6-038",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "LDB: garantias",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Entre as garantias que os sistemas de ensino devem assegurar aos educandos da educação especial, a LDB prevê:",
+  "alternativas": {
+   "A": "exclusão dos programas sociais suplementares.",
+   "B": "reprovação automática dos que não atingirem o nível exigido.",
+   "C": "currículo idêntico ao dos demais, sem adaptação.",
+   "D": "professores sem formação específica.",
+   "E": "terminalidade específica para os que não puderem atingir o nível exigido para a conclusão do ensino fundamental, e aceleração para os superdotados."
+  },
+  "correta": "E",
+  "explicacao": "Art. 59, I a V.",
+  "artigo": "Lei 9.394/1996, art. 59",
+  "_lote2": true
+ },
+ {
+  "id": "E6-039",
+  "ficha": "E6",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "LDB: educação bilíngue",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na educação bilíngue de surdos, segundo a LDB:",
+  "alternativas": {
+   "A": "a oferta começa apenas no ensino fundamental.",
+   "B": "a matrícula em escolas regulares é vedada.",
+   "C": "é garantida a matrícula em escolas e classes regulares, conforme decisão do estudante ou de seus pais ou responsáveis.",
+   "D": "a Libras é ensinada como segunda língua.",
+   "E": "não há participação das entidades de surdos na contratação de professores."
+  },
+  "correta": "C",
+  "explicacao": "Art. 60-A, §§ 2º e 3º; art. 60-B, parágrafo único.",
+  "artigo": "Lei 9.394/1996, arts. 60-A e 60-B",
+  "_lote2": true
  }
 ]
