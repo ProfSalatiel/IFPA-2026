@@ -1,0 +1,26 @@
+[
+ {
+  "id": "A2-001",
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "assunto": "Gestão por competências",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na gestão por competências, a sigla CHA corresponde a:",
+  "alternativas": {
+   "A": "controle, hierarquia e autoridade.",
+   "B": "capacitação, hierarquia e atendimento.",
+   "C": "cronograma, habilidades e avaliação.",
+   "D": "conhecimentos, habilidades e atitudes.",
+   "E": "conhecimentos, hierarquia e auditoria."
+  },
+  "correta": "D",
+  "explicacao": "CHA: conhecimentos, habilidades e atitudes. Mapeia-se a lacuna (gap) entre as competências necessárias e as existentes.",
+  "artigo": "Modelos de gestão",
+  "origem": "09-027",
+  "cargo": "301"
+ }
+]

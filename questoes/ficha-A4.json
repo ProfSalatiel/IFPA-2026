@@ -1,0 +1,75 @@
+[
+ {
+  "id": "A4-001",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "assunto": "Administração - 5W2H",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Na ferramenta 5W2H, a pergunta \"How much\" corresponde a:",
+  "alternativas": {
+   "A": "como será feito.",
+   "B": "quem fará.",
+   "C": "onde será feito.",
+   "D": "quanto custará.",
+   "E": "por que será feito."
+  },
+  "correta": "D",
+  "explicacao": "5 W: What (o quê), Why (por quê), Where (onde), When (quando), Who (quem). 2 H: How (como) e How much (quanto custa).",
+  "artigo": "Plano de ação 5W2H",
+  "origem": "09-011",
+  "cargo": "301"
+ },
+ {
+  "id": "A4-002",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "assunto": "Administração - PDCA",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O gestor de uma escola já comparou os resultados de um procedimento com a meta e verificou que ficaram abaixo do esperado. Segundo o ciclo PDCA, o próximo passo é:",
+  "alternativas": {
+   "A": "planejar novas metas sem analisar as causas.",
+   "B": "agir corretivamente sobre as causas do desvio (Act).",
+   "C": "encerrar o ciclo definitivamente.",
+   "D": "executar novamente o mesmo plano (Do).",
+   "E": "verificar novamente os resultados (Check)."
+  },
+  "correta": "B",
+  "explicacao": "Comparar com a meta é o Check. Depois vem o Act: ação corretiva se deu errado, padronização se deu certo, e o ciclo recomeça.",
+  "artigo": "Ciclo PDCA",
+  "origem": "09-012",
+  "cargo": "301"
+ },
+ {
+  "id": "A4-003",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "assunto": "Gestão por resultados",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na merenda escolar, comprar pelo menor custo e sem desperdício, entregar em todas as escolas como planejado e fazer os alunos se alimentarem melhor e faltarem menos correspondem, respectivamente, a:",
+  "alternativas": {
+   "A": "eficiência, eficácia e efetividade.",
+   "B": "efetividade, eficácia e eficiência.",
+   "C": "eficiência, efetividade e eficácia.",
+   "D": "eficácia, eficiência e efetividade.",
+   "E": "eficácia, efetividade e eficiência."
+  },
+  "correta": "A",
+  "explicacao": "Eficiência: fazer bem, usando bem os recursos. Eficácia: atingir a meta. Efetividade: impacto real na sociedade. A ordem correta é eficiência, eficácia e efetividade.",
+  "artigo": "Modelos de gestão",
+  "origem": "09-015",
+  "cargo": "301"
+ }
+]

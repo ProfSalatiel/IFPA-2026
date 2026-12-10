@@ -1,0 +1,1811 @@
+[
+ {
+  "id": "PT-001",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Colocação pronominal",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T01",
+  "enunciado": "Em \"impondo-se ao Poder Público e à coletividade o dever\", a ênclise se justifica porque:",
+  "alternativas": {
+   "A": "há palavra atrativa antes do verbo.",
+   "B": "o verbo está no futuro do presente.",
+   "C": "o verbo está no gerúndio.",
+   "D": "o verbo está no imperativo afirmativo.",
+   "E": "o pronome inicia oração interrogativa."
+  },
+  "correta": "C",
+  "explicacao": "Usa-se ênclise com gerúndio, imperativo afirmativo, infinitivo impessoal e no início da frase. Palavra atrativa exigiria próclise; futuro do presente, sem atrativo, pede mesóclise.",
+  "artigo": "Ficha PT, item 8",
+  "origem": "11-001",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-002",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Crase",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T01",
+  "enunciado": "No texto, há crase em \"essencial à sadia qualidade de vida\". Assinale a alternativa em que o acento grave também está empregado corretamente.",
+  "alternativas": {
+   "A": "Refiro-me à pessoas que preservam o rio.",
+   "B": "A reunião começa às 8h.",
+   "C": "Amanhã vou à Belém.",
+   "D": "Ele começou à estudar cedo.",
+   "E": "Fizemos o trajeto à cavalo."
+  },
+  "correta": "B",
+  "explicacao": "Crase obrigatória antes de horas (às 8h). É proibida com \"a\" singular antes de plural, antes de verbo e antes de masculino. Belém sem especificação não leva crase (vou a Belém, volto de Belém).",
+  "artigo": "Ficha PT, item 4",
+  "origem": "11-002",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-003",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Pontuação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T01",
+  "enunciado": "As vírgulas que isolam o trecho \"bem de uso comum do povo e essencial à sadia qualidade de vida\" justificam-se por se tratar de:",
+  "alternativas": {
+   "A": "vocativo.",
+   "B": "oração adjetiva restritiva.",
+   "C": "adjunto adverbial curto deslocado.",
+   "D": "elipse do verbo.",
+   "E": "aposto explicativo."
+  },
+  "correta": "E",
+  "explicacao": "O trecho explica o que é o \"meio ambiente ecologicamente equilibrado\": aposto explicativo, isolado por vírgulas obrigatórias.",
+  "artigo": "Ficha PT, item 9",
+  "origem": "11-003",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-004",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Coesão - referência",
+  "tags": [
+   "interpretação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": "T01",
+  "enunciado": "No texto, os pronomes em \"defendê-lo e preservá-lo\" retomam:",
+  "alternativas": {
+   "A": "o meio ambiente ecologicamente equilibrado.",
+   "B": "o Poder Público.",
+   "C": "o dever.",
+   "D": "o uso comum do povo.",
+   "E": "a coletividade."
+  },
+  "correta": "A",
+  "explicacao": "O que deve ser defendido e preservado é o meio ambiente ecologicamente equilibrado. \"Coletividade\" é feminino e não poderia ser retomada por \"o\".",
+  "artigo": "Ficha PT, itens 1 e 5",
+  "origem": "11-004",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-005",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Interpretação",
+  "tags": [
+   "interpretação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T01",
+  "enunciado": "Segundo o texto, é correto afirmar:",
+  "alternativas": {
+   "A": "o dever de defender e preservar o meio ambiente cabe exclusivamente ao Poder Público.",
+   "B": "o meio ambiente equilibrado é direito apenas das presentes gerações.",
+   "C": "o dever de defender e preservar o meio ambiente cabe ao Poder Público e à coletividade.",
+   "D": "a qualidade de vida independe do meio ambiente.",
+   "E": "somente os cidadãos brasileiros natos têm direito ao meio ambiente equilibrado."
+  },
+  "correta": "C",
+  "explicacao": "O texto impõe o dever \"ao Poder Público e à coletividade\", para \"as presentes e futuras gerações\". As erradas fazem redução (\"exclusivamente\", \"apenas\") ou extrapolação.",
+  "artigo": "Ficha PT, item 1",
+  "origem": "11-005",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-006",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Regência verbal",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T02",
+  "enunciado": "Assim como em \"visando ao pleno desenvolvimento da pessoa\", a regência está de acordo com a norma culta em:",
+  "alternativas": {
+   "A": "Os servidores assistiram o debate no Plenário.",
+   "B": "O projeto visa ao interesse público.",
+   "C": "Prefiro mais ler do que assistir à televisão.",
+   "D": "Os Deputados chegaram em Belém pela manhã.",
+   "E": "Todos devem obedecer o regimento."
+  },
+  "correta": "B",
+  "explicacao": "Visar (objetivar) pede a preposição a: visa ao interesse público. Assistir (ver) a; preferir algo a algo; chegar a; obedecer a.",
+  "artigo": "Ficha PT, item 7",
+  "origem": "11-006",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-007",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Pontuação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T02",
+  "enunciado": "No texto, o trecho \"direito de todos e dever do Estado e da família\", isolado por vírgulas, exerce a função de:",
+  "alternativas": {
+   "A": "vocativo.",
+   "B": "sujeito da oração.",
+   "C": "oração adjetiva restritiva.",
+   "D": "aposto explicativo.",
+   "E": "oração intercalada de citação."
+  },
+  "correta": "D",
+  "explicacao": "Explica o que é \"a educação\": aposto explicativo, com vírgulas obrigatórias.",
+  "artigo": "Ficha PT, item 9",
+  "origem": "11-007",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-008",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Concordância nominal",
+  "tags": [
+   "interpretação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": "T02",
+  "enunciado": "As formas \"promovida\" e \"incentivada\" estão no feminino singular porque concordam com:",
+  "alternativas": {
+   "A": "\"a família\".",
+   "B": "\"a colaboração\".",
+   "C": "\"a sociedade\".",
+   "D": "\"a educação\".",
+   "E": "\"a pessoa\"."
+  },
+  "correta": "D",
+  "explicacao": "O sujeito de \"será promovida e incentivada\" é \"A educação\". As demais palavras também são femininas e singulares, mas não são o sujeito: é a pegadinha.",
+  "artigo": "Ficha PT, item 6",
+  "origem": "11-008",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-009",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Coesão - referência",
+  "tags": [
+   "interpretação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T02",
+  "enunciado": "Em \"seu preparo para o exercício da cidadania e sua qualificação para o trabalho\", os possessivos \"seu\" e \"sua\" referem-se a:",
+  "alternativas": {
+   "A": "Estado.",
+   "B": "família.",
+   "C": "sociedade.",
+   "D": "educação.",
+   "E": "pessoa."
+  },
+  "correta": "E",
+  "explicacao": "O texto fala do pleno desenvolvimento da pessoa, do preparo dela para a cidadania e da qualificação dela para o trabalho.",
+  "artigo": "Ficha PT, item 1",
+  "origem": "11-009",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-010",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Interpretação",
+  "tags": [
+   "interpretação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T02",
+  "enunciado": "De acordo com o texto, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "A educação é dever do Estado e da família, com a colaboração da sociedade.",
+   "B": "A educação é dever exclusivo do Estado.",
+   "C": "A sociedade é a principal responsável pela educação.",
+   "D": "A educação visa unicamente à qualificação para o trabalho.",
+   "E": "A família está dispensada do dever de educar quando o Estado oferece ensino."
+  },
+  "correta": "A",
+  "explicacao": "O texto põe o dever no Estado e na família, com colaboração da sociedade, e cita três objetivos. Palavras absolutas (\"exclusivo\", \"unicamente\") marcam as erradas.",
+  "artigo": "Ficha PT, item 1",
+  "origem": "11-010",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-011",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Crase",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T03",
+  "enunciado": "Em \"que visem à redução do risco de doença\", o acento grave se justifica pela:",
+  "alternativas": {
+   "A": "presença de locução adverbial feminina.",
+   "B": "indicação de hora.",
+   "C": "fusão da preposição exigida por \"visar\" (objetivar) com o artigo feminino de \"redução\".",
+   "D": "anteposição a pronome possessivo, caso em que é facultativa.",
+   "E": "anteposição a verbo no infinitivo."
+  },
+  "correta": "C",
+  "explicacao": "Visar (objetivar) pede a preposição a; \"redução\" aceita o artigo a. Preposição + artigo = crase.",
+  "artigo": "Ficha PT, itens 4 e 7",
+  "origem": "11-011",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-012",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Crase - teste do masculino",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": "T03",
+  "enunciado": "No mesmo período, aparece \"ao acesso universal e igualitário\", regido pelo mesmo verbo de \"à redução\". Esse paralelismo confirma a crase em \"à redução\" porque:",
+  "alternativas": {
+   "A": "diante de palavra masculina surge \"ao\", sinal de que há preposição mais artigo.",
+   "B": "a crase é facultativa diante de substantivo abstrato.",
+   "C": "diante de palavra masculina a crase é obrigatória.",
+   "D": "\"acesso\" é palavra feminina.",
+   "E": "a preposição \"a\" não pode ser usada antes de masculino."
+  },
+  "correta": "A",
+  "explicacao": "Teste: troque por masculino; se virar \"ao\", há crase. É exatamente o que ocorre com \"ao acesso\". Crase antes de masculino é proibida.",
+  "artigo": "Ficha PT, item 4",
+  "origem": "11-012",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-013",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Classes de palavras - que",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T03",
+  "enunciado": "Em \"políticas sociais e econômicas que visem à redução\", a palavra \"que\" é:",
+  "alternativas": {
+   "A": "conjunção integrante, iniciando oração substantiva.",
+   "B": "conjunção explicativa.",
+   "C": "partícula expletiva, sem função sintática.",
+   "D": "pronome relativo, retomando \"políticas sociais e econômicas\".",
+   "E": "conjunção consecutiva."
+  },
+  "correta": "D",
+  "explicacao": "O \"que\" retoma \"políticas\" (as políticas visam): pronome relativo. Por isso o verbo \"visem\" vai ao plural.",
+  "artigo": "Ficha PT, itens 11 e 12",
+  "origem": "11-013",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-014",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Coesão - referência",
+  "tags": [
+   "interpretação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": "T03",
+  "enunciado": "Em \"para sua promoção, proteção e recuperação\", o possessivo \"sua\" refere-se a:",
+  "alternativas": {
+   "A": "doença.",
+   "B": "saúde.",
+   "C": "redução.",
+   "D": "política.",
+   "E": "coletividade."
+  },
+  "correta": "B",
+  "explicacao": "Promover, proteger e recuperar a saúde, tema do período.",
+  "artigo": "Ficha PT, item 1",
+  "origem": "11-014",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-015",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Interpretação",
+  "tags": [
+   "interpretação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T03",
+  "enunciado": "Infere-se do texto que:",
+  "alternativas": {
+   "A": "o acesso às ações de saúde deve ser restrito a quem contribui para a previdência.",
+   "B": "o Estado tem o dever de garantir a saúde apenas por meio de hospitais.",
+   "C": "a redução do risco de doença não é objetivo das políticas públicas.",
+   "D": "a saúde é direito de alguns e dever exclusivo da família.",
+   "E": "o acesso às ações e serviços de saúde deve ser universal e igualitário."
+  },
+  "correta": "E",
+  "explicacao": "O texto fala em \"acesso universal e igualitário\". As outras alternativas contradizem o texto ou o restringem.",
+  "artigo": "Ficha PT, item 1",
+  "origem": "11-015",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-016",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Interpretação",
+  "tags": [
+   "interpretação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T04",
+  "enunciado": "Depreende-se do texto que o cronista:",
+  "alternativas": {
+   "A": "assistiu à inauguração dos bondes elétricos, mas preferiu não comentá-la.",
+   "B": "censura duramente o cocheiro por se atribuir uma glória que não lhe pertencia.",
+   "C": "comenta com ironia o ar de superioridade do cocheiro, que agia como se ele próprio tivesse inventado a novidade.",
+   "D": "atribui a superioridade do cocheiro às suas qualidades físicas.",
+   "E": "viu o primeiro bonde elétrico subindo a Praia da Lapa, enquanto ele descia em outro elétrico."
+  },
+  "correta": "C",
+  "explicacao": "O cocheiro parecia convicto de ter inventado o bonde elétrico \"e a própria eletricidade\"; o cronista finge simpatia por essas \"glórias de empréstimo\" (ironia). Ele não assistiu à inauguração, diz que não é seu ofício censurar, nega que fossem as prendas físicas e estava num bonde comum.",
+  "artigo": "Ficha PT, itens 1 e 13",
+  "origem": "11-016",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-017",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Crase e regência",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": "T04",
+  "enunciado": "Em \"Não tendo assistido a inauguração dos bonds elétricos\", considerando a norma-padrão atual, é correto afirmar:",
+  "alternativas": {
+   "A": "o verbo assistir, no sentido de ver, dispensa preposição, por isso não há crase.",
+   "B": "deveria haver acento grave, pois assistir, no sentido de ver, exige a preposição a, que se funde com o artigo de \"inauguração\".",
+   "C": "a crase seria proibida, por se tratar de palavra feminina.",
+   "D": "a crase seria facultativa, por anteceder substantivo abstrato.",
+   "E": "o acento grave seria obrigatório apenas se o verbo estivesse no infinitivo."
+  },
+  "correta": "B",
+  "explicacao": "Assistir (= ver) pede a preposição a: assistir a algo. Com o artigo de \"a inauguração\", a norma-padrão atual exige crase: assistido à inauguração. Teste do masculino: assistido ao lançamento.",
+  "artigo": "Ficha PT, itens 4 e 7",
+  "origem": "11-017",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-018",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Conjunções",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T04",
+  "enunciado": "Sem prejuízo do sentido e da correção, o segmento \"Posto não fosse feio\" pode ser substituído por:",
+  "alternativas": {
+   "A": "Porque não era feio.",
+   "B": "Se não fosse feio.",
+   "C": "Para que não fosse feio.",
+   "D": "Embora não fosse feio.",
+   "E": "À medida que não era feio."
+  },
+  "correta": "D",
+  "explicacao": "\"Posto\" introduz ideia de concessão: apesar de não ser feio, não era a aparência que lhe dava aquele ar. Equivale a embora, ainda que, conquanto. As outras são causal, condicional, final e proporcional.",
+  "artigo": "Ficha PT, itens 11 e 12",
+  "origem": "11-018",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-019",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Verbo + SE",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": "T04",
+  "enunciado": "Em \"Sentia-se nele a convicção de que inventara [...] a própria eletricidade\", o termo \"se\" é:",
+  "alternativas": {
+   "A": "pronome apassivador, e o verbo concorda com \"a convicção\", sujeito da oração.",
+   "B": "índice de indeterminação do sujeito, por isso o verbo fica no singular.",
+   "C": "pronome reflexivo, indicando que o cocheiro sentia a si mesmo.",
+   "D": "conjunção condicional.",
+   "E": "conjunção integrante."
+  },
+  "correta": "A",
+  "explicacao": "Sentir é transitivo direto; \"a convicção\" é o sujeito paciente (a convicção era sentida). No plural: sentiam-se nele as convicções. Com verbo transitivo indireto ou intransitivo é que o se indetermina e o verbo fica no singular.",
+  "artigo": "Ficha PT, itens 6 e 11",
+  "origem": "11-019",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-020",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Coesão - referência",
+  "tags": [
+   "interpretação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": "T04",
+  "enunciado": "Em \"para receber as impressões da nova tração e contá-las\", o pronome em \"contá-las\" retoma:",
+  "alternativas": {
+   "A": "\"as impressões da nova tração\".",
+   "B": "\"os bonds elétricos\".",
+   "C": "\"a inauguração\".",
+   "D": "\"as glórias de empréstimo\".",
+   "E": "\"as prendas físicas\"."
+  },
+  "correta": "A",
+  "explicacao": "Ele queria receber as impressões e contá-las (contar as impressões) aos leitores.",
+  "artigo": "Ficha PT, item 5",
+  "origem": "11-020",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-021",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Interpretação",
+  "tags": [
+   "interpretação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T05",
+  "enunciado": "De acordo com o texto, o documento do Instituto Unibanco conclui que o sucesso dos sistemas educacionais:",
+  "alternativas": {
+   "A": "depende principalmente da quantidade de cursos ofertados.",
+   "B": "depende do volume de recursos destinados à formação de diretores.",
+   "C": "é garantido pela ampliação de normas nacionais.",
+   "D": "depende da articulação entre todas as etapas da carreira diretiva, sob uma visão comum de liderança.",
+   "E": "já foi alcançado pelo Brasil, que superou os outros oito sistemas comparados."
+  },
+  "correta": "D",
+  "explicacao": "O texto diz que o sucesso \"não depende da quantidade de cursos ofertados ou do volume de recursos, mas da articulação\". As erradas contradizem o texto ou extrapolam.",
+  "artigo": "Ficha PT, item 1",
+  "origem": "11-021",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-022",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Concordância verbal",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T05",
+  "enunciado": "Em \"A falta de articulação entre carreira, formação, apoio no serviço e avaliação é um entrave\", o verbo \"é\" está no singular porque concorda com:",
+  "alternativas": {
+   "A": "\"articulação\".",
+   "B": "\"carreira, formação, apoio no serviço e avaliação\".",
+   "C": "\"falta\", núcleo do sujeito.",
+   "D": "\"entrave\".",
+   "E": "\"o Brasil\"."
+  },
+  "correta": "C",
+  "explicacao": "O núcleo do sujeito é \"falta\"; os termos enumerados apenas a especificam. Por isso não se diz \"são um entrave\".",
+  "artigo": "Ficha PT, item 6",
+  "origem": "11-022",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-023",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Conjunções e orações",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T05",
+  "enunciado": "Mantêm-se o sentido e a correção do primeiro parágrafo se o segmento \"mesmo diante da ampliação de cursos e normas nacionais\" for substituído por:",
+  "alternativas": {
+   "A": "porque houve ampliação de cursos e normas nacionais.",
+   "B": "para que haja ampliação de cursos e normas nacionais.",
+   "C": "à medida que se ampliam cursos e normas nacionais.",
+   "D": "conforme se ampliaram cursos e normas nacionais.",
+   "E": "ainda que tenha havido ampliação de cursos e normas nacionais."
+  },
+  "correta": "E",
+  "explicacao": "\"Mesmo diante de\" tem valor concessivo: apesar da ampliação, o entrave continua. Equivale a ainda que, embora, mesmo que. As demais são causal, final, proporcional e conformativa.",
+  "artigo": "Ficha PT, item 12",
+  "origem": "11-023",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-024",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Classes de palavras - que",
+  "tags": [
+   "conceito",
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": "T05",
+  "enunciado": "No terceiro parágrafo, em \"o documento conclui que o sucesso dos sistemas educacionais não depende [...]\", o \"que\" é:",
+  "alternativas": {
+   "A": "pronome relativo, retomando \"o documento\".",
+   "B": "conjunção integrante, introduzindo oração que completa o sentido de \"conclui\".",
+   "C": "conjunção explicativa, equivalente a \"pois\".",
+   "D": "parte da locução final \"para que\".",
+   "E": "pronome relativo, retomando \"sistemas educacionais\"."
+  },
+  "correta": "B",
+  "explicacao": "O \"que\" inicia a oração que é o objeto de \"conclui\" (o documento conclui isto): conjunção integrante, como em \"Sei que virá\". No mesmo parágrafo, em \"estudo [...] que compara\", o \"que\" é relativo.",
+  "artigo": "Ficha PT, itens 11 e 12",
+  "origem": "11-024",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-025",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Coesão - referência",
+  "tags": [
+   "interpretação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T05",
+  "enunciado": "No início do segundo parágrafo, a expressão \"O diagnóstico\" retoma:",
+  "alternativas": {
+   "A": "o nome do Instituto Unibanco.",
+   "B": "a constatação, feita no parágrafo anterior, de que a falta de articulação é um entrave ao desenvolvimento dos diretores.",
+   "C": "a lista dos oito sistemas educacionais comparados.",
+   "D": "a ampliação de cursos e normas nacionais.",
+   "E": "o título do estudo chileno."
+  },
+  "correta": "B",
+  "explicacao": "\"O diagnóstico\" resume e retoma o que foi dito no primeiro parágrafo: recurso de coesão por palavra de sentido geral.",
+  "artigo": "Ficha PT, item 5",
+  "origem": "11-025",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-026",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Conjunções",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": "T06",
+  "enunciado": "O primeiro parágrafo (\"Embora seja cada vez mais comum no dia a dia, muitos ainda desconhecem o que é IA\") mantém o sentido se \"Embora\" for substituído por:",
+  "alternativas": {
+   "A": "Porque.",
+   "B": "Para que.",
+   "C": "Se.",
+   "D": "Ainda que.",
+   "E": "Conforme."
+  },
+  "correta": "D",
+  "explicacao": "Embora = ainda que = conquanto (concessivas). As demais trocariam o sentido para causa, condição, finalidade ou conformidade.",
+  "artigo": "Ficha PT, itens 11 e 12",
+  "origem": "11-026",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-027",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Pontuação",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": "T06",
+  "enunciado": "Considerando a norma-padrão, sobre a vírgula em \"Já a parcela dos que dizem não entender o termo IA, caiu de 46%\", é correto afirmar:",
+  "alternativas": {
+   "A": "separa indevidamente o sujeito do verbo.",
+   "B": "isola um aposto explicativo.",
+   "C": "é obrigatória, por marcar adjunto adverbial longo deslocado.",
+   "D": "isola um vocativo.",
+   "E": "marca a elipse do verbo."
+  },
+  "correta": "A",
+  "explicacao": "O sujeito é \"a parcela dos que dizem não entender o termo IA\" e o verbo é \"caiu\". Na ordem direta, não se separa o sujeito do verbo por vírgula.",
+  "artigo": "Ficha PT, item 9",
+  "origem": "11-027",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-028",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Interpretação",
+  "tags": [
+   "interpretação",
+   "cálculo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T06",
+  "enunciado": "Com base nos dados do texto, é correto afirmar:",
+  "alternativas": {
+   "A": "a maioria dos indivíduos da Classe DE diz entender o que é a tecnologia.",
+   "B": "o percentual dos que já ouviram falar de IA diminuiu de 2025 para este ano.",
+   "C": "entre quem tem ensino superior, o índice de entendimento é mais que o dobro do registrado entre quem tem apenas o ensino fundamental.",
+   "D": "o avanço da IA ocorre de forma homogênea entre as classes sociais.",
+   "E": "o percentual dos que dizem não entender o termo IA aumentou para 46%."
+  },
+  "correta": "C",
+  "explicacao": "83% contra 37%: mais que o dobro. Na Classe DE são 44% (não é maioria); quem ouviu falar subiu de 82% para 91%; o texto diz que o avanço é desigual; quem não entende caiu de 46% para 39%.",
+  "artigo": "Ficha PT, item 1",
+  "origem": "11-028",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-029",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Conjunções",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T06",
+  "enunciado": "Em \"Segundo o levantamento, o avanço da IA, no entanto, é desigual\", a expressão \"no entanto\" pode ser substituída, sem alteração de sentido, por:",
+  "alternativas": {
+   "A": "portanto.",
+   "B": "pois.",
+   "C": "por isso.",
+   "D": "conforme.",
+   "E": "contudo."
+  },
+  "correta": "E",
+  "explicacao": "\"No entanto\" é adversativa: equivale a mas, porém, contudo, todavia, entretanto. Portanto e por isso são conclusivas; pois, explicativa; conforme, conformativa.",
+  "artigo": "Ficha PT, item 11",
+  "origem": "11-029",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-030",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Concordância verbal",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": "T06",
+  "enunciado": "Em \"Entre os indivíduos da Classe AB, 78% dizem entender o que é a tecnologia\", a forma verbal no plural:",
+  "alternativas": {
+   "A": "está errada, pois o verbo deve ficar sempre no singular com porcentagem.",
+   "B": "concorda com \"Classe AB\".",
+   "C": "indica sujeito indeterminado.",
+   "D": "concorda com \"a tecnologia\".",
+   "E": "concorda com o número percentual, o que a norma admite."
+  },
+  "correta": "E",
+  "explicacao": "Com porcentagem, o verbo concorda com o número ou com o especificador. \"78%\" é plural, e o especificador (\"dos indivíduos\") também.",
+  "artigo": "Ficha PT, item 6",
+  "origem": "11-030",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-031",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Porquês",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Assinale a alternativa em que o emprego da forma do \"porquê\" está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "Não entendi porque a sessão foi adiada.",
+   "B": "Os deputados não votaram, por quê?",
+   "C": "Ninguém explicou o por quê do atraso.",
+   "D": "Ele faltou por que estava doente.",
+   "E": "Por quê a reunião foi cancelada?"
+  },
+  "correta": "B",
+  "explicacao": "No fim da frase, \"por quê\" com acento. A: pergunta indireta (= por qual motivo) pede \"por que\". C: substantivo pede \"porquê\". D: explicação pede \"porque\". E: pergunta no início pede \"por que\".",
+  "artigo": "Ficha PT, item 3",
+  "origem": "11-031",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-032",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Porquês",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Este é o caminho por que passam os barcos\", a forma \"por que\" equivale a:",
+  "alternativas": {
+   "A": "por qual motivo.",
+   "B": "pois.",
+   "C": "pelo qual.",
+   "D": "o motivo.",
+   "E": "para que."
+  },
+  "correta": "C",
+  "explicacao": "\"Por que\" separado também equivale a \"pelo qual\" (preposição + pronome relativo).",
+  "artigo": "Ficha PT, item 3",
+  "origem": "11-032",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-033",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Acentuação",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "De acordo com o Acordo Ortográfico de 2009, todas as palavras estão corretamente grafadas em:",
+  "alternativas": {
+   "A": "idéia, vôo, herói.",
+   "B": "assembléia, enjoo, papéis.",
+   "C": "ideia, voo, heroico.",
+   "D": "jibóia, leem, céu.",
+   "E": "heróico, crêem, baú."
+  },
+  "correta": "C",
+  "explicacao": "Sem acento: ditongos abertos ÉI e ÓI em paroxítonas (ideia, assembleia, heroico, jiboia) e hiatos OO e EE (voo, enjoo, leem, creem). Continuam com acento herói, papéis e céu (oxítonas e monossílabos).",
+  "artigo": "Ficha PT, item 2",
+  "origem": "11-033",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-034",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Hífen",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Está correta a grafia de todas as palavras em:",
+  "alternativas": {
+   "A": "micro-ondas, autoestima, antirrábico.",
+   "B": "microondas, auto-estima, anti-rábico.",
+   "C": "micro-ondas, auto-estima, contra-senso.",
+   "D": "microondas, autoestima, contrassenso.",
+   "E": "micro-ondas, extra-oficial, antirrábico."
+  },
+  "correta": "A",
+  "explicacao": "Vogal igual: hífen (micro-ondas). Vogal diferente: junto (autoestima, extraoficial). Prefixo + R ou S: dobra (antirrábico, contrassenso).",
+  "artigo": "Ficha PT, item 2",
+  "origem": "11-034",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-035",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Parônimos",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Assinale a alternativa em que a palavra destacada está empregada adequadamente.",
+  "alternativas": {
+   "A": "O deputado foi preso em fragrante.",
+   "B": "A Mesa decidiu RETIFICAR a ata, corrigindo o nome do relator.",
+   "C": "O juiz expediu o mandato de prisão.",
+   "D": "O servidor infligiu o regimento ao faltar à sessão.",
+   "E": "O jurista iminente proferiu a palestra."
+  },
+  "correta": "B",
+  "explicacao": "Retificar = corrigir. Em flagrante (não fragrante, perfumado); mandado (ordem judicial); infringir (violar); eminente (importante).",
+  "artigo": "Ficha PT, item 5",
+  "origem": "11-035",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-036",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Homônimos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Preenchem corretamente as lacunas de \"A ____ solene foi aberta; o ____ demográfico do IBGE foi apresentado; a Câmara decidiu ____ o mandato do vereador\":",
+  "alternativas": {
+   "A": "seção, senso, caçar.",
+   "B": "cessão, censo, cassar.",
+   "C": "sessão, senso, caçar.",
+   "D": "seção, censo, cassar.",
+   "E": "sessão, censo, cassar."
+  },
+  "correta": "E",
+  "explicacao": "Sessão (reunião); censo (recenseamento); cassar (anular). Seção é divisão; cessão é ato de ceder; senso é juízo; caçar é perseguir animais.",
+  "artigo": "Ficha PT, item 5",
+  "origem": "11-036",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-037",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Semântica",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Em \"Os moradores compraram uma rabeta. A embarcação foi entregue ontem\", o termo \"embarcação\" retoma \"rabeta\" como seu:",
+  "alternativas": {
+   "A": "hiperônimo.",
+   "B": "hipônimo.",
+   "C": "antônimo.",
+   "D": "parônimo.",
+   "E": "homônimo."
+  },
+  "correta": "A",
+  "explicacao": "Hiperônimo é o termo de sentido geral (embarcação) que retoma o específico (rabeta, hipônimo). É recurso de coesão.",
+  "artigo": "Ficha PT, item 5",
+  "origem": "11-037",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-038",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"A maré suspirou quando a lua apareceu\", há:",
+  "alternativas": {
+   "A": "metonímia.",
+   "B": "eufemismo.",
+   "C": "catacrese.",
+   "D": "prosopopeia.",
+   "E": "antítese."
+  },
+  "correta": "D",
+  "explicacao": "Prosopopeia: dar ações humanas a seres não humanos (a maré \"suspira\").",
+  "artigo": "Ficha PT, item 13",
+  "origem": "11-038",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-039",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Li Dalcídio Jurandir durante as férias\", a figura de linguagem é:",
+  "alternativas": {
+   "A": "metáfora.",
+   "B": "metonímia.",
+   "C": "hipérbole.",
+   "D": "sinestesia.",
+   "E": "ironia."
+  },
+  "correta": "B",
+  "explicacao": "Metonímia: troca de um termo por outro relacionado (o autor pela obra).",
+  "artigo": "Ficha PT, item 13",
+  "origem": "11-039",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-040",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Associe e assinale a alternativa correta: \"Ele partiu ontem\" (no sentido de morreu); \"Chorei um rio\"; \"voz doce\".",
+  "alternativas": {
+   "A": "Eufemismo, metáfora e prosopopeia.",
+   "B": "Ironia, hipérbole e metonímia.",
+   "C": "Eufemismo, hipérbole e catacrese.",
+   "D": "Metonímia, hipérbole e sinestesia.",
+   "E": "Eufemismo, hipérbole e sinestesia."
+  },
+  "correta": "E",
+  "explicacao": "Eufemismo (suavização), hipérbole (exagero) e sinestesia (mistura de sentidos: audição e paladar).",
+  "artigo": "Ficha PT, item 13",
+  "origem": "11-040",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-041",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Discurso direto e indireto",
+  "tags": [
+   "reescrita"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Transpondo para o discurso indireto a frase \"O presidente afirmou: 'Amanhã votaremos o projeto aqui'\", obtém-se, de acordo com a norma-padrão:",
+  "alternativas": {
+   "A": "O presidente afirmou que amanhã votaremos o projeto aqui.",
+   "B": "O presidente afirmou que amanhã votariam o projeto lá.",
+   "C": "O presidente afirmou que no dia seguinte votarão o projeto aqui.",
+   "D": "O presidente afirmou que no dia seguinte votariam o projeto ali.",
+   "E": "O presidente afirmou que na véspera votariam o projeto ali."
+  },
+  "correta": "D",
+  "explicacao": "Futuro do presente (votaremos) vira futuro do pretérito (votariam); amanhã vira no dia seguinte; aqui vira ali/lá; 1ª pessoa vira 3ª.",
+  "artigo": "Ficha PT, item 10",
+  "origem": "11-041",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-042",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Discurso direto e indireto",
+  "tags": [
+   "reescrita"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A secretária disse ao servidor: \"Vá à sala do presidente\". No discurso indireto, a forma correta é:",
+  "alternativas": {
+   "A": "A secretária disse ao servidor que vai à sala do presidente.",
+   "B": "A secretária disse ao servidor que ia à sala do presidente.",
+   "C": "A secretária disse ao servidor que irá à sala do presidente.",
+   "D": "A secretária disse ao servidor que fosse à sala do presidente.",
+   "E": "A secretária disse ao servidor que foi à sala do presidente."
+  },
+  "correta": "D",
+  "explicacao": "Imperativo (vá) vira pretérito imperfeito do subjuntivo (que fosse).",
+  "artigo": "Ficha PT, item 10",
+  "origem": "11-042",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-043",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Colocação pronominal",
+  "tags": [
+   "regra-exceção"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Está de acordo com a norma-padrão a colocação do pronome em:",
+  "alternativas": {
+   "A": "Me informaram o resultado da votação.",
+   "B": "Não informaram-me o resultado.",
+   "C": "Far-se-á a leitura da ata na próxima sessão.",
+   "D": "Quem informou-lhe o resultado?",
+   "E": "Os servidores que dedicaram-se ao projeto foram elogiados."
+  },
+  "correta": "C",
+  "explicacao": "Mesóclise com futuro do presente sem palavra atrativa. A: não se inicia frase com oblíquo átono. B, D e E: negação, pronome interrogativo e pronome relativo atraem o pronome (próclise).",
+  "artigo": "Ficha PT, item 8",
+  "origem": "11-043",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-044",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Pontuação",
+  "tags": [
+   "reescrita",
+   "interpretação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Considere: I. \"Os servidores que fizeram o curso foram promovidos.\" II. \"Os servidores, que fizeram o curso, foram promovidos.\" É correto afirmar:",
+  "alternativas": {
+   "A": "em I, todos os servidores foram promovidos.",
+   "B": "as duas frases têm o mesmo sentido.",
+   "C": "em II, a oração adjetiva é restritiva.",
+   "D": "em I, a oração é explicativa e as vírgulas são facultativas.",
+   "E": "em II, entende-se que todos os servidores fizeram o curso e foram promovidos."
+  },
+  "correta": "E",
+  "explicacao": "Com vírgulas, a oração é explicativa: todos fizeram o curso. Sem vírgulas, restritiva: só os que fizeram o curso foram promovidos.",
+  "artigo": "Ficha PT, item 9",
+  "origem": "11-044",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-045",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Conjunções e reescrita",
+  "tags": [
+   "reescrita"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sem alteração de sentido, \"Embora o prazo fosse curto, a comissão concluiu o relatório\" pode ser reescrita como:",
+  "alternativas": {
+   "A": "Ainda que o prazo fosse curto, a comissão concluiu o relatório.",
+   "B": "Porque o prazo era curto, a comissão concluiu o relatório.",
+   "C": "Como o prazo era curto, a comissão concluiu o relatório.",
+   "D": "O prazo era curto, portanto a comissão concluiu o relatório.",
+   "E": "Se o prazo fosse curto, a comissão concluiria o relatório."
+  },
+  "correta": "A",
+  "explicacao": "Embora = ainda que = conquanto (concessivas). Porque e como iniciam causa; portanto é conclusiva; se é condicional.",
+  "artigo": "Ficha PT, itens 11 e 12",
+  "origem": "11-045",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-046",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Ele gosta de açaí; ela, de cupuaçu\", a omissão do verbo \"gosta\", já expresso antes, caracteriza:",
+  "alternativas": {
+   "A": "zeugma.",
+   "B": "elipse de termo não mencionado.",
+   "C": "pleonasmo.",
+   "D": "assíndeto.",
+   "E": "catacrese."
+  },
+  "correta": "A",
+  "explicacao": "Zeugma é a omissão de termo JÁ DITO antes. Elipse, em sentido estrito, omite termo que apenas se subentende.",
+  "artigo": "Ficha PT, itens 13 e 17",
+  "origem": "11-046",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-047",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"E corre, e grita, e chora, e implora\", a repetição da conjunção \"e\" constitui:",
+  "alternativas": {
+   "A": "assíndeto.",
+   "B": "anáfora.",
+   "C": "polissíndeto.",
+   "D": "gradação.",
+   "E": "hipérbato."
+  },
+  "correta": "C",
+  "explicacao": "Polissíndeto: repetição de conjunção. Assíndeto é a ausência dela (\"Vim, vi, venci\").",
+  "artigo": "Ficha PT, itens 13 e 17",
+  "origem": "11-047",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-048",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Vim, vi, venci\", a figura de linguagem predominante é:",
+  "alternativas": {
+   "A": "assíndeto.",
+   "B": "polissíndeto.",
+   "C": "pleonasmo.",
+   "D": "silepse.",
+   "E": "onomatopeia."
+  },
+  "correta": "A",
+  "explicacao": "Assíndeto: orações coordenadas sem conjunção.",
+  "artigo": "Ficha PT, itens 13 e 17",
+  "origem": "11-048",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-049",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Em \"Vossa Excelência está cansado\", dito a um deputado, a concordância do adjetivo com o sexo da pessoa, e não com a forma gramatical feminina do pronome de tratamento, é exemplo de:",
+  "alternativas": {
+   "A": "silepse de gênero.",
+   "B": "silepse de número.",
+   "C": "zeugma.",
+   "D": "hipérbato.",
+   "E": "metonímia."
+  },
+  "correta": "A",
+  "explicacao": "Silepse: concordância com a ideia, não com a palavra. Aqui, de gênero.",
+  "artigo": "Ficha PT, itens 13 e 17",
+  "origem": "11-049",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-050",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "As expressões \"pé da mesa\" e \"braço da cadeira\" são exemplos de:",
+  "alternativas": {
+   "A": "metonímia.",
+   "B": "eufemismo.",
+   "C": "prosopopeia.",
+   "D": "catacrese.",
+   "E": "sinestesia."
+  },
+  "correta": "D",
+  "explicacao": "Catacrese: metáfora desgastada, usada por falta de palavra própria.",
+  "artigo": "Ficha PT, itens 13 e 17",
+  "origem": "11-050",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-051",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Lutou, sofreu, chorou, venceu\", a sequência de ações em ordem crescente de intensidade configura:",
+  "alternativas": {
+   "A": "gradação.",
+   "B": "antítese.",
+   "C": "paradoxo.",
+   "D": "ironia.",
+   "E": "catacrese."
+  },
+  "correta": "A",
+  "explicacao": "Gradação: ideias em ordem crescente ou decrescente.",
+  "artigo": "Ficha PT, itens 13 e 17",
+  "origem": "11-051",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-052",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Ouviram do Ipiranga as margens plácidas\", a inversão da ordem direta da frase é chamada de:",
+  "alternativas": {
+   "A": "anáfora.",
+   "B": "zeugma.",
+   "C": "silepse.",
+   "D": "polissíndeto.",
+   "E": "hipérbato."
+  },
+  "correta": "E",
+  "explicacao": "Hipérbato: inversão da ordem direta (ordem direta: As margens plácidas do Ipiranga ouviram).",
+  "artigo": "Ficha PT, itens 13 e 17",
+  "origem": "11-052",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-053",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Assinale a alternativa em que há comparação, e não metáfora.",
+  "alternativas": {
+   "A": "\"Aquele servidor é uma máquina.\"",
+   "B": "\"O rio é uma estrada.\"",
+   "C": "\"Sua voz era veludo.\"",
+   "D": "\"O plenário virou um campo de batalha.\"",
+   "E": "\"O rio é como uma estrada para os ribeirinhos.\""
+  },
+  "correta": "E",
+  "explicacao": "Comparação tem conectivo (como, tal qual); metáfora é a comparação implícita, sem conectivo.",
+  "artigo": "Ficha PT, itens 13 e 17",
+  "origem": "11-053",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-054",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Figuras de linguagem",
+  "tags": [
+   "interpretação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Considere: I. \"Vi com meus próprios olhos.\" II. \"É pau, é pedra, é o fim do caminho.\" III. \"O tic-tac do relógio não deixava ninguém dormir.\" As figuras são, respectivamente:",
+  "alternativas": {
+   "A": "pleonasmo, anáfora e onomatopeia.",
+   "B": "pleonasmo, gradação e sinestesia.",
+   "C": "hipérbole, anáfora e onomatopeia.",
+   "D": "pleonasmo, polissíndeto e prosopopeia.",
+   "E": "eufemismo, anáfora e onomatopeia."
+  },
+  "correta": "A",
+  "explicacao": "Pleonasmo (repetição de ideia com ênfase), anáfora (repetição no início) e onomatopeia (imita som).",
+  "artigo": "Ficha PT, itens 13 e 17",
+  "origem": "11-054",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-055",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - sujeito",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Precisa-se de técnicos legislativos\", o sujeito é classificado como:",
+  "alternativas": {
+   "A": "simples.",
+   "B": "oculto.",
+   "C": "indeterminado.",
+   "D": "composto.",
+   "E": "inexistente (oração sem sujeito)."
+  },
+  "correta": "C",
+  "explicacao": "Verbo transitivo indireto + SE: índice de indeterminação do sujeito, verbo no singular.",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-055",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-056",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - sujeito",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Há oração sem sujeito em:",
+  "alternativas": {
+   "A": "Existem muitos projetos em tramitação.",
+   "B": "Os deputados chegaram cedo.",
+   "C": "Votamos o projeto ontem.",
+   "D": "Roubaram o barco do pescador.",
+   "E": "Há muitos projetos em tramitação."
+  },
+  "correta": "E",
+  "explicacao": "Haver = existir é impessoal: oração sem sujeito. Com \"existir\", \"projetos\" é sujeito. \"Votamos\": sujeito oculto. \"Roubaram\": indeterminado.",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-056",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-057",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - sujeito",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Roubaram os documentos do arquivo\", não havendo referente para o verbo no contexto, o sujeito é:",
+  "alternativas": {
+   "A": "oculto.",
+   "B": "indeterminado.",
+   "C": "simples.",
+   "D": "composto.",
+   "E": "inexistente."
+  },
+  "correta": "B",
+  "explicacao": "Verbo na 3ª pessoa do plural sem referente: sujeito indeterminado.",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-057",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-058",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - predicado",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Em \"Os deputados saíram satisfeitos da sessão\", o predicado é:",
+  "alternativas": {
+   "A": "verbal, pois só há verbo de ação.",
+   "B": "nominal, pois \"satisfeitos\" é predicativo.",
+   "C": "verbo-nominal, com verbo de ação e predicativo do sujeito.",
+   "D": "nominal, com verbo de ligação.",
+   "E": "verbal, e \"satisfeitos\" é adjunto adverbial."
+  },
+  "correta": "C",
+  "explicacao": "Dois núcleos: \"saíram\" (ação) e \"satisfeitos\" (predicativo do sujeito).",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-058",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-059",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - predicado",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"A sessão permaneceu tensa até o fim\", o termo \"tensa\" exerce a função de:",
+  "alternativas": {
+   "A": "objeto direto.",
+   "B": "adjunto adnominal.",
+   "C": "adjunto adverbial de modo.",
+   "D": "predicativo do sujeito.",
+   "E": "complemento nominal."
+  },
+  "correta": "D",
+  "explicacao": "\"Permanecer\" é verbo de ligação; \"tensa\" é predicativo do sujeito (predicado nominal).",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-059",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-060",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - complementos",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Há complemento nominal, e não adjunto adnominal, no termo destacado em:",
+  "alternativas": {
+   "A": "\"O livro DO SERVIDOR sumiu.\"",
+   "B": "\"A casa DE MADEIRA foi reformada.\"",
+   "C": "\"A defesa DA AMAZÔNIA é urgente.\"",
+   "D": "\"O barco DE PEDRO afundou.\"",
+   "E": "\"A chegada DOS DEPUTADOS atrasou.\""
+  },
+  "correta": "C",
+  "explicacao": "\"Da Amazônia\" tem sentido passivo (a Amazônia é defendida): complemento nominal. Posse (do servidor, de Pedro), matéria (de madeira) e agente (os deputados chegam) são adjuntos adnominais.",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-060",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-061",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - complementos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"O parecer foi favorável à proposta\", o termo \"à proposta\" é:",
+  "alternativas": {
+   "A": "adjunto adnominal.",
+   "B": "objeto indireto.",
+   "C": "agente da passiva.",
+   "D": "complemento nominal.",
+   "E": "adjunto adverbial."
+  },
+  "correta": "D",
+  "explicacao": "Completa o adjetivo \"favorável\", e termo que completa adjetivo é sempre complemento nominal.",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-061",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-062",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - complementos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Entreguei-lhe o ofício\", os termos \"lhe\" e \"o ofício\" são, respectivamente:",
+  "alternativas": {
+   "A": "objeto indireto e objeto direto.",
+   "B": "objeto direto e objeto indireto.",
+   "C": "objeto direto e adjunto adnominal.",
+   "D": "complemento nominal e objeto direto.",
+   "E": "sujeito e objeto direto."
+  },
+  "correta": "A",
+  "explicacao": "\"Lhe\" é objeto indireto (entregar algo A alguém); \"o ofício\" é objeto direto.",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-062",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-063",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - aposto e vocativo",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Senhor Presidente, Belém, capital do Pará, sediará o encontro\", os termos \"Senhor Presidente\" e \"capital do Pará\" são, respectivamente:",
+  "alternativas": {
+   "A": "aposto e vocativo.",
+   "B": "vocativo e aposto.",
+   "C": "sujeito e aposto.",
+   "D": "vocativo e predicativo.",
+   "E": "sujeito e vocativo."
+  },
+  "correta": "B",
+  "explicacao": "Vocativo: chamamento, sem relação sintática. Aposto: explica outro termo (Belém).",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-063",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-064",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Sintaxe - predicativo do objeto",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Em \"A Mesa considerou o requerimento inválido\", o termo \"inválido\" é:",
+  "alternativas": {
+   "A": "adjunto adnominal.",
+   "B": "predicativo do sujeito.",
+   "C": "objeto direto.",
+   "D": "adjunto adverbial.",
+   "E": "predicativo do objeto."
+  },
+  "correta": "E",
+  "explicacao": "Qualifica o objeto \"o requerimento\" por meio do verbo: predicativo do objeto.",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-064",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-065",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Vozes verbais",
+  "tags": [
+   "reescrita"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Passando para a voz passiva analítica a frase \"Os deputados aprovaram o projeto\", obtém-se:",
+  "alternativas": {
+   "A": "O projeto é aprovado pelos deputados.",
+   "B": "O projeto foi aprovado pelos deputados.",
+   "C": "O projeto era aprovado pelos deputados.",
+   "D": "Aprovou-se o projeto pelos deputados.",
+   "E": "O projeto tinha sido aprovado pelos deputados."
+  },
+  "correta": "B",
+  "explicacao": "O verbo \"ser\" fica no tempo do verbo da ativa: aprovaram (pretérito perfeito) → foi aprovado. O objeto direto vira sujeito; o sujeito vira agente da passiva.",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-065",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-066",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Vozes verbais",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"O projeto foi aprovado pelos deputados\", o termo \"pelos deputados\" exerce a função de:",
+  "alternativas": {
+   "A": "objeto indireto.",
+   "B": "adjunto adverbial de causa.",
+   "C": "complemento nominal.",
+   "D": "agente da passiva.",
+   "E": "sujeito."
+  },
+  "correta": "D",
+  "explicacao": "Agente da passiva: quem pratica a ação na voz passiva, introduzido por \"por\".",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-066",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-067",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Vozes verbais",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "NÃO admite transposição para a voz passiva, na norma-padrão, a oração:",
+  "alternativas": {
+   "A": "A comissão analisou o processo.",
+   "B": "O servidor obedeceu ao regimento.",
+   "C": "A Mesa publicou o edital.",
+   "D": "Os técnicos revisaram as atas.",
+   "E": "O plenário rejeitou a emenda."
+  },
+  "correta": "B",
+  "explicacao": "Só verbo transitivo direto vai para a passiva. \"Obedecer\" é transitivo indireto (obedecer A).",
+  "artigo": "Ficha PT, item 15",
+  "origem": "11-067",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-068",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Pronomes relativos",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Está de acordo com a norma-padrão o emprego do pronome relativo em:",
+  "alternativas": {
+   "A": "O servidor cujo o processo foi arquivado recorreu.",
+   "B": "O ano onde a lei foi aprovada foi 2015.",
+   "C": "Esta é a lei sobre a qual falamos ontem.",
+   "D": "O cargo que aspiro exige nível superior.",
+   "E": "O filme que assisti era longo."
+  },
+  "correta": "C",
+  "explicacao": "A: cujo não admite artigo depois. B: onde só para lugar; use \"em que\". D e E: a preposição do verbo vem antes do relativo (a que aspiro; a que assisti).",
+  "artigo": "Ficha PT, item 16",
+  "origem": "11-068",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-069",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Pronomes relativos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na frase \"A cidade ____ nasci fica às margens do rio, e o servidor ____ relatório foi elogiado é paraense\", as lacunas são preenchidas corretamente por:",
+  "alternativas": {
+   "A": "que e cujo o.",
+   "B": "onde e cujo.",
+   "C": "onde e que o.",
+   "D": "em que e do qual o.",
+   "E": "aonde e cujo."
+  },
+  "correta": "B",
+  "explicacao": "Onde: lugar físico. Cujo: posse, sem artigo depois.",
+  "artigo": "Ficha PT, item 16",
+  "origem": "11-069",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-070",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Tipologia textual",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O texto que orienta o leitor a agir, com predomínio de verbos no imperativo, como manuais, receitas e instruções de editais, é do tipo:",
+  "alternativas": {
+   "A": "narrativo.",
+   "B": "descritivo.",
+   "C": "dissertativo-argumentativo.",
+   "D": "injuntivo.",
+   "E": "expositivo."
+  },
+  "correta": "D",
+  "explicacao": "Injunção (instrucional): orienta a ação, com imperativo.",
+  "artigo": "Ficha PT, item 16",
+  "origem": "11-070",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-071",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Tipologia textual",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre gênero e tipo textual, é correto afirmar:",
+  "alternativas": {
+   "A": "ofício, crônica e notícia são tipos textuais.",
+   "B": "narração e descrição são gêneros textuais.",
+   "C": "um mesmo gênero não pode conter mais de um tipo textual.",
+   "D": "a dissertação expositiva defende obrigatoriamente uma tese.",
+   "E": "gênero é a forma concreta do texto, e tipo é a estrutura predominante, como narrar, descrever ou argumentar."
+  },
+  "correta": "E",
+  "explicacao": "Ofício, crônica e notícia são gêneros; narração, descrição e argumentação são tipos. A expositiva informa sem defender tese.",
+  "artigo": "Ficha PT, item 16",
+  "origem": "11-071",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-072",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Discurso indireto livre",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "\"Maria olhou o rio escuro. Como ia atravessar com aquela chuva? Esperaria o barco da tarde.\" No trecho, a pergunta revela o pensamento da personagem sem verbo de elocução e sem marcas gráficas de fala. Trata-se de:",
+  "alternativas": {
+   "A": "discurso direto.",
+   "B": "discurso indireto.",
+   "C": "discurso indireto livre.",
+   "D": "função fática.",
+   "E": "descrição objetiva."
+  },
+  "correta": "C",
+  "explicacao": "Discurso indireto livre: mistura a voz do narrador e a da personagem, sem \"disse\" ou \"pensou\" e sem aspas.",
+  "artigo": "Ficha PT, item 16",
+  "origem": "11-072",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-073",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Coesão e coerência",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre coesão e coerência, é correto afirmar:",
+  "alternativas": {
+   "A": "coesão e coerência são sinônimos.",
+   "B": "um texto pode ser coeso e, ainda assim, incoerente.",
+   "C": "coerência é a ligação entre as palavras por meio de conjunções.",
+   "D": "a elipse prejudica a coesão do texto.",
+   "E": "um texto coerente precisa ter conjunções em todas as frases."
+  },
+  "correta": "B",
+  "explicacao": "Coesão: ligação entre as partes (pronomes, conjunções, elipse). Coerência: sentido lógico do todo. Um texto bem amarrado pode conter contradição.",
+  "artigo": "Ficha PT, item 16",
+  "origem": "11-073",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-074",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Coesão e coerência",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"Os deputados chegaram cedo; os senadores, à tarde\", o mecanismo de coesão empregado na segunda oração é a:",
+  "alternativas": {
+   "A": "repetição.",
+   "B": "substituição por pronome.",
+   "C": "hiperonímia.",
+   "D": "elipse do verbo.",
+   "E": "sinonímia."
+  },
+  "correta": "D",
+  "explicacao": "O verbo \"chegaram\" é omitido (elipse), e a vírgula marca a omissão.",
+  "artigo": "Ficha PT, item 16",
+  "origem": "11-074",
+  "cargo": "comum"
+ },
+ {
+  "id": "PT-075",
+  "ficha": "PT",
+  "bloco": "Português",
+  "assunto": "Significação contextual",
+  "tags": [
+   "interpretação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em \"O deputado é uma voz respeitada na Assembleia\", a palavra \"voz\" foi empregada em sentido:",
+  "alternativas": {
+   "A": "denotativo, significando som produzido pelas cordas vocais.",
+   "B": "técnico, significando timbre.",
+   "C": "denotativo, significando direito de voto.",
+   "D": "conotativo, significando grito.",
+   "E": "conotativo, significando pessoa com opinião influente."
+  },
+  "correta": "E",
+  "explicacao": "Sentido figurado (conotação): \"voz\" representa a pessoa e sua influência.",
+  "artigo": "Ficha PT, item 5",
+  "origem": "11-075",
+  "cargo": "comum"
+ }
+]

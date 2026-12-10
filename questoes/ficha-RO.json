@@ -1,0 +1,219 @@
+[
+ {
+  "id": "RO-001",
+  "ficha": "RO",
+  "bloco": "Português",
+  "assunto": "Redação oficial - fechos",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Manual de Redação da Presidência da República, o fecho \"Respeitosamente\" é empregado para:",
+  "alternativas": {
+   "A": "autoridades de mesma hierarquia.",
+   "B": "particulares.",
+   "C": "autoridades de hierarquia superior, inclusive o Presidente da República.",
+   "D": "subordinados.",
+   "E": "qualquer destinatário, por ser o fecho padrão."
+  },
+  "correta": "C",
+  "explicacao": "\"Respeitosamente\": hierarquia superior (inclusive o Presidente). \"Atenciosamente\": mesma hierarquia ou inferior. Comunicações assinadas pelo Presidente não têm fecho.",
+  "artigo": "Manual de Redação da Presidência, 3ª ed., 2018",
+  "origem": "09-001",
+  "cargo": "comum"
+ },
+ {
+  "id": "RO-002",
+  "ficha": "RO",
+  "bloco": "Português",
+  "assunto": "Redação oficial - tratamento",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em ofício dirigido a um Deputado Estadual, o vocativo adequado é:",
+  "alternativas": {
+   "A": "Excelentíssimo Senhor Deputado.",
+   "B": "Senhor Deputado.",
+   "C": "Ilustríssimo Senhor Deputado.",
+   "D": "Digníssimo Deputado.",
+   "E": "Magnífico Deputado."
+  },
+  "correta": "B",
+  "explicacao": "\"Excelentíssimo Senhor\" só para chefes de Poder. Demais autoridades tratadas por Vossa Excelência: Senhor + cargo. \"Ilustríssimo\" e \"Digníssimo\" foram abolidos em 2018; \"Magnífico\" é para Reitor.",
+  "artigo": "Manual de Redação, 2018",
+  "origem": "09-002",
+  "cargo": "comum"
+ },
+ {
+  "id": "RO-003",
+  "ficha": "RO",
+  "bloco": "Português",
+  "assunto": "Redação oficial - concordância",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Está correta a concordância em:",
+  "alternativas": {
+   "A": "Vossa Excelência deveis comparecer à sessão.",
+   "B": "Vossa Excelência deve comparecer à sessão com vossos assessores.",
+   "C": "Vossa Excelência devem comparecer à sessão.",
+   "D": "Vossa Excelência está atarefado, Senhora Deputada.",
+   "E": "Vossa Excelência deve comparecer à sessão com seus assessores."
+  },
+  "correta": "E",
+  "explicacao": "Pronome de tratamento leva verbo e possessivos para a 3ª pessoa (deve, seus). O adjetivo concorda com o sexo da pessoa: para uma Deputada, \"atarefada\".",
+  "artigo": "Manual de Redação, 2018",
+  "origem": "09-003",
+  "cargo": "comum"
+ },
+ {
+  "id": "RO-004",
+  "ficha": "RO",
+  "bloco": "Português",
+  "assunto": "Redação oficial - padrão ofício",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre o padrão ofício adotado pelo Manual de Redação de 2018, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "Ofício, memorando e aviso foram unificados, usando-se apenas \"ofício\".",
+   "B": "A exposição de motivos e a mensagem continuam com forma própria.",
+   "C": "O local e a data ficam à direita, por extenso, com ponto final.",
+   "D": "O e-mail é aceito como comunicação oficial.",
+   "E": "O memorando continua sendo o documento próprio para comunicações internas."
+  },
+  "correta": "E",
+  "explicacao": "Desde 2018 o memorando virou ofício, inclusive nas comunicações internas. Para ter valor documental, o e-mail precisa de certificação digital.",
+  "artigo": "Manual de Redação, 2018",
+  "origem": "09-004",
+  "cargo": "comum"
+ },
+ {
+  "id": "RO-005",
+  "ficha": "RO",
+  "bloco": "Português",
+  "assunto": "Redação oficial - formatação",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Pelo Manual de Redação de 2018, as margens do documento no padrão ofício são:",
+  "alternativas": {
+   "A": "esquerda 3 cm, direita 1,5 cm, superior e inferior 2 cm.",
+   "B": "esquerda 2 cm, direita 2 cm, superior e inferior 3 cm.",
+   "C": "esquerda 3 cm, direita 2 cm, superior e inferior 2,5 cm.",
+   "D": "esquerda 2,5 cm, direita 1,5 cm, superior e inferior 2 cm.",
+   "E": "todas de 2,5 cm."
+  },
+  "correta": "A",
+  "explicacao": "Margens: esquerda 3 cm, direita 1,5 cm, superior e inferior 2 cm. Fonte Calibri ou Carlito, corpo 12 no texto, 11 nas citações e 10 nas notas.",
+  "artigo": "Manual de Redação, 2018",
+  "origem": "09-005",
+  "cargo": "comum"
+ },
+ {
+  "id": "RO-006",
+  "ficha": "RO",
+  "bloco": "Português",
+  "assunto": "Redação oficial - atributos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No Manual de Redação, dizer o máximo com o mínimo de palavras, cortando o que sobra, corresponde à:",
+  "alternativas": {
+   "A": "concisão.",
+   "B": "impessoalidade.",
+   "C": "objetividade.",
+   "D": "formalidade.",
+   "E": "coerência."
+  },
+  "correta": "A",
+  "explicacao": "Concisão: o máximo com o mínimo de palavras. Objetividade: ir direto ao assunto principal. Impessoalidade: quem fala é o órgão, sem impressões pessoais.",
+  "artigo": "Manual de Redação, 2018",
+  "origem": "09-016",
+  "cargo": "comum"
+ },
+ {
+  "id": "RO-007",
+  "ficha": "RO",
+  "bloco": "Português",
+  "assunto": "Redação oficial - tratamento",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Assinale a alternativa em que o pronome de tratamento está empregado corretamente.",
+  "alternativas": {
+   "A": "Vossa Excelência o Governador viajou ontem a Soure.",
+   "B": "Sua Excelência o Governador viajou ontem a Soure.",
+   "C": "Comunico a Sua Excelência, Senhor Deputado, que o prazo terminou.",
+   "D": "Vossa Magnificência, Senhor Deputado, receba nossos cumprimentos.",
+   "E": "Vossa Senhoria, Magnífico Reitor, está convidado."
+  },
+  "correta": "B",
+  "explicacao": "Sua: quando se fala sobre a autoridade. Vossa: quando se fala com ela. Magnificência é para Reitor; Deputado é Vossa Excelência.",
+  "artigo": "Manual de Redação, 2018",
+  "origem": "09-017",
+  "cargo": "comum"
+ },
+ {
+  "id": "RO-008",
+  "ficha": "RO",
+  "bloco": "Português",
+  "assunto": "Redação oficial - tratamento",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Manual de Redação de 2018, é correto afirmar:",
+  "alternativas": {
+   "A": "\"Digníssimo\" (DD) continua recomendado para autoridades.",
+   "B": "\"Ilustríssimo\" (Ilmo.) é usado para particulares.",
+   "C": "\"Doutor\" é forma de tratamento obrigatória para bacharéis em Direito.",
+   "D": "\"Doutor\" não é forma de tratamento, mas título acadêmico; \"Digníssimo\" e \"Ilustríssimo\" foram abolidos.",
+   "E": "comunicações assinadas pelo Presidente da República terminam com \"Respeitosamente\"."
+  },
+  "correta": "D",
+  "explicacao": "O Manual de 2018 aboliu DD e Ilmo. \"Doutor\" é título acadêmico. Comunicações assinadas pelo Presidente da República não têm fecho.",
+  "artigo": "Manual de Redação, 2018",
+  "origem": "09-018",
+  "cargo": "comum"
+ },
+ {
+  "id": "RO-009",
+  "ficha": "RO",
+  "bloco": "Português",
+  "assunto": "Padrão ofício",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quanto às partes do documento no padrão ofício, está correto:",
+  "alternativas": {
+   "A": "Identificação: \"Ofício nº 652/2026/SEDUC\", centralizada.",
+   "B": "Local e data: \"Belém, 1 de dezembro de 2026\", à esquerda, sem ponto final.",
+   "C": "Assunto: \"Assunto: Encaminhamento de relatório.\", em negrito, com ponto final.",
+   "D": "Texto: todos os parágrafos numerados, inclusive o primeiro e o fecho.",
+   "E": "Endereçamento: \"Ilustríssimo Senhor\" + nome + cargo."
+  },
+  "correta": "C",
+  "explicacao": "Identificação à esquerda (tipo, número, ano e sigla). Data à direita, por extenso, com ponto final, e dia 1 escrito \"1º\". Parágrafos numerados, exceto o primeiro e o fecho, quando há mais de um assunto. Endereçamento: \"A Sua Excelência o Senhor\" ou \"Ao Senhor\".",
+  "artigo": "Manual de Redação, 2018",
+  "origem": "09-019",
+  "cargo": "comum"
+ }
+]

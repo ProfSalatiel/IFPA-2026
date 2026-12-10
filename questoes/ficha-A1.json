@@ -1,0 +1,269 @@
+[
+ {
+  "id": "A1-001",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Arquivo - três idades",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Os documentos que, encerrado seu uso administrativo, são preservados por seu valor histórico e probatório, sendo inalienáveis e imprescritíveis, compõem o arquivo:",
+  "alternativas": {
+   "A": "corrente.",
+   "B": "intermediário.",
+   "C": "setorial.",
+   "D": "permanente.",
+   "E": "de protocolo."
+  },
+  "correta": "D",
+  "explicacao": "Corrente: uso frequente, no setor. Intermediário: uso pouco frequente, aguarda destinação. Permanente: valor histórico, guarda para sempre, inalienável e imprescritível.",
+  "artigo": "Lei 8.159/1991",
+  "origem": "09-006",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-002",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Arquivo - tabela de temporalidade",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O instrumento que define o prazo de guarda de cada tipo de documento e sua destinação final (eliminação ou guarda permanente) é a:",
+  "alternativas": {
+   "A": "guia de remessa.",
+   "B": "tabela de temporalidade.",
+   "C": "ficha de protocolo.",
+   "D": "planilha de controle.",
+   "E": "aviso de recebimento."
+  },
+  "correta": "B",
+  "explicacao": "Tabela de temporalidade: resulta da avaliação e fixa prazos de guarda e destinação final.",
+  "artigo": "Arquivologia",
+  "origem": "09-007",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-003",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Arquivo - dígito-terminal",
+  "tags": [
+   "pegadinha",
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No método dígito-terminal, o documento número 286.415 será arquivado tendo como grupo primário:",
+  "alternativas": {
+   "A": "28.",
+   "B": "64.",
+   "C": "15.",
+   "D": "86.",
+   "E": "41."
+  },
+  "correta": "C",
+  "explicacao": "Divide-se em pares: 28 - 64 - 15. Lê-se da direita para a esquerda: primário 15, secundário 64, terciário 28.",
+  "artigo": "Métodos de arquivamento",
+  "origem": "09-008",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-004",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Arquivo - métodos",
+  "tags": [
+   "comparação",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "São métodos de arquivamento diretos:",
+  "alternativas": {
+   "A": "numérico simples e dígito-terminal.",
+   "B": "numérico cronológico e ideográfico numérico.",
+   "C": "dígito-terminal e geográfico.",
+   "D": "alfabético e geográfico.",
+   "E": "numérico simples e alfabético."
+  },
+  "correta": "D",
+  "explicacao": "Diretos (sem índice): alfabético, geográfico e variadex. Numéricos (simples, cronológico, dígito-terminal) são indiretos.",
+  "artigo": "Métodos de arquivamento",
+  "origem": "09-009",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-005",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Arquivo - princípios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O princípio segundo o qual documentos de uma mesma origem não devem ser misturados aos de outra origem é o da:",
+  "alternativas": {
+   "A": "proveniência (respeito aos fundos).",
+   "B": "temporalidade.",
+   "C": "universalidade.",
+   "D": "publicidade.",
+   "E": "indivisibilidade."
+  },
+  "correta": "A",
+  "explicacao": "Princípio da proveniência ou respeito aos fundos.",
+  "artigo": "Arquivologia",
+  "origem": "09-010",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-006",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Documentos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A estrutura básica de um relatório compreende:",
+  "alternativas": {
+   "A": "cabeçalho, vocativo e fecho.",
+   "B": "número, data, origem, destino e assunto.",
+   "C": "campos padronizados para preenchimento e instruções.",
+   "D": "linhas e colunas que permitem cálculos.",
+   "E": "introdução (objetivo e período), desenvolvimento (fatos, dados, análise) e conclusão (resultados e recomendações)."
+  },
+  "correta": "E",
+  "explicacao": "Relatório: introdução, desenvolvimento e conclusão, em linguagem impessoal e objetiva. Campos a preencher são do formulário; linhas e colunas, da planilha; número, data, origem e destino, do registro de protocolo.",
+  "artigo": "Documentos e relatórios",
+  "origem": "09-020",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-007",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Arquivo - valores",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O valor que o documento tem para a sociedade e a pesquisa, de natureza histórica, denomina-se valor:",
+  "alternativas": {
+   "A": "primário.",
+   "B": "administrativo.",
+   "C": "probatório imediato.",
+   "D": "corrente.",
+   "E": "secundário."
+  },
+  "correta": "E",
+  "explicacao": "Primário: administrativo, para o órgão que produziu. Secundário: histórico, para a sociedade e a pesquisa.",
+  "artigo": "Arquivologia",
+  "origem": "09-021",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-008",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Arquivo - três idades",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Os documentos de uso pouco frequente, que aguardam o prazo para eliminação ou recolhimento à guarda permanente, ficando em arquivo central ou depósito, integram o arquivo:",
+  "alternativas": {
+   "A": "corrente.",
+   "B": "intermediário.",
+   "C": "permanente.",
+   "D": "setorial.",
+   "E": "histórico."
+  },
+  "correta": "B",
+  "explicacao": "Corrente: uso frequente, no setor. Intermediário: uso pouco frequente, arquivo central, aguarda destinação. Permanente: valor histórico, guarda definitiva.",
+  "artigo": "Lei 8.159/1991",
+  "origem": "09-022",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-009",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Arquivo - gêneros",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Fotografias e desenhos pertencem ao gênero documental:",
+  "alternativas": {
+   "A": "cartográfico.",
+   "B": "textual.",
+   "C": "iconográfico.",
+   "D": "filmográfico.",
+   "E": "micrográfico."
+  },
+  "correta": "C",
+  "explicacao": "Iconográfico: fotos e desenhos. Cartográfico: mapas. Textual: documentos escritos.",
+  "artigo": "Arquivologia",
+  "origem": "09-023",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-010",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Arquivo - dígito-terminal",
+  "tags": [
+   "cálculo",
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No método dígito-terminal, o documento nº 359.072 será arquivado na gaveta (grupo primário), na pasta (grupo secundário) e na posição (grupo terciário), respectivamente:",
+  "alternativas": {
+   "A": "35, 90 e 72.",
+   "B": "72, 90 e 35.",
+   "C": "90, 72 e 35.",
+   "D": "72, 35 e 90.",
+   "E": "35, 72 e 90."
+  },
+  "correta": "B",
+  "explicacao": "Pares: 35 - 90 - 72. Lê-se da direita para a esquerda: primário 72, secundário 90, terciário 35.",
+  "artigo": "Métodos de arquivamento",
+  "origem": "09-024",
+  "cargo": "301"
+ },
+ {
+  "id": "A1-011",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "assunto": "Protocolo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O setor responsável pelo recebimento, registro, classificação, distribuição, controle da tramitação e expedição de documentos é o:",
+  "alternativas": {
+   "A": "protocolo.",
+   "B": "arquivo permanente.",
+   "C": "almoxarifado.",
+   "D": "setor de gestão de pessoas.",
+   "E": "arquivo intermediário."
+  },
+  "correta": "A",
+  "explicacao": "O protocolo é a porta de entrada e saída da correspondência do órgão.",
+  "artigo": "Protocolo",
+  "origem": "09-025",
+  "cargo": "301"
+ }
+]

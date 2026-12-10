@@ -1,0 +1,38 @@
+[
+ {
+  "id": "T01",
+  "titulo": "Meio ambiente",
+  "fonte": "Constituição da República Federativa do Brasil de 1988, art. 225, caput.",
+  "texto": "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações."
+ },
+ {
+  "id": "T02",
+  "titulo": "Educação",
+  "fonte": "Constituição da República Federativa do Brasil de 1988, art. 205.",
+  "texto": "A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho."
+ },
+ {
+  "id": "T03",
+  "titulo": "Saúde",
+  "fonte": "Constituição da República Federativa do Brasil de 1988, art. 196.",
+  "texto": "A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação."
+ },
+ {
+  "id": "T04",
+  "titulo": "Crônica dos Burros (trecho)",
+  "fonte": "Machado de Assis, \"Crônica dos Burros\", publicada em A Semana, 16 de outubro de 1892. Texto em pt.wikisource.org. Glossário: bond = bonde; tração = força que puxa o veículo; prendas = qualidades.",
+  "texto": "Não tendo assistido a inauguração dos bonds elétricos, deixei de falar neles. Nem sequer entrei em algum, mais tarde, para receber as impressões da nova tração e contá-las. Daí o meu silêncio da outra semana. Anteontem, porém, indo pela Praia da Lapa, em um bond comum, encontrei um dos elétricos, que descia. Era o primeiro que estes meus olhos viam andar.\n\nPara não mentir, direi o que me impressionou, antes da eletricidade, foi o gesto do cocheiro. Os olhos do homem passavam por cima da gente que ia no meu bond, com um grande ar de superioridade. Posto não fosse feio, não eram as prendas físicas que lhe davam aquele aspecto. Sentia-se nele a convicção de que inventara, não só o bond elétrico, mas a própria eletricidade. Não é meu ofício censurar essas meias glórias, ou glórias de empréstimo, como lhe queiram chamar espíritos vadios. As glórias de empréstimo, se não valem tanto como as de plena propriedade, merecem sempre algumas mostras de simpatia. Para que arrancar um homem a essa agradável sensação? Que tenho para lhe dar em troca?"
+ },
+ {
+  "id": "T05",
+  "titulo": "Políticas integradas são fundamentais para formar gestores escolares (trecho)",
+  "fonte": "Daniella Almeida, Agência Brasil, publicado em 05/12/2026 (licença CC BY 4.0).",
+  "texto": "A falta de articulação entre carreira, formação, apoio no serviço e avaliação é um entrave para que o Brasil avance de forma sustentada no desenvolvimento de diretores escolares, mesmo diante da ampliação de cursos e normas nacionais.\n\nO diagnóstico está no documento Coerência sistêmica é chave para políticas de desenvolvimento profissional de gestores escolares, lançado pelo Instituto Unibanco, nesta semana.\n\nBaseado em um estudo elaborado em parceria com a Universidad Diego Portales (CPCE/UDP), do Chile, que compara os dados do Brasil aos de outros oito sistemas educacionais internacionais de referência (Singapura, Ontário, Austrália, Alemanha, Finlândia, Estônia, Chile e Colômbia), o documento conclui que o sucesso dos sistemas educacionais não depende da quantidade de cursos ofertados ou do volume de recursos, mas da articulação entre todas as etapas da carreira diretiva sob uma visão comum de liderança."
+ },
+ {
+  "id": "T06",
+  "titulo": "IA: riscos ligados à privacidade lideram preocupações de brasileiros (trecho)",
+  "fonte": "Ana Beatriz Oliveira, Agência Brasil, publicado em 02/12/2026 (licença CC BY 4.0).",
+  "texto": "Embora seja cada vez mais comum no dia a dia, muitos ainda desconhecem o que é IA.\n\nA pesquisa mostra que o percentual dos que já ouviram falar sobre o tema cresceu de 82%, em 2025, para 91% este ano. O percentual dos que dizem entender o que significa o termo IA avançou de 54%, na edição anterior, para 61%. Já a parcela dos que dizem não entender o termo IA, caiu de 46%, em 2025, para 39% nesta edição. Segundo o levantamento, o avanço da IA, no entanto, é desigual. Entre os indivíduos da Classe AB, 78% dizem entender o que é a tecnologia. Na Classe DE, o índice cai para 44%. Entre quem têm ensino superior, o índice de entendimento sobre a tecnologia chega a 83%, mais que o dobro dos 37% registrados entre aqueles que têm apenas o ensino fundamental."
+ }
+]

@@ -1,0 +1,4 @@
+fichas/
+fichas_ifpa/
+*.png
+__pycache__/

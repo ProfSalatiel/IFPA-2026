@@ -1,0 +1,147 @@
+[
+ {
+  "id": "GA-001",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "assunto": "Administração - projetos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Diferencia o projeto do processo o fato de o projeto ser:",
+  "alternativas": {
+   "A": "contínuo e repetitivo.",
+   "B": "temporário e voltado a um resultado único.",
+   "C": "permanente e padronizado.",
+   "D": "executado apenas pela alta direção.",
+   "E": "dispensado de planejamento."
+  },
+  "correta": "B",
+  "explicacao": "Projeto: temporário e único (construir uma escola). Processo: contínuo e repetitivo (matrícula todo ano).",
+  "artigo": "Gerenciamento de projetos",
+  "origem": "09-013",
+  "cargo": "comum"
+ },
+ {
+  "id": "GA-002",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "assunto": "Administração - planejamento",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O planejamento de longo prazo, que abrange a organização como um todo e é elaborado pela alta direção, é o:",
+  "alternativas": {
+   "A": "operacional.",
+   "B": "tático.",
+   "C": "departamental.",
+   "D": "singular.",
+   "E": "estratégico."
+  },
+  "correta": "E",
+  "explicacao": "Estratégico: organização inteira, longo prazo, alta direção. Tático: cada área, médio prazo. Operacional: cada tarefa, curto prazo.",
+  "artigo": "Planejamento",
+  "origem": "09-014",
+  "cargo": "comum"
+ },
+ {
+  "id": "GA-003",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "assunto": "Atendimento ao público",
+  "tags": [
+   "conceito",
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Constitui boa prática no atendimento ao público:",
+  "alternativas": {
+   "A": "ouvir com atenção antes de responder e encaminhar corretamente quando o assunto for de outro setor.",
+   "B": "usar termos técnicos para demonstrar conhecimento do serviço.",
+   "C": "prometer solução imediata para acalmar o usuário insatisfeito.",
+   "D": "atender primeiro quem chegou, sem exceção, mesmo havendo idosos e gestantes na fila.",
+   "E": "responder rapidamente, antes de o usuário terminar de expor o problema."
+  },
+  "correta": "A",
+  "explicacao": "Ouvir antes de responder, linguagem simples, não prometer o que não pode cumprir, encaminhar corretamente e dar prioridade legal a idosos, pessoas com deficiência, gestantes e lactantes.",
+  "artigo": "Atendimento ao público",
+  "origem": "09-026",
+  "cargo": "comum"
+ },
+ {
+  "id": "GA-004",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "assunto": "Planejamento",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Programas, projetos e orçamentos, por serem usados uma única vez, são exemplos de planos:",
+  "alternativas": {
+   "A": "permanentes.",
+   "B": "estratégicos.",
+   "C": "operacionais.",
+   "D": "singulares.",
+   "E": "normativos."
+  },
+  "correta": "D",
+  "explicacao": "Planos permanentes (usados sempre): políticas, procedimentos, regras. Singulares (usados uma vez): programas, projetos, orçamentos.",
+  "artigo": "Planejamento",
+  "origem": "09-028",
+  "cargo": "comum"
+ },
+ {
+  "id": "GA-005",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "assunto": "Gerenciamento de projetos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o ciclo de vida de um projeto, é correto afirmar:",
+  "alternativas": {
+   "A": "o custo e o número de pessoas são altos no início e caem na execução.",
+   "B": "a influência das partes interessadas é menor no início.",
+   "C": "o custo e o número de pessoas são baixos no início, sobem na execução e caem no encerramento.",
+   "D": "a restrição tripla é formada por qualidade, riscos e comunicação.",
+   "E": "o gerente de projetos tem mais autoridade na estrutura funcional do que na projetizada."
+  },
+  "correta": "C",
+  "explicacao": "Custo e pessoal: baixos no início, sobem na execução, caem no fim; a influência das partes é maior no início. Restrição tripla: escopo, tempo e custo. O gerente tem mais autoridade na estrutura projetizada.",
+  "artigo": "Gerenciamento de projetos",
+  "origem": "09-029",
+  "cargo": "comum"
+ },
+ {
+  "id": "GA-006",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "assunto": "Gerenciamento de projetos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Todos aqueles que afetam ou são afetados pelo projeto, como patrocinador, equipe, usuários, fornecedores e comunidade, são chamados de:",
+  "alternativas": {
+   "A": "escopo.",
+   "B": "processos.",
+   "C": "cronograma.",
+   "D": "entregáveis.",
+   "E": "stakeholders (partes interessadas)."
+  },
+  "correta": "E",
+  "explicacao": "Stakeholders: as partes interessadas no projeto.",
+  "artigo": "Gerenciamento de projetos",
+  "origem": "09-030",
+  "cargo": "comum"
+ }
+]
