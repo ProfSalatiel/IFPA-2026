@@ -64,6 +64,7 @@ p{margin:0 0 10px}
 .bar i{display:block;height:100%;background:var(--red);border-radius:99px}
 .qtop{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
 .tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:99px;background:var(--sel);color:var(--blue);margin:0 4px 4px 0}
+.fverso{white-space:pre-wrap}
 .enun{font-size:18px;white-space:pre-wrap;margin:10px 0 14px}
 .alts{display:grid;gap:8px}
 .alt{display:flex;gap:12px;align-items:flex-start;text-align:left;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);min-height:52px;width:100%}
@@ -172,7 +173,7 @@ nav.tabs a[aria-current=page]{color:var(--red)}
     <button class="btn big" id="btRev">Revisar erros<small id="btRevN">0 questões</small></button>
     <button class="btn big" data-go="prova">Modo Prova<small>70 questões, 4 horas</small></button>
     <button class="btn big" data-go="pegadinhas">Pegadinhas<small>quiz por tipo de armadilha</small></button>
-    <button class="btn big" data-go="flash">Flashcards<small>números para decorar</small></button>
+    <button class="btn big" data-go="flash">Flashcards<small>Pará x Federal e números</small></button>
     <button class="btn big" data-go="caderno">Caderno de erros<small>filtrar e imprimir</small></button>
     <button class="btn big" data-go="painel">Desempenho<small>por bloco, ficha e assunto</small></button>
   </div>
@@ -1063,7 +1064,7 @@ function mostrarCartao() {
   const S = flashSessao, c = FC.find(x => x.id === S.ids[S.i]);
   $("#fPos").textContent = `Cartão ${S.i + 1} de ${S.ids.length}`;
   $("#fBar").style.width = pct(S.i, S.ids.length) + "%";
-  $("#fFicha").textContent = "Ficha " + c.ficha + " · " + (NOME[c.ficha] || "");
+  $("#fFicha").textContent = NOME[c.ficha] ? "Ficha " + c.ficha + " · " + NOME[c.ficha] : c.ficha;
   $("#fFrente").textContent = c.frente;
   $("#fVersoTx").textContent = c.verso;
   $("#fArt").textContent = c.artigo || "";

@@ -1,1 +1,758 @@
-[]
+[
+ {
+  "id": "PFS-01",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Posse: prazo",
+  "verso": "FEDERAL (8.112): 30 dias da publicação do ato.\nPARÁ (5.810): 30 dias, prorrogável por 15.",
+  "artigo": "8.112, art. 13, § 1º | 5.810, art. 22"
+ },
+ {
+  "id": "PFS-02",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Exercício: prazo após a posse",
+  "verso": "FEDERAL (8.112): 15 dias.\nPARÁ (5.810): 30 dias, prorrogável por 15.\nNas duas, quem não entra em exercício é exonerado.",
+  "artigo": "8.112, art. 15 | 5.810, art. 25"
+ },
+ {
+  "id": "PFS-03",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Posse fora do prazo",
+  "verso": "Nas duas leis o ato de provimento fica sem efeito (não é exoneração).",
+  "artigo": "8.112, art. 13, § 6º | 5.810, art. 22"
+ },
+ {
+  "id": "PFS-04",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Estágio probatório: duração no texto da lei",
+  "verso": "FEDERAL (8.112, art. 20): 24 meses (a CF dá estabilidade com 3 anos).\nPARÁ (5.810, art. 32): 3 anos.\nFatores iguais: assiduidade, disciplina, iniciativa, produtividade e responsabilidade.",
+  "artigo": "8.112, art. 20 | 5.810, art. 32"
+ },
+ {
+  "id": "PFS-05",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Avaliação do estágio: homologada quando?",
+  "verso": "Nas duas: 4 meses antes do fim do estágio.",
+  "artigo": "8.112, art. 20, § 1º | 5.810, art. 32"
+ },
+ {
+  "id": "PFS-06",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Formas de provimento: diferença",
+  "verso": "FEDERAL: nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução.\nPARÁ: as mesmas MAIS transferência.",
+  "artigo": "8.112, art. 8º | 5.810, art. 5º"
+ },
+ {
+  "id": "PFS-07",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Vacância: diferença",
+  "verso": "FEDERAL: inclui posse em outro cargo inacumulável.\nPARÁ: inclui transferência e destituição.\nComuns: exoneração, demissão, promoção, readaptação, aposentadoria, falecimento.",
+  "artigo": "8.112, art. 33 | 5.810, art. 58"
+ },
+ {
+  "id": "PFS-08",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Remoção",
+  "verso": "FEDERAL: deslocamento no mesmo quadro, a pedido ou de ofício, com ou sem mudança de sede.\nPARÁ: no mesmo cargo, Poder e órgão, para outra unidade ou setor.",
+  "artigo": "8.112, art. 36 | 5.810, art. 49"
+ },
+ {
+  "id": "PFS-09",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Redistribuição",
+  "verso": "Nas duas: o cargo vai junto para outro órgão do mesmo Poder, de ofício, para ajustar o quadro.\nFEDERAL: com apreciação prévia do órgão central do SIPEC.",
+  "artigo": "8.112, art. 37 | 5.810, art. 50"
+ },
+ {
+  "id": "PFS-10",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Penalidade mais leve",
+  "verso": "FEDERAL: ADVERTÊNCIA.\nPARÁ: REPREENSÃO.\nPegadinha clássica: não troque os nomes.",
+  "artigo": "8.112, art. 127 | 5.810, art. 183"
+ },
+ {
+  "id": "PFS-11",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Penalidades: lista",
+  "verso": "FEDERAL: advertência, suspensão, demissão, cassação de aposentadoria/disponibilidade, destituição de cargo em comissão e de função comissionada.\nPARÁ: repreensão, suspensão, demissão, destituição de cargo em comissão ou função gratificada, cassação.",
+  "artigo": "8.112, art. 127 | 5.810, art. 183"
+ },
+ {
+  "id": "PFS-12",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Suspensão: limite e multa",
+  "verso": "Iguais nas duas: até 90 dias; pode virar multa de 50% por dia, com o servidor em serviço.",
+  "artigo": "8.112, art. 130 | 5.810, art. 183"
+ },
+ {
+  "id": "PFS-13",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Prescrição disciplinar",
+  "verso": "Iguais nas duas: 180 dias (advertência/repreensão), 2 anos (suspensão), 5 anos (demissão, cassação, destituição).\nAbrir sindicância ou PAD interrompe.",
+  "artigo": "8.112, art. 142 | 5.810"
+ },
+ {
+  "id": "PFS-14",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Quem aplica advertência/repreensão e suspensão até 30 dias",
+  "verso": "Nas duas: o chefe da repartição.\nSuspensão acima de 30 dias: FEDERAL, autoridade logo abaixo da cúpula; PARÁ, Secretários e equiparados.",
+  "artigo": "8.112, art. 141 | 5.810, art. 197"
+ },
+ {
+  "id": "PFS-15",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Sindicância: prazo e resultados",
+  "verso": "Nas duas: 30 dias, prorrogável por igual período.\nResultados: arquivamento, pena leve (até suspensão de 30 dias) ou abertura de PAD.\nSó no PARÁ: TAD (Termo de Ajustamento Disciplinar) nos casos de repreensão.",
+  "artigo": "8.112, art. 145 | 5.810"
+ },
+ {
+  "id": "PFS-16",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "PAD: comissão",
+  "verso": "Nas duas: 3 servidores estáveis.\nFEDERAL: presidente com cargo igual ou superior, ou escolaridade igual ou superior à do indiciado; sem parentes até o 3º grau.",
+  "artigo": "8.112, art. 149 | 5.810"
+ },
+ {
+  "id": "PFS-17",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Afastamento preventivo",
+  "verso": "Iguais: até 60 dias, com remuneração, prorrogável por igual período.",
+  "artigo": "8.112, art. 147 | 5.810"
+ },
+ {
+  "id": "PFS-18",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Revisão do processo disciplinar",
+  "verso": "Nas duas: a qualquer tempo, com fatos novos, e NÃO pode agravar a pena.",
+  "artigo": "8.112, art. 182 | 5.810"
+ },
+ {
+  "id": "PFS-19",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Licença para interesses particulares",
+  "verso": "FEDERAL: até 3 anos consecutivos, sem remuneração, fora do estágio probatório.\nPARÁ: até 2 anos, sem remuneração, só para estável.",
+  "artigo": "8.112, art. 91 | 5.810, art. 77"
+ },
+ {
+  "id": "PFS-20",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Férias",
+  "verso": "Nas duas: 30 dias, acumuláveis até 2 períodos por necessidade do serviço; adicional de 1/3; raio X: 20 dias por semestre.\nFEDERAL: pode parcelar em até 3 etapas.",
+  "artigo": "8.112, arts. 76 a 79 | 5.810, arts. 74 a 76"
+ },
+ {
+  "id": "PFS-21",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Abandono de cargo",
+  "verso": "FEDERAL: ausência intencional por mais de 30 dias consecutivos (demissão).\nPARÁ: faltar 30 dias consecutivos sem justificativa está entre as proibições.",
+  "artigo": "8.112, art. 138 | 5.810, art. 178"
+ },
+ {
+  "id": "PFS-22",
+  "ficha": "Pará x Federal: servidor",
+  "frente": "Chefia de parente",
+  "verso": "Nas duas: vedado ter parente até o 2º grau sob chefia imediata em cargo ou função de confiança.",
+  "artigo": "8.112, art. 117, VIII | 5.810, art. 178"
+ },
+ {
+  "id": "PFP-01",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Contagem dos prazos",
+  "verso": "FEDERAL (9.784): dias CORRIDOS (contínuos).\nPARÁ (8.972): dias ÚTEIS.\nNas duas: exclui o dia do início e inclui o do vencimento.",
+  "artigo": "9.784, art. 66 | 8.972, art. 83"
+ },
+ {
+  "id": "PFP-02",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Instâncias recursais",
+  "verso": "FEDERAL: no máximo 3 instâncias.\nPARÁ: no máximo 2 instâncias.",
+  "artigo": "9.784, art. 57 | 8.972"
+ },
+ {
+  "id": "PFP-03",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Recurso: prazo",
+  "verso": "Nas duas: 10 dias (no Pará, 10 dias ÚTEIS).",
+  "artigo": "9.784, art. 59 | 8.972"
+ },
+ {
+  "id": "PFP-04",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Reconsideração antes de subir",
+  "verso": "Nas duas: 5 dias para a autoridade reconsiderar ou mandar à superior (no Pará, dias úteis).",
+  "artigo": "9.784, art. 56, § 1º | 8.972"
+ },
+ {
+  "id": "PFP-05",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Julgamento do recurso",
+  "verso": "Nas duas: 30 dias (no Pará, 30 dias úteis).\nFEDERAL: prorrogável por igual período com justificativa.",
+  "artigo": "9.784, art. 59 | 8.972"
+ },
+ {
+  "id": "PFP-06",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Efeito suspensivo do recurso",
+  "verso": "Nas duas: em regra NÃO tem.\nFEDERAL: pode ser dado se houver justo receio de prejuízo de difícil reparação.",
+  "artigo": "9.784, art. 61 | 8.972"
+ },
+ {
+  "id": "PFP-07",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Prazo geral para atos",
+  "verso": "Nas duas: 5 dias, sem prazo específico; pode dobrar com justificativa (no Pará, dias úteis).",
+  "artigo": "9.784, art. 24 | 8.972, art. 33"
+ },
+ {
+  "id": "PFP-08",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Prazo para decidir após a instrução",
+  "verso": "Nas duas: 30 dias, prorrogável por igual período com motivação (no Pará, dias úteis).",
+  "artigo": "9.784, art. 49 | 8.972, art. 61"
+ },
+ {
+  "id": "PFP-09",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Intimação: antecedência",
+  "verso": "Iguais: no mínimo 3 dias úteis antes do comparecimento.",
+  "artigo": "9.784, art. 26, § 2º | 8.972"
+ },
+ {
+  "id": "PFP-10",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Delegação: o que não pode",
+  "verso": "Nas duas: atos normativos, decisão de recursos e competência exclusiva.\nPARÁ acrescenta: atribuições recebidas por delegação.",
+  "artigo": "9.784, art. 13 | 8.972, art. 22"
+ },
+ {
+  "id": "PFP-11",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Impedimento x suspeição",
+  "verso": "Nas duas: impedimento = interesse direto, atuou como perito ou testemunha, litiga com o interessado; parentes até o 3º grau.\nSuspeição = amizade íntima ou inimizade notória.",
+  "artigo": "9.784, arts. 18 e 20 | 8.972"
+ },
+ {
+  "id": "PFP-12",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Decadência para anular",
+  "verso": "Nas duas: 5 anos, salvo má-fé.",
+  "artigo": "9.784, art. 54 | 8.972, art. 67"
+ },
+ {
+  "id": "PFP-13",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Convalidação",
+  "verso": "FEDERAL: defeito sanável, sem lesão ao interesse público nem prejuízo a terceiros.\nPARÁ: se não violar a Constituição, não lesar o patrimônio público e for mais benéfica.",
+  "artigo": "9.784, art. 55 | 8.972, art. 68"
+ },
+ {
+  "id": "PFP-14",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Alcance",
+  "verso": "FEDERAL: Administração federal e Legislativo e Judiciário da União em função administrativa.\nPARÁ: Administração estadual e também Legislativo, Judiciário, TCs, MP e Defensoria em função administrativa; na falta de regra, usa a 9.784 e o CPC.",
+  "artigo": "9.784, art. 1º | 8.972"
+ },
+ {
+  "id": "PFP-15",
+  "ficha": "Pará x Federal: processo",
+  "frente": "Início do processo",
+  "verso": "FEDERAL: de ofício ou a pedido.\nPARÁ: de ofício, a pedido ou por representação.",
+  "artigo": "9.784, art. 5º | 8.972"
+ },
+ {
+  "id": "N1-01",
+  "ficha": "Números: 8.112",
+  "frente": "Posse e exercício",
+  "verso": "Posse: 30 dias da publicação. Exercício: 15 dias da posse.",
+  "artigo": "Lei 8.112/1990, art. 13, § 1º; art. 15"
+ },
+ {
+  "id": "N1-02",
+  "ficha": "Números: 8.112",
+  "frente": "Retomar exercício após remoção/redistribuição para outro município",
+  "verso": "10 a 30 dias da publicação do ato.",
+  "artigo": "Lei 8.112/1990, art. 18"
+ },
+ {
+  "id": "N1-03",
+  "ficha": "Números: 8.112",
+  "frente": "Estágio probatório (texto da 8.112)",
+  "verso": "24 meses; avaliação homologada 4 meses antes do fim.",
+  "artigo": "Lei 8.112/1990, art. 20"
+ },
+ {
+  "id": "N1-04",
+  "ficha": "Números: 8.112",
+  "frente": "Gratificação natalina",
+  "verso": "1/12 da remuneração de dezembro por mês; fração de 15 dias ou mais conta como mês.",
+  "artigo": "Lei 8.112/1990, art. 63"
+ },
+ {
+  "id": "N1-05",
+  "ficha": "Números: 8.112",
+  "frente": "Férias: primeiro período",
+  "verso": "Exige 12 meses de exercício. Pagas até 2 dias antes. Abono de 1/3 pedido com 60 dias de antecedência.",
+  "artigo": "Lei 8.112/1990, arts. 77 e 78"
+ },
+ {
+  "id": "N1-06",
+  "ficha": "Números: 8.112",
+  "frente": "Licença por doença em pessoa da família",
+  "verso": "A cada 12 meses: até 60 dias com remuneração + até 90 dias sem remuneração.",
+  "artigo": "Lei 8.112/1990, art. 83, § 2º"
+ },
+ {
+  "id": "N1-07",
+  "ficha": "Números: 8.112",
+  "frente": "Licença da mesma espécie dentro de quantos dias vira prorrogação?",
+  "verso": "60 dias do término da anterior.",
+  "artigo": "Lei 8.112/1990, art. 82"
+ },
+ {
+  "id": "N1-08",
+  "ficha": "Números: 8.112",
+  "frente": "Interesses particulares",
+  "verso": "Até 3 anos consecutivos, sem remuneração.",
+  "artigo": "Lei 8.112/1990, art. 91"
+ },
+ {
+  "id": "N1-09",
+  "ficha": "Números: 8.112",
+  "frente": "Afastamento para estudo no exterior",
+  "verso": "Ausência não excede 4 anos.",
+  "artigo": "Lei 8.112/1990, art. 95"
+ },
+ {
+  "id": "N1-10",
+  "ficha": "Números: 8.112",
+  "frente": "Mestrado / doutorado / pós-doc: tempo de cargo",
+  "verso": "Mestrado 3 anos; doutorado 4 anos; pós-doc 4 anos (incluído o estágio).",
+  "artigo": "Lei 8.112/1990, art. 96-A"
+ },
+ {
+  "id": "N1-11",
+  "ficha": "Números: 8.112",
+  "frente": "Reposição ao erário: parcela mínima",
+  "verso": "10% da remuneração, provento ou pensão.",
+  "artigo": "Lei 8.112/1990, art. 46, § 1º"
+ },
+ {
+  "id": "N1-12",
+  "ficha": "Números: 8.112",
+  "frente": "Prescrição do direito de requerer",
+  "verso": "5 anos (demissão, cassação, créditos); 120 dias nos demais casos.",
+  "artigo": "Lei 8.112/1990, art. 110"
+ },
+ {
+  "id": "N1-13",
+  "ficha": "Números: 8.112",
+  "frente": "Suspensão por recusar inspeção médica",
+  "verso": "Até 15 dias.",
+  "artigo": "Lei 8.112/1990, art. 130, § 1º"
+ },
+ {
+  "id": "N1-14",
+  "ficha": "Números: 8.112",
+  "frente": "Cancelamento do registro da pena",
+  "verso": "Advertência: 3 anos. Suspensão: 5 anos (sem nova infração).",
+  "artigo": "Lei 8.112/1990, art. 131"
+ },
+ {
+  "id": "N1-15",
+  "ficha": "Números: 8.112",
+  "frente": "Incompatibilização após demissão (art. 117, IX e XI)",
+  "verso": "5 anos sem nova investidura federal.",
+  "artigo": "Lei 8.112/1990, art. 137"
+ },
+ {
+  "id": "N1-16",
+  "ficha": "Números: 8.112",
+  "frente": "Abandono x inassiduidade",
+  "verso": "Abandono: mais de 30 dias consecutivos. Inassiduidade: 60 dias interpolados em 12 meses.",
+  "artigo": "Lei 8.112/1990, arts. 138 e 139"
+ },
+ {
+  "id": "N1-17",
+  "ficha": "Números: 8.112",
+  "frente": "Rito sumário: comissão",
+  "verso": "2 servidores estáveis.",
+  "artigo": "Lei 8.112/1990, art. 133"
+ },
+ {
+  "id": "N1-18",
+  "ficha": "Números: 8.112",
+  "frente": "Revisão: prazo da comissão",
+  "verso": "60 dias.",
+  "artigo": "Lei 8.112/1990, art. 179"
+ },
+ {
+  "id": "N2-01",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "9.784: prazo geral",
+  "verso": "5 dias, dilatável até o dobro.",
+  "artigo": "Lei 9.784, art. 24"
+ },
+ {
+  "id": "N2-02",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "9.784: parecer obrigatório",
+  "verso": "Até 15 dias.",
+  "artigo": "Lei 9.784, art. 42"
+ },
+ {
+  "id": "N2-03",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "9.784: manifestação após a instrução",
+  "verso": "Até 10 dias.",
+  "artigo": "Lei 9.784, art. 44"
+ },
+ {
+  "id": "N2-04",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "9.784: recurso",
+  "verso": "Interpor em 10 dias; reconsiderar em 5; julgar em 30; até 3 instâncias.",
+  "artigo": "Lei 9.784, arts. 56 a 59"
+ },
+ {
+  "id": "N2-05",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "9.784: alegações dos demais interessados no recurso",
+  "verso": "5 dias úteis.",
+  "artigo": "Lei 9.784, art. 62"
+ },
+ {
+  "id": "N2-06",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "9.784: prioridade para idosos",
+  "verso": "60 anos ou mais.",
+  "artigo": "Lei 9.784, art. 69-A"
+ },
+ {
+  "id": "N2-07",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "LAI: resposta ao pedido",
+  "verso": "Até 20 dias, prorrogável por mais 10.",
+  "artigo": "Lei 12.527, art. 11"
+ },
+ {
+  "id": "N2-08",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "LAI: recurso",
+  "verso": "10 dias para recorrer; superior decide em 5.",
+  "artigo": "Lei 12.527, art. 15"
+ },
+ {
+  "id": "N2-09",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "LAI: graus de sigilo",
+  "verso": "Ultrassecreta 25 anos; secreta 15; reservada 5.",
+  "artigo": "Lei 12.527, art. 24"
+ },
+ {
+  "id": "N2-10",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "LAI: informação pessoal",
+  "verso": "Restrição de até 100 anos.",
+  "artigo": "Lei 12.527, art. 31"
+ },
+ {
+  "id": "N2-11",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "LAI: Municípios dispensados da internet",
+  "verso": "Até 10.000 habitantes.",
+  "artigo": "Lei 12.527, art. 8º, § 4º"
+ },
+ {
+  "id": "N2-12",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "LAI: sanção mínima ao servidor federal",
+  "verso": "Suspensão.",
+  "artigo": "Lei 12.527, art. 32, § 1º"
+ },
+ {
+  "id": "N2-13",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "Ética: CEP",
+  "verso": "7 membros, mandato de 3 anos, uma recondução.",
+  "artigo": "Decreto 6.029, art. 3º"
+ },
+ {
+  "id": "N2-14",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "Ética: comissões setoriais",
+  "verso": "3 titulares + 3 suplentes, mandato de 3 anos.",
+  "artigo": "Decreto 6.029, art. 5º"
+ },
+ {
+  "id": "N2-15",
+  "ficha": "Números: 9.784 e LAI",
+  "frente": "Ética: defesa do investigado",
+  "verso": "10 dias.",
+  "artigo": "Decreto 6.029, art. 12"
+ },
+ {
+  "id": "N3-01",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "Concurso: validade",
+  "verso": "Até 2 anos, prorrogável uma vez por igual período.",
+  "artigo": "CF, art. 37, III"
+ },
+ {
+  "id": "N3-02",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "Estabilidade",
+  "verso": "3 anos + avaliação especial de desempenho.",
+  "artigo": "CF, art. 41"
+ },
+ {
+  "id": "N3-03",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "Aposentadoria compulsória",
+  "verso": "70 anos, ou 75 na forma de lei complementar.",
+  "artigo": "CF, art. 40"
+ },
+ {
+  "id": "N3-04",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "Aplicação mínima em educação",
+  "verso": "União 18%; Estados, DF e Municípios 25% da receita de impostos.",
+  "artigo": "CF, art. 212; LDB, art. 69"
+ },
+ {
+  "id": "N3-05",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "Fundeb",
+  "verso": "União complementa com no mínimo 23%; no mínimo 70% para os profissionais.",
+  "artigo": "CF, art. 212-A"
+ },
+ {
+  "id": "N3-06",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "Educação obrigatória",
+  "verso": "Dos 4 aos 17 anos.",
+  "artigo": "CF, art. 208; LDB, art. 4º"
+ },
+ {
+  "id": "N3-07",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "LDB: carga horária anual",
+  "verso": "Fundamental 800 h; médio 1.000 h; mínimo de 200 dias letivos. Médio ampliado progressivamente até 1.400 h.",
+  "artigo": "LDB, art. 24"
+ },
+ {
+  "id": "N3-08",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "LDB: frequência mínima",
+  "verso": "Fundamental e médio 75%; educação infantil 60%.",
+  "artigo": "LDB, arts. 24 e 31"
+ },
+ {
+  "id": "N3-09",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "LDB: ensino médio (Lei 14.945/2024)",
+  "verso": "Formação geral básica 2.400 h (técnico: 2.100 h + até 300 h); itinerários mínimo 600 h.",
+  "artigo": "LDB, arts. 35-C e 36"
+ },
+ {
+  "id": "N3-10",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "LDB: exames supletivos",
+  "verso": "Fundamental: maiores de 15 anos. Médio: maiores de 18.",
+  "artigo": "LDB, art. 38"
+ },
+ {
+  "id": "N3-11",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "LDB: prática de ensino na formação docente",
+  "verso": "No mínimo 300 horas.",
+  "artigo": "LDB, art. 65"
+ },
+ {
+  "id": "N3-12",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "PNE: vigência",
+  "verso": "10 anos.",
+  "artigo": "Lei 13.005, art. 1º"
+ },
+ {
+  "id": "N3-13",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "PNE: Meta 20",
+  "verso": "7% do PIB no 5º ano; 10% ao final.",
+  "artigo": "Lei 13.005, Meta 20"
+ },
+ {
+  "id": "N3-14",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "PNE: Meta 10",
+  "verso": "25% das matrículas de EJA integradas à educação profissional.",
+  "artigo": "Lei 13.005, Meta 10"
+ },
+ {
+  "id": "N3-15",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "PNE: Meta 11",
+  "verso": "Triplicar matrículas do técnico de nível médio; 50% da expansão no público.",
+  "artigo": "Lei 13.005, Meta 11"
+ },
+ {
+  "id": "N3-16",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "PNE: estratégia 11.11 (Rede Federal)",
+  "verso": "Conclusão média de 90% e 20 alunos por professor.",
+  "artigo": "Lei 13.005, estratégia 11.11"
+ },
+ {
+  "id": "N3-17",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "PNE: Meta 16",
+  "verso": "50% dos professores da educação básica com pós-graduação.",
+  "artigo": "Lei 13.005, Meta 16"
+ },
+ {
+  "id": "N3-18",
+  "ficha": "Números: CF, LDB e PNE",
+  "frente": "PNE: estudos do Inep",
+  "verso": "A cada 2 anos.",
+  "artigo": "Lei 13.005, art. 5º, § 2º"
+ },
+ {
+  "id": "N4-01",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "FIC em trajetória: carga mínima",
+  "verso": "160 horas.",
+  "artigo": "Decreto 5.154, art. 3º"
+ },
+ {
+  "id": "N4-02",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "PROEJA FIC",
+  "verso": "Mínimo 1.400 h: 1.200 formação geral + 200 profissional.",
+  "artigo": "Decreto 5.840, art. 3º"
+ },
+ {
+  "id": "N4-03",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "PROEJA técnico",
+  "verso": "Mínimo 2.400 h, com 1.200 de formação geral.",
+  "artigo": "Decreto 5.840, art. 4º"
+ },
+ {
+  "id": "N4-04",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "PROEJA: vagas em 2006",
+  "verso": "No mínimo 10% das vagas de ingresso.",
+  "artigo": "Decreto 5.840, art. 2º, § 1º"
+ },
+ {
+  "id": "N4-05",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Doador de sangue: comprovante",
+  "verso": "Validade de 120 dias.",
+  "artigo": "Lei 10.048, art. 1º, § 2º"
+ },
+ {
+  "id": "N4-06",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Vagas de estacionamento PcD",
+  "verso": "2% do total, mínimo 1.",
+  "artigo": "Lei 10.098, art. 7º; Decreto 5.296, art. 25"
+ },
+ {
+  "id": "N4-07",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Banheiros químicos acessíveis",
+  "verso": "10% do total, mínimo 1.",
+  "artigo": "Lei 10.098, art. 6º, § 2º"
+ },
+ {
+  "id": "N4-08",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Brinquedos adaptados em parques",
+  "verso": "No mínimo 5% de cada brinquedo.",
+  "artigo": "Lei 10.098, art. 4º"
+ },
+ {
+  "id": "N4-09",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Deficiência auditiva",
+  "verso": "Perda bilateral de 41 dB ou mais.",
+  "artigo": "Decreto 5.296, art. 5º"
+ },
+ {
+  "id": "N4-10",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Baixa visão",
+  "verso": "Acuidade entre 0,3 e 0,05 no melhor olho. Cegueira: 0,05 ou menos.",
+  "artigo": "Decreto 5.296, art. 5º"
+ },
+ {
+  "id": "N4-11",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Plateia até 1.000 lugares",
+  "verso": "2% para cadeira de rodas e 2% de assentos reservados (mínimo 1 cada).",
+  "artigo": "Decreto 5.296, art. 23"
+ },
+ {
+  "id": "N4-12",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Escolas existentes: prazo de acessibilidade",
+  "verso": "30 meses (uso público) e 48 meses (uso coletivo).",
+  "artigo": "Decreto 5.296, art. 24, § 2º"
+ },
+ {
+  "id": "N4-13",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "PCCTAE: estrutura",
+  "verso": "5 níveis (A a E) e 19 padrões de vencimento.",
+  "artigo": "Lei 11.091, arts. 7º e 7º-A"
+ },
+ {
+  "id": "N4-14",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "PCCTAE: progressão por mérito",
+  "verso": "A cada 12 meses, com resultado na avaliação.",
+  "artigo": "Lei 11.091, art. 10-B"
+ },
+ {
+  "id": "N4-15",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "PCCTAE: aceleração por capacitação",
+  "verso": "Interstício de 5 anos.",
+  "artigo": "Lei 11.091, art. 10-B, § 3º"
+ },
+ {
+  "id": "N4-16",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "RSC-PCCTAE",
+  "verso": "6 níveis.",
+  "artigo": "Lei 11.091, art. 12-C"
+ },
+ {
+  "id": "N4-17",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "PNDP: envio do PDP",
+  "verso": "Até 30 de setembro.",
+  "artigo": "Decreto 9.991, art. 5º"
+ },
+ {
+  "id": "N4-18",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Licença para capacitação",
+  "verso": "Até 6 parcelas de no mínimo 15 dias; até 5% dos servidores ao mesmo tempo.",
+  "artigo": "Decreto 9.991, arts. 25 e 27"
+ },
+ {
+  "id": "N4-19",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "Afastamentos stricto sensu",
+  "verso": "Mestrado 24 meses; doutorado 48; pós-doc 12.",
+  "artigo": "Decreto 9.991, art. 21"
+ },
+ {
+  "id": "N4-20",
+  "ficha": "Números: EPT, inclusão e carreira",
+  "frente": "PGD: volta ao presencial",
+  "verso": "30 dias.",
+  "artigo": "Decreto 11.072, art. 10"
+ }
+]
