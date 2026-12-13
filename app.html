@@ -171,7 +171,7 @@ nav.tabs a[aria-current=page]{color:var(--red)}
     <button class="btn big pri" data-go="treino">Treino<small>escolha fichas e quantidade</small></button>
     <button class="btn big" id="btDia">Revisão do dia<small id="btDiaN">0 questões</small></button>
     <button class="btn big" id="btRev">Revisar erros<small id="btRevN">0 questões</small></button>
-    <button class="btn big" data-go="prova">Modo Prova<small>70 questões, 4 horas</small></button>
+    <button class="btn big" data-go="prova">Modo Prova<small>70 questões, 4 horas, ou o Dia da Prova inteiro</small></button>
     <button class="btn big" data-go="pegadinhas">Pegadinhas<small>quiz por tipo de armadilha</small></button>
     <button class="btn big" data-go="flash">Flashcards<small>Pará x Federal e números</small></button>
     <button class="btn big" data-go="caderno">Caderno de erros<small>filtrar e imprimir</small></button>
@@ -314,6 +314,10 @@ nav.tabs a[aria-current=page]{color:var(--red)}
       <button class="btn pri" id="provaComecar" data-cargo="412">Prova do 412</button>
       <button class="btn" id="provaComecar301" data-cargo="301">Prova do 301</button>
     </div>
+    <div class="card" style="margin-top:12px">
+      <p><b>Dia da Prova (20/12)</b>: simula o domingo inteiro. De manhã a prova do 301 (4h), entrega, intervalo, e à tarde a do 412 (4h), sem repetir questão da manhã. No fim sai o placar das duas.</p>
+      <button class="btn" id="provaDia">Começar o Dia da Prova</button>
+    </div>
     <button class="btn" id="provaContinuar" style="margin-top:10px" hidden>Continuar a prova em andamento</button>
   </div>
   <div id="provaQ" hidden>
@@ -347,6 +351,7 @@ nav.tabs a[aria-current=page]{color:var(--red)}
     <div class="mute" id="prExtra" style="margin-top:6px"></div>
   </div>
   <div class="card" id="prElim"></div>
+  <div class="card" id="prDia" hidden></div>
   <h3>Por bloco</h3>
   <div id="prBlocos"></div>
   <div class="row noprint" style="margin-top:12px">
@@ -440,7 +445,8 @@ const FICHAS = [
   ["E5","DCNs: Indígena, Quilombola, Étnico-Raciais, DH, Ambiental","Específicos","412"],["E6","Inclusão e Acessibilidade","Específicos","412"],
   ["E7","PNE (Lei 13.005)","Específicos","412"],["E8","Cultura Organizacional e Liderança","Específicos","412"],
   ["A1","Arquivologia e Gestão Documental","Específicos","301"],["A2","Administração Geral e Gestão de Pessoas","Específicos","301"],
-  ["A3","Materiais, Logística e Finanças","Específicos","301"],["A4","Governança, Riscos, Qualidade e Projetos","Específicos","301"]];
+  ["A3","Materiais, Logística e Finanças","Específicos","301"],["A4","Governança, Riscos, Qualidade e Projetos","Específicos","301"],
+  ["A5","Redação Oficial","Específicos","301"]];
 const BLOCO_F = Object.fromEntries(FICHAS.map(f => [f[0], f[2]]));
 const CARGO_F = Object.fromEntries(FICHAS.map(f => [f[0], f[3]]));
 const NOME = Object.fromEntries(FICHAS);
@@ -868,10 +874,10 @@ const DURACAO = 4 * 3600;
 let prova = null, ultimaProva = null, provaRelogio = null;
 function guardarProva() { try { if (prova) localStorage.setItem(PKEY, JSON.stringify(prova)); else localStorage.removeItem(PKEY); } catch (e) { /* sem armazenamento */ } }
 function lerProvaSalva() { try { const p = JSON.parse(localStorage.getItem(PKEY)); return p && p.itens && p.itens.every(it => QI[it.id]) ? p : null; } catch (e) { return null; } }
-function montarProva(cargo) {
-  const itens = [], falta = [];
+function montarProva(cargo, evitar) {
+  const itens = [], falta = [], fora = new Set(evitar || []);
   for (const [b, n] of BLOCOS) {
-    let pool = embaralhar(Q.filter(q => q.bloco === b && ativa(q) && (b !== "Específicos" || q.cargo === cargo)));
+    let pool = embaralhar(Q.filter(q => q.bloco === b && ativa(q) && !fora.has(q.id) && (b !== "Específicos" || q.cargo === cargo)));
     let escolha = [];
     if (b === "Português") { /* textos inteiros primeiro, como na prova da AOCP */
       const porTexto = {};
@@ -900,6 +906,37 @@ for (const id of ["#provaComecar", "#provaComecar301"]) $(id).addEventListener("
   prova = { cargo, itens, i: 0, inicio: Date.now(), gasto: 0 };
   guardarProva(); renderProva();
 });
+const DKEY = "ifpa-dia-manha";
+function lerManha() { try { return JSON.parse(localStorage.getItem(DKEY)); } catch (e) { return null; } }
+$("#provaDia").addEventListener("click", () => {
+  const { itens } = montarProva("301");
+  if (!itens.length) return toast("Ainda não há questões no banco.");
+  try { localStorage.removeItem(DKEY); } catch (e) { /* sem armazenamento */ }
+  prova = { cargo: "301", dia: 1, itens, i: 0, inicio: Date.now(), gasto: 0 };
+  guardarProva(); renderProva(); toast("Manhã: prova do 301. Boa prova!");
+});
+function comecarTarde() {
+  const m = lerManha();
+  const { itens } = montarProva("412", m ? m.itens.map(it => it.id) : []);
+  prova = { cargo: "412", dia: 2, itens, i: 0, inicio: Date.now(), gasto: 0 };
+  guardarProva(); ir("prova"); renderProva(); toast("Tarde: prova do 412.");
+}
+function resumoDia(P) {
+  const A = avaliarProva(P.itens);
+  return `<b>${esc(P.cargo)}</b>: ${A.pontos} de ${A.maximo} pontos, ${A.motivos.length ? "eliminado(a): " + A.motivos.map(esc).join("; ") : "passou nas regras de eliminação"}`;
+}
+function renderDia(P) {
+  const box = $("#prDia");
+  if (P.dia === 1) {
+    box.hidden = false;
+    box.innerHTML = `<b class="t">Fim da manhã</b><p>Respira, come alguma coisa e bebe água. Quando quiser, começa a prova da tarde.</p><button class="btn pri" id="prTarde">Começar a prova da tarde (412)</button>`;
+    $("#prTarde").onclick = comecarTarde;
+  } else if (P.dia === 2) {
+    const m = lerManha();
+    box.hidden = false;
+    box.innerHTML = `<b class="t">Placar do Dia da Prova</b><div>${m ? "Manhã, " + resumoDia(m) : "Manhã: resultado não encontrado"}.</div><div>Tarde, ${resumoDia(P)}.</div><p class="mute">Lembra: no 412 ainda entram os títulos (especialização na área vale 2,0).</p>`;
+  } else box.hidden = true;
+}
 $("#provaContinuar").addEventListener("click", () => { prova = lerProvaSalva(); if (prova) { prova.inicio = Date.now() - prova.gasto * 1000; renderProva(); } });
 function restante() { return DURACAO - (Date.now() - prova.inicio) / 1000; }
 function iniciarProvaRelogio() {
@@ -957,7 +994,8 @@ function entregarProva() {
   const p = prova; prova = null; guardarProva();
   for (const it of p.itens) if (it.m) { const q = QI[it.id]; estado.respostas.push({ q: q.id, d: hoje(), t: Date.now() + Math.random(), m: it.m, ok: it.m === q.correta ? 1 : 0, c: it.c ? 1 : 0, s: Math.round(it.s), mo: "prova" }); }
   salvar();
-  ultimaProva = { cargo: p.cargo, itens: p.itens, gasto: Math.min(p.gasto, DURACAO) };
+  ultimaProva = { cargo: p.cargo, dia: p.dia, itens: p.itens, gasto: Math.min(p.gasto, DURACAO) };
+  if (p.dia === 1) try { localStorage.setItem(DKEY, JSON.stringify({ cargo: p.cargo, itens: p.itens })); } catch (e) { /* sem armazenamento */ }
   renderProvaRes(); ir("provares");
 }
 /* corte proporcional quando o banco ainda não enche a prova: 50% arredondado para cima */
@@ -999,6 +1037,7 @@ function renderProvaRes() {
   $("#prErrTit").hidden = $("#prRev").hidden = !rever.length;
   $("#prErros").innerHTML = rever.map(it => it.m ? cartaoErro(QI[it.id], it.m, it.c && ok(it), "questão " + (P.itens.indexOf(it) + 1)) : cartaoBranco(QI[it.id], P.itens.indexOf(it) + 1)).join("");
   $("#prRev").onclick = () => iniciarRevisao(rever.map(it => it.id));
+  renderDia(P);
 }
 function cartaoBranco(q, k) {
   return `<div class="err"><div class="meta">Ficha ${esc(q.ficha)} · ${esc(q.assunto)} · questão ${k} em branco</div><div class="en">${esc(q.enunciado)}</div>

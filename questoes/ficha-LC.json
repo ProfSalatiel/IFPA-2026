@@ -193,5 +193,197 @@
   "artigo": "Lei 14.133/2021, art. 156",
   "cargo": "comum",
   "_alepa": true
+ },
+ {
+  "id": "LC-009",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Pregão: cabimento",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 10.024/2019, o pregão eletrônico NÃO se aplica a:",
+  "alternativas": {
+   "A": "serviços comuns de engenharia.",
+   "B": "aquisição de bens comuns.",
+   "C": "serviços comuns.",
+   "D": "contratações de obras.",
+   "E": "compra de material de expediente."
+  },
+  "correta": "D",
+  "explicacao": "Art. 4º: fora do pregão: obras, locações imobiliárias e alienações, bens e serviços especiais.",
+  "artigo": "Decreto 10.024/2019, art. 4º",
+  "_gov": true
+ },
+ {
+  "id": "LC-010",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Bens comuns",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para o Decreto 10.024/2019, bens e serviços comuns são aqueles cujos padrões de desempenho e qualidade:",
+  "alternativas": {
+   "A": "só podem ser fornecidos por um único fornecedor.",
+   "B": "exigem alta complexidade técnica.",
+   "C": "podem ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.",
+   "D": "custam menos que determinado valor.",
+   "E": "dependem de notória especialização."
+  },
+  "correta": "C",
+  "explicacao": "Alta heterogeneidade ou complexidade técnica caracteriza bens e serviços especiais.",
+  "artigo": "Decreto 10.024/2019, art. 3º, II e III",
+  "_gov": true
+ },
+ {
+  "id": "LC-011",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Prazos do pregão",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No pregão eletrônico, o prazo para apresentação de propostas, contado da publicação do aviso do edital, não será inferior a:",
+  "alternativas": {
+   "A": "2 dias úteis.",
+   "B": "5 dias corridos.",
+   "C": "3 dias úteis.",
+   "D": "15 dias corridos.",
+   "E": "8 dias úteis."
+  },
+  "correta": "E",
+  "explicacao": "Art. 25. Esclarecimento e impugnação: até 3 dias úteis antes da sessão, resposta em 2 dias úteis.",
+  "artigo": "Decreto 10.024/2019, art. 25",
+  "_gov": true
+ },
+ {
+  "id": "LC-012",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Impugnação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre a impugnação do edital no pregão eletrônico (Decreto 10.024/2019), é correto afirmar:",
+  "alternativas": {
+   "A": "qualquer pessoa pode impugnar até 3 dias úteis antes da sessão, e a impugnação não tem efeito suspensivo, como regra.",
+   "B": "só licitantes cadastrados podem impugnar.",
+   "C": "a impugnação sempre suspende o certame.",
+   "D": "o prazo é de 8 dias úteis antes da sessão.",
+   "E": "o pregoeiro tem 10 dias úteis para decidir."
+  },
+  "correta": "A",
+  "explicacao": "Art. 24 e §§: decisão em 2 dias úteis; efeito suspensivo só excepcional e motivado.",
+  "artigo": "Decreto 10.024/2019, art. 24",
+  "_gov": true
+ },
+ {
+  "id": "LC-013",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Modo aberto",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No modo de disputa aberto do pregão eletrônico, a etapa de lances dura:",
+  "alternativas": {
+   "A": "15 minutos, seguidos de período aleatório de até 10 minutos.",
+   "B": "10 minutos, com prorrogação automática de 2 minutos se houver lance nos 2 minutos finais.",
+   "C": "5 minutos improrrogáveis.",
+   "D": "30 minutos, com prorrogação de 5 minutos.",
+   "E": "o tempo que o pregoeiro quiser, sem regra."
+  },
+  "correta": "B",
+  "explicacao": "15 minutos + aleatório de até 10 é o modo aberto e fechado (art. 33).",
+  "artigo": "Decreto 10.024/2019, art. 32",
+  "_gov": true
+ },
+ {
+  "id": "LC-014",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Adjudicação",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No pregão eletrônico, quem adjudica o objeto quando HÁ recurso é:",
+  "alternativas": {
+   "A": "a autoridade competente.",
+   "B": "o pregoeiro.",
+   "C": "a equipe de apoio.",
+   "D": "o licitante vencedor.",
+   "E": "o órgão de controle externo."
+  },
+  "correta": "A",
+  "explicacao": "Sem recurso, adjudica o pregoeiro (art. 17); com recurso, a autoridade competente (art. 13), que também homologa.",
+  "artigo": "Decreto 10.024/2019, arts. 13 e 17",
+  "_gov": true
+ },
+ {
+  "id": "LC-015",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Recurso",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Encerrada a habilitação de um pregão do IFPA, uma empresa não manifestou na sessão a intenção de recorrer e dias depois enviou recurso. Pelo Decreto 10.024/2019:",
+  "alternativas": {
+   "A": "o recurso deve ser aceito, pois o prazo é de 30 dias.",
+   "B": "houve decadência do direito de recorrer, pois a intenção deve ser manifestada imediata e motivadamente na sessão.",
+   "C": "o pregoeiro deve anular a licitação.",
+   "D": "o recurso tem efeito suspensivo automático.",
+   "E": "a empresa pode recorrer a qualquer tempo antes da homologação."
+  },
+  "correta": "B",
+  "explicacao": "Art. 44: intenção imediata; razões em 3 dias e contrarrazões em 3 dias; sem manifestação, decadência (§3º).",
+  "artigo": "Decreto 10.024/2019, art. 44",
+  "_gov": true
+ },
+ {
+  "id": "LC-016",
+  "ficha": "LC",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Valor estimado",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No pregão eletrônico pelo critério de menor preço, o valor estimado da contratação:",
+  "alternativas": {
+   "A": "é público desde o planejamento.",
+   "B": "deve sempre constar do aviso do edital.",
+   "C": "nunca é divulgado.",
+   "D": "é definido pelos licitantes.",
+   "E": "tem caráter sigiloso, salvo se constar do edital, tornando-se público após o encerramento do envio de lances."
+  },
+  "correta": "E",
+  "explicacao": "No critério de maior desconto, o valor de referência consta do edital (art. 15, §3º).",
+  "artigo": "Decreto 10.024/2019, art. 15",
+  "_gov": true
  }
 ]

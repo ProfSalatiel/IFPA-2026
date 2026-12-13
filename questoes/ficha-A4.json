@@ -71,5 +71,461 @@
   "artigo": "Modelos de gestão",
   "origem": "09-015",
   "cargo": "301"
+ },
+ {
+  "id": "A4-004",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Níveis de planejamento",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O planejamento de médio prazo, elaborado pela gerência intermediária e voltado para cada área ou departamento, é o planejamento:",
+  "alternativas": {
+   "A": "normativo.",
+   "B": "estratégico.",
+   "C": "operacional.",
+   "D": "tático.",
+   "E": "singular."
+  },
+  "correta": "D",
+  "explicacao": "Estratégico: organização inteira, longo prazo, alta direção. Operacional: tarefas, curto prazo, supervisão.",
+  "artigo": "Ficha ALEPA 09, item 6",
+  "_n301": true
+ },
+ {
+  "id": "A4-005",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Planos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo Chiavenato, são exemplos de planos singulares, usados uma única vez:",
+  "alternativas": {
+   "A": "políticas, procedimentos e regras.",
+   "B": "programas, projetos e orçamentos.",
+   "C": "regulamentos e normas permanentes.",
+   "D": "rotinas diárias de atendimento.",
+   "E": "manuais de procedimentos."
+  },
+  "correta": "B",
+  "explicacao": "Planos permanentes: políticas, procedimentos, regras. Singulares: programas, projetos, orçamentos.",
+  "artigo": "Ficha ALEPA 09, item 6",
+  "_n301": true
+ },
+ {
+  "id": "A4-006",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "5W2H",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Na ferramenta 5W2H, a pergunta \"Who\" corresponde a:",
+  "alternativas": {
+   "A": "quando será feito.",
+   "B": "quanto vai custar.",
+   "C": "onde será feito.",
+   "D": "por que será feito.",
+   "E": "quem vai executar."
+  },
+  "correta": "E",
+  "explicacao": "What (o quê), Why (por quê), Where (onde), When (quando), Who (quem), How (como), How much (quanto custa).",
+  "artigo": "Ficha ALEPA 09, item 6",
+  "_n301": true
+ },
+ {
+  "id": "A4-007",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "PDCA",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A coordenação de um campus implantou um novo fluxo de matrícula e, ao comparar os resultados com a meta, viu que o tempo de atendimento continuou alto. Pelo ciclo PDCA, a próxima etapa é:",
+  "alternativas": {
+   "A": "Act (agir), com ação corretiva.",
+   "B": "Plan (planejar), descartando os dados.",
+   "C": "Do (executar), repetindo o mesmo fluxo.",
+   "D": "Check (verificar), comparando de novo com a meta.",
+   "E": "encerrar o ciclo sem novas ações."
+  },
+  "correta": "A",
+  "explicacao": "Comparar com a meta é o Check. Depois vem o Act: corrigir se deu errado ou padronizar se deu certo, e recomeçar.",
+  "artigo": "Ficha ALEPA 09, item 6",
+  "_n301": true
+ },
+ {
+  "id": "A4-008",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Três Es",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na gestão por resultados, gerar impacto real na sociedade, como alunos que se alimentam melhor e faltam menos graças à merenda, corresponde à:",
+  "alternativas": {
+   "A": "eficácia.",
+   "B": "eficiência.",
+   "C": "efetividade.",
+   "D": "economicidade.",
+   "E": "legalidade."
+  },
+  "correta": "C",
+  "explicacao": "Eficiência: usar bem os recursos. Eficácia: atingir a meta. Efetividade: impacto real.",
+  "artigo": "Ficha ALEPA 09, item 5",
+  "_n301": true
+ },
+ {
+  "id": "A4-009",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão por processos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O modelo de gestão que organiza o trabalho pelos fluxos horizontais que geram valor para o cidadão, quebrando a visão por departamentos isolados, é a gestão por:",
+  "alternativas": {
+   "A": "processos.",
+   "B": "competências.",
+   "C": "projetos.",
+   "D": "resultados.",
+   "E": "hierarquia."
+  },
+  "correta": "A",
+  "explicacao": "Gestão por processos: fluxos horizontais de valor.",
+  "artigo": "Ficha ALEPA 09, item 5",
+  "_n301": true
+ },
+ {
+  "id": "A4-010",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Projeto x processo",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Diferencia o projeto do processo (operação) o fato de o projeto ser:",
+  "alternativas": {
+   "A": "sempre executado pela mesma equipe permanente.",
+   "B": "contínuo e repetitivo.",
+   "C": "temporário e gerar um resultado único.",
+   "D": "isento de restrições de custo.",
+   "E": "dispensado de planejamento."
+  },
+  "correta": "C",
+  "explicacao": "Projeto: temporário e único (construir uma escola). Processo: contínuo e repetitivo (matrícula anual).",
+  "artigo": "Ficha ALEPA 09, item 7",
+  "_n301": true
+ },
+ {
+  "id": "A4-011",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Restrição tripla",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em gerenciamento de projetos, a chamada restrição tripla envolve:",
+  "alternativas": {
+   "A": "qualidade, risco e comunicação.",
+   "B": "pessoas, máquinas e métodos.",
+   "C": "planejamento, execução e controle.",
+   "D": "escopo, tempo e custo.",
+   "E": "eficiência, eficácia e efetividade."
+  },
+  "correta": "D",
+  "explicacao": "Escopo, tempo e custo (mais qualidade e riscos); mexer em um afeta os outros.",
+  "artigo": "Ficha ALEPA 09, item 7",
+  "_n301": true
+ },
+ {
+  "id": "A4-012",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Ciclo de vida do projeto",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o ciclo de vida de um projeto, é correto afirmar:",
+  "alternativas": {
+   "A": "o custo é máximo no início e cai continuamente.",
+   "B": "o custo e o número de pessoas são baixos no início, sobem na execução e caem no encerramento, e a influência das partes interessadas é maior no início.",
+   "C": "a influência das partes interessadas é maior no encerramento.",
+   "D": "o número de pessoas é constante em todas as fases.",
+   "E": "o projeto não tem fase de encerramento."
+  },
+  "correta": "B",
+  "explicacao": "Curva de custo e pessoal: baixa, alta, baixa. Influência dos stakeholders: maior no início.",
+  "artigo": "Ficha ALEPA 09, item 7",
+  "_n301": true
+ },
+ {
+  "id": "A4-013",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gerente de projetos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A autoridade do gerente de projetos é maior na estrutura organizacional:",
+  "alternativas": {
+   "A": "linear por departamentos.",
+   "B": "funcional.",
+   "C": "matricial fraca, por ser dividida.",
+   "D": "burocrática tradicional.",
+   "E": "projetizada."
+  },
+  "correta": "E",
+  "explicacao": "Maior na projetizada, menor na funcional; na matricial é dividida com o gerente funcional.",
+  "artigo": "Ficha ALEPA 09, item 7",
+  "_n301": true
+ },
+ {
+  "id": "A4-014",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Grupos de processos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o PMBOK, os grupos de processos de gerenciamento de projetos são:",
+  "alternativas": {
+   "A": "estratégico, tático e operacional.",
+   "B": "planejar, executar, verificar e agir.",
+   "C": "o quê, por quê, onde, quando e quem.",
+   "D": "iniciação, planejamento, execução, monitoramento e controle, e encerramento.",
+   "E": "corrente, intermediário e permanente."
+  },
+  "correta": "D",
+  "explicacao": "PDCA, 5W2H, níveis de planejamento e três idades são outros conceitos.",
+  "artigo": "Ficha ALEPA 09, item 7",
+  "_n301": true
+ },
+ {
+  "id": "A4-015",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Governo digital: abrangência",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "A Lei 14.129/2021 (Governo Digital) aplica-se aos Estados e Municípios:",
+  "alternativas": {
+   "A": "desde que adotem os comandos da lei por meio de atos normativos próprios.",
+   "B": "automaticamente, sem qualquer ato.",
+   "C": "nunca, pois é lei só da União.",
+   "D": "apenas aos Municípios com mais de 100 mil habitantes.",
+   "E": "só às suas empresas que não prestem serviço público."
+  },
+  "correta": "A",
+  "explicacao": "Art. 2º, III. Estatais que não prestam serviço público ficam de fora (§1º).",
+  "artigo": "Lei 14.129/2021, art. 2º",
+  "_gov": true
+ },
+ {
+  "id": "A4-016",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Autosserviço",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Na Lei 14.129/2021, o acesso do cidadão a serviço público prestado por meio digital, sem necessidade de mediação humana, é chamado de:",
+  "alternativas": {
+   "A": "transparência ativa.",
+   "B": "autosserviço.",
+   "C": "governo como plataforma.",
+   "D": "laboratório de inovação.",
+   "E": "registro de referência."
+  },
+  "correta": "B",
+  "explicacao": "Transparência ativa é divulgar dados sem pedido.",
+  "artigo": "Lei 14.129/2021, art. 4º, II",
+  "_gov": true
+ },
+ {
+  "id": "A4-017",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Atendimento presencial",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um ribeirinho do Marajó, sem internet em casa, quer pedir um serviço do IFPA. Pela Lei 14.129/2021:",
+  "alternativas": {
+   "A": "ele deve pagar taxa para ser atendido pessoalmente.",
+   "B": "ele só pode ser atendido por aplicativo.",
+   "C": "o atendimento presencial foi extinto.",
+   "D": "a prestação digital deve usar tecnologias de amplo acesso, inclusive para áreas rurais e isoladas, sem prejuízo do direito ao atendimento presencial.",
+   "E": "o serviço só será prestado se ele tiver certificado digital."
+  },
+  "correta": "D",
+  "explicacao": "Art. 14 e art. 3º, XVI (permanência do atendimento presencial).",
+  "artigo": "Lei 14.129/2021, art. 14",
+  "_gov": true
+ },
+ {
+  "id": "A4-018",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Documento nato-digital",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 14.129/2021, documentos nato-digitais assinados eletronicamente:",
+  "alternativas": {
+   "A": "valem por apenas 5 anos.",
+   "B": "valem só como cópia simples.",
+   "C": "precisam ser impressos e autenticados em cartório.",
+   "D": "não têm validade em processo administrativo.",
+   "E": "são considerados originais para todos os efeitos legais."
+  },
+  "correta": "E",
+  "explicacao": "Art. 11. Ato eletrônico conta do recebimento pelo sistema; prazo vai até 23h59 de Brasília (art. 8º).",
+  "artigo": "Lei 14.129/2021, art. 11",
+  "_gov": true
+ },
+ {
+  "id": "A4-019",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Identificação pelo CPF",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela Lei 14.129/2021, o número suficiente para identificação do cidadão nos bancos de dados de serviços públicos é o:",
+  "alternativas": {
+   "A": "número do RG.",
+   "B": "título de eleitor.",
+   "C": "CPF.",
+   "D": "PIS/Pasep.",
+   "E": "Cartão Nacional de Saúde."
+  },
+  "correta": "C",
+  "explicacao": "Art. 28: CPF (ou CNPJ), com gratuidade da inscrição.",
+  "artigo": "Lei 14.129/2021, art. 28",
+  "_gov": true
+ },
+ {
+  "id": "A4-020",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Painel de monitoramento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O painel de monitoramento do desempenho dos serviços, previsto na Lei 14.129/2021, deve conter no mínimo:",
+  "alternativas": {
+   "A": "somente o número de reclamações na ouvidoria.",
+   "B": "salário dos servidores e lista de cargos vagos.",
+   "C": "solicitações em andamento e concluídas anualmente, tempo médio de atendimento e grau de satisfação dos usuários.",
+   "D": "o orçamento anual do órgão, apenas.",
+   "E": "o ranking dos servidores mais produtivos."
+  },
+  "correta": "C",
+  "explicacao": "Art. 22, I a III.",
+  "artigo": "Lei 14.129/2021, art. 22",
+  "_gov": true
+ },
+ {
+  "id": "A4-021",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Abertura de bases",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre o pedido de abertura de bases de dados previsto na Lei 14.129/2021, é correto afirmar:",
+  "alternativas": {
+   "A": "o recurso contra o indeferimento deve ser apresentado em 30 dias.",
+   "B": "só servidores públicos podem pedir.",
+   "C": "o requerente deve justificar o interesse.",
+   "D": "qualquer interessado pode pedir, e são vedadas exigências sobre os motivos do pedido.",
+   "E": "inconsistências na base autorizam negar o pedido."
+  },
+  "correta": "D",
+  "explicacao": "Art. 30, caput e §4º. Recurso em 10 dias (art. 35); inconsistências não impedem o atendimento (art. 32).",
+  "artigo": "Lei 14.129/2021, arts. 30 e 35",
+  "_gov": true
+ },
+ {
+  "id": "A4-022",
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Comunicação eletrônica",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 14.129/2021, as notificações e intimações por meio eletrônico ao usuário:",
+  "alternativas": {
+   "A": "substituem sempre a comunicação pessoal sem qualquer opção.",
+   "B": "são obrigatórias para todos os cidadãos.",
+   "C": "só valem se houver leitura confirmada.",
+   "D": "dispensam a guarda de dados de envio.",
+   "E": "dependem de opção do usuário, que pode desistir a qualquer momento sem fundamentação."
+  },
+  "correta": "E",
+  "explicacao": "Art. 42 e §2º. Os dados de envio e recebimento são guardados por pelo menos 5 anos (art. 43, V).",
+  "artigo": "Lei 14.129/2021, arts. 42 e 43",
+  "_gov": true
  }
 ]

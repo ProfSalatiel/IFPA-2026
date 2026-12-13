@@ -265,5 +265,149 @@
   "artigo": "Protocolo",
   "origem": "09-025",
   "cargo": "301"
+ },
+ {
+  "id": "A1-012",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Protocolo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O setor que faz o recebimento, o registro, a classificação, a distribuição, o controle da tramitação e a expedição de documentos de um órgão é o:",
+  "alternativas": {
+   "A": "arquivo permanente.",
+   "B": "protocolo.",
+   "C": "almoxarifado.",
+   "D": "setor de pessoal.",
+   "E": "arquivo intermediário."
+  },
+  "correta": "B",
+  "explicacao": "O protocolo é a porta de entrada e saída da correspondência do órgão.",
+  "artigo": "Ficha ALEPA 09, item 3",
+  "_n301": true
+ },
+ {
+  "id": "A1-013",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Controle de envio",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No controle de envio e recebimento de documentos, o registro no protocolo deve conter, entre outros dados:",
+  "alternativas": {
+   "A": "apenas o número da página.",
+   "B": "apenas o nome do servidor que recebeu.",
+   "C": "somente a data de arquivamento.",
+   "D": "a opinião do servidor sobre o conteúdo.",
+   "E": "número, data, origem, destino e assunto."
+  },
+  "correta": "E",
+  "explicacao": "Registro: número, data, origem, destino, assunto; também guia ou livro de remessa, recibo, AR e acompanhamento da tramitação.",
+  "artigo": "Ficha ALEPA 09, item 2",
+  "_n301": true
+ },
+ {
+  "id": "A1-014",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Relatório",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A estrutura básica de um relatório administrativo compreende:",
+  "alternativas": {
+   "A": "somente uma tabela de dados.",
+   "B": "cabeçalho, vocativo e fecho, apenas.",
+   "C": "introdução (objetivo e período), desenvolvimento (fatos, dados e análise) e conclusão (resultados e recomendações).",
+   "D": "ementa, preâmbulo e artigos.",
+   "E": "assunto e assinatura, apenas."
+  },
+  "correta": "C",
+  "explicacao": "Relatório: relato de fatos para informar e apoiar decisões, com linguagem impessoal e objetiva.",
+  "artigo": "Ficha ALEPA 09, item 2",
+  "_n301": true
+ },
+ {
+  "id": "A1-015",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Formulário",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O formulário, como documento administrativo, serve principalmente para:",
+  "alternativas": {
+   "A": "uniformizar a coleta de dados, agilizar o trabalho e reduzir erros.",
+   "B": "registrar opiniões pessoais do servidor.",
+   "C": "substituir o protocolo.",
+   "D": "comunicar-se com autoridades superiores.",
+   "E": "arquivar documentos permanentes."
+  },
+  "correta": "A",
+  "explicacao": "Formulário: documento padronizado com campos claros, ordem lógica e instruções de preenchimento.",
+  "artigo": "Ficha ALEPA 09, item 2",
+  "_n301": true
+ },
+ {
+  "id": "A1-016",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão de documentos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 8.159/1991, a gestão de documentos compreende os procedimentos de produção, tramitação, uso, avaliação e arquivamento:",
+  "alternativas": {
+   "A": "apenas de documentos sigilosos.",
+   "B": "apenas na fase permanente.",
+   "C": "somente de documentos digitais.",
+   "D": "nas fases corrente e intermediária, visando à eliminação ou ao recolhimento para guarda permanente.",
+   "E": "exclusivamente nos arquivos privados."
+  },
+  "correta": "D",
+  "explicacao": "Gestão de documentos: fases corrente e intermediária.",
+  "artigo": "Lei 8.159/1991 (Ficha ALEPA 09, item 3)",
+  "_n301": true
+ },
+ {
+  "id": "A1-017",
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Dígito-terminal",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No método dígito-terminal, o processo nº 471.258 terá como grupo primário, secundário e terciário, respectivamente:",
+  "alternativas": {
+   "A": "58, 12 e 47.",
+   "B": "47, 12 e 58.",
+   "C": "12, 58 e 47.",
+   "D": "58, 47 e 12.",
+   "E": "71, 25 e 48."
+  },
+  "correta": "A",
+  "explicacao": "Divide em pares (47-12-58) e lê da direita para a esquerda: primário 58, secundário 12, terciário 47.",
+  "artigo": "Ficha ALEPA 09, item 3",
+  "_n301": true
  }
 ]

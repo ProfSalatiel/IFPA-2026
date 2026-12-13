@@ -1,0 +1,338 @@
+[
+ {
+  "id": "A5-001",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Atributos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Manual de Redação da Presidência da República, são atributos da redação oficial, entre outros:",
+  "alternativas": {
+   "A": "pessoalidade, para mostrar a opinião do servidor.",
+   "B": "subjetividade, criatividade e informalidade.",
+   "C": "uso de gírias para aproximar o cidadão.",
+   "D": "rebuscamento e uso de termos técnicos sempre que possível.",
+   "E": "clareza, precisão, objetividade, concisão, impessoalidade e formalidade."
+  },
+  "correta": "E",
+  "explicacao": "Atributos: clareza, precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, no padrão culto.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-002",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Concisão x objetividade",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na redação oficial, o atributo que consiste em transmitir o máximo de informações com o mínimo de palavras, cortando o que é desnecessário, é a:",
+  "alternativas": {
+   "A": "concisão.",
+   "B": "objetividade.",
+   "C": "impessoalidade.",
+   "D": "formalidade.",
+   "E": "padronização."
+  },
+  "correta": "A",
+  "explicacao": "Concisão é dizer o máximo com o mínimo. Objetividade é ir direto ao assunto principal, sem rodeios.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-003",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Impessoalidade",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um servidor do IFPA escreve num ofício: \"Na minha opinião pessoal, acho que o pedido é justo\". Esse trecho fere principalmente o atributo da:",
+  "alternativas": {
+   "A": "concisão.",
+   "B": "impessoalidade.",
+   "C": "padronização.",
+   "D": "clareza.",
+   "E": "coesão."
+  },
+  "correta": "B",
+  "explicacao": "Na redação oficial quem fala é o órgão, não a pessoa do servidor; nada de impressões pessoais.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-004",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Tratamento: reitor",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Em ofício dirigido ao Reitor do IFPA, o pronome de tratamento e o vocativo adequados são:",
+  "alternativas": {
+   "A": "Vossa Santidade e Digníssimo Reitor.",
+   "B": "Vossa Excelência e Excelentíssimo Senhor Reitor.",
+   "C": "Vossa Senhoria e Ilustríssimo Senhor Reitor.",
+   "D": "Vossa Magnificência e Magnífico Reitor.",
+   "E": "Vossa Excelência e Doutor Reitor."
+  },
+  "correta": "D",
+  "explicacao": "Reitores de universidade: Vossa Magnificência; vocativo Magnífico Reitor. Ilustríssimo e Digníssimo foram abolidos; Doutor é título acadêmico.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-005",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Tratamento: Excelentíssimo",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Manual de Redação (2018), o vocativo \"Excelentíssimo Senhor\" seguido do cargo é empregado:",
+  "alternativas": {
+   "A": "para qualquer servidor ocupante de cargo em comissão.",
+   "B": "para todas as autoridades tratadas por Vossa Excelência.",
+   "C": "apenas para os chefes de Poder, como o Presidente da República, o Presidente do Congresso e o Presidente do STF.",
+   "D": "para reitores de universidade.",
+   "E": "para particulares em geral."
+  },
+  "correta": "C",
+  "explicacao": "Demais autoridades tratadas por Vossa Excelência recebem \"Senhor\" + cargo, como \"Senhor Ministro\".",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-006",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Tratamento: abolidos",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "De acordo com o Manual de Redação da Presidência (2018), em comunicações oficiais:",
+  "alternativas": {
+   "A": "\"Vossa Senhoria\" foi abolida.",
+   "B": "\"Ilustríssimo\" é obrigatório para particulares.",
+   "C": "\"Doutor\" é forma de tratamento obrigatória para autoridades.",
+   "D": "\"Digníssimo\" é usado para juízes.",
+   "E": "foram abolidas as formas \"Digníssimo\" (DD) e \"Ilustríssimo\" (Ilmo.)."
+  },
+  "correta": "E",
+  "explicacao": "DD e Ilmo. foram abolidos. Doutor é título acadêmico, não forma de tratamento. Vossa Senhoria continua para demais autoridades e particulares.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-007",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Concordância com pronome de tratamento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Está de acordo com as regras de concordância com pronomes de tratamento, segundo o Manual de Redação:",
+  "alternativas": {
+   "A": "Vossa Excelência nomeareis seu substituto.",
+   "B": "Vossa Excelência nomeareis vosso substituto.",
+   "C": "Vossa Excelência nomearás teu substituto.",
+   "D": "Vossa Excelência nomeará seu substituto.",
+   "E": "Vossa Excelência nomeará vosso substituto."
+  },
+  "correta": "D",
+  "explicacao": "O pronome de tratamento leva o verbo e os possessivos para a 3ª pessoa.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-008",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Vossa x Sua",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na frase \"___ Excelência o Ministro da Educação visitou o campus de Breves\", o pronome adequado é:",
+  "alternativas": {
+   "A": "Vossa, porque se fala sobre a autoridade.",
+   "B": "Sua, porque se fala sobre a autoridade.",
+   "C": "Vossa, porque é sempre a forma correta.",
+   "D": "Sua, porque se fala diretamente com a autoridade.",
+   "E": "Tua, por se tratar de visita informal."
+  },
+  "correta": "B",
+  "explicacao": "Vossa: falando com a autoridade. Sua: falando sobre ela.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-009",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Fechos",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Em ofício do Diretor de um campus ao Reitor do IFPA (autoridade de hierarquia superior), o fecho adequado é:",
+  "alternativas": {
+   "A": "Respeitosamente,",
+   "B": "Atenciosamente,",
+   "C": "Cordialmente,",
+   "D": "Sem mais para o momento,",
+   "E": "Saudações acadêmicas,"
+  },
+  "correta": "A",
+  "explicacao": "Respeitosamente: autoridades de hierarquia superior. Atenciosamente: mesma hierarquia ou inferior.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-010",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Fechos",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Quanto aos fechos das comunicações oficiais, segundo o Manual de Redação, é correto afirmar:",
+  "alternativas": {
+   "A": "\"Respeitosamente\" é usado apenas para particulares.",
+   "B": "\"Atenciosamente\" é usado para autoridades superiores.",
+   "C": "as comunicações assinadas pelo Presidente da República não têm fecho.",
+   "D": "todas as comunicações oficiais terminam com \"Cordialmente\".",
+   "E": "o fecho é dispensado em ofícios entre órgãos."
+  },
+  "correta": "C",
+  "explicacao": "Fechos: Respeitosamente (superior), Atenciosamente (mesma hierarquia ou inferior). Comunicações assinadas pelo Presidente não têm fecho.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-011",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Padrão ofício",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Com o Manual de Redação de 2018, as comunicações antes chamadas de ofício, memorando e aviso:",
+  "alternativas": {
+   "A": "foram unificadas no padrão ofício, usando-se apenas a denominação \"ofício\".",
+   "B": "passaram a ser feitas apenas por e-mail.",
+   "C": "foram substituídas pela exposição de motivos.",
+   "D": "foram mantidas com formatos diferentes.",
+   "E": "foram unificadas sob o nome \"memorando\"."
+  },
+  "correta": "A",
+  "explicacao": "Hoje se usa só ofício. Exposição de motivos (de Ministro ao Presidente) e mensagem (do Presidente ao Congresso) mantêm forma própria.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-012",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Padrão ofício: partes",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre as partes do documento no padrão ofício, assinale a correta.",
+  "alternativas": {
+   "A": "O dia 1 do mês é escrito \"um\" por extenso.",
+   "B": "A identificação do expediente fica centralizada, abaixo da data.",
+   "C": "O assunto é opcional e vem sem destaque.",
+   "D": "O local e a data ficam à direita, com a data por extenso e ponto final.",
+   "E": "Os parágrafos são sempre numerados, inclusive o primeiro e o fecho."
+  },
+  "correta": "D",
+  "explicacao": "Identificação à esquerda; assunto em negrito com ponto final; dia 1 escreve-se 1º; numeram-se os parágrafos (exceto o primeiro e o fecho) quando há mais de um assunto.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-013",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Formatação",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No padrão ofício, as margens esquerda e direita do documento são, respectivamente, de:",
+  "alternativas": {
+   "A": "2 cm e 2 cm.",
+   "B": "3 cm e 1,5 cm.",
+   "C": "2,5 cm e 2,5 cm.",
+   "D": "1,5 cm e 3 cm.",
+   "E": "3 cm e 3 cm."
+  },
+  "correta": "B",
+  "explicacao": "Margens: esquerda 3 cm, direita 1,5 cm, superior e inferior 2 cm. Fonte Calibri ou Carlito, corpo 12 no texto.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ },
+ {
+  "id": "A5-014",
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "E-mail",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Manual de Redação, o correio eletrônico como comunicação oficial:",
+  "alternativas": {
+   "A": "substitui obrigatoriamente o ofício.",
+   "B": "é proibido no serviço público.",
+   "C": "tem valor documental pleno sem qualquer requisito.",
+   "D": "só pode ser usado entre particulares.",
+   "E": "é aceito, mas para ter valor documental precisa de certificação digital."
+  },
+  "correta": "E",
+  "explicacao": "O e-mail é aceito; para valor documental, exige certificação digital.",
+  "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
+  "_n301": true
+ }
+]

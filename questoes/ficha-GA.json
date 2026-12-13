@@ -143,5 +143,149 @@
   "artigo": "Gerenciamento de projetos",
   "origem": "09-030",
   "cargo": "comum"
+ },
+ {
+  "id": "GA-007",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Governança: conceito",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 9.203/2017, governança pública é o conjunto de mecanismos de:",
+  "alternativas": {
+   "A": "planejamento, organização e direção para executar o orçamento.",
+   "B": "liderança, estratégia e controle postos em prática para avaliar, direcionar e monitorar a gestão.",
+   "C": "fiscalização, punição e correção aplicados aos servidores.",
+   "D": "licitação, contratação e pagamento de fornecedores.",
+   "E": "comunicação, marketing e publicidade institucional."
+  },
+  "correta": "B",
+  "explicacao": "Os três mecanismos (art. 5º) são liderança, estratégia e controle.",
+  "artigo": "Decreto 9.203/2017, art. 2º, I",
+  "_gov": true
+ },
+ {
+  "id": "GA-008",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Governança: princípios",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "NÃO é princípio da governança pública listado no art. 3º do Decreto 9.203/2017:",
+  "alternativas": {
+   "A": "transparência.",
+   "B": "capacidade de resposta.",
+   "C": "integridade.",
+   "D": "melhoria regulatória.",
+   "E": "economicidade."
+  },
+  "correta": "E",
+  "explicacao": "Princípios: capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, transparência.",
+  "artigo": "Decreto 9.203/2017, art. 3º",
+  "_gov": true
+ },
+ {
+  "id": "GA-009",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Governança: liderança",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No Decreto 9.203/2017, o mecanismo de liderança, de natureza humana ou comportamental, compreende:",
+  "alternativas": {
+   "A": "auditoria, correição e ouvidoria.",
+   "B": "diretrizes, objetivos, planos e ações.",
+   "C": "processos estruturados para mitigar riscos.",
+   "D": "integridade, competência, responsabilidade e motivação.",
+   "E": "eficiência, eficácia e efetividade."
+  },
+  "correta": "D",
+  "explicacao": "Diretrizes e planos = estratégia; mitigar riscos = controle.",
+  "artigo": "Decreto 9.203/2017, art. 5º",
+  "_gov": true
+ },
+ {
+  "id": "GA-010",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Gestão de riscos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pelo Decreto 9.203/2017, a gestão de riscos é um processo:",
+  "alternativas": {
+   "A": "de responsabilidade exclusiva da auditoria interna.",
+   "B": "eventual, acionado só depois de uma irregularidade.",
+   "C": "de natureza permanente, estabelecido, direcionado e monitorado pela alta administração, que fornece segurança razoável quanto aos objetivos.",
+   "D": "que garante segurança absoluta de que nenhum risco ocorrerá.",
+   "E": "restrito às empresas estatais."
+  },
+  "correta": "C",
+  "explicacao": "Segurança razoável, não absoluta; a alta administração estabelece e monitora.",
+  "artigo": "Decreto 9.203/2017, art. 2º, IV",
+  "_gov": true
+ },
+ {
+  "id": "GA-011",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Controles internos",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O IFPA pretende criar um controle que custaria mais que o prejuízo do risco que ele evita. Pelo Decreto 9.203/2017, os controles internos devem ser:",
+  "alternativas": {
+   "A": "proporcionais aos riscos, observada a relação custo-benefício.",
+   "B": "implantados sempre, qualquer que seja o custo.",
+   "C": "substituídos por processos sancionadores.",
+   "D": "definidos sem relação com o planejamento estratégico.",
+   "E": "aplicados apenas nos projetos, nunca nos processos."
+  },
+  "correta": "A",
+  "explicacao": "Art. 17, III: controles proporcionais aos riscos, considerando custo-benefício. A diretriz do art. 4º, VI privilegia a prevenção antes da sanção.",
+  "artigo": "Decreto 9.203/2017, art. 17",
+  "_gov": true
+ },
+ {
+  "id": "GA-012",
+  "ficha": "GA",
+  "bloco": "Gestão Pública",
+  "cargo": "comum",
+  "assunto": "Integridade",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Decreto 9.203/2017, o programa de integridade tem por objetivo:",
+  "alternativas": {
+   "A": "avaliar o desempenho individual para progressão.",
+   "B": "apenas punir servidores condenados.",
+   "C": "substituir a auditoria interna.",
+   "D": "fixar metas de arrecadação.",
+   "E": "prevenção, detecção, punição e remediação de fraudes e atos de corrupção."
+  },
+  "correta": "E",
+  "explicacao": "Eixos: apoio da alta administração, unidade responsável, gestão de riscos de integridade, monitoramento contínuo.",
+  "artigo": "Decreto 9.203/2017, art. 19",
+  "_gov": true
  }
 ]

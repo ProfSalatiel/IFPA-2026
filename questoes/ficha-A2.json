@@ -22,5 +22,101 @@
   "artigo": "Modelos de gestão",
   "origem": "09-027",
   "cargo": "301"
+ },
+ {
+  "id": "A2-002",
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão por competências",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na gestão por competências, a sigla CHA representa:",
+  "alternativas": {
+   "A": "capacitação, hierarquia e avaliação.",
+   "B": "controle, hierarquia e autoridade.",
+   "C": "cargos, horários e atribuições.",
+   "D": "conhecimentos, habilidades e atitudes.",
+   "E": "competência, honestidade e assiduidade."
+  },
+  "correta": "D",
+  "explicacao": "Identificam-se as competências necessárias, mapeiam-se as existentes e trabalha-se a lacuna (gap).",
+  "artigo": "Ficha ALEPA 09, item 5",
+  "_n301": true
+ },
+ {
+  "id": "A2-003",
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão por competências",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O IFPA mapeou as competências exigidas para a secretaria acadêmica e comparou com as que os servidores já têm. A diferença encontrada, a ser trabalhada com capacitação, é chamada de:",
+  "alternativas": {
+   "A": "rito sumário.",
+   "B": "restrição tripla.",
+   "C": "valor secundário.",
+   "D": "amplitude administrativa.",
+   "E": "lacuna (gap) de competências."
+  },
+  "correta": "E",
+  "explicacao": "A gestão por competências trabalha o gap com capacitação, seleção e avaliação.",
+  "artigo": "Ficha ALEPA 09, item 5",
+  "_n301": true
+ },
+ {
+  "id": "A2-004",
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Atendimento ao público",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um usuário chega irritado ao setor de protocolo do campus. Segundo as boas práticas de atendimento, o servidor deve:",
+  "alternativas": {
+   "A": "pedir que o usuário volte outro dia, sem explicação.",
+   "B": "manter a calma, ouvir, demonstrar interesse em resolver e indicar o canal correto, como a ouvidoria.",
+   "C": "responder no mesmo tom, para impor respeito.",
+   "D": "prometer uma solução que não depende dele, para encerrar a conversa.",
+   "E": "encaminhá-lo a qualquer setor, para se livrar do problema."
+  },
+  "correta": "B",
+  "explicacao": "Usuário insatisfeito: calma, escuta, interesse em resolver e canal correto (ouvidoria). Não prometer o que não pode cumprir.",
+  "artigo": "Ficha ALEPA 09, item 4",
+  "_n301": true
+ },
+ {
+  "id": "A2-005",
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Atendimento telefônico",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "No atendimento telefônico, constitui boa prática:",
+  "alternativas": {
+   "A": "anotar apenas o primeiro nome de quem ligou.",
+   "B": "atender sem se identificar, para preservar o sigilo.",
+   "C": "identificar o órgão e o próprio nome e anotar recados com nome, telefone, assunto, data e hora.",
+   "D": "transferir a ligação sem informar o motivo.",
+   "E": "usar gírias para criar proximidade."
+  },
+  "correta": "C",
+  "explicacao": "Identificar órgão e nome; recados com nome, telefone, assunto, data e hora.",
+  "artigo": "Ficha ALEPA 09, item 4",
+  "_n301": true
  }
 ]

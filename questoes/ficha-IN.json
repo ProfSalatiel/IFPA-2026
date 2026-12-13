@@ -1133,5 +1133,485 @@
   "artigo": "Ficha IN, item 8",
   "origem": "13-050",
   "cargo": "comum"
+ },
+ {
+  "id": "IN-048",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - conceito",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O Microsoft Teams é melhor descrito como:",
+  "alternativas": {
+   "A": "um editor de planilhas do pacote Office.",
+   "B": "um hub de trabalho em equipe do Microsoft 365, que reúne chat, reuniões, arquivos e aplicativos.",
+   "C": "um navegador de internet da Microsoft.",
+   "D": "um antivírus nativo do Windows.",
+   "E": "um serviço de armazenamento pessoal, privado até o usuário compartilhar."
+  },
+  "correta": "B",
+  "explicacao": "Teams é o hub de colaboração do Microsoft 365. O serviço de arquivos pessoais privados é o OneDrive.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-049",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - equipe",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Microsoft, ao criar uma equipe no Teams, é criado automaticamente, entre outros itens:",
+  "alternativas": {
+   "A": "um site do SharePoint com biblioteca de documentos para os arquivos da equipe.",
+   "B": "uma nova conta do Gmail para cada membro.",
+   "C": "um servidor de e-mail local na máquina do proprietário.",
+   "D": "uma pasta no Google Drive do proprietário.",
+   "E": "uma licença do Windows para cada membro."
+  },
+  "correta": "A",
+  "explicacao": "A equipe gera um grupo do Microsoft 365, um site do SharePoint, caixa de correio e calendário do Exchange e um bloco do OneNote.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-050",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - arquivos",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um servidor posta um arquivo na guia Arquivos de um canal padrão de uma equipe no Teams. Esse arquivo fica armazenado:",
+  "alternativas": {
+   "A": "no computador local de quem postou, apenas.",
+   "B": "no OneDrive pessoal de quem postou, visível só para ele.",
+   "C": "no Google Drive da organização.",
+   "D": "no SharePoint.",
+   "E": "na Lixeira do Windows."
+  },
+  "correta": "D",
+  "explicacao": "Cada equipe tem um site do SharePoint, e cada canal ganha uma pasta na biblioteca de documentos desse site.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-051",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - tipos de canal",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No Microsoft Teams, o canal que permite incluir pessoas de dentro e de fora da equipe, sem precisar adicioná-las à equipe, é o canal:",
+  "alternativas": {
+   "A": "de toda a organização.",
+   "B": "padrão.",
+   "C": "privado.",
+   "D": "geral.",
+   "E": "compartilhado."
+  },
+  "correta": "E",
+  "explicacao": "Padrão: todos da equipe. Privado: só membros selecionados da equipe. Compartilhado: pessoas selecionadas de dentro e de fora da equipe.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-052",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - tipos de canal",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre os tipos de canal do Microsoft Teams, segundo a tabela de comparação da Microsoft, assinale a correta.",
+  "alternativas": {
+   "A": "O canal privado pode ser compartilhado diretamente com outras equipes.",
+   "B": "O canal padrão tem um site do SharePoint dedicado só para ele.",
+   "C": "Convidados podem participar de canais padrão e privados, mas não de canais compartilhados.",
+   "D": "Reuniões agendadas só podem ser criadas em canais privados.",
+   "E": "Qualquer pessoa da internet pode entrar em um canal privado."
+  },
+  "correta": "C",
+  "explicacao": "Pela tabela: convidados entram em padrão e privado, não em compartilhado. O site próprio é de privado e compartilhado. Só o compartilhado vai para outras equipes. Reunião agendada não existe no privado.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-053",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - funções na equipe",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "No Microsoft Teams, a pessoa que cria a equipe e pode gerenciar membros e configurações é o:",
+  "alternativas": {
+   "A": "moderador externo.",
+   "B": "convidado.",
+   "C": "participante anônimo.",
+   "D": "proprietário da equipe.",
+   "E": "administrador do Windows."
+  },
+  "correta": "D",
+  "explicacao": "As duas funções principais são proprietário (quem cria) e membro.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-054",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - reunião: funções",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Em uma reunião do Microsoft Teams, a pessoa com a função de participante pode:",
+  "alternativas": {
+   "A": "remover outros participantes.",
+   "B": "compartilhar a tela para todos.",
+   "C": "falar, mostrar seu vídeo e participar do chat da reunião.",
+   "D": "iniciar a gravação da reunião.",
+   "E": "silenciar os demais participantes."
+  },
+  "correta": "C",
+  "explicacao": "Pela tabela da Microsoft, o participante fala, mostra vídeo e usa o chat, mas não compartilha conteúdo, não remove, não silencia e não grava.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-055",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - reunião: funções",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Na reunião do Teams, o apresentador tem quase todas as permissões do organizador. Uma ação que, pela tabela da Microsoft, NÃO cabe ao apresentador é:",
+  "alternativas": {
+   "A": "gerenciar salas de sessão de grupo.",
+   "B": "compartilhar conteúdo.",
+   "C": "silenciar participantes.",
+   "D": "iniciar ou parar a gravação.",
+   "E": "alterar as funções de outros participantes."
+  },
+  "correta": "A",
+  "explicacao": "Gerenciar salas de grupo e alterar as opções da reunião ficam com organizador e coorganizador.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-056",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - gravação",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma reunião comum do Teams (que não é de canal) foi gravada. Pela Microsoft, a gravação é armazenada:",
+  "alternativas": {
+   "A": "no site do SharePoint de cada participante.",
+   "B": "no Google Drive de quem iniciou a gravação.",
+   "C": "no computador de cada participante.",
+   "D": "no Exchange Online, na caixa de entrada de todos.",
+   "E": "no OneDrive do organizador da reunião."
+  },
+  "correta": "E",
+  "explicacao": "Reunião que não é de canal: OneDrive do organizador. Reunião de canal: site do SharePoint do canal. O link aparece no chat da reunião.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-057",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - gravação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre a gravação de reuniões no Microsoft Teams, é correto afirmar:",
+  "alternativas": {
+   "A": "várias pessoas podem gravar a mesma reunião ao mesmo tempo, cada uma com sua cópia.",
+   "B": "todos os participantes são avisados quando a gravação começa, e ela continua mesmo que a pessoa que a iniciou saia da reunião.",
+   "C": "convidados de outra organização podem iniciar a gravação livremente.",
+   "D": "a gravação só começa se o organizador estiver presente.",
+   "E": "a gravação não pode ser feita somente com áudio."
+  },
+  "correta": "B",
+  "explicacao": "Só uma pessoa grava por vez; todos são notificados; convidados e externos não gravam; o organizador não precisa estar presente; dá para gravar só áudio.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-058",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - salas de grupo",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "No Microsoft Teams, as salas de sessão de grupo podem ser criadas em reuniões com até:",
+  "alternativas": {
+   "A": "20 participantes, com até 2 salas.",
+   "B": "100 participantes, com até 5 salas.",
+   "C": "300 participantes, com até 10 salas.",
+   "D": "10.000 participantes, sem limite de salas.",
+   "E": "1.000 participantes, com até 50 salas."
+  },
+  "correta": "E",
+  "explicacao": "Pela Microsoft: reuniões de até 1.000 pessoas e até 50 salas.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-059",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams - limites",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Segundo os limites publicados pela Microsoft, uma equipe do Teams pode ter até:",
+  "alternativas": {
+   "A": "10 membros e 5 canais.",
+   "B": "300 membros e 10 canais.",
+   "C": "1.000 membros e 100 canais.",
+   "D": "25.000 membros e 1.000 canais.",
+   "E": "Ilimitados membros e canais."
+  },
+  "correta": "D",
+  "explicacao": "Membros por equipe: 25.000. Canais por equipe: 1.000, somando padrão, privados e compartilhados.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-060",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Meet - iniciar",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Uma forma de iniciar uma videochamada no Google Meet, segundo a ajuda do Google, é:",
+  "alternativas": {
+   "A": "enviar um SMS para a central do Google.",
+   "B": "abrir o Microsoft Word e clicar em Revisão.",
+   "C": "acessar meet.google.com e clicar em Nova reunião.",
+   "D": "instalar o Microsoft Teams.",
+   "E": "abrir o Painel de Controle do Windows."
+  },
+  "correta": "C",
+  "explicacao": "Também é possível iniciar pelo Gmail ou criar um evento no Google Agenda com link do Meet.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-061",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Meet - participar",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para participar de uma reunião do Google Meet, o usuário pode, entre outras formas:",
+  "alternativas": {
+   "A": "digitar o código ou o apelido da reunião em meet.google.com.",
+   "B": "enviar um e-mail em branco para o organizador.",
+   "C": "abrir o Explorador de Arquivos.",
+   "D": "instalar obrigatoriamente o Google Chrome em modo anônimo.",
+   "E": "usar o protocolo FTP."
+  },
+  "correta": "A",
+  "explicacao": "Pode entrar pelo Agenda, pelo Gmail, pelo link ou pelo código; e por telefone se o admin permitir.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-062",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Meet - gravação",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No Google Meet, a gravação de uma reunião é salva:",
+  "alternativas": {
+   "A": "no OneDrive de quem iniciou a gravação.",
+   "B": "no Google Drive do organizador da reunião, na pasta \"Google Meet\".",
+   "C": "no computador de cada participante.",
+   "D": "no YouTube, de forma pública.",
+   "E": "no SharePoint da organização."
+  },
+  "correta": "B",
+  "explicacao": "Drive do organizador, pasta Google Meet, uma subpasta por reunião. O e-mail com o link vai para o organizador e para quem iniciou a gravação.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-063",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Meet - apresentar",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Ao clicar em Apresentar agora em uma reunião do Google Meet, o usuário pode escolher apresentar:",
+  "alternativas": {
+   "A": "apenas a própria câmera.",
+   "B": "apenas a tela inteira.",
+   "C": "apenas arquivos do Google Drive.",
+   "D": "somente vídeos do YouTube.",
+   "E": "uma guia, uma janela ou a tela inteira."
+  },
+  "correta": "E",
+  "explicacao": "Opções: Uma guia, Uma janela ou A tela inteira. Ao apresentar guia do Chrome, o áudio vai junto por padrão.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-064",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Meet - acesso",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Nos controles do organizador do Google Meet, o tipo de acesso em que qualquer pessoa com o link entra sem precisar pedir é o:",
+  "alternativas": {
+   "A": "Privado.",
+   "B": "Restrito.",
+   "C": "Confiável.",
+   "D": "Aberto.",
+   "E": "Moderado."
+  },
+  "correta": "D",
+  "explicacao": "Aberto: ninguém pede. Confiável: pessoas da organização e convidados do evento entram; os outros pedem. Restrito: só convidados; os outros pedem.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-065",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Meet - transcrição",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre a transcrição de reuniões no Google Meet, é correto afirmar:",
+  "alternativas": {
+   "A": "inclui o chat e as palavras faladas.",
+   "B": "inclui somente as palavras faladas; para ter o chat, é preciso gravar a reunião.",
+   "C": "pode ser pausada e retomada no mesmo arquivo.",
+   "D": "fica salva no computador de quem ativou.",
+   "E": "continua mesmo depois que todos saem da reunião."
+  },
+  "correta": "B",
+  "explicacao": "A transcrição traz só a fala, vai para o Drive do organizador, não pode ser pausada (só parada e reiniciada) e para quando todos saem.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-066",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Meet - salas temáticas",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No Google Meet, as salas temáticas:",
+  "alternativas": {
+   "A": "permitem ao organizador dividir os participantes em grupos durante a reunião, e não podem ser gravadas.",
+   "B": "são criadas por qualquer participante, pelo celular.",
+   "C": "guardam para sempre as mensagens de chat enviadas nelas.",
+   "D": "permitem transmissão ao vivo de cada grupo.",
+   "E": "só existem em contas pessoais gratuitas."
+  },
+  "correta": "A",
+  "explicacao": "Criadas pelo organizador no computador; sem gravação nem transmissão ao vivo; as mensagens são excluídas quando a sessão termina.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
+ },
+ {
+  "id": "IN-067",
+  "ficha": "IN",
+  "bloco": "Informática",
+  "assunto": "Teams x Meet",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um órgão usa reuniões no Microsoft Teams e no Google Meet. Sobre onde ficam as gravações dessas reuniões comuns (fora de canais), é correto afirmar:",
+  "alternativas": {
+   "A": "no Teams, no Google Drive; no Meet, no OneDrive.",
+   "B": "nos dois casos, no computador de quem gravou.",
+   "C": "no Teams, no OneDrive do organizador; no Meet, no Google Drive do organizador.",
+   "D": "nos dois casos, no SharePoint.",
+   "E": "no Teams, no YouTube; no Meet, no Dropbox."
+  },
+  "correta": "C",
+  "explicacao": "Cada ferramenta usa a nuvem da própria empresa: OneDrive (Microsoft) e Google Drive (Google), sempre do organizador.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet",
+  "_teams": true,
+  "cargo": "comum"
  }
 ]

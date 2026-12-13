@@ -1,0 +1,194 @@
+[
+ {
+  "id": "A3-001",
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Estágios da despesa",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Os estágios da despesa pública previstos na Lei 4.320/1964 são, na ordem:",
+  "alternativas": {
+   "A": "fixação, arrecadação e pagamento.",
+   "B": "previsão, lançamento e arrecadação.",
+   "C": "liquidação, empenho e pagamento.",
+   "D": "lançamento, empenho e recolhimento.",
+   "E": "empenho, liquidação e pagamento."
+  },
+  "correta": "E",
+  "explicacao": "Previsão, lançamento, arrecadação e recolhimento são estágios da receita.",
+  "artigo": "Lei 4.320/1964 (Ficha ALEPA 08, item 6)",
+  "_n301": true
+ },
+ {
+  "id": "A3-002",
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Empenho",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O ato emanado de autoridade competente que cria para o Estado obrigação de pagamento, pendente ou não de implemento de condição, é o:",
+  "alternativas": {
+   "A": "pagamento.",
+   "B": "empenho.",
+   "C": "lançamento.",
+   "D": "recolhimento.",
+   "E": "restos a pagar."
+  },
+  "correta": "B",
+  "explicacao": "É vedada a realização de despesa sem prévio empenho.",
+  "artigo": "Lei 4.320/1964 (Ficha ALEPA 08, item 6)",
+  "_n301": true
+ },
+ {
+  "id": "A3-003",
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Liquidação",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O IFPA recebeu os computadores comprados, conferiu a nota fiscal e o servidor atestou a entrega. Essa etapa, que verifica o direito adquirido pelo credor, é a:",
+  "alternativas": {
+   "A": "arrecadação.",
+   "B": "empenho.",
+   "C": "pagamento.",
+   "D": "liquidação.",
+   "E": "licitação."
+  },
+  "correta": "D",
+  "explicacao": "Liquidação: verificação do direito do credor com base em documentos (nota fiscal, atesto). O pagamento só ocorre depois dela.",
+  "artigo": "Lei 4.320/1964 (Ficha ALEPA 08, item 6)",
+  "_n301": true
+ },
+ {
+  "id": "A3-004",
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Tipos de empenho",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "O empenho utilizado para despesas de valor não conhecido previamente, como a conta de energia elétrica do campus, é o empenho:",
+  "alternativas": {
+   "A": "global.",
+   "B": "ordinário.",
+   "C": "estimativo.",
+   "D": "extraordinário.",
+   "E": "especial."
+  },
+  "correta": "C",
+  "explicacao": "Ordinário: valor exato, pagamento único. Estimativo: valor incerto (luz). Global: valor certo pago em parcelas (aluguel).",
+  "artigo": "Ficha ALEPA 08, item 6",
+  "_n301": true
+ },
+ {
+  "id": "A3-005",
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Tipos de empenho",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para um contrato de locação com valor mensal certo, pago em parcelas ao longo do ano, utiliza-se o empenho:",
+  "alternativas": {
+   "A": "global.",
+   "B": "ordinário.",
+   "C": "estimativo.",
+   "D": "por estimativa extraordinária.",
+   "E": "de restos a pagar."
+  },
+  "correta": "A",
+  "explicacao": "Global: valor certo pago em parcelas, como aluguel.",
+  "artigo": "Ficha ALEPA 08, item 6",
+  "_n301": true
+ },
+ {
+  "id": "A3-006",
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Restos a pagar",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Despesas empenhadas e ainda não liquidadas até 31 de dezembro são inscritas como:",
+  "alternativas": {
+   "A": "dívida ativa tributária.",
+   "B": "restos a pagar processados.",
+   "C": "restos a pagar não processados.",
+   "D": "créditos extraordinários.",
+   "E": "receitas a recolher."
+  },
+  "correta": "C",
+  "explicacao": "Processados: já liquidados. Não processados: empenhados, mas não liquidados.",
+  "artigo": "Ficha ALEPA 08, item 6",
+  "_n301": true
+ },
+ {
+  "id": "A3-007",
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Regime contábil",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Pelo art. 35 da Lei 4.320/1964, pertencem ao exercício financeiro:",
+  "alternativas": {
+   "A": "as receitas nele arrecadadas e as despesas nele legalmente empenhadas.",
+   "B": "as receitas lançadas e as despesas pagas.",
+   "C": "apenas as despesas pagas no exercício.",
+   "D": "as receitas previstas e as despesas liquidadas.",
+   "E": "somente as receitas de impostos."
+  },
+  "correta": "A",
+  "explicacao": "Receita: regime de caixa. Despesa: competência (empenho). Por isso, regime misto.",
+  "artigo": "Lei 4.320/1964, art. 35",
+  "_n301": true
+ },
+ {
+  "id": "A3-008",
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Pagamento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Lei 4.320/1964, a ordem de pagamento só pode ser dada:",
+  "alternativas": {
+   "A": "sem qualquer verificação documental.",
+   "B": "antes do empenho.",
+   "C": "no momento da licitação.",
+   "D": "antes da entrega do bem.",
+   "E": "depois da liquidação da despesa."
+  },
+  "correta": "E",
+  "explicacao": "Sequência obrigatória: empenho, liquidação e pagamento.",
+  "artigo": "Lei 4.320/1964 (Ficha ALEPA 08, item 6)",
+  "_n301": true
+ }
+]

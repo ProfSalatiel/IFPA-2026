@@ -754,5 +754,103 @@
   "frente": "PGD: volta ao presencial",
   "verso": "30 dias.",
   "artigo": "Decreto 11.072, art. 10"
+ },
+ {
+  "id": "IN-T01",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Teams: onde fica arquivo postado em canal?",
+  "verso": "No SharePoint (cada canal tem uma pasta na biblioteca do site da equipe).",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T02",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Teams: onde fica a gravação de reunião?",
+  "verso": "Reunião comum: OneDrive do organizador. Reunião de canal: SharePoint do canal.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T03",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Meet: onde fica a gravação?",
+  "verso": "Google Drive do organizador, pasta \"Google Meet\". Link por e-mail ao organizador e a quem gravou.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T04",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Teams: 3 tipos de canal",
+  "verso": "Padrão (todos da equipe), privado (alguns da equipe), compartilhado (gente de dentro e de fora da equipe).",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T05",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Teams: canal compartilhado aceita convidado?",
+  "verso": "Não. Convidado entra em canal padrão e privado.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T06",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Teams: o participante pode compartilhar tela ou gravar?",
+  "verso": "Não. Fala, vídeo e chat sim. Compartilhar, silenciar, remover e gravar: apresentador para cima.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T07",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Teams: o que só organizador e coorganizador fazem?",
+  "verso": "Gerenciar salas de grupo e alterar opções da reunião.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T08",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Teams: limites de equipe",
+  "verso": "25.000 membros e 1.000 canais por equipe.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T09",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Teams: salas de grupo",
+  "verso": "Reuniões de até 1.000 pessoas, até 50 salas.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T10",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Teams: reunião instantânea",
+  "verso": "Reunir agora.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T11",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Meet: tipos de acesso",
+  "verso": "Aberto (ninguém pede), Confiável (organização e convidados entram), Restrito (só convidados; o resto pede).",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T12",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Meet: o que dá para apresentar?",
+  "verso": "Uma guia, uma janela ou a tela inteira. Máximo de 10 apresentações simultâneas.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T13",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Meet: a transcrição traz o chat?",
+  "verso": "Não, só a fala. Para guardar o chat, grave a reunião (arquivo .SBV).",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
+ },
+ {
+  "id": "IN-T14",
+  "ficha": "Informática: Teams e Meet",
+  "frente": "Meet: coorganizadores",
+  "verso": "1 organizador por padrão, até 25 coorganizadores.",
+  "artigo": "Ajuda oficial Microsoft Teams / Google Meet"
  }
 ]
