@@ -430,5 +430,197 @@
   "explicacao": "Art. 27.",
   "artigo": "Res. CNE/CEB 5/2012 (Educação Escolar Indígena), art. 27",
   "_cne": true
+ },
+ {
+  "id": "E5-019",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Quilombola: escola",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Resolução CNE/CEB nº 8/2012, entende-se por escola quilombola aquela:",
+  "alternativas": {
+   "A": "situada em área urbana.",
+   "B": "que tenha maioria de professores negros.",
+   "C": "que ensine apenas História da África.",
+   "D": "localizada em território quilombola.",
+   "E": "mantida por associação quilombola."
+  },
+  "correta": "D",
+  "explicacao": "A Educação Escolar Quilombola compreende as escolas quilombolas e as escolas que atendem estudantes oriundos desses territórios.",
+  "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 9º",
+  "_quil": true
+ },
+ {
+  "id": "E5-020",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Quilombola: abrangência",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Educação Escolar Quilombola, pela Resolução CNE/CEB nº 8/2012, destina-se:",
+  "alternativas": {
+   "A": "exclusivamente a escolas privadas.",
+   "B": "somente às comunidades rurais.",
+   "C": "apenas a comunidades com título de terra.",
+   "D": "só ao Ensino Fundamental.",
+   "E": "às populações quilombolas rurais e urbanas."
+  },
+  "correta": "E",
+  "explicacao": "Art. 1º, § 1º, III. Abrange todas as etapas e modalidades da Educação Básica, inclusive EPT de nível médio e EJA.",
+  "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 1º",
+  "_quil": true
+ },
+ {
+  "id": "E5-021",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Quilombola: conceito",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para a Resolução CNE/CEB nº 8/2012, quilombos são grupos étnico-raciais definidos por:",
+  "alternativas": {
+   "A": "laudo antropológico obrigatório.",
+   "B": "decisão do IBGE.",
+   "C": "auto-atribuição, com trajetória histórica própria, relações territoriais específicas e presunção de ancestralidade negra ligada à resistência à opressão histórica.",
+   "D": "registro em cartório.",
+   "E": "localização exclusivamente rural."
+  },
+  "correta": "C",
+  "explicacao": "Art. 3º, I.",
+  "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 3º",
+  "_quil": true
+ },
+ {
+  "id": "E5-022",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Territórios tradicionais",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela Resolução CNE/CEB nº 8/2012, os territórios onde vivem ribeirinhos do Marajó, assim como comunidades quilombolas e povos indígenas, são considerados:",
+  "alternativas": {
+   "A": "territórios tradicionais.",
+   "B": "áreas de preservação permanente.",
+   "C": "zonas urbanas especiais.",
+   "D": "territórios etnoeducacionais exclusivos.",
+   "E": "terras devolutas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 5º, I cita ribeirinhos, seringueiros, castanheiros, quebradeiras de coco babaçu, entre outros.",
+  "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 5º",
+  "_quil": true
+ },
+ {
+  "id": "E5-023",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Quilombola: princípios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "É princípio da Educação Escolar Quilombola na Resolução CNE/CEB nº 8/2012:",
+  "alternativas": {
+   "A": "a neutralidade diante do racismo.",
+   "B": "o trabalho como princípio educativo das ações didático-pedagógicas da escola.",
+   "C": "o currículo fechado e uniforme.",
+   "D": "a dispensa da gestão democrática.",
+   "E": "a substituição dos saberes tradicionais pelos escolares."
+  },
+  "correta": "B",
+  "explicacao": "Art. 7º, XVIII. Também: etnodesenvolvimento, superação do racismo, valorização da diversidade étnico-racial.",
+  "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 7º",
+  "_quil": true
+ },
+ {
+  "id": "E5-024",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Quilombola: etnodesenvolvimento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Na Resolução CNE/CEB nº 8/2012, o modelo de desenvolvimento alternativo que considera a participação das comunidades quilombolas, suas tradições e formas de produção chama-se:",
+  "alternativas": {
+   "A": "desenvolvimento sustentável urbano.",
+   "B": "etnodesenvolvimento.",
+   "C": "agronegócio familiar.",
+   "D": "interculturalidade crítica.",
+   "E": "economia criativa."
+  },
+  "correta": "B",
+  "explicacao": "Art. 7º, X.",
+  "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 7º",
+  "_quil": true
+ },
+ {
+  "id": "E5-025",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Quilombola: professores",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Quanto aos professores e gestores, a Resolução CNE/CEB nº 8/2012 prevê, nas escolas quilombolas:",
+  "alternativas": {
+   "A": "nenhuma regra sobre o tema.",
+   "B": "exclusividade absoluta de professores quilombolas.",
+   "C": "proibição de professores não quilombolas.",
+   "D": "que só gestores sejam quilombolas.",
+   "E": "presença preferencial de professores e gestores quilombolas."
+  },
+  "correta": "E",
+  "explicacao": "Art. 8º, IV fala em presença PREFERENCIAL. Na escola indígena (Res. CNE/CEB 5/2012) o texto fala em exclusividade de professores da comunidade.",
+  "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 8º",
+  "_quil": true
+ },
+ {
+  "id": "E5-026",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Quilombola: calendário",
+  "tags": [
+   "datas"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre o calendário da Educação Escolar Quilombola, a Resolução CNE/CEB nº 8/2012 determina:",
+  "alternativas": {
+   "A": "que se adeque às peculiaridades locais sem reduzir as horas letivas da LDB, instituindo o Dia Nacional da Consciência Negra, em 20 de novembro.",
+   "B": "que siga obrigatoriamente o calendário da rede urbana.",
+   "C": "que possa reduzir as horas letivas em época de colheita.",
+   "D": "que o dia 13 de maio seja o único feriado escolar.",
+   "E": "que não haja datas comemorativas."
+  },
+  "correta": "A",
+  "explicacao": "Art. 11 e § 1º.",
+  "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 11",
+  "_quil": true
  }
 ]
