@@ -622,5 +622,125 @@
   "explicacao": "Art. 11 e § 1º.",
   "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 11",
   "_quil": true
+ },
+ {
+  "id": "E5-027",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "ERER: meta",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "As DCNs para a Educação das Relações Étnico-Raciais têm por meta:",
+  "alternativas": {
+   "A": "criar escolas exclusivas para afrodescendentes.",
+   "B": "substituir o ensino de História do Brasil.",
+   "C": "tratar apenas da cultura africana, excluindo a indígena.",
+   "D": "promover a educação de cidadãos atuantes e conscientes na sociedade multicultural e pluriétnica do Brasil.",
+   "E": "limitar o tema ao Dia da Consciência Negra."
+  },
+  "correta": "D",
+  "explicacao": "Art. 2º.",
+  "artigo": "Res. CNE/CP 1/2004 (Relações Étnico-Raciais), art. 2º",
+  "_erer": true
+ },
+ {
+  "id": "E5-028",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "ERER: componentes",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Resolução CNE/CP nº 1/2004, o ensino sistemático de História e Cultura Afro-Brasileira e Africana na Educação Básica refere-se, em especial, aos componentes:",
+  "alternativas": {
+   "A": "Geografia, Biologia e Inglês.",
+   "B": "Matemática, Física e Química.",
+   "C": "Educação Artística, Literatura e História do Brasil.",
+   "D": "apenas Sociologia.",
+   "E": "Educação Física e Filosofia."
+  },
+  "correta": "C",
+  "explicacao": "Art. 3º, § 3º, nos termos da Lei 10.639/2003.",
+  "artigo": "Res. CNE/CP 1/2004 (Relações Étnico-Raciais), art. 3º, § 3º",
+  "_erer": true
+ },
+ {
+  "id": "E5-029",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "ERER: racismo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela Resolução CNE/CP nº 1/2004, os casos que caracterizem racismo no ambiente escolar serão tratados como:",
+  "alternativas": {
+   "A": "crimes imprescritíveis e inafiançáveis, conforme o art. 5º, XLII, da Constituição.",
+   "B": "infrações leves de disciplina escolar.",
+   "C": "contravenções penais prescritíveis.",
+   "D": "assunto privado entre as partes.",
+   "E": "faltas a serem resolvidas só pela família."
+  },
+  "correta": "A",
+  "explicacao": "Art. 6º, parágrafo único.",
+  "artigo": "Res. CNE/CP 1/2004 (Relações Étnico-Raciais), art. 6º",
+  "_erer": true
+ },
+ {
+  "id": "E5-030",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "ERER: avaliação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O cumprimento das DCNs da Educação das Relações Étnico-Raciais pelas instituições de ensino:",
+  "alternativas": {
+   "A": "não tem nenhuma consequência.",
+   "B": "é facultativo.",
+   "C": "só vale para escolas privadas.",
+   "D": "é verificado apenas pelo Ministério Público.",
+   "E": "será considerado na avaliação das condições de funcionamento do estabelecimento."
+  },
+  "correta": "E",
+  "explicacao": "Art. 1º, § 2º. As IES incluem o tema nos conteúdos de disciplinas e atividades curriculares (§ 1º).",
+  "artigo": "Res. CNE/CP 1/2004 (Relações Étnico-Raciais), art. 1º",
+  "_erer": true
+ },
+ {
+  "id": "E5-031",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "ERER: parcerias",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A coordenação pedagógica de um campus do IFPA quer trocar experiências com o Núcleo de Estudos Afro-Brasileiros e grupos do Movimento Negro para montar projetos de ensino. Pela Resolução CNE/CP nº 1/2004, isso:",
+  "alternativas": {
+   "A": "é proibido, por ferir a neutralidade.",
+   "B": "é previsto: os estabelecimentos poderão estabelecer canais de comunicação com esses grupos.",
+   "C": "depende de autorização do MEC.",
+   "D": "só é permitido em universidades.",
+   "E": "exige convênio aprovado pelo TCU."
+  },
+  "correta": "B",
+  "explicacao": "Art. 4º.",
+  "artigo": "Res. CNE/CP 1/2004 (Relações Étnico-Raciais), art. 4º",
+  "_erer": true
  }
 ]
