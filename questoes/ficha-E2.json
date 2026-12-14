@@ -777,5 +777,389 @@
   "explicacao": "Art. 39, § 4º.",
   "artigo": "Lei 9.394/1996, art. 39, § 4º",
   "_lote2": true
+ },
+ {
+  "id": "E2-034",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "DCN EPT: conceito",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Resolução CNE/CP nº 1/2021, a Educação Profissional e Tecnológica é:",
+  "alternativas": {
+   "A": "etapa da Educação Básica posterior ao Ensino Médio.",
+   "B": "modalidade educacional que perpassa todos os níveis da educação nacional, organizada por eixos tecnológicos.",
+   "C": "nível de ensino exclusivo da Educação Superior.",
+   "D": "modalidade restrita ao Ensino Médio integrado.",
+   "E": "forma de ensino livre, sem regulação dos sistemas de ensino."
+  },
+  "correta": "B",
+  "explicacao": "Art. 2º: integrada às demais modalidades e às dimensões do trabalho, da ciência, da cultura e da tecnologia.",
+  "artigo": "Res. CNE/CP 1/2021, art. 2º",
+  "_cne": true
+ },
+ {
+  "id": "E2-035",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "DCN EPT: princípios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Entre os princípios da EPT na Resolução CNE/CP nº 1/2021 estão:",
+  "alternativas": {
+   "A": "centralidade do trabalho como princípio educativo e pesquisa como princípio pedagógico.",
+   "B": "pesquisa como princípio educativo e trabalho como princípio pedagógico.",
+   "C": "neutralidade pedagógica e currículo único nacional.",
+   "D": "separação entre teoria e prática profissional.",
+   "E": "formação exclusivamente técnica, sem dimensão cidadã."
+  },
+  "correta": "A",
+  "explicacao": "Art. 3º, IV e V. Cuidado com a inversão: trabalho é princípio EDUCATIVO; pesquisa é princípio PEDAGÓGICO.",
+  "artigo": "Res. CNE/CP 1/2021, art. 3º",
+  "_cne": true
+ },
+ {
+  "id": "E2-036",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "DCN EPT: cursos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Pela Resolução CNE/CP nº 1/2021, a EPT é desenvolvida por meio de cursos e programas de:",
+  "alternativas": {
+   "A": "ensino fundamental, médio e superior.",
+   "B": "apenas cursos técnicos de nível médio.",
+   "C": "apenas cursos superiores de tecnologia.",
+   "D": "qualificação profissional (incluindo formação inicial e continuada), Educação Profissional Técnica de Nível Médio e Educação Profissional Tecnológica de graduação e pós-graduação.",
+   "E": "cursos livres e cursos de idiomas."
+  },
+  "correta": "D",
+  "explicacao": "Art. 4º, I a III, com base no art. 39, § 2º, da LDB e no Decreto 5.154/2004.",
+  "artigo": "Res. CNE/CP 1/2021, art. 4º",
+  "_cne": true
+ },
+ {
+  "id": "E2-037",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formas do curso técnico",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um estudante do IFPA campus Breves já concluiu o Ensino Médio e quer fazer um curso técnico. Pela Resolução CNE/CP nº 1/2021, a forma adequada é a:",
+  "alternativas": {
+   "A": "articulada com o Ensino Fundamental.",
+   "B": "integrada.",
+   "C": "concomitante.",
+   "D": "concomitante intercomplementar.",
+   "E": "subsequente."
+  },
+  "correta": "E",
+  "explicacao": "Subsequente: só para quem já concluiu o Ensino Médio. Integrada: para quem concluiu o Fundamental, matrícula única.",
+  "artigo": "Res. CNE/CP 1/2021, art. 16, IV",
+  "_cne": true
+ },
+ {
+  "id": "E2-038",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formas do curso técnico",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Sobre as formas de oferta do curso técnico na Resolução CNE/CP nº 1/2021, é correto afirmar:",
+  "alternativas": {
+   "A": "a subsequente é para quem ainda cursa o Ensino Médio.",
+   "B": "a concomitante exige matrícula única na mesma instituição.",
+   "C": "a integrada é oferecida a quem concluiu o Ensino Fundamental, com matrícula única na mesma instituição.",
+   "D": "a concomitante intercomplementar dispensa convênio entre instituições.",
+   "E": "a integrada pode ter matrículas distintas em instituições diferentes."
+  },
+  "correta": "C",
+  "explicacao": "Concomitante: matrículas distintas. Intercomplementar: instituições distintas com convênio e projeto pedagógico unificado.",
+  "artigo": "Res. CNE/CP 1/2021, art. 16",
+  "_cne": true
+ },
+ {
+  "id": "E2-039",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Itinerário formativo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na Resolução CNE/CP nº 1/2021, o conjunto de unidades curriculares, etapas ou módulos que compõem a organização da EPT em eixos tecnológicos é chamado de:",
+  "alternativas": {
+   "A": "plano de ensino.",
+   "B": "perfil profissional de conclusão.",
+   "C": "eixo transversal.",
+   "D": "matriz de referência.",
+   "E": "itinerário formativo."
+  },
+  "correta": "E",
+  "explicacao": "Art. 5º, § 5º. Pode ser interno a um curso, horizontal (cursos do mesmo eixo) ou vertical (até a pós-graduação).",
+  "artigo": "Res. CNE/CP 1/2021, art. 5º, § 5º",
+  "_cne": true
+ },
+ {
+  "id": "E2-040",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Competência profissional",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para a Resolução CNE/CP nº 1/2021, competência profissional é a capacidade pessoal de:",
+  "alternativas": {
+   "A": "memorizar conteúdos técnicos para provas.",
+   "B": "mobilizar, articular, integrar e colocar em ação conhecimentos, habilidades, atitudes, valores e emoções para responder aos desafios do mundo do trabalho.",
+   "C": "executar tarefas repetitivas sob supervisão.",
+   "D": "obter diploma de nível superior.",
+   "E": "dominar uma única ferramenta tecnológica."
+  },
+  "correta": "B",
+  "explicacao": "Art. 7º, § 3º.",
+  "artigo": "Res. CNE/CP 1/2021, art. 7º, § 3º",
+  "_cne": true
+ },
+ {
+  "id": "E2-041",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Catálogos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Resolução CNE/CP nº 1/2021, orientam a organização dos cursos de EPT e dão visibilidade às ofertas:",
+  "alternativas": {
+   "A": "o Catálogo Nacional de Cursos Técnicos (CNCT) e o Catálogo Nacional de Cursos Superiores de Tecnologia (CNCST).",
+   "B": "a BNCC do Ensino Fundamental.",
+   "C": "o Censo Escolar e o Saeb.",
+   "D": "o Plano Plurianual.",
+   "E": "a CLT e a CBO exclusivamente."
+  },
+  "correta": "A",
+  "explicacao": "Art. 5º, § 3º. O MEC mantém os catálogos atualizados (art. 9º).",
+  "artigo": "Res. CNE/CP 1/2021, arts. 5º e 9º",
+  "_cne": true
+ },
+ {
+  "id": "E2-042",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Cursos experimentais",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Cursos experimentais que não constam nos catálogos devem ser submetidos a avaliação e reconhecimento no prazo de:",
+  "alternativas": {
+   "A": "2 anos para ambos.",
+   "B": "6 anos para técnicos e 3 anos para superiores de tecnologia.",
+   "C": "3 anos para cursos técnicos de nível médio e 6 anos para cursos superiores de tecnologia.",
+   "D": "5 anos para ambos.",
+   "E": "1 ano para técnicos e 4 anos para tecnológicos."
+  },
+  "correta": "C",
+  "explicacao": "Art. 10, III, contados da oferta inicial.",
+  "artigo": "Res. CNE/CP 1/2021, art. 10",
+  "_cne": true
+ },
+ {
+  "id": "E2-043",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Carga horária",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Cursos técnicos integrados ao Ensino Médio, somando a formação geral, terão carga horária mínima total de:",
+  "alternativas": {
+   "A": "1.800 horas, com no mínimo 3.000 horas para a BNCC.",
+   "B": "2.400 horas, com no máximo 1.200 horas para a BNCC.",
+   "C": "3.200 horas, sem limite para a BNCC.",
+   "D": "3.000 horas, com no máximo 1.800 horas para a BNCC.",
+   "E": "800 horas anuais, apenas."
+  },
+  "correta": "D",
+  "explicacao": "Art. 26, § 1º. Na EJA integrada, mínimo de 1.200 horas para a BNCC (§ 2º).",
+  "artigo": "Res. CNE/CP 1/2021, art. 26",
+  "_cne": true
+ },
+ {
+  "id": "E2-044",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Carga horária",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Na Resolução CNE/CP nº 1/2021, a carga horária mínima de cada etapa com terminalidade de qualificação profissional técnica e a da especialização profissional técnica são, respectivamente, de:",
+  "alternativas": {
+   "A": "25% e 20% da carga horária mínima da habilitação.",
+   "B": "20% e 25% da carga horária mínima da habilitação.",
+   "C": "10% e 50%.",
+   "D": "50% e 50%.",
+   "E": "30% e 40%."
+  },
+  "correta": "B",
+  "explicacao": "Art. 26, §§ 3º e 4º.",
+  "artigo": "Res. CNE/CP 1/2021, art. 26",
+  "_cne": true
+ },
+ {
+  "id": "E2-045",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "EaD na saúde",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Os cursos técnicos da área da Saúde oferecidos em EaD devem cumprir carga horária presencial mínima de:",
+  "alternativas": {
+   "A": "100%.",
+   "B": "20%.",
+   "C": "30%.",
+   "D": "80%.",
+   "E": "50%."
+  },
+  "correta": "E",
+  "explicacao": "Arts. 26, § 6º e 43, § 1º. Nos demais cursos, o percentual presencial segue o CNCT e normas de cada sistema.",
+  "artigo": "Res. CNE/CP 1/2021, art. 43, § 1º",
+  "_cne": true
+ },
+ {
+  "id": "E2-046",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Estágio",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A carga horária do estágio profissional supervisionado obrigatório, segundo a Resolução CNE/CP nº 1/2021:",
+  "alternativas": {
+   "A": "é proibida nos cursos subsequentes.",
+   "B": "está incluída na carga horária mínima do curso.",
+   "C": "substitui as aulas práticas.",
+   "D": "deve ser adicionada à carga horária mínima do curso.",
+   "E": "é sempre de 400 horas."
+  },
+  "correta": "D",
+  "explicacao": "Art. 26, § 7º.",
+  "artigo": "Res. CNE/CP 1/2021, art. 26, § 7º",
+  "_cne": true
+ },
+ {
+  "id": "E2-047",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Avaliação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A avaliação da aprendizagem na EPT, segundo a Resolução CNE/CP nº 1/2021, é:",
+  "alternativas": {
+   "A": "exclusivamente quantitativa.",
+   "B": "somente somativa, ao final do curso.",
+   "C": "diagnóstica, formativa e somativa, com prevalência dos aspectos qualitativos sobre os quantitativos.",
+   "D": "classificatória e eliminatória.",
+   "E": "realizada apenas pelo setor produtivo."
+  },
+  "correta": "C",
+  "explicacao": "Art. 45. Pode haver nivelamento de estudos (parágrafo único).",
+  "artigo": "Res. CNE/CP 1/2021, art. 45",
+  "_cne": true
+ },
+ {
+  "id": "E2-048",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formação docente",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Professor graduado, não licenciado, da parte profissional, pode ter seus saberes reconhecidos como equivalentes à licenciatura por certificação de competência, desde que tenha no mínimo:",
+  "alternativas": {
+   "A": "5 anos de efetivo exercício como professor de educação profissional.",
+   "B": "2 anos de exercício em qualquer docência.",
+   "C": "10 anos de experiência no mercado.",
+   "D": "3 anos de mestrado.",
+   "E": "1 ano de estágio probatório."
+  },
+  "correta": "A",
+  "explicacao": "Art. 53, § 2º, III.",
+  "artigo": "Res. CNE/CP 1/2021, art. 53",
+  "_cne": true
+ },
+ {
+  "id": "E2-049",
+  "ficha": "E2",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Notório saber",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para o itinerário de formação técnica e profissional do Ensino Médio, a Resolução CNE/CP nº 1/2021 admite para a docência:",
+  "alternativas": {
+   "A": "profissionais com notório saber reconhecido pelos sistemas de ensino, mediante avaliação de competências.",
+   "B": "qualquer pessoa, sem avaliação.",
+   "C": "somente doutores.",
+   "D": "apenas servidores efetivos com 10 anos de casa.",
+   "E": "estudantes do próprio curso."
+  },
+  "correta": "A",
+  "explicacao": "Art. 54, em atenção ao art. 36, V, da LDB.",
+  "artigo": "Res. CNE/CP 1/2021, art. 54",
+  "_cne": true
  }
 ]

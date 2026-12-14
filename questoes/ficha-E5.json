@@ -1,0 +1,434 @@
+[
+ {
+  "id": "E5-001",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "EDH: princípios",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "NÃO é princípio da Educação em Direitos Humanos na Resolução CNE/CP nº 1/2012:",
+  "alternativas": {
+   "A": "laicidade do Estado.",
+   "B": "dignidade humana.",
+   "C": "neutralidade política da escola.",
+   "D": "democracia na educação.",
+   "E": "sustentabilidade socioambiental."
+  },
+  "correta": "C",
+  "explicacao": "Princípios: dignidade humana; igualdade de direitos; reconhecimento das diferenças; laicidade; democracia na educação; transversalidade, vivência e globalidade; sustentabilidade socioambiental.",
+  "artigo": "Res. CNE/CP 1/2012 (EDH), art. 3º",
+  "_cne": true
+ },
+ {
+  "id": "E5-002",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "EDH: currículo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Resolução CNE/CP nº 1/2012, a inserção da Educação em Direitos Humanos nos currículos pode ocorrer:",
+  "alternativas": {
+   "A": "pela transversalidade, como conteúdo de disciplina já existente ou de forma mista.",
+   "B": "somente como disciplina obrigatória nova.",
+   "C": "apenas em atividades extracurriculares.",
+   "D": "só na Educação Superior.",
+   "E": "exclusivamente por palestras anuais."
+  },
+  "correta": "A",
+  "explicacao": "Art. 7º. Outras formas podem ser admitidas.",
+  "artigo": "Res. CNE/CP 1/2012 (EDH), art. 7º",
+  "_cne": true
+ },
+ {
+  "id": "E5-003",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "EDH: formação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na formação dos profissionais da educação, a Resolução CNE/CP nº 1/2012 determina que a Educação em Direitos Humanos seja:",
+  "alternativas": {
+   "A": "tratada só na formação continuada.",
+   "B": "conteúdo optativo.",
+   "C": "tema proibido por ser ideológico.",
+   "D": "exigida apenas de professores de História.",
+   "E": "componente curricular obrigatório nos cursos destinados a esses profissionais."
+  },
+  "correta": "E",
+  "explicacao": "Art. 8º.",
+  "artigo": "Res. CNE/CP 1/2012 (EDH), art. 8º",
+  "_cne": true
+ },
+ {
+  "id": "E5-004",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "EDH: objetivo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O objetivo central da Educação em Direitos Humanos, segundo a Resolução CNE/CP nº 1/2012, é:",
+  "alternativas": {
+   "A": "a punição de violações de direitos.",
+   "B": "a preparação para concursos públicos.",
+   "C": "a memorização de tratados internacionais.",
+   "D": "a formação para a vida e para a convivência, no exercício cotidiano dos Direitos Humanos.",
+   "E": "a formação exclusiva de juristas."
+  },
+  "correta": "D",
+  "explicacao": "Art. 5º.",
+  "artigo": "Res. CNE/CP 1/2012 (EDH), art. 5º",
+  "_cne": true
+ },
+ {
+  "id": "E5-005",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "EDH: extensão",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O IFPA quer criar ações de extensão em direitos humanos com comunidades ribeirinhas do Marajó em situação de violação de direitos. Isso está de acordo com a Resolução CNE/CP nº 1/2012, que prevê:",
+  "alternativas": {
+   "A": "que a extensão é vedada nesse tema.",
+   "B": "que as Instituições de Educação Superior estimularão ações de extensão em diálogo com segmentos em situação de exclusão social e violação de direitos.",
+   "C": "que só ONGs podem atuar com direitos humanos.",
+   "D": "que o tema deve ser tratado apenas em sala de aula.",
+   "E": "que a ação depende de autorização do Ministério da Justiça."
+  },
+  "correta": "B",
+  "explicacao": "Art. 12.",
+  "artigo": "Res. CNE/CP 1/2012 (EDH), art. 12",
+  "_cne": true
+ },
+ {
+  "id": "E5-006",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Educação Ambiental: disciplina",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Resolução CNE/CP nº 2/2012, a Educação Ambiental:",
+  "alternativas": {
+   "A": "é atividade neutra, sem dimensão política.",
+   "B": "deve ser disciplina obrigatória em todos os níveis.",
+   "C": "é proibida como componente curricular em qualquer curso.",
+   "D": "só pode ser trabalhada no Ensino Fundamental.",
+   "E": "não deve, como regra, ser implantada como disciplina específica, sendo facultada na graduação, pós-graduação e extensão."
+  },
+  "correta": "E",
+  "explicacao": "Art. 8º e parágrafo único. O art. 5º diz que ela NÃO é neutra.",
+  "artigo": "Res. CNE/CP 2/2012 (Educação Ambiental), art. 8º",
+  "_cne": true
+ },
+ {
+  "id": "E5-007",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Educação Ambiental: natureza",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Resolução CNE/CP nº 2/2012 afirma que a Educação Ambiental não é atividade neutra porque:",
+  "alternativas": {
+   "A": "envolve valores, interesses e visões de mundo, assumindo dimensões política e pedagógica.",
+   "B": "é exclusiva das ciências naturais.",
+   "C": "depende apenas de conhecimento técnico.",
+   "D": "deve ser ensinada só por biólogos.",
+   "E": "não se relaciona com o trabalho e o consumo."
+  },
+  "correta": "A",
+  "explicacao": "Art. 5º.",
+  "artigo": "Res. CNE/CP 2/2012 (Educação Ambiental), art. 5º",
+  "_cne": true
+ },
+ {
+  "id": "E5-008",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Educação Ambiental: EPT",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Para os cursos de formação inicial e de especialização técnica e profissional, a Resolução CNE/CP nº 2/2012 determina incorporar conteúdo sobre:",
+  "alternativas": {
+   "A": "marketing ambiental.",
+   "B": "a ética socioambiental das atividades profissionais.",
+   "C": "certificações ISO obrigatórias.",
+   "D": "legislação penal ambiental apenas.",
+   "E": "contabilidade ambiental."
+  },
+  "correta": "B",
+  "explicacao": "Art. 9º.",
+  "artigo": "Res. CNE/CP 2/2012 (Educação Ambiental), art. 9º",
+  "_cne": true
+ },
+ {
+  "id": "E5-009",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Educação Ambiental: espaços",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A Resolução CNE/CP nº 2/2012 estimula que as instituições de ensino se tornem espaços educadores sustentáveis, integrando:",
+  "alternativas": {
+   "A": "somente o plantio de árvores.",
+   "B": "apenas a coleta seletiva.",
+   "C": "proposta curricular, gestão democrática e edificações.",
+   "D": "apenas a disciplina de Ciências.",
+   "E": "a gestão financeira e o marketing."
+  },
+  "correta": "C",
+  "explicacao": "Arts. 14, V e 21.",
+  "artigo": "Res. CNE/CP 2/2012 (Educação Ambiental), arts. 14 e 21",
+  "_cne": true
+ },
+ {
+  "id": "E5-010",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Educação Ambiental: currículo",
+  "tags": [
+   "comparação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Pela Resolução CNE/CP nº 2/2012, a Educação Ambiental entra nos currículos:",
+  "alternativas": {
+   "A": "somente em projetos de extensão.",
+   "B": "só como disciplina nova.",
+   "C": "apenas em datas comemorativas.",
+   "D": "pela transversalidade, como conteúdo dos componentes já existentes ou pela combinação dos dois.",
+   "E": "apenas no Ensino Médio."
+  },
+  "correta": "D",
+  "explicacao": "Art. 16. Na Educação Superior e na EPT técnica de nível médio, outras formas podem ser admitidas.",
+  "artigo": "Res. CNE/CP 2/2012 (Educação Ambiental), art. 16",
+  "_cne": true
+ },
+ {
+  "id": "E5-011",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indígena: princípios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a Resolução CNE/CEB nº 5/2012, fundamentam os projetos educativos das comunidades indígenas os princípios da:",
+  "alternativas": {
+   "A": "assimilação cultural e da integração forçada.",
+   "B": "uniformidade curricular nacional e do monolinguismo em português.",
+   "C": "especificidade, do bilinguismo e multilinguismo, da organização comunitária e da interculturalidade.",
+   "D": "seriação obrigatória e do calendário civil.",
+   "E": "neutralidade cultural."
+  },
+  "correta": "C",
+  "explicacao": "Art. 2º, III.",
+  "artigo": "Res. CNE/CEB 5/2012 (Educação Escolar Indígena), art. 2º",
+  "_cne": true
+ },
+ {
+  "id": "E5-012",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indígena: professores",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "É elemento básico da escola indígena, pela Resolução CNE/CEB nº 5/2012:",
+  "alternativas": {
+   "A": "a obrigatoriedade de professores não indígenas.",
+   "B": "a exclusividade do atendimento por professores indígenas oriundos da respectiva comunidade.",
+   "C": "a localização da escola fora das terras indígenas.",
+   "D": "o ensino só em língua portuguesa.",
+   "E": "a organização escolar idêntica à das escolas urbanas."
+  },
+  "correta": "B",
+  "explicacao": "Art. 4º: território, línguas, organização própria e professores da comunidade.",
+  "artigo": "Res. CNE/CEB 5/2012 (Educação Escolar Indígena), art. 4º",
+  "_cne": true
+ },
+ {
+  "id": "E5-013",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indígena: criação da escola",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma aldeia quer uma escola indígena. Pela Resolução CNE/CEB nº 5/2012, a escola indígena será criada:",
+  "alternativas": {
+   "A": "só se houver 100 alunos matriculados.",
+   "B": "por decisão exclusiva do prefeito.",
+   "C": "somente por ordem judicial.",
+   "D": "por reivindicação ou iniciativa da comunidade, ou com a anuência dela, respeitadas suas formas de representação.",
+   "E": "pelo MEC, sem consulta."
+  },
+  "correta": "D",
+  "explicacao": "Art. 4º, parágrafo único.",
+  "artigo": "Res. CNE/CEB 5/2012 (Educação Escolar Indígena), art. 4º",
+  "_cne": true
+ },
+ {
+  "id": "E5-014",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indígena: calendário",
+  "tags": [
+   "números"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Na Educação Escolar Indígena, a Resolução CNE/CEB nº 5/2012 prevê duração mínima anual de:",
+  "alternativas": {
+   "A": "200 dias letivos e 800 horas, com calendário que pode ser organizado independente do ano civil.",
+   "B": "180 dias e 720 horas, seguindo o ano civil.",
+   "C": "200 dias e 1.000 horas, sempre no ano civil.",
+   "D": "150 dias e 600 horas.",
+   "E": "calendário livre, sem mínimo."
+  },
+  "correta": "A",
+  "explicacao": "Art. 15, § 6º, III: o calendário respeita atividades produtivas e socioculturais.",
+  "artigo": "Res. CNE/CEB 5/2012 (Educação Escolar Indígena), art. 15",
+  "_cne": true
+ },
+ {
+  "id": "E5-015",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indígena: Educação Infantil",
+  "tags": [
+   "pegadinha"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Quanto à Educação Infantil nas comunidades indígenas, a Resolução CNE/CEB nº 5/2012 estabelece que:",
+  "alternativas": {
+   "A": "só pode ser oferecida em português.",
+   "B": "é obrigatória a partir dos 2 anos.",
+   "C": "é proibida nas aldeias.",
+   "D": "é decidida apenas pela secretaria de educação.",
+   "E": "é direito dos povos indígenas e também opção de cada comunidade, que decide sobre sua implantação e a idade de matrícula, após consulta livre, prévia e informada."
+  },
+  "correta": "E",
+  "explicacao": "Art. 8º e §§ 1º e 2º.",
+  "artigo": "Res. CNE/CEB 5/2012 (Educação Escolar Indígena), art. 8º",
+  "_cne": true
+ },
+ {
+  "id": "E5-016",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indígena: EJA",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na Educação Escolar Indígena, a oferta de EJA no Ensino Fundamental:",
+  "alternativas": {
+   "A": "substitui a oferta regular para maiores de 15 anos.",
+   "B": "não deve substituir a oferta regular dessa etapa, independente da idade.",
+   "C": "é vedada.",
+   "D": "só pode ocorrer a distância.",
+   "E": "dispensa contextualização cultural."
+  },
+  "correta": "B",
+  "explicacao": "Art. 12, § 2º.",
+  "artigo": "Res. CNE/CEB 5/2012 (Educação Escolar Indígena), art. 12",
+  "_cne": true
+ },
+ {
+  "id": "E5-017",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indígena: formação docente",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A formação inicial dos professores indígenas deve ocorrer, segundo a Resolução CNE/CEB nº 5/2012:",
+  "alternativas": {
+   "A": "exclusivamente em universidades privadas.",
+   "B": "apenas em cursos de bacharelado.",
+   "C": "somente fora das comunidades.",
+   "D": "em licenciaturas e pedagogias interculturais, outras licenciaturas ou magistério indígena de nível médio, podendo ser em serviço.",
+   "E": "dispensada para indígenas."
+  },
+  "correta": "D",
+  "explicacao": "Art. 20, §§ 1º e 2º.",
+  "artigo": "Res. CNE/CEB 5/2012 (Educação Escolar Indígena), art. 20",
+  "_cne": true
+ },
+ {
+  "id": "E5-018",
+  "ficha": "E5",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indígena: territórios",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Os espaços institucionais em que entes federados, comunidades e organizações indígenas e instituições de ensino superior pactuam ações de Educação Escolar Indígena são os:",
+  "alternativas": {
+   "A": "consórcios intermunicipais.",
+   "B": "conselhos tutelares.",
+   "C": "polos de EaD.",
+   "D": "distritos sanitários.",
+   "E": "territórios etnoeducacionais."
+  },
+  "correta": "E",
+  "explicacao": "Art. 27.",
+  "artigo": "Res. CNE/CEB 5/2012 (Educação Escolar Indígena), art. 27",
+  "_cne": true
+ }
+]
