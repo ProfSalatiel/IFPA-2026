@@ -108,11 +108,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Manual de Redação (2018), o vocativo \"Excelentíssimo Senhor\" seguido do cargo é empregado:",
   "alternativas": {
-   "A": "para qualquer servidor ocupante de cargo em comissão.",
-   "B": "para todas as autoridades tratadas por Vossa Excelência.",
+   "A": "para qualquer servidor ocupante de cargo em comissão ou função de confiança.",
+   "B": "para todas as autoridades tratadas por Vossa Excelência nos três Poderes, como ministros, parlamentares, juízes, embaixadores e reitores.",
    "C": "apenas para os chefes de Poder, como o Presidente da República, o Presidente do Congresso e o Presidente do STF.",
-   "D": "para reitores de universidade.",
-   "E": "para particulares em geral."
+   "D": "para reitores de universidade e dirigentes de institutos federais.",
+   "E": "para particulares em geral, como forma de cortesia no tratamento."
   },
   "correta": "C",
   "explicacao": "Demais autoridades tratadas por Vossa Excelência recebem \"Senhor\" + cargo, como \"Senhor Ministro\".",
@@ -253,10 +253,10 @@
   "enunciado": "Com o Manual de Redação de 2018, as comunicações antes chamadas de ofício, memorando e aviso:",
   "alternativas": {
    "A": "foram unificadas no padrão ofício, usando-se apenas a denominação \"ofício\".",
-   "B": "passaram a ser feitas apenas por e-mail.",
-   "C": "foram substituídas pela exposição de motivos.",
-   "D": "foram mantidas com formatos diferentes.",
-   "E": "foram unificadas sob o nome \"memorando\"."
+   "B": "passaram a ser feitas apenas por correio eletrônico, com certificação digital.",
+   "C": "foram substituídas pela exposição de motivos, dirigida ao Presidente da República.",
+   "D": "foram mantidas com formatos e denominações diferentes, conforme o destinatário.",
+   "E": "foram unificadas no padrão ofício, usando-se apenas a denominação \"memorando\"."
   },
   "correta": "A",
   "explicacao": "Hoje se usa só ofício. Exposição de motivos (de Ministro ao Presidente) e mensagem (do Presidente ao Congresso) mantêm forma própria.",
@@ -324,10 +324,10 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Manual de Redação, o correio eletrônico como comunicação oficial:",
   "alternativas": {
-   "A": "substitui obrigatoriamente o ofício.",
-   "B": "é proibido no serviço público.",
-   "C": "tem valor documental pleno sem qualquer requisito.",
-   "D": "só pode ser usado entre particulares.",
+   "A": "substitui obrigatoriamente o ofício, dispensando a certificação digital.",
+   "B": "é proibido no serviço público, por não ter valor documental em nenhum caso.",
+   "C": "é aceito e tem valor documental pleno, sem qualquer requisito adicional.",
+   "D": "só pode ser usado entre particulares, vedado o uso entre órgãos públicos.",
    "E": "é aceito, mas para ter valor documental precisa de certificação digital."
   },
   "correta": "E",

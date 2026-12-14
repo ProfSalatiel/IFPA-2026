@@ -137,11 +137,11 @@
   "texto_base_id": null,
   "enunciado": "Quanto à natureza dos róis de condutas dos arts. 9º, 10 e 11 da Lei 8.429/1992, após a Lei 14.230/2021, é correto afirmar:",
   "alternativas": {
-   "A": "os três róis são exemplificativos.",
+   "A": "os três róis são exemplificativos, admitindo-se outras condutas que se enquadrem em seus caputs.",
    "B": "o rol do art. 11 é taxativo, enquanto os dos arts. 9º e 10 continuam exemplificativos.",
-   "C": "os três róis são taxativos.",
-   "D": "o rol do art. 9º é taxativo e o do art. 11 é exemplificativo.",
-   "E": "o rol do art. 10 é taxativo e o do art. 11 é exemplificativo."
+   "C": "os três róis são taxativos, de modo que só configuram improbidade as condutas expressamente listadas.",
+   "D": "o rol do art. 9º é taxativo, enquanto os dos arts. 10 e 11 continuam exemplificativos.",
+   "E": "o rol do art. 10 é taxativo, enquanto os dos arts. 9º e 11 continuam exemplificativos."
   },
   "correta": "B",
   "explicacao": "Após 2021, o art. 11 (atentado aos princípios) passou a ter rol taxativo: só configura improbidade a conduta listada. Os arts. 9º e 10 seguem exemplificativos (usam 'notadamente'). Exemplo: o nepotismo é punido porque está expressamente no rol do art. 11.",
@@ -162,10 +162,10 @@
   "texto_base_id": null,
   "enunciado": "Sobre a indisponibilidade de bens na ação de improbidade (art. 16 da Lei 8.429/1992), é correto afirmar:",
   "alternativas": {
-   "A": "dispensa a demonstração de perigo de dano, que é presumido.",
-   "B": "deve preservar até 20 salários mínimos depositados em conta.",
-   "C": "jamais pode ser decretada sem a prévia oitiva do réu.",
-   "D": "só pode ser decretada após o trânsito em julgado da sentença.",
+   "A": "dispensa a demonstração de perigo de dano, que é presumido, e preserva até 40 salários mínimos em conta.",
+   "B": "exige a demonstração de perigo de dano irreparável e preserva até 20 salários mínimos depositados em conta.",
+   "C": "exige a demonstração de risco ao resultado útil do processo e jamais pode ser decretada sem a prévia oitiva do réu.",
+   "D": "só pode ser decretada após o trânsito em julgado da sentença, preservados até 40 salários mínimos em conta.",
    "E": "exige a demonstração de perigo de dano irreparável ou de risco ao resultado útil do processo e preserva até 40 salários mínimos em conta."
   },
   "correta": "E",
@@ -186,11 +186,11 @@
   "texto_base_id": null,
   "enunciado": "Considerando a Lei 8.429/1992 e o entendimento do STF nas ADIs 7042 e 7043, tem legitimidade para propor a ação de improbidade administrativa:",
   "alternativas": {
-   "A": "somente o Ministério Público.",
-   "B": "qualquer cidadão, por meio de representação.",
-   "C": "somente a pessoa jurídica lesada.",
+   "A": "somente o Ministério Público, vedada a propositura pela pessoa jurídica lesada.",
+   "B": "qualquer cidadão, por meio de representação, e o Ministério Público.",
+   "C": "somente a pessoa jurídica lesada, cabendo ao Ministério Público atuar como fiscal.",
    "D": "o Ministério Público e a pessoa jurídica interessada (lesada).",
-   "E": "o Tribunal de Contas competente."
+   "E": "o Tribunal de Contas competente e o Ministério Público, em conjunto."
   },
   "correta": "D",
   "explicacao": "O texto de 2021 deixou só o MP, mas o STF (ADIs 7042 e 7043) devolveu a legitimidade à pessoa jurídica lesada: hoje, MP e ente interessado. Qualquer pessoa pode REPRESENTAR à autoridade administrativa pedindo investigação (art. 14), mas isso não é propor a ação. Representação sabidamente falsa contra inocente é crime (art. 19).",
@@ -212,10 +212,10 @@
   "enunciado": "Segundo a Lei 8.429/1992, com a redação atual, o inquérito civil para apuração de ato de improbidade será concluído no prazo de:",
   "alternativas": {
    "A": "365 dias corridos, prorrogável uma única vez por igual período.",
-   "B": "180 dias, prorrogável sucessivamente.",
-   "C": "365 dias úteis, improrrogável.",
-   "D": "90 dias, prorrogável por igual período.",
-   "E": "2 anos, improrrogável."
+   "B": "180 dias corridos, prorrogável sucessivamente por iguais períodos.",
+   "C": "365 dias úteis, improrrogável, sob pena de arquivamento automático.",
+   "D": "90 dias corridos, prorrogável uma única vez por igual período.",
+   "E": "2 anos, improrrogável, contados da instauração do inquérito."
   },
   "correta": "A",
   "explicacao": "O inquérito civil deve ser concluído em 365 dias CORRIDOS, prorrogável uma vez por igual período. Atenção ao 'corridos': a banca troca por 'úteis'. 180 dias é o prazo do PAR da Lei Anticorrupção.",
@@ -235,11 +235,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre a responsabilização prevista na Lei 12.846/2013 (Lei Anticorrupção), é correto afirmar:",
   "alternativas": {
-   "A": "A pessoa jurídica responde subjetivamente, exigindo-se a prova de culpa de seus dirigentes.",
-   "B": "Os dirigentes respondem objetivamente pelos atos lesivos praticados em benefício da empresa.",
+   "A": "A pessoa jurídica responde subjetivamente, exigindo-se a prova de culpa de seus dirigentes, que respondem de forma objetiva.",
+   "B": "Os dirigentes respondem objetivamente pelos atos lesivos, e a pessoa jurídica só responde se comprovada a culpa de seus prepostos.",
    "C": "A pessoa jurídica responde objetivamente, nas esferas administrativa e civil, e os dirigentes respondem na medida da sua culpabilidade.",
-   "D": "A responsabilização da pessoa jurídica exclui a responsabilidade individual de seus dirigentes.",
-   "E": "A fusão ou incorporação da empresa extingue a responsabilidade pelos atos lesivos anteriores."
+   "D": "A pessoa jurídica responde objetivamente, e essa responsabilização exclui a responsabilidade individual de seus dirigentes.",
+   "E": "A pessoa jurídica responde objetivamente, mas a fusão ou incorporação extingue a responsabilidade pelos atos lesivos anteriores."
   },
   "correta": "C",
   "explicacao": "A empresa responde de forma OBJETIVA (sem prova de dolo ou culpa) nas esferas administrativa e civil; os dirigentes, de forma subjetiva, na medida da culpabilidade, e a punição de um não exclui a do outro. Fusão, incorporação ou alteração contratual não apagam a responsabilidade: a sucessora responde por multa e reparação até o limite do patrimônio transferido.",
@@ -333,11 +333,11 @@
   "texto_base_id": null,
   "enunciado": "As infrações previstas na Lei 12.846/2013 prescrevem em:",
   "alternativas": {
-   "A": "8 anos, contados da ocorrência do fato.",
+   "A": "8 anos, contados da ocorrência do fato ou, no caso de infração permanente, do dia em que tiver cessado.",
    "B": "5 anos, contados da data da ciência da infração ou, no caso de infração permanente, do dia em que tiver cessado.",
-   "C": "4 anos, contados da instauração do processo.",
-   "D": "5 anos, contados da ocorrência do fato.",
-   "E": "prazo indeterminado, por serem imprescritíveis."
+   "C": "4 anos, contados da instauração do processo administrativo de responsabilização.",
+   "D": "5 anos, contados da ocorrência do fato, em qualquer caso, inclusive na infração permanente.",
+   "E": "prazo indeterminado, por serem imprescritíveis as ações de ressarcimento e de sanção."
   },
   "correta": "B",
   "explicacao": "Lei Anticorrupção: 5 anos da CIÊNCIA da infração (ou, se permanente, da data em que cessou). A letra A é a prescrição da improbidade (8 anos do fato). D erra o marco inicial (fato, em vez de ciência).",
@@ -357,11 +357,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Decreto 11.129/2022, o programa de integridade consiste no conjunto de mecanismos e procedimentos internos de integridade, auditoria, incentivo à denúncia de irregularidades e aplicação efetiva de códigos de ética e de conduta, com o objetivo de:",
   "alternativas": {
-   "A": "substituir a responsabilidade objetiva da empresa pela subjetiva.",
+   "A": "substituir a responsabilidade objetiva da empresa pela subjetiva, condicionando a punição à prova de culpa.",
    "B": "prevenir, detectar e remediar desvios, fraudes, irregularidades e atos lesivos, além de fomentar a cultura de integridade.",
-   "C": "isentar a empresa da multa administrativa.",
-   "D": "dispensar a reparação integral do dano.",
-   "E": "permitir a celebração automática de acordo de leniência."
+   "C": "isentar a empresa da multa administrativa e da publicação extraordinária da decisão condenatória.",
+   "D": "dispensar a reparação integral do dano quando a empresa comprovar a existência do programa.",
+   "E": "permitir a celebração automática de acordo de leniência, independentemente de colaboração."
   },
   "correta": "B",
   "explicacao": "O programa serve para prevenir, detectar e remediar desvios e atos lesivos e fomentar a cultura de integridade. Ele pode reduzir a multa, mas não isenta, não muda a responsabilidade objetiva nem dispensa a reparação.",
@@ -430,10 +430,10 @@
   "enunciado": "O Decreto 11.129/2022:",
   "alternativas": {
    "A": "regulamenta a Lei 12.846/2013 no âmbito do Poder Executivo federal, tratando do PAR, do cálculo da multa, do acordo de leniência e do programa de integridade.",
-   "B": "regulamenta a Lei de Improbidade Administrativa.",
-   "C": "revogou a Lei 12.846/2013.",
-   "D": "aplica-se exclusivamente aos Estados e Municípios.",
-   "E": "trata apenas do Cadastro Nacional de Empresas Punidas."
+   "B": "regulamenta a Lei de Improbidade Administrativa, tratando da ação de improbidade e da indisponibilidade de bens.",
+   "C": "revogou a Lei 12.846/2013, substituindo-a integralmente no tocante ao processo administrativo de responsabilização, ao cálculo da multa e ao acordo de leniência.",
+   "D": "aplica-se exclusivamente aos Estados e Municípios, que devem adaptá-lo por meio de lei própria.",
+   "E": "trata apenas do Cadastro Nacional de Empresas Punidas e do Cadastro de Empresas Inidôneas e Suspensas."
   },
   "correta": "A",
   "explicacao": "É o regulamento da Lei Anticorrupção no Executivo federal: PAR, multa, leniência e programa de integridade.",

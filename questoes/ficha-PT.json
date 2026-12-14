@@ -84,10 +84,10 @@
   "enunciado": "No texto, os pronomes em \"defendê-lo e preservá-lo\" retomam:",
   "alternativas": {
    "A": "o meio ambiente ecologicamente equilibrado.",
-   "B": "o Poder Público.",
-   "C": "o dever.",
-   "D": "o uso comum do povo.",
-   "E": "a coletividade."
+   "B": "o Poder Público e a coletividade.",
+   "C": "o dever imposto ao Poder Público.",
+   "D": "o bem de uso comum do povo.",
+   "E": "a coletividade e as futuras gerações."
   },
   "correta": "A",
   "explicacao": "O que deve ser defendido e preservado é o meio ambiente ecologicamente equilibrado. \"Coletividade\" é feminino e não poderia ser retomada por \"o\".",
@@ -253,11 +253,11 @@
   "texto_base_id": "T03",
   "enunciado": "Em \"que visem à redução do risco de doença\", o acento grave se justifica pela:",
   "alternativas": {
-   "A": "presença de locução adverbial feminina.",
-   "B": "indicação de hora.",
+   "A": "presença de locução adverbial feminina, que exige o acento grave independentemente do verbo.",
+   "B": "indicação de hora, já que \"redução\" expressa um momento determinado no tempo.",
    "C": "fusão da preposição exigida por \"visar\" (objetivar) com o artigo feminino de \"redução\".",
-   "D": "anteposição a pronome possessivo, caso em que é facultativa.",
-   "E": "anteposição a verbo no infinitivo."
+   "D": "anteposição a pronome possessivo feminino, caso em que o acento grave é facultativo.",
+   "E": "anteposição a verbo no infinitivo, que exige a fusão da preposição com o artigo."
   },
   "correta": "C",
   "explicacao": "Visar (objetivar) pede a preposição a; \"redução\" aceita o artigo a. Preposição + artigo = crase.",
@@ -278,10 +278,10 @@
   "enunciado": "No mesmo período, aparece \"ao acesso universal e igualitário\", regido pelo mesmo verbo de \"à redução\". Esse paralelismo confirma a crase em \"à redução\" porque:",
   "alternativas": {
    "A": "diante de palavra masculina surge \"ao\", sinal de que há preposição mais artigo.",
-   "B": "a crase é facultativa diante de substantivo abstrato.",
-   "C": "diante de palavra masculina a crase é obrigatória.",
-   "D": "\"acesso\" é palavra feminina.",
-   "E": "a preposição \"a\" não pode ser usada antes de masculino."
+   "B": "a crase é facultativa diante de substantivo abstrato, e \"ao\" confirma essa opção.",
+   "C": "diante de palavra masculina a crase é obrigatória, o que se estende ao feminino.",
+   "D": "\"acesso\" é palavra feminina, e por isso exige o mesmo tratamento de \"redução\".",
+   "E": "a preposição \"a\" não pode ser usada antes de palavra masculina em nenhum caso."
   },
   "correta": "A",
   "explicacao": "Teste: troque por masculino; se virar \"ao\", há crase. É exatamente o que ocorre com \"ao acesso\". Crase antes de masculino é proibida.",
@@ -399,11 +399,11 @@
   "texto_base_id": "T04",
   "enunciado": "Em \"Não tendo assistido a inauguração dos bonds elétricos\", considerando a norma-padrão atual, é correto afirmar:",
   "alternativas": {
-   "A": "o verbo assistir, no sentido de ver, dispensa preposição, por isso não há crase.",
+   "A": "o verbo assistir, no sentido de ver, é transitivo direto e dispensa preposição, por isso não há crase.",
    "B": "deveria haver acento grave, pois assistir, no sentido de ver, exige a preposição a, que se funde com o artigo de \"inauguração\".",
-   "C": "a crase seria proibida, por se tratar de palavra feminina.",
-   "D": "a crase seria facultativa, por anteceder substantivo abstrato.",
-   "E": "o acento grave seria obrigatório apenas se o verbo estivesse no infinitivo."
+   "C": "a crase seria proibida, pois não se usa acento grave antes de palavra feminina regida por verbo.",
+   "D": "a crase seria facultativa, pois \"inauguração\" é substantivo abstrato precedido de artigo opcional.",
+   "E": "o acento grave seria obrigatório apenas se o verbo assistir estivesse no infinitivo impessoal."
   },
   "correta": "B",
   "explicacao": "Assistir (= ver) pede a preposição a: assistir a algo. Com o artigo de \"a inauguração\", a norma-padrão atual exige crase: assistido à inauguração. Teste do masculino: assistido ao lançamento.",
@@ -501,7 +501,7 @@
    "B": "depende do volume de recursos destinados à formação de diretores.",
    "C": "é garantido pela ampliação de normas nacionais.",
    "D": "depende da articulação entre todas as etapas da carreira diretiva, sob uma visão comum de liderança.",
-   "E": "já foi alcançado pelo Brasil, que superou os outros oito sistemas comparados."
+   "E": "já foi alcançado pelo Brasil, que superou os outros oito sistemas comparados ao ampliar cursos e normas nacionais."
   },
   "correta": "D",
   "explicacao": "O texto diz que o sucesso \"não depende da quantidade de cursos ofertados ou do volume de recursos, mas da articulação\". As erradas contradizem o texto ou extrapolam.",
@@ -570,11 +570,11 @@
   "texto_base_id": "T05",
   "enunciado": "No terceiro parágrafo, em \"o documento conclui que o sucesso dos sistemas educacionais não depende [...]\", o \"que\" é:",
   "alternativas": {
-   "A": "pronome relativo, retomando \"o documento\".",
+   "A": "pronome relativo, retomando \"o documento\" e exercendo função de sujeito.",
    "B": "conjunção integrante, introduzindo oração que completa o sentido de \"conclui\".",
-   "C": "conjunção explicativa, equivalente a \"pois\".",
-   "D": "parte da locução final \"para que\".",
-   "E": "pronome relativo, retomando \"sistemas educacionais\"."
+   "C": "conjunção explicativa, equivalente a \"pois\", introduzindo justificativa.",
+   "D": "parte da locução conjuntiva final \"para que\", indicando finalidade.",
+   "E": "pronome relativo, retomando \"sistemas educacionais\" e exercendo função de objeto."
   },
   "correta": "B",
   "explicacao": "O \"que\" inicia a oração que é o objeto de \"conclui\" (o documento conclui isto): conjunção integrante, como em \"Sei que virá\". No mesmo parágrafo, em \"estudo [...] que compara\", o \"que\" é relativo.",
@@ -594,11 +594,11 @@
   "texto_base_id": "T05",
   "enunciado": "No início do segundo parágrafo, a expressão \"O diagnóstico\" retoma:",
   "alternativas": {
-   "A": "o nome do Instituto Unibanco.",
+   "A": "o nome do Instituto Unibanco, responsável pela pesquisa citada no parágrafo anterior sobre a formação de diretores.",
    "B": "a constatação, feita no parágrafo anterior, de que a falta de articulação é um entrave ao desenvolvimento dos diretores.",
-   "C": "a lista dos oito sistemas educacionais comparados.",
-   "D": "a ampliação de cursos e normas nacionais.",
-   "E": "o título do estudo chileno."
+   "C": "a lista dos oito sistemas educacionais comparados no estudo, apresentada no parágrafo anterior do texto.",
+   "D": "a ampliação de cursos e normas nacionais voltados à formação de diretores, defendida no parágrafo anterior.",
+   "E": "o título do estudo chileno mencionado ao final do primeiro parágrafo, que trata do sucesso dos sistemas."
   },
   "correta": "B",
   "explicacao": "\"O diagnóstico\" resume e retoma o que foi dito no primeiro parágrafo: recurso de coesão por palavra de sentido geral.",
@@ -667,11 +667,11 @@
   "texto_base_id": "T06",
   "enunciado": "Com base nos dados do texto, é correto afirmar:",
   "alternativas": {
-   "A": "a maioria dos indivíduos da Classe DE diz entender o que é a tecnologia.",
-   "B": "o percentual dos que já ouviram falar de IA diminuiu de 2025 para este ano.",
+   "A": "a maioria dos indivíduos da Classe DE diz entender o que é a tecnologia, como os de ensino superior.",
+   "B": "o percentual dos que já ouviram falar de IA diminuiu de 2025 para este ano, apesar do avanço da tecnologia.",
    "C": "entre quem tem ensino superior, o índice de entendimento é mais que o dobro do registrado entre quem tem apenas o ensino fundamental.",
-   "D": "o avanço da IA ocorre de forma homogênea entre as classes sociais.",
-   "E": "o percentual dos que dizem não entender o termo IA aumentou para 46%."
+   "D": "o avanço da IA ocorre de forma homogênea entre as classes sociais e os níveis de escolaridade.",
+   "E": "o percentual dos que dizem não entender o termo IA aumentou para 46%, revertendo a tendência anterior."
   },
   "correta": "C",
   "explicacao": "83% contra 37%: mais que o dobro. Na Classe DE são 44% (não é maioria); quem ouviu falar subiu de 82% para 91%; o texto diz que o avanço é desigual; quem não entende caiu de 46% para 39%.",
@@ -1055,7 +1055,7 @@
    "A": "em I, todos os servidores foram promovidos.",
    "B": "as duas frases têm o mesmo sentido.",
    "C": "em II, a oração adjetiva é restritiva.",
-   "D": "em I, a oração é explicativa e as vírgulas são facultativas.",
+   "D": "em I, a oração é explicativa e as vírgulas são facultativas, sem alteração do sentido.",
    "E": "em II, entende-se que todos os servidores fizeram o curso e foram promovidos."
   },
   "correta": "E",
@@ -1392,7 +1392,7 @@
    "B": "nominal, pois \"satisfeitos\" é predicativo.",
    "C": "verbo-nominal, com verbo de ação e predicativo do sujeito.",
    "D": "nominal, com verbo de ligação.",
-   "E": "verbal, e \"satisfeitos\" é adjunto adverbial."
+   "E": "verbal, e \"satisfeitos\" é adjunto adverbial de modo ligado ao verbo."
   },
   "correta": "C",
   "explicacao": "Dois núcleos: \"saíram\" (ação) e \"satisfeitos\" (predicativo do sujeito).",
@@ -1700,10 +1700,10 @@
   "texto_base_id": null,
   "enunciado": "Sobre gênero e tipo textual, é correto afirmar:",
   "alternativas": {
-   "A": "ofício, crônica e notícia são tipos textuais.",
-   "B": "narração e descrição são gêneros textuais.",
-   "C": "um mesmo gênero não pode conter mais de um tipo textual.",
-   "D": "a dissertação expositiva defende obrigatoriamente uma tese.",
+   "A": "ofício, crônica e notícia são tipos textuais, pois têm estrutura linguística predominante fixa.",
+   "B": "narração e descrição são gêneros textuais, definidos pela função social que cumprem.",
+   "C": "um mesmo gênero não pode conter mais de um tipo textual, sob pena de perder a unidade.",
+   "D": "a dissertação expositiva defende obrigatoriamente uma tese, assim como a argumentativa.",
    "E": "gênero é a forma concreta do texto, e tipo é a estrutura predominante, como narrar, descrever ou argumentar."
   },
   "correta": "E",

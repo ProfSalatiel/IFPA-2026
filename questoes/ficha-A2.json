@@ -84,11 +84,11 @@
   "texto_base_id": null,
   "enunciado": "Um usuário chega irritado ao setor de protocolo do campus. Segundo as boas práticas de atendimento, o servidor deve:",
   "alternativas": {
-   "A": "pedir que o usuário volte outro dia, sem explicação.",
+   "A": "pedir que o usuário volte outro dia, sem explicação, para que se acalme antes do atendimento.",
    "B": "manter a calma, ouvir, demonstrar interesse em resolver e indicar o canal correto, como a ouvidoria.",
-   "C": "responder no mesmo tom, para impor respeito.",
-   "D": "prometer uma solução que não depende dele, para encerrar a conversa.",
-   "E": "encaminhá-lo a qualquer setor, para se livrar do problema."
+   "C": "responder no mesmo tom, para impor respeito, e depois encaminhá-lo à chefia do setor.",
+   "D": "prometer uma solução que não depende dele, apenas para encerrar a conversa rapidamente.",
+   "E": "encaminhá-lo a qualquer setor disponível, para evitar prolongar a discussão no protocolo."
   },
   "correta": "B",
   "explicacao": "Usuário insatisfeito: calma, escuta, interesse em resolver e canal correto (ouvidoria). Não prometer o que não pode cumprir.",
@@ -108,11 +108,11 @@
   "texto_base_id": null,
   "enunciado": "No atendimento telefônico, constitui boa prática:",
   "alternativas": {
-   "A": "anotar apenas o primeiro nome de quem ligou.",
-   "B": "atender sem se identificar, para preservar o sigilo.",
+   "A": "identificar apenas o setor e anotar somente o primeiro nome de quem ligou, sem data e hora.",
+   "B": "atender sem se identificar, para preservar o sigilo, e anotar recados apenas quando solicitado.",
    "C": "identificar o órgão e o próprio nome e anotar recados com nome, telefone, assunto, data e hora.",
-   "D": "transferir a ligação sem informar o motivo.",
-   "E": "usar gírias para criar proximidade."
+   "D": "transferir a ligação sem informar o motivo ao interlocutor e sem anotar o recado.",
+   "E": "usar gírias e linguagem informal para criar proximidade e agilizar o atendimento."
   },
   "correta": "C",
   "explicacao": "Identificar órgão e nome; recados com nome, telefone, assunto, data e hora.",

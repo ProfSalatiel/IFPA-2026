@@ -14,7 +14,7 @@
   "alternativas": {
    "A": "observância da publicidade como preceito geral e do sigilo como exceção.",
    "B": "observância do sigilo como preceito geral.",
-   "C": "divulgação de informações apenas mediante requerimento.",
+   "C": "divulgação de informações apenas mediante requerimento, observado o sigilo como preceito geral.",
    "D": "vedação do uso da tecnologia da informação.",
    "E": "restrição do controle social da administração."
   },
@@ -35,11 +35,11 @@
   "texto_base_id": null,
   "enunciado": "Às entidades privadas sem fins lucrativos que recebam recursos públicos, a LAI se aplica:",
   "alternativas": {
-   "A": "integralmente, inclusive quanto aos recursos privados.",
+   "A": "integralmente, inclusive quanto aos recursos privados e à remuneração de todos os seus empregados.",
    "B": "no que couber, referindo-se a publicidade à parcela dos recursos públicos recebidos e à sua destinação.",
-   "C": "de forma nenhuma, por serem entidades privadas.",
-   "D": "somente se tiverem mais de cem empregados.",
-   "E": "apenas quanto aos salários de seus dirigentes."
+   "C": "de forma nenhuma, por serem entidades privadas sujeitas apenas à fiscalização do Ministério Público.",
+   "D": "somente se tiverem mais de cem empregados, referindo-se a publicidade aos recursos recebidos.",
+   "E": "apenas quanto aos salários de seus dirigentes, que devem ser divulgados em sítio oficial."
   },
   "correta": "B",
   "explicacao": "Art. 2º e parágrafo único.",
@@ -81,11 +81,11 @@
   "texto_base_id": null,
   "enunciado": "Não sendo possível conceder o acesso imediato, o órgão deverá responder ao pedido em prazo não superior a:",
   "alternativas": {
-   "A": "30 dias, improrrogável.",
-   "B": "10 dias, prorrogável por mais 5 dias.",
+   "A": "30 dias, improrrogável, contados do recebimento do pedido.",
+   "B": "10 dias, prorrogável por mais 5 dias, mediante justificativa expressa.",
    "C": "20 dias, prorrogável por mais 10 dias, mediante justificativa expressa.",
-   "D": "15 dias, prorrogável por igual período.",
-   "E": "20 dias, prorrogável por mais 20 dias."
+   "D": "15 dias, prorrogável por igual período, mediante justificativa expressa.",
+   "E": "20 dias, prorrogável por mais 20 dias, mediante justificativa expressa."
   },
   "correta": "C",
   "explicacao": "Art. 11, §§ 1º e 2º.",
@@ -104,11 +104,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre o pedido de acesso a informações de interesse público, é correto afirmar:",
   "alternativas": {
-   "A": "só pode ser feito presencialmente.",
-   "B": "o requerente deve justificar o motivo do pedido.",
-   "C": "o pedido dispensa a identificação do requerente.",
+   "A": "só pode ser feito presencialmente, no serviço de informações ao cidadão do órgão.",
+   "B": "o requerente deve justificar o motivo do pedido para que o órgão avalie o interesse.",
+   "C": "o pedido dispensa a identificação do requerente e a especificação da informação.",
    "D": "são vedadas quaisquer exigências relativas aos motivos determinantes da solicitação.",
-   "E": "o serviço de busca é sempre cobrado."
+   "E": "o serviço de busca e fornecimento da informação é sempre cobrado do requerente."
   },
   "correta": "D",
   "explicacao": "Art. 10, § 3º. O pedido contém identificação do requerente (caput) e o serviço de busca é gratuito, cobrando-se só o custo de reprodução (art. 12).",
@@ -127,11 +127,11 @@
   "texto_base_id": null,
   "enunciado": "Negado o acesso à informação, o interessado pode recorrer no prazo de:",
   "alternativas": {
-   "A": "15 dias, diretamente à CGU.",
-   "B": "5 dias, à própria autoridade que negou, que decide em 10 dias.",
+   "A": "15 dias da ciência, diretamente à CGU, que se manifestará em 10 dias.",
+   "B": "5 dias da ciência, à própria autoridade que negou, que decidirá em 10 dias.",
    "C": "10 dias da ciência, à autoridade hierarquicamente superior, que se manifestará em 5 dias.",
-   "D": "20 dias, à Comissão Mista de Reavaliação de Informações.",
-   "E": "30 dias, ao Ministro de Estado."
+   "D": "20 dias da ciência, à Comissão Mista de Reavaliação de Informações, que decidirá em 30 dias.",
+   "E": "30 dias da ciência, ao Ministro de Estado da área, que se manifestará em 15 dias."
   },
   "correta": "C",
   "explicacao": "Art. 15 e parágrafo único.",
@@ -174,10 +174,10 @@
   "enunciado": "A classificação de informação no grau reservado é de competência, entre outros:",
   "alternativas": {
    "A": "das autoridades competentes para ultrassecreto e secreto e dos dirigentes com DAS 101.5 ou superior.",
-   "B": "exclusivamente do Presidente da República.",
-   "C": "de qualquer servidor do órgão.",
-   "D": "apenas dos Ministros de Estado.",
-   "E": "somente dos titulares de empresas públicas."
+   "B": "exclusivamente do Presidente da República e do Vice-Presidente, vedada a delegação.",
+   "C": "de qualquer servidor do órgão que tenha acesso à informação a ser classificada.",
+   "D": "apenas dos Ministros de Estado e dos Comandantes das Forças Armadas.",
+   "E": "somente dos titulares de empresas públicas e de sociedades de economia mista."
   },
   "correta": "A",
   "explicacao": "Art. 27, III. A delegação para ultrassecreta e secreta é possível, vedada a subdelegação (§ 1º).",
@@ -243,10 +243,10 @@
   "enunciado": "Quanto à divulgação obrigatória na internet prevista na LAI, ficam dispensados:",
   "alternativas": {
    "A": "os Municípios com população de até 10.000 habitantes, mantida a divulgação em tempo real da execução orçamentária e financeira.",
-   "B": "os Estados com menos de 1 milhão de habitantes.",
-   "C": "as autarquias federais.",
-   "D": "os órgãos do Poder Judiciário.",
-   "E": "as universidades públicas."
+   "B": "os Estados com menos de 1 milhão de habitantes, mantida a divulgação da execução orçamentária.",
+   "C": "as autarquias e fundações federais, mantida a divulgação em tempo real da execução orçamentária e financeira em sítio oficial.",
+   "D": "os órgãos do Poder Judiciário, mantida a divulgação dos dados gerais de seus programas.",
+   "E": "as universidades públicas, mantida a divulgação dos repasses de recursos financeiros."
   },
   "correta": "A",
   "explicacao": "Art. 8º, § 4º.",
@@ -387,10 +387,10 @@
   "enunciado": "Segundo a LGPD, o tratamento de dados pessoais de crianças deve ser realizado no seu melhor interesse e exige:",
   "alternativas": {
    "A": "consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal.",
-   "B": "consentimento conjunto de ambos os pais, com firma reconhecida.",
-   "C": "consentimento da própria criança, a partir dos sete anos.",
-   "D": "dispensa de qualquer consentimento, por se tratar de pessoa incapaz.",
-   "E": "autorização prévia do Conselho Tutelar."
+   "B": "consentimento conjunto de ambos os pais, por escrito e com firma reconhecida em cartório.",
+   "C": "consentimento da própria criança, a partir dos sete anos, acompanhado de ciência dos pais.",
+   "D": "dispensa de qualquer consentimento, por se tratar de pessoa civilmente incapaz.",
+   "E": "autorização prévia do Conselho Tutelar, renovada a cada tratamento realizado."
   },
   "correta": "A",
   "explicacao": "Dados de crianças exigem consentimento específico e em destaque de pelo menos UM dos pais ou do responsável legal, sempre no melhor interesse da criança. Não se exige a assinatura dos dois pais nem autorização do Conselho Tutelar.",

@@ -1,0 +1,209 @@
+[
+ {
+  "id": "E8-001",
+  "ficha": "E8",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Cultura organizacional",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O conjunto de valores, crenças, ritos e normas compartilhados que orientam o comportamento das pessoas numa instituição denomina-se:",
+  "alternativas": {
+   "A": "clima organizacional.",
+   "B": "cultura organizacional.",
+   "C": "estrutura organizacional.",
+   "D": "liderança situacional.",
+   "E": "organograma institucional."
+  },
+  "correta": "B",
+  "explicacao": "Cultura: valores, crenças, ritos e normas compartilhados. Clima: percepção momentânea das pessoas sobre o ambiente.",
+  "artigo": "Ficha E01 (Drive), item 8"
+ },
+ {
+  "id": "E8-002",
+  "ficha": "E8",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Cultura organizacional",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A direção de um campus aplica um questionário para saber como os servidores estão percebendo, neste semestre, o ambiente de trabalho após a mudança de horários. O que se pretende medir é o:",
+  "alternativas": {
+   "A": "cultura organizacional.",
+   "B": "índice de rotatividade.",
+   "C": "organograma do campus.",
+   "D": "clima organizacional.",
+   "E": "plano de desenvolvimento institucional."
+  },
+  "correta": "D",
+  "explicacao": "A percepção momentânea das pessoas sobre o ambiente é o clima; a cultura é mais profunda e duradoura.",
+  "artigo": "Ficha E01 (Drive), item 8"
+ },
+ {
+  "id": "E8-003",
+  "ficha": "E8",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Liderança",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O estilo de liderança em que o líder toma as decisões sozinho, sem participação do grupo, é o:",
+  "alternativas": {
+   "A": "autocrático.",
+   "B": "democrático.",
+   "C": "liberal (laissez-faire).",
+   "D": "participativo.",
+   "E": "situacional compartilhado."
+  },
+  "correta": "A",
+  "explicacao": "Autocrática: decide sozinho. Democrática: participativa. Liberal ou laissez-faire: deixa o grupo decidir.",
+  "artigo": "Ficha E01 (Drive), item 8"
+ },
+ {
+  "id": "E8-004",
+  "ficha": "E8",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Liderança",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma coordenadora deixa que a equipe decida tudo por conta própria, sem orientar, acompanhar ou intervir nas atividades. Esse comportamento corresponde à liderança:",
+  "alternativas": {
+   "A": "autocrática.",
+   "B": "democrática.",
+   "C": "liberal (laissez-faire).",
+   "D": "participativa.",
+   "E": "transformacional."
+  },
+  "correta": "C",
+  "explicacao": "Liberal ou laissez-faire: o líder deixa o grupo decidir sem intervir.",
+  "artigo": "Ficha E01 (Drive), item 8"
+ },
+ {
+  "id": "E8-005",
+  "ficha": "E8",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Liderança",
+  "tags": [
+   "assertivas"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Analise as assertivas e assinale a alternativa correta.\nI. A gestão democrática da escola pede uma liderança participativa.\nII. Clima organizacional e cultura organizacional são sinônimos.\nIII. Comunicação, empatia e mediação de conflitos fazem parte das relações interpessoais no trabalho.\nIV. Na liderança autocrática, o grupo decide e o líder apenas executa.",
+  "alternativas": {
+   "A": "Apenas I e II.",
+   "B": "Apenas II e IV.",
+   "C": "Apenas I, III e IV.",
+   "D": "I, II, III e IV.",
+   "E": "Apenas I e III."
+  },
+  "correta": "E",
+  "explicacao": "II errada: clima é percepção momentânea; cultura, valores compartilhados. IV errada: na autocrática o líder decide sozinho.",
+  "artigo": "Ficha E01 (Drive), item 8"
+ },
+ {
+  "id": "E8-006",
+  "ficha": "E8",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indicadores socioeducacionais",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um aluno do curso técnico integrado deixou de frequentar as aulas em agosto e não voltou até o fim do ano letivo. Pelos indicadores de rendimento, essa situação é de:",
+  "alternativas": {
+   "A": "abandono.",
+   "B": "evasão.",
+   "C": "reprovação.",
+   "D": "distorção idade-série.",
+   "E": "transferência."
+  },
+  "correta": "A",
+  "explicacao": "Abandono: deixa de frequentar durante o ano. Evasão: não se matricula no ano seguinte.",
+  "artigo": "Ficha E01 (Drive), item 8"
+ },
+ {
+  "id": "E8-007",
+  "ficha": "E8",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indicadores socioeducacionais",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre os indicadores socioeducacionais, é correto afirmar:",
+  "alternativas": {
+   "A": "a evasão ocorre quando o aluno deixa de frequentar a escola durante o próprio ano letivo.",
+   "B": "a distorção idade-série considera os alunos com 2 ou mais anos de atraso em relação à idade esperada.",
+   "C": "a taxa de escolarização líquida considera todos os matriculados na etapa, de qualquer idade.",
+   "D": "o Índice de Gini mede a escolaridade média da população, de 0 a 10 anos de estudo.",
+   "E": "o IDH é calculado apenas a partir da renda per capita e da taxa de analfabetismo."
+  },
+  "correta": "B",
+  "explicacao": "Distorção: 2 ou mais anos de atraso. Evasão é não se matricular no ano seguinte; a líquida conta só a idade certa; Gini mede desigualdade de renda; IDH combina renda, educação e longevidade.",
+  "artigo": "Ficha E01 (Drive), item 8"
+ },
+ {
+  "id": "E8-008",
+  "ficha": "E8",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indicadores socioeducacionais",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O Índice de Gini mede:",
+  "alternativas": {
+   "A": "o desenvolvimento humano, a partir de renda, educação e longevidade, de 0 a 1.",
+   "B": "a desigualdade de renda, variando de 0 (desigualdade máxima) a 1 (igualdade).",
+   "C": "a desigualdade de renda, variando de 0 (igualdade) a 1 (desigualdade máxima).",
+   "D": "a qualidade da educação básica, a partir de fluxo e desempenho, de 0 a 10.",
+   "E": "a taxa de escolarização bruta da população, variando de 0 a 100%."
+  },
+  "correta": "C",
+  "explicacao": "Gini: desigualdade de renda, de 0 (igualdade) a 1 (desigualdade máxima). Renda, educação e longevidade é o IDH.",
+  "artigo": "Ficha E01 (Drive), item 8"
+ },
+ {
+  "id": "E8-009",
+  "ficha": "E8",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Indicadores socioeducacionais",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O Índice de Desenvolvimento Humano (IDH) combina indicadores de:",
+  "alternativas": {
+   "A": "renda, desigualdade e emprego.",
+   "B": "fluxo escolar e desempenho no SAEB.",
+   "C": "saneamento, habitação e segurança.",
+   "D": "renda, educação e longevidade.",
+   "E": "natalidade, mortalidade e migração."
+  },
+  "correta": "D",
+  "explicacao": "IDH: renda, educação e longevidade.",
+  "artigo": "Ficha E01 (Drive), item 8"
+ }
+]

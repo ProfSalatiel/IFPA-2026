@@ -132,10 +132,10 @@
   "texto_base_id": null,
   "enunciado": "Todos aqueles que afetam ou são afetados pelo projeto, como patrocinador, equipe, usuários, fornecedores e comunidade, são chamados de:",
   "alternativas": {
-   "A": "escopo.",
-   "B": "processos.",
-   "C": "cronograma.",
-   "D": "entregáveis.",
+   "A": "escopo (o trabalho a ser feito).",
+   "B": "processos (as atividades do projeto).",
+   "C": "cronograma (as datas das atividades).",
+   "D": "entregáveis (os produtos do projeto).",
    "E": "stakeholders (partes interessadas)."
   },
   "correta": "E",
@@ -157,11 +157,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Decreto 9.203/2017, governança pública é o conjunto de mecanismos de:",
   "alternativas": {
-   "A": "planejamento, organização e direção para executar o orçamento.",
+   "A": "planejamento, organização e direção postos em prática para executar o orçamento e prestar contas da gestão.",
    "B": "liderança, estratégia e controle postos em prática para avaliar, direcionar e monitorar a gestão.",
-   "C": "fiscalização, punição e correção aplicados aos servidores.",
-   "D": "licitação, contratação e pagamento de fornecedores.",
-   "E": "comunicação, marketing e publicidade institucional."
+   "C": "fiscalização, punição e correção aplicados aos servidores para garantir a conformidade da gestão.",
+   "D": "licitação, contratação e pagamento postos em prática para atender às necessidades dos órgãos.",
+   "E": "comunicação, transparência e publicidade institucional postos em prática para divulgar a gestão."
   },
   "correta": "B",
   "explicacao": "Os três mecanismos (art. 5º) são liderança, estratégia e controle.",
@@ -207,7 +207,7 @@
   "alternativas": {
    "A": "auditoria, correição e ouvidoria.",
    "B": "diretrizes, objetivos, planos e ações.",
-   "C": "processos estruturados para mitigar riscos.",
+   "C": "processos estruturados para mitigar riscos e auditoria interna permanente.",
    "D": "integridade, competência, responsabilidade e motivação.",
    "E": "eficiência, eficácia e efetividade."
   },
@@ -229,11 +229,11 @@
   "texto_base_id": null,
   "enunciado": "Pelo Decreto 9.203/2017, a gestão de riscos é um processo:",
   "alternativas": {
-   "A": "de responsabilidade exclusiva da auditoria interna.",
-   "B": "eventual, acionado só depois de uma irregularidade.",
+   "A": "de natureza permanente, de responsabilidade exclusiva da auditoria interna, que fornece segurança absoluta quanto aos objetivos.",
+   "B": "eventual, acionado somente depois de constatada uma irregularidade, e conduzido pela unidade de correição do órgão.",
    "C": "de natureza permanente, estabelecido, direcionado e monitorado pela alta administração, que fornece segurança razoável quanto aos objetivos.",
-   "D": "que garante segurança absoluta de que nenhum risco ocorrerá.",
-   "E": "restrito às empresas estatais."
+   "D": "de natureza permanente, conduzido pelos servidores de cada setor, que garante segurança absoluta de que nenhum risco ocorrerá.",
+   "E": "restrito às empresas estatais, estabelecido pelo conselho de administração e monitorado pelos órgãos de controle externo."
   },
   "correta": "C",
   "explicacao": "Segurança razoável, não absoluta; a alta administração estabelece e monitora.",
@@ -277,10 +277,10 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Decreto 9.203/2017, o programa de integridade tem por objetivo:",
   "alternativas": {
-   "A": "avaliar o desempenho individual para progressão.",
-   "B": "apenas punir servidores condenados.",
-   "C": "substituir a auditoria interna.",
-   "D": "fixar metas de arrecadação.",
+   "A": "avaliar o desempenho individual dos servidores para fins de progressão e promoção.",
+   "B": "punir os servidores condenados por improbidade, sem medidas de prevenção ou detecção.",
+   "C": "substituir a auditoria interna e o controle externo exercido pelo Tribunal de Contas.",
+   "D": "fixar metas de arrecadação e de redução de despesas para cada unidade do órgão.",
    "E": "prevenção, detecção, punição e remediação de fraudes e atos de corrupção."
   },
   "correta": "E",

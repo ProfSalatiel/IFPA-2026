@@ -157,10 +157,10 @@
   "enunciado": "Pelo art. 35 da Lei 4.320/1964, pertencem ao exercício financeiro:",
   "alternativas": {
    "A": "as receitas nele arrecadadas e as despesas nele legalmente empenhadas.",
-   "B": "as receitas lançadas e as despesas pagas.",
-   "C": "apenas as despesas pagas no exercício.",
-   "D": "as receitas previstas e as despesas liquidadas.",
-   "E": "somente as receitas de impostos."
+   "B": "as receitas nele lançadas e as despesas nele efetivamente pagas.",
+   "C": "as receitas nele previstas e apenas as despesas pagas no exercício.",
+   "D": "as receitas nele previstas e as despesas nele liquidadas.",
+   "E": "somente as receitas de impostos e as despesas nele empenhadas."
   },
   "correta": "A",
   "explicacao": "Receita: regime de caixa. Despesa: competência (empenho). Por isso, regime misto.",

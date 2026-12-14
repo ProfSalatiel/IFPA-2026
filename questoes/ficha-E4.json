@@ -12,11 +12,11 @@
   "texto_base_id": null,
   "enunciado": "Na LDB, a classificação em qualquer série ou etapa, exceto a primeira do ensino fundamental, pode ser feita:",
   "alternativas": {
-   "A": "somente por transferência entre escolas públicas.",
-   "B": "somente por promoção.",
+   "A": "somente por transferência entre escolas públicas, vedada a avaliação feita pela própria escola.",
+   "B": "somente por promoção, para alunos que cursaram com aproveitamento a série anterior na escola.",
    "C": "por promoção, por transferência ou, independentemente de escolarização anterior, mediante avaliação feita pela escola.",
-   "D": "apenas por exame nacional.",
-   "E": "por idade, exclusivamente."
+   "D": "apenas mediante exame nacional aplicado pelo Inep a alunos sem escolarização anterior.",
+   "E": "exclusivamente pela idade do aluno, independentemente de escolarização ou de avaliação."
   },
   "correta": "C",
   "explicacao": "Art. 24, II.",
@@ -36,10 +36,10 @@
   "enunciado": "Segundo a LDB, nos estabelecimentos que adotam a progressão regular por série:",
   "alternativas": {
    "A": "o regimento escolar pode admitir formas de progressão parcial, desde que preservada a sequência do currículo.",
-   "B": "é vedada a progressão parcial.",
-   "C": "a progressão parcial é obrigatória em todas as séries.",
-   "D": "a progressão depende de autorização do MEC.",
-   "E": "a progressão parcial elimina a recuperação."
+   "B": "é vedada a progressão parcial, pois o aluno deve ser aprovado em todos os componentes.",
+   "C": "a progressão parcial é obrigatória em todas as séries, independentemente do regimento escolar, ainda que comprometida a sequência do currículo.",
+   "D": "a progressão parcial depende de autorização prévia do MEC para cada estabelecimento.",
+   "E": "a progressão parcial elimina a recuperação e dispensa a sequência do currículo."
   },
   "correta": "A",
   "explicacao": "Art. 24, III.",
@@ -60,9 +60,9 @@
   "alternativas": {
    "A": "a prevalência das provas finais sobre o desempenho ao longo do período.",
    "B": "a possibilidade de avanço nos cursos e nas séries mediante verificação do aprendizado.",
-   "C": "a vedação do aproveitamento de estudos concluídos com êxito.",
-   "D": "a recuperação realizada apenas após o término do ano letivo.",
-   "E": "a proibição de aceleração de estudos."
+   "C": "a vedação do aproveitamento de estudos concluídos com êxito em outra instituição.",
+   "D": "a recuperação realizada apenas após o término do ano letivo, vedados os estudos paralelos.",
+   "E": "a proibição de aceleração de estudos para alunos com atraso escolar."
   },
   "correta": "B",
   "explicacao": "Art. 24, V, b a e: aceleração, avanço, aproveitamento e recuperação, de preferência paralela.",
@@ -81,11 +81,11 @@
   "texto_base_id": null,
   "enunciado": "Uma escola decide que a nota final do aluno será apenas a da prova do último bimestre. Diante do art. 24, V, a, da LDB, essa prática:",
   "alternativas": {
-   "A": "é obrigatória no ensino médio.",
-   "B": "está correta, pois a LDB privilegia as provas finais.",
-   "C": "está correta, pois cabe à escola escolher livremente.",
-   "D": "só é vedada na educação infantil.",
-   "E": "contraria a avaliação contínua e cumulativa, com prevalência dos aspectos qualitativos e dos resultados ao longo do período."
+   "A": "é obrigatória no ensino médio, por ser a última etapa da educação básica.",
+   "B": "está correta, pois a LDB determina a prevalência das provas finais sobre o período.",
+   "C": "está correta, pois cabe a cada escola definir livremente os critérios de avaliação.",
+   "D": "só é vedada na educação infantil, que não tem avaliação com objetivo de promoção.",
+   "E": "contraria a avaliação contínua e cumulativa, com prevalência dos resultados ao longo do período."
   },
   "correta": "E",
   "explicacao": "Art. 24, V, a.",
@@ -104,11 +104,11 @@
   "texto_base_id": null,
   "enunciado": "Na educação infantil, a avaliação, segundo a LDB:",
   "alternativas": {
-   "A": "exige frequência mínima de 75%.",
-   "B": "tem por objetivo a promoção para o ensino fundamental.",
-   "C": "é feita por provas bimestrais.",
-   "D": "far-se-á mediante acompanhamento e registro do desenvolvimento das crianças, sem o objetivo de promoção, mesmo para o acesso ao ensino fundamental.",
-   "E": "é realizada por exame nacional."
+   "A": "exige frequência mínima de 75% do total de horas, condição para a matrícula no ensino fundamental.",
+   "B": "tem por objetivo a promoção para o ensino fundamental, mediante registro do desenvolvimento.",
+   "C": "é feita por provas bimestrais, com nota mínima para o acesso ao ensino fundamental.",
+   "D": "far-se-á mediante acompanhamento e registro do desenvolvimento das crianças, sem o objetivo de promoção.",
+   "E": "é realizada por exame nacional ao final da pré-escola, aplicado pelo Inep."
   },
   "correta": "D",
   "explicacao": "Art. 31, I. A frequência mínima na educação infantil é de 60% (art. 31, IV).",
@@ -127,10 +127,10 @@
   "texto_base_id": null,
   "enunciado": "Os estabelecimentos que utilizam progressão regular por série no ensino fundamental, segundo a LDB:",
   "alternativas": {
-   "A": "devem reprovar automaticamente quem não atingir média.",
-   "B": "estão proibidos de adotar a progressão continuada.",
-   "C": "devem abolir a avaliação.",
-   "D": "só podem adotar a progressão continuada com autorização do Congresso.",
+   "A": "devem reprovar automaticamente o aluno que não atingir a média mínima do regimento.",
+   "B": "estão proibidos de adotar a progressão continuada, que é exclusiva do regime de ciclos.",
+   "C": "podem adotar a progressão continuada, desde que dispensem a avaliação do processo.",
+   "D": "só podem adotar a progressão continuada com autorização do Conselho Nacional de Educação.",
    "E": "podem adotar o regime de progressão continuada, sem prejuízo da avaliação do processo de ensino-aprendizagem."
   },
   "correta": "E",
@@ -173,11 +173,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a LDB, compete ao poder público, em relação aos resultados das avaliações de qualidade e de rendimento escolar:",
   "alternativas": {
-   "A": "divulgá-los apenas aos professores.",
-   "B": "mantê-los sob sigilo.",
+   "A": "divulgá-los apenas aos professores e à equipe gestora de cada escola.",
+   "B": "mantê-los sob sigilo, para evitar a comparação entre as escolas.",
    "C": "garantir aos pais, responsáveis e estudantes o acesso a esses resultados.",
-   "D": "utilizá-los somente para fins de financiamento.",
-   "E": "divulgá-los apenas a cada dez anos."
+   "D": "utilizá-los somente para fins de distribuição de recursos financeiros.",
+   "E": "divulgá-los apenas a cada dez anos, junto com o novo Plano Nacional de Educação."
   },
   "correta": "C",
   "explicacao": "Art. 5º, § 1º, V; art. 5º-A.",
@@ -196,11 +196,11 @@
   "texto_base_id": null,
   "enunciado": "Pela LDB, cabe à União, em colaboração com os sistemas de ensino:",
   "alternativas": {
-   "A": "avaliar exclusivamente as escolas privadas.",
-   "B": "avaliar apenas a educação infantil.",
-   "C": "delegar a avaliação aos Municípios, sem participação federal.",
+   "A": "avaliar exclusivamente as escolas privadas, cabendo aos Estados avaliar as públicas.",
+   "B": "avaliar apenas a educação infantil, por meio de exame nacional ao fim da pré-escola.",
+   "C": "delegar a avaliação aos Municípios, sem participação federal no ensino fundamental.",
    "D": "assegurar processo nacional de avaliação do rendimento escolar no ensino fundamental, médio e superior.",
-   "E": "dispensar a avaliação da educação profissional."
+   "E": "assegurar avaliação apenas da educação superior, dispensada a da educação profissional."
   },
   "correta": "D",
   "explicacao": "Art. 9º, VI; a avaliação da EPT está no art. 9º, VII-A.",
@@ -219,11 +219,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 13.005/2014, o Índice de Desenvolvimento da Educação Básica (Ideb):",
   "alternativas": {
-   "A": "substitui todos os indicadores, que não podem ser divulgados isoladamente.",
-   "B": "agrega os indicadores do sistema de avaliação, sem elidir a divulgação em separado de cada um deles, cabendo ao Inep sua elaboração e cálculo.",
-   "C": "é calculado pelo Conselho Nacional de Educação.",
-   "D": "é calculado a cada dez anos.",
-   "E": "é calculado pelos Municípios."
+   "A": "substitui todos os indicadores do sistema de avaliação, que não podem mais ser divulgados isoladamente, cabendo ao Conselho Nacional de Educação o seu cálculo.",
+   "B": "agrega os indicadores do sistema de avaliação, sem elidir a divulgação de cada um em separado, cabendo ao Inep seu cálculo.",
+   "C": "é elaborado e calculado pelo Conselho Nacional de Educação, a partir dos dados do Censo Escolar.",
+   "D": "é calculado a cada dez anos, ao final da vigência de cada Plano Nacional de Educação.",
+   "E": "é calculado pelos Municípios, que o divulgam junto com os planos municipais de educação."
   },
   "correta": "B",
   "explicacao": "Art. 11, §§ 2º e 4º.",

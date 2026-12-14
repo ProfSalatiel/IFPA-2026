@@ -12,11 +12,11 @@
   "texto_base_id": null,
   "enunciado": "De acordo com a Lei 11.892/2008, os Institutos Federais possuem natureza jurídica de:",
   "alternativas": {
-   "A": "órgão da administração direta do MEC.",
-   "B": "fundação pública de direito privado.",
-   "C": "empresa pública.",
+   "A": "órgão da administração direta do MEC, sem personalidade jurídica própria.",
+   "B": "fundação pública de direito privado, com autonomia didático-pedagógica.",
+   "C": "empresa pública vinculada ao MEC, com autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar, sujeita ao regime da CLT.",
    "D": "autarquia, com autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar.",
-   "E": "sociedade de economia mista."
+   "E": "sociedade de economia mista, com autonomia patrimonial e financeira."
   },
   "correta": "D",
   "explicacao": "Art. 1º, parágrafo único.",
@@ -35,11 +35,11 @@
   "texto_base_id": null,
   "enunciado": "Os Institutos Federais são definidos na Lei 11.892/2008 como instituições:",
   "alternativas": {
-   "A": "de educação básica, vinculadas aos Estados.",
-   "B": "exclusivamente de educação superior.",
-   "C": "de ensino médio regular, monocurriculares.",
-   "D": "de pesquisa sem atividade de ensino.",
-   "E": "de educação superior, básica e profissional, pluricurriculares e multicampi, especializadas na oferta de educação profissional e tecnológica."
+   "A": "de educação básica e profissional, vinculadas às redes estaduais e organizadas em campus único.",
+   "B": "exclusivamente de educação superior, pluricurriculares e multicampi, especializadas em cursos de tecnologia, vedada a oferta de educação básica e profissional técnica.",
+   "C": "de ensino médio regular e técnico, monocurriculares e multicampi, sem oferta de pós-graduação.",
+   "D": "de pesquisa aplicada e extensão, sem atividade de ensino regular, vinculadas ao MCTI.",
+   "E": "de educação superior, básica e profissional, pluricurriculares e multicampi, especializadas em educação profissional e tecnológica."
   },
   "correta": "E",
   "explicacao": "Art. 2º.",
@@ -59,10 +59,10 @@
   "enunciado": "Para efeito de regulação, avaliação e supervisão das instituições e dos cursos de educação superior, os Institutos Federais são:",
   "alternativas": {
    "A": "equiparados aos centros universitários privados.",
-   "B": "equiparados às faculdades isoladas.",
+   "B": "equiparados às faculdades isoladas federais.",
    "C": "equiparados às universidades federais.",
-   "D": "subordinados às universidades da mesma região.",
-   "E": "excluídos da avaliação do MEC."
+   "D": "subordinados às universidades federais da região.",
+   "E": "dispensados da avaliação externa do MEC."
   },
   "correta": "C",
   "explicacao": "Art. 2º, § 1º. Também são acreditadores e certificadores de competências profissionais (§ 2º).",
@@ -81,10 +81,10 @@
   "texto_base_id": null,
   "enunciado": "NÃO é finalidade ou característica dos Institutos Federais, segundo o art. 6º da Lei 11.892/2008:",
   "alternativas": {
-   "A": "concentrar a oferta em cursos de bacharelado de áreas não tecnológicas.",
+   "A": "concentrar a oferta em cursos de bacharelado de áreas não tecnológicas, em detrimento do ensino técnico.",
    "B": "promover a integração e a verticalização da educação básica à educação profissional e superior.",
    "C": "orientar a oferta formativa em benefício dos arranjos produtivos, sociais e culturais locais.",
-   "D": "constituir-se em centro de excelência no ensino de ciências.",
+   "D": "constituir-se em centro de excelência na oferta do ensino de ciências, em geral, e de ciências aplicadas.",
    "E": "desenvolver programas de extensão e de divulgação científica e tecnológica."
   },
   "correta": "A",
@@ -104,11 +104,11 @@
   "texto_base_id": null,
   "enunciado": "De acordo com a Lei 11.892/2008, a educação profissional técnica de nível médio nos IFs deve ser ministrada:",
   "alternativas": {
-   "A": "exclusivamente na forma subsequente.",
-   "B": "prioritariamente na forma de cursos integrados, para os concluintes do ensino fundamental e para o público da EJA.",
-   "C": "somente a distância.",
-   "D": "apenas na forma concomitante.",
-   "E": "só para quem já concluiu o ensino médio."
+   "A": "exclusivamente na forma subsequente, para quem já concluiu o ensino médio regular.",
+   "B": "prioritariamente na forma de cursos integrados, para concluintes do ensino fundamental e para o público da EJA.",
+   "C": "prioritariamente a distância, para atender as regiões sem campus, inclusive o público da EJA.",
+   "D": "apenas na forma concomitante, com matrículas distintas em escolas estaduais conveniadas.",
+   "E": "prioritariamente na forma subsequente, para concluintes do ensino médio e para o público da EJA."
   },
   "correta": "B",
   "explicacao": "Art. 7º, I.",
@@ -128,10 +128,10 @@
   "texto_base_id": null,
   "enunciado": "Em cada exercício, o Instituto Federal deve garantir o mínimo de:",
   "alternativas": {
-   "A": "10% para o PROEJA e 20% para licenciaturas.",
-   "B": "20% para o técnico de nível médio e 50% para licenciaturas.",
-   "C": "30% para o técnico e 30% para licenciaturas.",
-   "D": "50% para cursos superiores de tecnologia.",
+   "A": "10% de suas vagas para o PROEJA e 20% para licenciaturas e programas de formação pedagógica.",
+   "B": "20% de suas vagas para a educação profissional técnica de nível médio e 50% para licenciaturas.",
+   "C": "30% de suas vagas para a educação profissional técnica de nível médio e 30% para licenciaturas.",
+   "D": "50% de suas vagas para cursos superiores de tecnologia e 20% para cursos de formação inicial e continuada.",
    "E": "50% de suas vagas para a educação profissional técnica de nível médio e 20% para licenciaturas e formação de professores."
   },
   "correta": "E",
@@ -152,11 +152,11 @@
   "texto_base_id": null,
   "enunciado": "Na Lei 11.892/2008, os órgãos superiores dos Institutos Federais são:",
   "alternativas": {
-   "A": "a Assembleia Geral e o Conselho Fiscal.",
-   "B": "o Conselho Universitário e a Reitoria.",
+   "A": "a Assembleia Geral, deliberativa, e o Conselho Fiscal, consultivo, presididos pelo Reitor.",
+   "B": "o Conselho Universitário, deliberativo, e a Reitoria, executiva, presidida pelo Reitor.",
    "C": "o Conselho Superior, apenas consultivo, e o Colégio de Dirigentes, deliberativo.",
    "D": "o Colégio de Dirigentes, consultivo, e o Conselho Superior, consultivo e deliberativo, ambos presididos pelo Reitor.",
-   "E": "o Conselho de Ensino e a Pró-Reitoria."
+   "E": "o Conselho de Ensino, Pesquisa e Extensão, deliberativo, e o Colégio de Dirigentes, consultivo."
   },
   "correta": "D",
   "explicacao": "Art. 10, §§ 1º a 3º.",
@@ -175,11 +175,11 @@
   "texto_base_id": null,
   "enunciado": "O Conselho Superior dos Institutos Federais é composto por representantes:",
   "alternativas": {
-   "A": "dos docentes, dos estudantes, dos técnico-administrativos, dos egressos, da sociedade civil, do MEC e do Colégio de Dirigentes, com representação paritária dos segmentos da comunidade acadêmica.",
-   "B": "apenas dos docentes e do Reitor.",
-   "C": "do Reitor, dos Pró-Reitores e dos Diretores-Gerais, apenas.",
-   "D": "dos estudantes e dos pais, exclusivamente.",
-   "E": "do MEC e da sociedade civil, apenas."
+   "A": "dos docentes, estudantes, técnico-administrativos, egressos, sociedade civil, MEC e Colégio de Dirigentes, com paridade entre os segmentos acadêmicos.",
+   "B": "dos docentes e dos técnico-administrativos, eleitos pelos pares, e do Reitor, que o preside, sem participação de estudantes, egressos, sociedade civil, MEC ou Colégio de Dirigentes.",
+   "C": "do Reitor, dos Pró-Reitores e dos Diretores-Gerais dos campi, com participação do MEC e sem representação estudantil.",
+   "D": "dos estudantes, dos pais e da sociedade civil, com maioria de membros externos à comunidade acadêmica.",
+   "E": "do MEC, da sociedade civil e dos egressos, sendo vedada a participação de servidores da instituição."
   },
   "correta": "A",
   "explicacao": "Art. 10, § 3º. O Colégio de Dirigentes é que tem Reitor, Pró-Reitores e Diretores-Gerais (§ 2º).",
@@ -222,11 +222,11 @@
   "texto_base_id": null,
   "enunciado": "O Reitor do Instituto Federal é nomeado pelo:",
   "alternativas": {
-   "A": "Conselho Superior, para mandato de 4 anos, sem recondução.",
-   "B": "Ministro da Educação, para mandato de 2 anos.",
+   "A": "Conselho Superior, para mandato de 4 anos, permitida uma recondução, após consulta à comunidade.",
+   "B": "Ministro da Educação, para mandato de 4 anos, permitida uma recondução, após consulta à comunidade.",
    "C": "Presidente da República, para mandato de 4 anos, permitida uma recondução, após consulta à comunidade escolar.",
-   "D": "Governador do Estado, para mandato de 4 anos.",
-   "E": "Presidente da República, para mandato de 5 anos, sem recondução."
+   "D": "Presidente da República, para mandato de 4 anos, vedada a recondução, após eleição pelo Conselho Superior.",
+   "E": "Presidente da República, para mandato de 5 anos, sem recondução, após consulta à comunidade escolar."
   },
   "correta": "C",
   "explicacao": "Art. 12, caput.",
@@ -246,7 +246,7 @@
   "enunciado": "Na consulta à comunidade para escolha do Reitor, os pesos são:",
   "alternativas": {
    "A": "1/3 para docentes, 1/3 para técnico-administrativos e 1/3 para discentes.",
-   "B": "70% para docentes, 15% para técnicos e 15% para discentes.",
+   "B": "70% para docentes, 15% para técnico-administrativos e 15% para discentes.",
    "C": "50% para docentes e 50% para os demais.",
    "D": "1/2 para discentes e 1/4 para cada outro segmento.",
    "E": "peso igual por pessoa, sem divisão por segmento."
@@ -268,11 +268,11 @@
   "texto_base_id": null,
   "enunciado": "Para candidatar-se a Reitor de Instituto Federal, o docente deve ter, entre outros requisitos:",
   "alternativas": {
-   "A": "no mínimo 3 anos de exercício, sem exigência de titulação.",
-   "B": "no mínimo 10 anos de exercício e mestrado.",
-   "C": "no mínimo 5 anos de efetivo exercício em IFE de EPT e título de doutor ou posicionamento na Classe C, nível 4, ou na Classe Titular da carreira do EBTT.",
-   "D": "título de doutor, independentemente de tempo de exercício.",
-   "E": "ser técnico-administrativo de nível superior com 2 anos de gestão."
+   "A": "no mínimo 3 anos de efetivo exercício em IFE de EPT e título de mestre ou posicionamento na Classe D da carreira do EBTT.",
+   "B": "no mínimo 10 anos de efetivo exercício no serviço público federal e título de mestre, independentemente da classe.",
+   "C": "no mínimo 5 anos de efetivo exercício em IFE de EPT e título de doutor ou posicionamento na Classe C, nível 4, ou na Classe Titular do EBTT.",
+   "D": "título de doutor, independentemente do tempo de exercício, ou 2 anos de exercício em cargo de gestão na instituição.",
+   "E": "no mínimo 5 anos de efetivo exercício em IFE de EPT e 2 anos em cargo de gestão, dispensada a titulação."
   },
   "correta": "C",
   "explicacao": "Art. 12, § 1º, I e II.",
@@ -292,11 +292,11 @@
   "texto_base_id": null,
   "enunciado": "Uma técnica em assuntos educacionais do IFPA, com nível superior e 6 anos de efetivo exercício em IFE de EPT, quer se candidatar a Diretora-Geral de campus. Pela Lei 11.892/2008, ela pode candidatar-se se, além disso:",
   "alternativas": {
-   "A": "for indicada pelo Reitor, sem consulta à comunidade.",
-   "B": "for docente, pois TAE não pode ser Diretor-Geral.",
-   "C": "tiver título de doutor, obrigatoriamente.",
-   "D": "tiver 10 anos de exercício.",
-   "E": "tiver no mínimo 2 anos de exercício em cargo ou função de gestão na instituição, ou curso de formação para gestão pública concluído com aproveitamento, ou os requisitos para Reitor."
+   "A": "for indicada pelo Reitor e aprovada pelo Conselho Superior, dispensada a consulta à comunidade do campus.",
+   "B": "for docente, pois o cargo de Diretor-Geral é privativo da carreira do magistério do EBTT.",
+   "C": "tiver título de doutor ou estiver posicionada na classe mais alta da carreira técnico-administrativa.",
+   "D": "tiver 10 anos de efetivo exercício em IFE de EPT, dos quais 5 em cargo de gestão.",
+   "E": "tiver no mínimo 2 anos em cargo ou função de gestão, ou curso de formação para gestão pública, ou os requisitos para Reitor."
   },
   "correta": "E",
   "explicacao": "Art. 13, § 1º: TAE de nível superior pode; exige 5 anos em IFE de EPT e uma das situações dos incisos I a III.",
@@ -315,11 +315,11 @@
   "texto_base_id": null,
   "enunciado": "O mandato do Reitor extingue-se, antes do prazo, por:",
   "alternativas": {
-   "A": "decisão do Conselho Superior por maioria simples, apenas.",
+   "A": "decisão do Conselho Superior por maioria simples, após representação do Colégio de Dirigentes.",
    "B": "aposentadoria voluntária ou compulsória, renúncia, destituição ou vacância do cargo.",
-   "C": "término do exercício financeiro.",
-   "D": "nomeação de novo Ministro da Educação.",
-   "E": "pedido de um terço dos estudantes."
+   "C": "término do exercício financeiro em que tenha havido rejeição das contas pelo TCU.",
+   "D": "nomeação de novo Ministro da Educação, que pode indicar outro dirigente.",
+   "E": "pedido de um terço dos estudantes, homologado pelo Conselho Superior."
   },
   "correta": "B",
   "explicacao": "Art. 12, § 2º.",
@@ -339,11 +339,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 11.892/2008, o Instituto Federal do Pará foi criado mediante integração:",
   "alternativas": {
-   "A": "do CEFET-PA e da Escola Agrotécnica de Abaetetuba, apenas.",
-   "B": "da Universidade Federal do Pará e da UFRA.",
-   "C": "das Escolas Técnicas de Belém e Santarém.",
+   "A": "do CEFET-PA e da Escola Agrotécnica Federal de Abaetetuba, com reitoria em Abaetetuba.",
+   "B": "da Universidade Federal do Pará e da Universidade Federal Rural da Amazônia.",
+   "C": "das Escolas Técnicas Federais de Belém e de Santarém e da Escola Agrotécnica de Marabá.",
    "D": "do Centro Federal de Educação Tecnológica do Pará e das Escolas Agrotécnicas Federais de Castanhal e de Marabá.",
-   "E": "da Escola Técnica Federal do Pará e do Colégio Pedro II."
+   "E": "da Escola Técnica Federal do Pará e das Escolas Agrotécnicas Federais de Breves e de Altamira."
   },
   "correta": "D",
   "explicacao": "Art. 5º, XX. A reitoria fica em Belém (Anexo I).",
@@ -362,11 +362,11 @@
   "texto_base_id": null,
   "enunciado": "Os bens e direitos dos Institutos Federais:",
   "alternativas": {
-   "A": "dependem de aprovação dos estudantes para uso.",
-   "B": "podem ser livremente alienados pelo Reitor.",
-   "C": "pertencem à União e não integram o patrimônio do IF.",
-   "D": "só podem ser doados a outros IFs.",
-   "E": "são utilizados ou aplicados exclusivamente para a consecução de seus objetivos e não podem ser alienados, exceto nos casos e condições permitidos em lei."
+   "A": "dependem de aprovação dos estudantes, em consulta pública, para serem utilizados fora do campus.",
+   "B": "podem ser livremente alienados pelo Reitor, desde que o valor seja aplicado nas finalidades do IF.",
+   "C": "pertencem à União e não integram o patrimônio do IF, que apenas os administra por delegação.",
+   "D": "só podem ser doados a outros Institutos Federais, mediante autorização do Colégio de Dirigentes.",
+   "E": "são aplicados exclusivamente na consecução de seus objetivos e não podem ser alienados, salvo nos casos permitidos em lei."
   },
   "correta": "E",
   "explicacao": "Art. 17, parágrafo único.",
@@ -385,11 +385,11 @@
   "texto_base_id": null,
   "enunciado": "A mudança de lotação de servidor entre campi de um mesmo Instituto Federal observa:",
   "alternativas": {
-   "A": "a redistribuição do art. 37 da Lei 8.112/1990.",
+   "A": "a redistribuição, nos termos do art. 37 da Lei 8.112/1990.",
    "B": "o instituto da remoção, nos termos do art. 36 da Lei 8.112/1990.",
-   "C": "a cessão a outro órgão.",
-   "D": "as regras da Lei 5.810/1994.",
-   "E": "a transferência por concurso interno."
+   "C": "a cessão, nos termos do art. 93 da Lei 8.112/1990.",
+   "D": "a remoção, nos termos da Lei 5.810/1994, do Pará.",
+   "E": "a transferência, mediante concurso interno de lotação."
   },
   "correta": "B",
   "explicacao": "Art. 16, § 2º. Lembre: no IFPA vale a lei federal (8.112), não a lei do Pará.",
@@ -408,11 +408,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Estatuto do IFPA, o Instituto possui natureza jurídica de:",
   "alternativas": {
-   "A": "órgão da administração direta do MEC, sem autonomia.",
-   "B": "fundação pública de direito privado.",
-   "C": "empresa pública vinculada ao MEC.",
+   "A": "órgão da administração direta do MEC, com autonomia apenas didático-pedagógica e disciplinar.",
+   "B": "fundação pública de direito privado, com autonomia administrativa, financeira e didático-pedagógica.",
+   "C": "empresa pública vinculada ao MEC, com autonomia administrativa, patrimonial e financeira.",
    "D": "autarquia, com autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar.",
-   "E": "sociedade de economia mista."
+   "E": "sociedade de economia mista, com autonomia patrimonial, financeira e didático-pedagógica."
   },
   "correta": "D",
   "explicacao": "Art. 1º. É instituição pluricurricular, multicampi e descentralizada.",
@@ -480,11 +480,11 @@
   "texto_base_id": null,
   "enunciado": "Entre os princípios norteadores do IFPA previstos no Estatuto está:",
   "alternativas": {
-   "A": "ensino confessional.",
-   "B": "ensino pago para cursos de pós-graduação.",
+   "A": "ensino confessional, ligado aos valores culturais amazônicos.",
+   "B": "ensino pago nos cursos de pós-graduação, para financiar a pesquisa.",
    "C": "gestão democrática, transparência e preservação do meio ambiente, em especial o amazônico.",
-   "D": "centralização das decisões na Reitoria.",
-   "E": "prioridade ao ensino superior sobre o técnico."
+   "D": "centralização das decisões na Reitoria, para garantir unidade entre os campi.",
+   "E": "prioridade ao ensino superior sobre o técnico, nos campi com maior demanda."
   },
   "correta": "C",
   "explicacao": "Art. 4º, I. Também: natureza pública, gratuita e laica do ensino (V).",
@@ -504,11 +504,11 @@
   "texto_base_id": null,
   "enunciado": "Pelo Estatuto do IFPA, em cada exercício, o Instituto deve garantir no mínimo:",
   "alternativas": {
-   "A": "40% para técnico e 10% para licenciaturas.",
-   "B": "20% para técnico e 50% para licenciaturas.",
-   "C": "30% para técnico e 30% para bacharelados.",
-   "D": "50% para graduação e 20% para pós-graduação.",
-   "E": "50% das vagas para a educação profissional técnica de nível médio e 20% para licenciaturas ou programas especiais de formação pedagógica."
+   "A": "40% das vagas para a educação profissional técnica de nível médio e 10% para licenciaturas.",
+   "B": "20% das vagas para a educação profissional técnica de nível médio e 50% para licenciaturas, bacharelados ou formação pedagógica.",
+   "C": "30% das vagas para a educação profissional técnica de nível médio e 30% para bacharelados.",
+   "D": "50% das vagas para cursos de graduação e 20% para cursos de pós-graduação lato sensu.",
+   "E": "50% das vagas para a educação profissional técnica de nível médio e 20% para licenciaturas ou formação pedagógica."
   },
   "correta": "E",
   "explicacao": "Art. 7º.",
@@ -528,10 +528,10 @@
   "texto_base_id": null,
   "enunciado": "São órgãos colegiados do IFPA, segundo o Estatuto:",
   "alternativas": {
-   "A": "Procuradoria Federal e Comissão de Ética.",
+   "A": "Procuradoria Federal, Comissão de Ética e Ouvidoria.",
    "B": "Reitoria, Pró-reitorias e Diretorias Sistêmicas.",
    "C": "Ouvidoria, Corregedoria e Auditoria Interna.",
-   "D": "Gabinete, ASCOM e Diretoria Executiva.",
+   "D": "Gabinete, Assessoria de Comunicação, Diretoria Executiva e Comissão Permanente de Pessoal Docente.",
    "E": "CONSUP, CODIR e Comitê de Governança, Risco, Controle Interno e Integridade."
   },
   "correta": "E",
@@ -577,10 +577,10 @@
   "enunciado": "Sobre o CONSUP, é correto afirmar, segundo o Estatuto e o Regimento Geral do IFPA:",
   "alternativas": {
    "A": "reúne-se ordinariamente a cada dois meses, com mandatos de 2 anos e uma recondução, instalando-se com 50% mais um dos membros.",
-   "B": "reúne-se mensalmente, com mandatos de 4 anos.",
-   "C": "reúne-se a cada seis meses, sem quórum mínimo.",
-   "D": "os mandatos são de 1 ano, sem recondução.",
-   "E": "só pode ser convocado extraordinariamente pelo MEC."
+   "B": "reúne-se ordinariamente uma vez por mês, com mandatos de 4 anos e uma recondução, instalando-se com 2/3 dos membros.",
+   "C": "reúne-se ordinariamente a cada seis meses, com mandatos de 2 anos, sem recondução, e sem quórum mínimo de instalação.",
+   "D": "reúne-se ordinariamente a cada dois meses, com mandatos de 1 ano, sem recondução, instalando-se com maioria simples.",
+   "E": "reúne-se extraordinariamente apenas por convocação do MEC, com mandatos de 2 anos e uma recondução."
   },
   "correta": "A",
   "explicacao": "Estatuto, art. 10, §§ 2º, 6º e 8º. Extraordinariamente: por convocação do Presidente ou de 2/3 dos membros.",
@@ -600,11 +600,11 @@
   "texto_base_id": null,
   "enunciado": "O Colégio de Dirigentes (CODIR) do IFPA:",
   "alternativas": {
-   "A": "é presidido por um Diretor Geral eleito.",
-   "B": "é deliberativo e se reúne a cada dois meses.",
+   "A": "é presidido por um Diretor-Geral eleito pelos pares e reúne-se a cada dois meses.",
+   "B": "é deliberativo, presidido pelo Reitor, e reúne-se ordinariamente a cada dois meses.",
    "C": "é presidido pelo Reitor e reúne-se ordinariamente uma vez por mês.",
-   "D": "tem representantes discentes e da sociedade civil.",
-   "E": "é o órgão máximo do IFPA."
+   "D": "tem representantes discentes e da sociedade civil e é presidido pelo Reitor.",
+   "E": "é o órgão máximo do IFPA, presidido pelo Reitor, e reúne-se uma vez por mês."
   },
   "correta": "C",
   "explicacao": "Composição: Reitor, Pró-reitores, Diretores Sistêmicos, Diretor Executivo e Diretores Gerais dos campi.",
@@ -624,11 +624,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Estatuto do IFPA, o Reitor é escolhido em processo eletivo para mandato de:",
   "alternativas": {
-   "A": "2 anos, permitida uma recondução.",
+   "A": "2 anos, permitida uma recondução, após novo processo eletivo.",
    "B": "4 anos, permitida uma recondução, após novo processo eletivo.",
-   "C": "4 anos, sem recondução.",
-   "D": "5 anos, com reconduções ilimitadas.",
-   "E": "3 anos, permitidas duas reconduções."
+   "C": "4 anos, vedada a recondução para o período subsequente.",
+   "D": "5 anos, permitidas reconduções ilimitadas, após novo processo eletivo.",
+   "E": "3 anos, permitidas duas reconduções, após novo processo eletivo."
   },
   "correta": "B",
   "explicacao": "Votam servidores do quadro ativo permanente e discentes regularmente matriculados.",
@@ -672,11 +672,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Estatuto, o IFPA tem 5 Pró-reitorias. Compete à de Desenvolvimento e Gestão de Pessoas, entre outras atividades:",
   "alternativas": {
-   "A": "coordenar a pós-graduação.",
-   "B": "executar o orçamento e fiscalizar obras.",
-   "C": "definir políticas de extensão.",
+   "A": "coordenar a pós-graduação, a pesquisa e a inovação, articuladas ao ensino e à extensão.",
+   "B": "executar o orçamento e acompanhar a elaboração de projetos e a fiscalização de obras.",
+   "C": "definir as políticas de extensão e de relações com a sociedade e o mundo do trabalho.",
    "D": "planejar e acompanhar pagamento, ingressos, vacâncias, afastamentos, saúde e aposentadoria.",
-   "E": "conduzir processos disciplinares."
+   "E": "conduzir os processos disciplinares e as atividades de correição dos servidores."
   },
   "correta": "D",
   "explicacao": "Orçamento e obras: Pró-reitoria de Administração. Processos disciplinares: Corregedoria.",
@@ -696,11 +696,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Estatuto do IFPA, a Auditoria Interna é vinculada:",
   "alternativas": {
-   "A": "ao CONSUP, e o Auditor-Chefe é designado pelo Reitor e submetido à aprovação do CONSUP e da CGU.",
-   "B": "ao Reitor, sem participação do CONSUP.",
-   "C": "à Pró-reitoria de Administração.",
-   "D": "ao Tribunal de Contas da União.",
-   "E": "à Corregedoria."
+   "A": "ao CONSUP, e o Auditor-Chefe é designado pelo Reitor e aprovado pelo CONSUP e pela CGU.",
+   "B": "ao Reitor, e o Auditor-Chefe é designado pelo Reitor, sem participação do CONSUP.",
+   "C": "à Pró-reitoria de Administração, e o Auditor-Chefe é aprovado pelo CODIR.",
+   "D": "ao Tribunal de Contas da União, e o Auditor-Chefe é indicado pela CGU.",
+   "E": "à Corregedoria, e o Auditor-Chefe é designado pelo Corregedor e aprovado pelo CONSUP."
   },
   "correta": "A",
   "explicacao": "Art. 28. Já a Corregedoria é subordinada diretamente ao Reitor (art. 30).",
@@ -744,11 +744,11 @@
   "texto_base_id": null,
   "enunciado": "Um servidor técnico-administrativo temporário quer votar na consulta para escolha do Reitor. Segundo o Estatuto do IFPA:",
   "alternativas": {
-   "A": "pode, desde que autorizado pelo Diretor Geral.",
-   "B": "pode votar, mas não ser votado.",
-   "C": "pode, pois todo servidor vota.",
-   "D": "pode, se tiver mais de 2 anos de serviço.",
-   "E": "não pode, pois só servidores técnico-administrativos do quadro ativo permanente votam e são votados."
+   "A": "pode votar, desde que autorizado pelo Diretor-Geral do campus de lotação.",
+   "B": "pode votar, mas não pode ser votado, por não integrar o quadro permanente.",
+   "C": "pode votar e ser votado, pois todo servidor integra o corpo técnico-administrativo.",
+   "D": "pode votar se tiver mais de 2 anos de serviço no IFPA, contados do contrato.",
+   "E": "não pode, pois só técnico-administrativos do quadro ativo permanente votam e são votados."
   },
   "correta": "E",
   "explicacao": "Art. 52 (técnicos) e art. 50 (docentes).",
@@ -768,11 +768,11 @@
   "texto_base_id": null,
   "enunciado": "A alteração do Estatuto do IFPA exige:",
   "alternativas": {
-   "A": "aprovação do MEC apenas.",
-   "B": "maioria simples do CODIR.",
+   "A": "aprovação do MEC, após parecer favorável do Colégio de Dirigentes.",
+   "B": "maioria simples do CODIR, em reunião ordinária, homologada pelo Reitor.",
    "C": "quórum qualificado de 2/3 dos integrantes do CONSUP, em sessão convocada exclusivamente para esse fim.",
-   "D": "maioria absoluta do CONSUP em qualquer sessão.",
-   "E": "consulta pública obrigatória com 50% de participação."
+   "D": "maioria absoluta dos integrantes do CONSUP, em qualquer sessão ordinária ou extraordinária.",
+   "E": "consulta pública à comunidade acadêmica, com participação mínima de 50% de cada segmento."
   },
   "correta": "C",
   "explicacao": "Estatuto, art. 62. A mesma regra vale para o Regimento Geral (art. 152).",
@@ -816,11 +816,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Regimento Geral do IFPA, compõem o CONSUP, entre outros:",
   "alternativas": {
-   "A": "5 representantes docentes, 5 discentes, 5 técnico-administrativos, 2 egressos, 6 da sociedade civil, 1 do MEC e 5 do CODIR.",
-   "B": "3 docentes, 3 discentes e 3 técnicos.",
-   "C": "10 docentes e 2 discentes.",
-   "D": "apenas Reitor e Pró-reitores.",
-   "E": "5 docentes, 5 técnicos e nenhum discente."
+   "A": "5 docentes, 5 discentes, 5 técnico-administrativos, 2 egressos, 6 da sociedade civil, 1 do MEC e 5 do CODIR.",
+   "B": "3 docentes, 3 discentes, 3 técnico-administrativos, 1 egresso, 3 da sociedade civil, 1 do MEC e 3 do CODIR.",
+   "C": "10 docentes, 5 técnico-administrativos, 2 discentes, 2 egressos, 6 da sociedade civil e 1 do MEC.",
+   "D": "5 docentes, 5 discentes, 5 técnico-administrativos, 2 egressos, 2 da sociedade civil e todos os membros do CODIR.",
+   "E": "5 docentes, 5 técnico-administrativos, nenhum discente, 2 egressos, 6 da sociedade civil e 1 do MEC."
   },
   "correta": "A",
   "explicacao": "Art. 5º. O último ex-reitor eleito que completou o mandato participa sem direito a voto.",
@@ -840,11 +840,11 @@
   "texto_base_id": null,
   "enunciado": "Em casos urgentes e excepcionais, o Reitor pode decidir ad referendum dos órgãos competentes, devendo a matéria:",
   "alternativas": {
-   "A": "ser arquivada.",
+   "A": "ser arquivada após a publicação, por já produzir efeitos.",
    "B": "ser submetida obrigatoriamente ao órgão na reunião ordinária subsequente.",
-   "C": "ser submetida ao MEC em 30 dias.",
-   "D": "dispensar qualquer apreciação posterior.",
-   "E": "ser votada em consulta pública."
+   "C": "ser submetida ao MEC no prazo de 30 dias para homologação.",
+   "D": "dispensar apreciação posterior, salvo recurso de interessado.",
+   "E": "ser referendada em consulta pública à comunidade acadêmica."
   },
   "correta": "B",
   "explicacao": "Regimento, art. 17.",
@@ -864,10 +864,10 @@
   "texto_base_id": null,
   "enunciado": "Para ser nomeado Pró-reitor do IFPA, o servidor docente ou técnico-administrativo de nível superior precisa ter, no mínimo:",
   "alternativas": {
-   "A": "3 anos em cargo de chefia.",
-   "B": "2 anos de exercício no IFPA.",
-   "C": "10 anos de serviço público.",
-   "D": "título de doutor.",
+   "A": "3 anos de exercício em cargo de chefia no IFPA, dispensado o tempo em outra instituição.",
+   "B": "2 anos de efetivo exercício no IFPA e título de mestre na área de atuação.",
+   "C": "10 anos de serviço público federal, dos quais 5 em instituição de ensino.",
+   "D": "título de doutor e 3 anos de exercício em instituição federal de ensino.",
    "E": "5 anos de efetivo exercício em instituição federal de educação profissional e tecnológica."
   },
   "correta": "E",
@@ -937,10 +937,10 @@
   "enunciado": "Segundo o Regimento Geral do IFPA, os Projetos Pedagógicos dos cursos técnicos serão avaliados e atualizados num período:",
   "alternativas": {
    "A": "mínimo de 2 e máximo de 5 anos, ou antes, se mudar a legislação nacional.",
-   "B": "de 1 ano, sempre.",
-   "C": "de 10 anos.",
-   "D": "livre, sem prazo.",
-   "E": "mínimo de 5 e máximo de 10 anos."
+   "B": "de 1 ano, sempre, independentemente de mudança na legislação nacional.",
+   "C": "de 10 anos, ou antes, se mudar a legislação nacional.",
+   "D": "livre, sem prazo mínimo ou máximo definido no Regimento.",
+   "E": "mínimo de 5 e máximo de 10 anos, ou antes, se mudar a legislação."
   },
   "correta": "A",
   "explicacao": "Art. 69. Os PPCs são elaborados pelo NDE e aprovados pelo CONSUP (art. 67).",
@@ -960,11 +960,11 @@
   "texto_base_id": null,
   "enunciado": "São sanções disciplinares aplicáveis aos discentes do IFPA, segundo o Regimento Geral:",
   "alternativas": {
-   "A": "advertência e multa, apenas.",
-   "B": "multa e prisão.",
-   "C": "demissão e cassação.",
+   "A": "advertência escrita, multa e suspensão, aplicadas exclusivamente pelo coordenador do curso.",
+   "B": "advertência, repreensão, multa e desligamento, aplicadas pelo Conselho Diretor do campus.",
+   "C": "advertência, suspensão, demissão e cassação, conforme as penalidades da Lei 8.112/1990.",
    "D": "advertência oral ou escrita, atividades socioeducativas supervisionadas, suspensão e desligamento da matrícula.",
-   "E": "repreensão e destituição."
+   "E": "repreensão, suspensão, destituição de representação e transferência compulsória de campus."
   },
   "correta": "D",
   "explicacao": "Art. 123. Sempre com ampla defesa e contraditório (art. 126). O desligamento é aplicado pelo Diretor Geral (art. 51, IV).",
@@ -984,10 +984,10 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Regimento Geral do IFPA, as ações de extensão podem ser propostas e coordenadas por:",
   "alternativas": {
-   "A": "qualquer pessoa da comunidade externa.",
-   "B": "somente docentes efetivos.",
-   "C": "somente estudantes.",
-   "D": "apenas Pró-reitores.",
+   "A": "qualquer pessoa da comunidade externa, mediante cadastro na PROEX.",
+   "B": "somente docentes efetivos com título de mestre ou doutor.",
+   "C": "somente estudantes regularmente matriculados, sob supervisão.",
+   "D": "apenas Pró-reitores e Diretores-Gerais dos campi.",
    "E": "docentes e técnico-administrativos de nível superior."
   },
   "correta": "E",
@@ -1008,11 +1008,11 @@
   "texto_base_id": null,
   "enunciado": "O regime disciplinar do corpo docente e técnico-administrativo do IFPA observa:",
   "alternativas": {
-   "A": "apenas resoluções do CODIR.",
-   "B": "o Regimento Disciplinar Discente.",
-   "C": "a CLT.",
-   "D": "a Lei 5.810/94.",
-   "E": "a Lei 8.112/90, cabendo ao Reitor a aplicação das penalidades, de forma delegável nos limites legais."
+   "A": "apenas resoluções do CODIR, cabendo ao Diretor-Geral aplicar as penalidades.",
+   "B": "o Regimento Disciplinar Discente, cabendo ao Conselho Diretor aplicar as penalidades.",
+   "C": "a CLT, cabendo à Pró-reitoria de Gestão de Pessoas aplicar as penalidades.",
+   "D": "a Lei 5.810/1994, cabendo ao Reitor aplicar as penalidades, de forma indelegável.",
+   "E": "a Lei 8.112/1990, cabendo ao Reitor aplicar as penalidades, de forma delegável nos limites legais."
   },
   "correta": "E",
   "explicacao": "Regimento, art. 148. Cuidado: a Lei 5.810/94 é do Pará e não se aplica ao IFPA.",

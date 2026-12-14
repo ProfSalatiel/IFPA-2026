@@ -35,11 +35,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o art. 37 da CF, os cargos, empregos e funções públicas são acessíveis:",
   "alternativas": {
-   "A": "somente aos brasileiros natos.",
+   "A": "somente aos brasileiros natos, vedado o acesso de naturalizados e de estrangeiros em qualquer hipótese.",
    "B": "aos brasileiros que preencham os requisitos da lei, assim como aos estrangeiros, na forma da lei.",
-   "C": "somente aos brasileiros, natos ou naturalizados.",
-   "D": "a qualquer pessoa, independentemente de lei.",
-   "E": "aos estrangeiros apenas em universidades."
+   "C": "somente aos brasileiros, natos ou naturalizados, que preencham os requisitos estabelecidos em lei.",
+   "D": "a qualquer pessoa, brasileira ou estrangeira, independentemente de requisitos estabelecidos em lei.",
+   "E": "aos brasileiros natos e, quanto aos estrangeiros, apenas nas universidades, por decreto do Executivo."
   },
   "correta": "B",
   "explicacao": "Art. 37, I.",
@@ -83,10 +83,10 @@
   "enunciado": "Conforme o art. 37, V, da CF:",
   "alternativas": {
    "A": "as funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo, e ambos se destinam apenas a direção, chefia e assessoramento.",
-   "B": "os cargos em comissão são exercidos exclusivamente por servidores efetivos.",
-   "C": "as funções de confiança podem ser exercidas por qualquer pessoa.",
-   "D": "os cargos em comissão destinam-se a atribuições técnicas e operacionais.",
-   "E": "as funções de confiança dispensam vínculo com a Administração."
+   "B": "os cargos em comissão são exercidos exclusivamente por servidores de cargo efetivo, e as funções de confiança, por qualquer pessoa, para atribuições técnicas.",
+   "C": "as funções de confiança podem ser exercidas por qualquer pessoa, e os cargos em comissão destinam-se apenas a atribuições operacionais e de apoio.",
+   "D": "os cargos em comissão destinam-se a atribuições técnicas e operacionais, e as funções de confiança, exclusivamente a atividades de assessoramento.",
+   "E": "as funções de confiança dispensam vínculo com a Administração, e os cargos em comissão são preenchidos apenas por servidores estáveis."
   },
   "correta": "A",
   "explicacao": "Art. 37, V. Cargos em comissão: preenchidos por servidores de carreira nos percentuais mínimos da lei.",
@@ -105,11 +105,11 @@
   "texto_base_id": null,
   "enunciado": "Quanto aos direitos do servidor público civil, a CF estabelece que:",
   "alternativas": {
-   "A": "a associação sindical depende de autorização do chefe do Poder.",
-   "B": "a greve é proibida.",
+   "A": "a associação sindical depende de autorização do chefe do Poder, e o direito de greve será exercido nos termos de lei complementar.",
+   "B": "é garantida a livre associação sindical, mas o direito de greve é vedado aos servidores públicos civis em qualquer hipótese.",
    "C": "é garantida a livre associação sindical, e o direito de greve será exercido nos termos e limites de lei específica.",
-   "D": "a greve é exercida livremente, sem limites legais.",
-   "E": "a sindicalização é proibida, mas a greve é livre."
+   "D": "é garantida a livre associação sindical, e o direito de greve é exercido livremente, sem limites fixados em lei.",
+   "E": "é vedada a sindicalização do servidor público civil, mas o direito de greve é livre, independentemente de lei."
   },
   "correta": "C",
   "explicacao": "Art. 37, VI e VII.",
@@ -175,11 +175,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o art. 37, § 4º, da CF, os atos de improbidade administrativa importarão:",
   "alternativas": {
-   "A": "perda da nacionalidade.",
-   "B": "cassação dos direitos políticos e prisão administrativa.",
+   "A": "perda da nacionalidade, cassação dos direitos políticos e ressarcimento ao erário, excluída a ação penal cabível.",
+   "B": "cassação dos direitos políticos, prisão administrativa e indisponibilidade dos bens, sem prejuízo da ação penal.",
    "C": "suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal.",
-   "D": "apenas multa civil.",
-   "E": "suspensão dos direitos políticos, excluída a ação penal."
+   "D": "apenas multa civil e ressarcimento ao erário, vedadas a suspensão dos direitos políticos e a perda da função.",
+   "E": "suspensão dos direitos políticos, perda da função pública e indisponibilidade dos bens, excluída a ação penal."
   },
   "correta": "C",
   "explicacao": "Art. 37, § 4º. A CF não admite cassação de direitos políticos.",
@@ -198,10 +198,10 @@
   "texto_base_id": null,
   "enunciado": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros:",
   "alternativas": {
-   "A": "somente nos danos materiais.",
-   "B": "somente se comprovada a culpa do agente.",
-   "C": "sem direito de regresso.",
-   "D": "apenas se o agente for servidor efetivo.",
+   "A": "somente quanto aos danos materiais, assegurado o direito de regresso contra o agente em qualquer caso.",
+   "B": "somente se comprovada a culpa do agente, assegurado o direito de regresso apenas nos casos de dolo.",
+   "C": "independentemente de dolo ou culpa, sem direito de regresso contra o agente responsável pelo dano.",
+   "D": "apenas se o agente for servidor efetivo, assegurado o direito de regresso nos casos de dolo ou culpa.",
    "E": "assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
   },
   "correta": "E",
@@ -222,11 +222,11 @@
   "texto_base_id": null,
   "enunciado": "Pela Constituição, são estáveis os servidores nomeados para cargo efetivo em virtude de concurso público após:",
   "alternativas": {
-   "A": "três anos, sem necessidade de avaliação.",
-   "B": "dois anos de efetivo exercício, sem avaliação.",
-   "C": "cinco anos de exercício.",
+   "A": "três anos de efetivo exercício, dispensada a avaliação especial de desempenho por comissão.",
+   "B": "dois anos de efetivo exercício, sendo condição obrigatória a avaliação especial de desempenho.",
+   "C": "cinco anos de efetivo exercício, sendo facultativa a avaliação especial de desempenho.",
    "D": "três anos de efetivo exercício, sendo condição obrigatória a avaliação especial de desempenho por comissão.",
-   "E": "a posse, imediatamente."
+   "E": "a posse, imediatamente, sendo a avaliação de desempenho realizada apenas para progressão."
   },
   "correta": "D",
   "explicacao": "Art. 41, caput e § 4º.",
@@ -246,10 +246,10 @@
   "enunciado": "O servidor estável só perderá o cargo, segundo a CF:",
   "alternativas": {
    "A": "em virtude de sentença judicial transitada em julgado, mediante processo administrativo com ampla defesa ou mediante avaliação periódica de desempenho, na forma de lei complementar.",
-   "B": "por decisão do chefe imediato.",
-   "C": "apenas por sentença judicial transitada em julgado.",
-   "D": "por extinção do cargo, com exoneração imediata.",
-   "E": "por condenação criminal em primeira instância."
+   "B": "por decisão do chefe imediato, mediante avaliação periódica de desempenho regulada em decreto, ou em virtude de condenação criminal em primeira instância, ainda que pendente recurso.",
+   "C": "apenas em virtude de sentença judicial transitada em julgado, vedada a perda do cargo por processo administrativo ou por avaliação.",
+   "D": "por extinção do cargo, com exoneração imediata, ou mediante processo administrativo, dispensada a ampla defesa em caso de flagrante.",
+   "E": "por condenação criminal em primeira instância ou mediante avaliação periódica de desempenho, na forma de decreto do Executivo."
   },
   "correta": "A",
   "explicacao": "Art. 41, § 1º. Extinto o cargo, o estável vai para disponibilidade (§ 3º).",
@@ -268,11 +268,11 @@
   "texto_base_id": null,
   "enunciado": "Extinto o cargo ou declarada a sua desnecessidade, o servidor estável:",
   "alternativas": {
-   "A": "ficará em disponibilidade sem remuneração.",
-   "B": "será exonerado sem indenização.",
+   "A": "ficará em disponibilidade sem remuneração, até seu adequado aproveitamento em outro cargo de igual nível.",
+   "B": "será exonerado de ofício, sem direito a indenização, podendo concorrer a novo concurso público.",
    "C": "ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.",
-   "D": "será aposentado compulsoriamente.",
-   "E": "será demitido, com direito a indenização."
+   "D": "será aposentado compulsoriamente, com proventos proporcionais ao tempo de contribuição.",
+   "E": "será demitido, com direito a indenização correspondente a um mês de remuneração por ano de serviço."
   },
   "correta": "C",
   "explicacao": "Art. 41, § 3º.",
@@ -314,10 +314,10 @@
   "texto_base_id": null,
   "enunciado": "No âmbito da União, a aposentadoria voluntária do servidor exige idade mínima de:",
   "alternativas": {
-   "A": "62 anos para ambos.",
-   "B": "60 anos, se mulher, e 65, se homem.",
-   "C": "55 anos, se mulher, e 60, se homem.",
-   "D": "65 anos para ambos.",
+   "A": "62 anos para ambos os sexos, observados o tempo de contribuição e os demais requisitos.",
+   "B": "60 anos, se mulher, e 65 anos, se homem, observados o tempo de contribuição e os demais requisitos.",
+   "C": "55 anos, se mulher, e 60 anos, se homem, observados o tempo de contribuição e os demais requisitos.",
+   "D": "65 anos para ambos os sexos, observados o tempo de contribuição e os demais requisitos.",
    "E": "62 anos, se mulher, e 65 anos, se homem, observados o tempo de contribuição e os demais requisitos."
   },
   "correta": "E",
@@ -337,11 +337,11 @@
   "texto_base_id": null,
   "enunciado": "De acordo com o art. 205 da CF, a educação é:",
   "alternativas": {
-   "A": "dever exclusivo do Estado.",
+   "A": "dever exclusivo do Estado, promovida com a colaboração da família e incentivada pelo setor produtivo.",
    "B": "direito de todos e dever do Estado e da família, promovida e incentivada com a colaboração da sociedade.",
-   "C": "direito apenas das crianças e adolescentes.",
-   "D": "dever exclusivo da família.",
-   "E": "direito de todos e dever exclusivo da escola."
+   "C": "direito apenas das crianças e adolescentes, dever do Estado e da família, sem participação da sociedade.",
+   "D": "dever exclusivo da família, promovida e incentivada pelo Estado com a colaboração da sociedade.",
+   "E": "direito de todos e dever exclusivo da escola, promovida com a colaboração do Estado e da família."
   },
   "correta": "B",
   "explicacao": "Art. 205.",
@@ -360,10 +360,10 @@
   "texto_base_id": null,
   "enunciado": "É princípio do ensino previsto no art. 206 da CF:",
   "alternativas": {
-   "A": "uniformidade de concepções pedagógicas.",
-   "B": "ingresso de professores nas redes públicas por indicação.",
-   "C": "gratuidade do ensino em todas as instituições, inclusive privadas.",
-   "D": "gestão centralizada do ensino público.",
+   "A": "uniformidade de concepções pedagógicas, com coexistência apenas de instituições públicas de ensino.",
+   "B": "valorização dos profissionais da educação escolar, com ingresso nas redes públicas por indicação da autoridade ou por concurso público de provas e títulos, a critério do sistema.",
+   "C": "gratuidade do ensino em todas as instituições, inclusive privadas, e gestão centralizada nas redes públicas.",
+   "D": "gestão centralizada do ensino público, com ingresso dos professores por processo seletivo simplificado.",
    "E": "valorização dos profissionais da educação escolar, com ingresso nas redes públicas exclusivamente por concurso público de provas e títulos."
   },
   "correta": "E",
@@ -476,11 +476,11 @@
   "texto_base_id": null,
   "enunciado": "O art. 214 da CF prevê que o plano nacional de educação:",
   "alternativas": {
-   "A": "fixará no próprio texto constitucional 10% do PIB para a educação.",
-   "B": "terá duração quadrienal, coincidente com o PPA.",
+   "A": "terá duração decenal e fixará, no próprio texto constitucional, a aplicação de 10% do PIB em educação.",
+   "B": "terá duração quadrienal, coincidente com o PPA, e incluirá meta de aplicação de recursos como proporção do PIB.",
    "C": "terá duração decenal e incluirá meta de aplicação de recursos públicos em educação como proporção do PIB.",
-   "D": "será elaborado pelos Estados.",
-   "E": "não trata de formação para o trabalho."
+   "D": "terá duração decenal e será elaborado pelos Estados, sem meta de aplicação de recursos públicos em educação.",
+   "E": "terá duração quinquenal e não tratará de formação para o trabalho nem de promoção humanística e tecnológica."
   },
   "correta": "C",
   "explicacao": "Art. 214, caput e VI. O percentual não está na CF (está na Lei 13.005, Meta 20).",
@@ -499,11 +499,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o art. 218 da CF, a pesquisa tecnológica voltar-se-á preponderantemente:",
   "alternativas": {
-   "A": "para a exportação de tecnologia.",
+   "A": "para a exportação de tecnologia e para o desenvolvimento do sistema produtivo de países parceiros.",
    "B": "para a solução dos problemas brasileiros e para o desenvolvimento do sistema produtivo nacional e regional.",
-   "C": "exclusivamente para a defesa nacional.",
-   "D": "para a pesquisa básica, sem aplicação.",
-   "E": "para o atendimento de empresas estrangeiras."
+   "C": "exclusivamente para a defesa nacional e para o fortalecimento das Forças Armadas e da segurança pública.",
+   "D": "para a pesquisa básica, sem aplicação imediata, desvinculada dos problemas brasileiros e regionais.",
+   "E": "para o atendimento das demandas de empresas estrangeiras instaladas no País e do comércio exterior."
   },
   "correta": "B",
   "explicacao": "Art. 218, § 2º. A pesquisa científica básica e tecnológica recebe tratamento prioritário (§ 1º).",

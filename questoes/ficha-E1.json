@@ -1,0 +1,508 @@
+[
+ {
+  "id": "E1-001",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Tendências pedagógicas",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A tendência pedagógica que enfatiza objetivos instrucionais operacionalizados, instrução programada e eficiência, e que teve seu auge com a Lei 5.692/1971, é a:",
+  "alternativas": {
+   "A": "tradicional.",
+   "B": "renovada progressivista.",
+   "C": "tecnicista.",
+   "D": "libertadora.",
+   "E": "histórico-crítica."
+  },
+  "correta": "C",
+  "explicacao": "Objetivos operacionais, instrução programada e eficiência descrevem o tecnicismo, de base behaviorista (Skinner), tendência liberal que marcou a Lei 5.692/71.",
+  "artigo": "Ficha E01 (Drive), item 2"
+ },
+ {
+  "id": "E1-002",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Tendências pedagógicas",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um professor do campus Breves começa a aula ouvindo os estudantes ribeirinhos sobre a pesca e as cheias do rio, organiza o diálogo a partir de temas geradores e busca a conscientização do grupo sobre sua realidade. Essa prática se aproxima da tendência:",
+  "alternativas": {
+   "A": "progressista libertadora, associada a Paulo Freire.",
+   "B": "liberal tradicional, associada à exposição oral do professor.",
+   "C": "liberal tecnicista, associada à instrução programada de Skinner.",
+   "D": "liberal renovada não diretiva, associada a Carl Rogers.",
+   "E": "progressista libertária, associada à autogestão pelos grupos."
+  },
+  "correta": "A",
+  "explicacao": "Diálogo, temas geradores e conscientização a partir da realidade dos educandos caracterizam a pedagogia libertadora de Paulo Freire.",
+  "artigo": "Ficha E01 (Drive), item 2"
+ },
+ {
+  "id": "E1-003",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Pedagogia histórico-crítica",
+  "tags": [
+   "autor"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na pedagogia histórico-crítica, sistematizada por Dermeval Saviani, o ponto de partida e o ponto de chegada do trabalho educativo é a:",
+  "alternativas": {
+   "A": "catarse.",
+   "B": "instrumentalização.",
+   "C": "problematização.",
+   "D": "prática social.",
+   "E": "memorização dos conteúdos."
+  },
+  "correta": "D",
+  "explicacao": "Os passos de Saviani começam e terminam na prática social (inicial e final, transformada); problematização, instrumentalização e catarse são os passos intermediários.",
+  "artigo": "Ficha E01 (Drive), item 2"
+ },
+ {
+  "id": "E1-004",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Pedagogia histórico-crítica",
+  "tags": [
+   "sequência"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Assinale a alternativa que apresenta, na ordem correta, os passos do método da pedagogia histórico-crítica de Saviani.",
+  "alternativas": {
+   "A": "Problematização, prática social, catarse, instrumentalização e prática social.",
+   "B": "Prática social, instrumentalização, problematização, catarse e avaliação.",
+   "C": "Catarse, problematização, instrumentalização, prática social e catarse.",
+   "D": "Prática social, catarse, problematização, instrumentalização e prática social.",
+   "E": "Prática social, problematização, instrumentalização, catarse e prática social."
+  },
+  "correta": "E",
+  "explicacao": "A sequência é prática social, problematização, instrumentalização, catarse e prática social (agora transformada).",
+  "artigo": "Ficha E01 (Drive), item 2"
+ },
+ {
+  "id": "E1-005",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Tendências pedagógicas",
+  "tags": [
+   "assertivas"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Analise as assertivas sobre as tendências pedagógicas, segundo a classificação de Libâneo e Saviani, e assinale a alternativa correta.\nI. A tendência tecnicista é progressista, pois busca a eficiência do ensino.\nII. A Escola Nova coloca o aluno no centro, mas é classificada como liberal.\nIII. A tendência libertária baseia-se na autogestão e no antiautoritarismo.\nIV. A pedagogia crítico-social dos conteúdos trata os conteúdos como instrumento de transformação social.",
+  "alternativas": {
+   "A": "Apenas I e II.",
+   "B": "Apenas II, III e IV.",
+   "C": "Apenas I, III e IV.",
+   "D": "Apenas III e IV.",
+   "E": "I, II, III e IV."
+  },
+  "correta": "B",
+  "explicacao": "I está errada: o tecnicismo é liberal. A Escola Nova também é liberal, porque não questiona a estrutura social.",
+  "artigo": "Ficha E01 (Drive), item 2"
+ },
+ {
+  "id": "E1-006",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Tendências pedagógicas",
+  "tags": [
+   "autor"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A tendência renovada não diretiva, centrada no desenvolvimento pessoal do aluno, em que o professor apenas facilita as relações, é associada a:",
+  "alternativas": {
+   "A": "John Dewey.",
+   "B": "Paulo Freire.",
+   "C": "Carl Rogers.",
+   "D": "Burrhus Skinner.",
+   "E": "Dermeval Saviani."
+  },
+  "correta": "C",
+  "explicacao": "A não diretiva é de Rogers. Dewey é a Escola Nova progressivista (aprender fazendo); Skinner, o tecnicismo; Freire, a libertadora; Saviani, a histórico-crítica.",
+  "artigo": "Ficha E01 (Drive), item 2"
+ },
+ {
+  "id": "E1-007",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "História da educação",
+  "tags": [
+   "marco histórico"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O Manifesto dos Pioneiros da Educação Nova (1932), assinado por Anísio Teixeira, Fernando de Azevedo e Lourenço Filho, defendia:",
+  "alternativas": {
+   "A": "a escola confessional, gratuita apenas para os mais pobres.",
+   "B": "a profissionalização compulsória do ensino de 2º grau.",
+   "C": "a volta do ensino humanístico do Ratio Studiorum.",
+   "D": "a escola privada, financiada por bolsas do Estado.",
+   "E": "a escola pública, laica, gratuita e obrigatória."
+  },
+  "correta": "E",
+  "explicacao": "O Manifesto de 1932 defendia escola pública, laica, gratuita e obrigatória. A profissionalização compulsória é da Lei 5.692/71; o Ratio Studiorum é dos jesuítas.",
+  "artigo": "Ficha E01 (Drive), item 1"
+ },
+ {
+  "id": "E1-008",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "História da educação",
+  "tags": [
+   "marco histórico"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Durante o regime militar, a Lei 5.692/1971 reorganizou o ensino em 1º e 2º graus e marcou-se por:",
+  "alternativas": {
+   "A": "tornar compulsória a profissionalização do ensino de 2º grau.",
+   "B": "instituir a primeira Lei de Diretrizes e Bases da educação nacional.",
+   "C": "garantir a gestão democrática do ensino público em todos os graus.",
+   "D": "expulsar os jesuítas e criar as aulas régias mantidas pelo Estado.",
+   "E": "organizar a educação básica em infantil, fundamental e médio."
+  },
+  "correta": "A",
+  "explicacao": "A Lei 5.692/71 impôs a profissionalização compulsória do 2º grau, em ambiente tecnicista. A primeira LDB é a 4.024/61; a gestão democrática e a educação básica vêm da CF/88 e da LDB 9.394/96.",
+  "artigo": "Ficha E01 (Drive), item 1"
+ },
+ {
+  "id": "E1-009",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "História da educação",
+  "tags": [
+   "marco histórico"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "As reformas pombalinas (1759), na história da educação brasileira, caracterizaram-se:",
+  "alternativas": {
+   "A": "pela criação do Ratio Studiorum e da catequese indígena.",
+   "B": "pela expulsão dos jesuítas e pela criação das aulas régias.",
+   "C": "pela defesa da escola pública, laica e gratuita para todos.",
+   "D": "pela profissionalização obrigatória do ensino secundário.",
+   "E": "pela aprovação da primeira Lei de Diretrizes e Bases."
+  },
+  "correta": "B",
+  "explicacao": "Com Pombal (1759), os jesuítas foram expulsos e o ensino passou ao Estado por meio das aulas régias.",
+  "artigo": "Ficha E01 (Drive), item 1"
+ },
+ {
+  "id": "E1-010",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Inter e multidisciplinaridade",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Professores de Biologia, Geografia e Química do campus Soure planejam juntos um projeto sobre a qualidade da água no Marajó, com objetivos comuns, troca de métodos e integração real entre as áreas. Trata-se de:",
+  "alternativas": {
+   "A": "multidisciplinaridade.",
+   "B": "pluridisciplinaridade.",
+   "C": "disciplinaridade.",
+   "D": "interdisciplinaridade.",
+   "E": "transdisciplinaridade."
+  },
+  "correta": "D",
+  "explicacao": "Troca e integração real entre as disciplinas, com objetivos comuns, é interdisciplinaridade (Japiassu, Fazenda). Na multidisciplinaridade elas ficam lado a lado, sem integração; na transdisciplinaridade os limites são superados.",
+  "artigo": "Ficha E01 (Drive), item 3"
+ },
+ {
+  "id": "E1-011",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Inter e multidisciplinaridade",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A abordagem em que várias disciplinas tratam de um mesmo tema lado a lado, sem integração entre elas, denomina-se:",
+  "alternativas": {
+   "A": "interdisciplinaridade.",
+   "B": "transdisciplinaridade.",
+   "C": "pluridisciplinaridade coordenada.",
+   "D": "currículo integrado.",
+   "E": "multidisciplinaridade."
+  },
+  "correta": "E",
+  "explicacao": "Multidisciplinaridade: lado a lado, sem integração. A interdisciplinaridade exige integração real.",
+  "artigo": "Ficha E01 (Drive), item 3"
+ },
+ {
+  "id": "E1-012",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Planejamento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Considerando os níveis de planejamento, a elaboração do projeto político-pedagógico de uma escola e do PDI de um Instituto Federal corresponde ao planejamento:",
+  "alternativas": {
+   "A": "institucional.",
+   "B": "educacional.",
+   "C": "curricular.",
+   "D": "de ensino.",
+   "E": "de aula."
+  },
+  "correta": "A",
+  "explicacao": "Educacional é o do sistema (como o PNE); institucional, o da escola (PPP, PDI); curricular, o do percurso formativo; de ensino, os planos de curso, unidade e aula.",
+  "artigo": "Ficha E01 (Drive), item 3"
+ },
+ {
+  "id": "E1-013",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Projeto político-pedagógico",
+  "tags": [
+   "exceto"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre o projeto político-pedagógico (PPP), assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "Deve ser construído coletivamente, com participação da comunidade escolar.",
+   "B": "É elaborado pela direção da escola e revisto apenas quando houver exigência legal.",
+   "C": "É um processo permanente, que expressa a identidade e a autonomia da escola.",
+   "D": "Sua dimensão política expressa o compromisso com a formação do cidadão.",
+   "E": "Os docentes participam de sua elaboração, conforme a LDB."
+  },
+  "correta": "B",
+  "explicacao": "O PPP é construção coletiva e permanente, não documento feito só pela direção para cumprir burocracia (LDB, arts. 12 a 14; Ilma Veiga).",
+  "artigo": "Ficha E01 (Drive), item 4"
+ },
+ {
+  "id": "E1-014",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Projeto político-pedagógico",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na construção do projeto político-pedagógico, as etapas que respondem às perguntas \"que escola queremos\", \"onde estamos\" e \"o que fazer\" são, respectivamente:",
+  "alternativas": {
+   "A": "diagnóstico, marco referencial e avaliação.",
+   "B": "programação, diagnóstico e marco referencial.",
+   "C": "marco referencial, diagnóstico e programação.",
+   "D": "marco referencial, programação e diagnóstico.",
+   "E": "diagnóstico, programação e marco referencial."
+  },
+  "correta": "C",
+  "explicacao": "Marco referencial (que escola queremos), diagnóstico (onde estamos) e programação (o que fazer), seguidos de implementação, acompanhamento e avaliação.",
+  "artigo": "Ficha E01 (Drive), item 4"
+ },
+ {
+  "id": "E1-015",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "PPI, PDI e PPC",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Nos Institutos Federais, o documento que traz as políticas e os princípios pedagógicos da instituição e integra o Plano de Desenvolvimento Institucional (PDI) é o:",
+  "alternativas": {
+   "A": "Projeto Pedagógico de Curso (PPC).",
+   "B": "Plano de Desenvolvimento de Pessoas (PDP).",
+   "C": "Plano Nacional de Educação (PNE).",
+   "D": "Projeto Pedagógico Institucional (PPI).",
+   "E": "Regimento Geral da instituição."
+  },
+  "correta": "D",
+  "explicacao": "O PPI traz as políticas e princípios pedagógicos e integra o PDI; cada curso tem o seu PPC.",
+  "artigo": "Ficha E01 (Drive), item 4"
+ },
+ {
+  "id": "E1-016",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Avaliação da aprendizagem",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "No primeiro dia de um curso FIC para pescadores de Curralinho, a professora aplica uma atividade para identificar o que eles já sabem sobre conservação do pescado e quais são suas dificuldades. Essa avaliação é:",
+  "alternativas": {
+   "A": "diagnóstica.",
+   "B": "formativa.",
+   "C": "somativa.",
+   "D": "classificatória.",
+   "E": "institucional."
+  },
+  "correta": "A",
+  "explicacao": "Diagnóstica: no início, para identificar o que o aluno já sabe e suas dificuldades. Formativa: durante; somativa: no fim.",
+  "artigo": "Ficha E01 (Drive), item 6"
+ },
+ {
+  "id": "E1-017",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Avaliação da aprendizagem",
+  "tags": [
+   "autor"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "A concepção de avaliação mediadora e a crítica ao exame classificatório, com a avaliação vista como diagnóstico para a tomada de decisão, são associadas, respectivamente, a:",
+  "alternativas": {
+   "A": "Cipriano Luckesi e Jussara Hoffmann.",
+   "B": "Ilma Veiga e Dermeval Saviani.",
+   "C": "Paulo Freire e José Carlos Libâneo.",
+   "D": "Maurice Tardif e Donald Schön.",
+   "E": "Jussara Hoffmann e Cipriano Luckesi."
+  },
+  "correta": "E",
+  "explicacao": "Hoffmann: avaliação mediadora. Luckesi: avaliação como diagnóstico para decisão, contra o exame classificatório.",
+  "artigo": "Ficha E01 (Drive), item 6"
+ },
+ {
+  "id": "E1-018",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Avaliação em larga escala",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O Índice de Desenvolvimento da Educação Básica (IDEB) é calculado a partir de:",
+  "alternativas": {
+   "A": "notas do ENEM e do ENADE, numa escala de 0 a 1.000 pontos.",
+   "B": "dados de fluxo escolar (aprovação) e médias de desempenho no SAEB, numa escala de 0 a 10.",
+   "C": "taxa de analfabetismo e renda per capita do município, numa escala de 0 a 1.",
+   "D": "número de matrículas e de professores por escola, numa escala de 0 a 100.",
+   "E": "resultados do Censo Escolar sobre infraestrutura, numa escala de 0 a 10."
+  },
+  "correta": "B",
+  "explicacao": "IDEB = fluxo (aprovação, do Censo Escolar) + desempenho no SAEB, de 0 a 10. Não é só nota.",
+  "artigo": "Ficha E01 (Drive), item 7"
+ },
+ {
+  "id": "E1-019",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Avaliação institucional",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O Sistema Nacional de Avaliação da Educação Superior (SINAES), instituído pela Lei 10.861/2004, abrange a avaliação:",
+  "alternativas": {
+   "A": "apenas dos estudantes, por meio do ENEM, com autoavaliação conduzida pela Reitoria.",
+   "B": "das escolas de educação básica, por meio do SAEB, com autoavaliação conduzida pelo INEP.",
+   "C": "das instituições, dos cursos e do desempenho dos estudantes (ENADE), com autoavaliação conduzida pela CPA.",
+   "D": "apenas dos cursos de pós-graduação, com autoavaliação conduzida pela CAPES.",
+   "E": "dos docentes, para fins de progressão, com autoavaliação conduzida pela Comissão de Ética."
+  },
+  "correta": "C",
+  "explicacao": "SINAES: instituições, cursos e estudantes (ENADE). Na instituição, a autoavaliação é da CPA (Comissão Própria de Avaliação).",
+  "artigo": "Ficha E01 (Drive), item 7"
+ },
+ {
+  "id": "E1-020",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formação docente",
+  "tags": [
+   "autor"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Ao tratar dos saberes docentes, Maurice Tardif distingue saberes:",
+  "alternativas": {
+   "A": "tradicionais, renovados, tecnicistas e progressistas.",
+   "B": "diagnósticos, formativos, somativos e institucionais.",
+   "C": "políticos, pedagógicos, administrativos e financeiros.",
+   "D": "da formação profissional, disciplinares, curriculares e experienciais.",
+   "E": "cognitivos, afetivos, motores e comportamentais."
+  },
+  "correta": "D",
+  "explicacao": "Tardif: saberes da formação profissional, disciplinares, curriculares e experienciais. Schön e Nóvoa tratam do professor reflexivo.",
+  "artigo": "Ficha E01 (Drive), item 5"
+ },
+ {
+  "id": "E1-021",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Mediação pedagógica",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma estudante resolve sozinha cálculos simples de área, mas só consegue calcular a área de um terreno irregular com a ajuda do professor. A distância entre esses dois níveis corresponde, para Vygotsky, à:",
+  "alternativas": {
+   "A": "catarse do método histórico-crítico.",
+   "B": "avaliação somativa do processo.",
+   "C": "reflexão sobre a ação, de Schön.",
+   "D": "prática social inicial, de Saviani.",
+   "E": "zona de desenvolvimento proximal."
+  },
+  "correta": "E",
+  "explicacao": "A ZDP é a distância entre o que o aluno faz sozinho e o que faz com ajuda; base da mediação pedagógica.",
+  "artigo": "Ficha E01 (Drive), item 5"
+ },
+ {
+  "id": "E1-022",
+  "ficha": "E1",
+  "bloco": "Específicos",
+  "cargo": "412",
+  "assunto": "Formação docente",
+  "tags": [
+   "lei"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a LDB (art. 62), a formação de docentes para atuar na educação básica far-se-á:",
+  "alternativas": {
+   "A": "em nível superior, em licenciatura, admitida a formação em nível médio, modalidade normal, para a educação infantil e os anos iniciais do fundamental.",
+   "B": "em nível superior, em bacharelado ou licenciatura, vedada em qualquer caso a formação em nível médio, inclusive para a educação infantil.",
+   "C": "em nível médio, modalidade normal, para toda a educação básica, admitida a licenciatura apenas para o ensino médio e a educação profissional.",
+   "D": "em nível superior, em licenciatura, admitida a formação em nível médio, modalidade normal, para todo o ensino fundamental e o médio.",
+   "E": "em pós-graduação lato sensu, admitida a licenciatura para a educação infantil e os anos iniciais do ensino fundamental."
+  },
+  "correta": "A",
+  "explicacao": "Art. 62: nível superior, em licenciatura; admite-se o normal de nível médio só para educação infantil e anos iniciais do fundamental.",
+  "artigo": "Ficha E01 (Drive), item 5"
+ }
+]

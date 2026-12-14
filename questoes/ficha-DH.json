@@ -402,11 +402,11 @@
   "texto_base_id": null,
   "enunciado": "A internacionalização dos direitos humanos, como resposta às atrocidades da Segunda Guerra Mundial, está associada:",
   "alternativas": {
-   "A": "à Magna Carta e ao Habeas Corpus Act.",
-   "B": "às Constituições do México e de Weimar.",
-   "C": "à Declaração da Virgínia e à Independência dos EUA.",
+   "A": "à Magna Carta (1215) e ao Habeas Corpus Act (1679), na Inglaterra.",
+   "B": "às Constituições do México (1917) e de Weimar (1919), no constitucionalismo social.",
+   "C": "à Declaração da Virgínia (1776) e à Independência dos Estados Unidos.",
    "D": "à Carta da ONU (1945) e à Declaração Universal dos Direitos Humanos (1948).",
-   "E": "à Revolução Francesa."
+   "E": "à Revolução Francesa e à Declaração dos Direitos do Homem e do Cidadão (1789)."
   },
   "correta": "D",
   "explicacao": "Carta da ONU (1945) e DUDH (1948): resposta à Segunda Guerra e internacionalização dos direitos humanos.",
@@ -426,7 +426,7 @@
   "texto_base_id": null,
   "enunciado": "A Declaração dos Direitos do Homem e do Cidadão (1789) destacou-se por:",
   "alternativas": {
-   "A": "inaugurar os direitos sociais nas Constituições.",
+   "A": "inaugurar os direitos sociais, como trabalho e previdência, nas Constituições dos Estados europeus.",
    "B": "afirmar a supremacia do Parlamento inglês.",
    "C": "proclamar liberdade, igualdade e propriedade com caráter universal.",
    "D": "criar a Organização das Nações Unidas.",
@@ -524,10 +524,10 @@
   "enunciado": "A Declaração de Viena (1993) afirma que todos os direitos humanos são:",
   "alternativas": {
    "A": "universais, indivisíveis, interdependentes e inter-relacionados.",
-   "B": "absolutos, renunciáveis e divisíveis.",
-   "C": "relativos à cultura de cada povo.",
-   "D": "exclusivamente civis e políticos.",
-   "E": "hierarquizados por gerações."
+   "B": "absolutos, renunciáveis, divisíveis e hierarquizados.",
+   "C": "relativos à cultura de cada povo e, por isso, não universais.",
+   "D": "exclusivamente civis e políticos, excluídos os sociais.",
+   "E": "hierarquizados por gerações, prevalecendo os de primeira."
   },
   "correta": "A",
   "explicacao": "Viena adotou o universalismo, levando em conta as particularidades nacionais e regionais.",
@@ -547,11 +547,11 @@
   "texto_base_id": null,
   "enunciado": "Os direitos de primeira dimensão são chamados de direitos negativos porque:",
   "alternativas": {
-   "A": "exigem prestações positivas do Estado.",
-   "B": "referem-se à biotecnologia e à genética.",
-   "C": "têm titularidade coletiva.",
+   "A": "exigem prestações positivas do Estado, como saúde, educação e previdência.",
+   "B": "referem-se à biotecnologia, à genética e aos limites da manipulação da vida.",
+   "C": "têm titularidade coletiva e difusa, como o direito ao meio ambiente equilibrado.",
    "D": "exigem que o Estado se abstenha de interferir na esfera do indivíduo.",
-   "E": "foram negados pela Declaração Universal."
+   "E": "foram negados pela Declaração Universal e só reconhecidos pelos pactos de 1966."
   },
   "correta": "D",
   "explicacao": "1ª dimensão: civis e políticos, abstenção do Estado (direitos negativos). 2ª: prestação (positivos). 3ª: titularidade coletiva.",
@@ -573,10 +573,10 @@
   "enunciado": "Sobre a quarta dimensão dos direitos humanos, é correto afirmar:",
   "alternativas": {
    "A": "para Bobbio, relaciona-se à biotecnologia e à genética; para Bonavides, à democracia, à informação e ao pluralismo.",
-   "B": "para Bonavides, corresponde ao direito à paz.",
-   "C": "abrange os direitos civis e políticos.",
-   "D": "corresponde ao valor da fraternidade.",
-   "E": "foi reconhecida pela Magna Carta."
+   "B": "para Bonavides, corresponde ao direito à paz; para Bobbio, à democracia, à informação e ao pluralismo.",
+   "C": "abrange os direitos civis e políticos, ligados ao valor da liberdade e à abstenção do Estado.",
+   "D": "corresponde ao valor da fraternidade, abrangendo o meio ambiente e o desenvolvimento.",
+   "E": "foi reconhecida pela Magna Carta e consolidada pelas revoluções liberais do século XVIII."
   },
   "correta": "A",
   "explicacao": "4ª: biotecnologia e genética (Bobbio); democracia, informação e pluralismo (Bonavides). A paz é a 5ª dimensão para Bonavides; a fraternidade é a 3ª.",
@@ -600,7 +600,7 @@
    "B": "meio ambiente e paz.",
    "C": "vida, liberdade e voto.",
    "D": "biotecnologia e genética.",
-   "E": "patrimônio comum da humanidade."
+   "E": "paz, meio ambiente, desenvolvimento e patrimônio comum da humanidade."
   },
   "correta": "A",
   "explicacao": "2ª dimensão (igualdade): sociais, econômicos e culturais, como saúde, educação, trabalho e previdência.",
@@ -644,11 +644,11 @@
   "texto_base_id": null,
   "enunciado": "A característica segundo a qual os direitos humanos formam um todo, de modo que a violação de um afeta os outros, é a:",
   "alternativas": {
-   "A": "historicidade.",
+   "A": "historicidade e universalidade.",
    "B": "indivisibilidade e interdependência.",
-   "C": "imprescritibilidade.",
-   "D": "inalienabilidade.",
-   "E": "vedação do retrocesso."
+   "C": "imprescritibilidade e irrenunciabilidade.",
+   "D": "inalienabilidade e inviolabilidade.",
+   "E": "vedação do retrocesso e efetividade."
   },
   "correta": "B",
   "explicacao": "Indivisibilidade e interdependência: formam um todo. Complementaridade: devem ser interpretados em conjunto.",

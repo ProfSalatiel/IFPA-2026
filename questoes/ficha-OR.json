@@ -86,10 +86,10 @@
   "enunciado": "A chamada \"regra de ouro\" veda:",
   "alternativas": {
    "A": "a realização de operações de crédito que excedam o montante das despesas de capital, salvo créditos suplementares ou especiais aprovados por maioria absoluta.",
-   "B": "a vinculação de receita de impostos a órgão, fundo ou despesa.",
-   "C": "o início de programas não incluídos na LOA.",
-   "D": "a instituição de fundos sem autorização legislativa.",
-   "E": "a concessão de créditos ilimitados."
+   "B": "a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas as repartições e destinações previstas na Constituição.",
+   "C": "o início de programas ou projetos não incluídos na lei orçamentária anual, salvo os autorizados por maioria absoluta do Legislativo.",
+   "D": "a instituição de fundos de qualquer natureza sem prévia autorização legislativa, salvo os destinados a despesas de capital.",
+   "E": "a concessão ou utilização de créditos ilimitados, salvo os créditos suplementares ou especiais aprovados por maioria absoluta."
   },
   "correta": "A",
   "explicacao": "Regra de ouro: não se pega empréstimo para pagar despesa corrente. As outras alternativas também são vedações, mas não são a regra de ouro.",
@@ -113,7 +113,7 @@
    "B": "especial, autorizado por lei específica.",
    "C": "ordinário.",
    "D": "extraordinário, destinado a despesas imprevisíveis e urgentes, como as decorrentes de calamidade pública.",
-   "E": "extraordinário, aberto por lei específica com prévia indicação de recursos."
+   "E": "extraordinário, aberto por lei específica com prévia indicação dos recursos disponíveis, por se tratar de despesa urgente."
   },
   "correta": "D",
   "explicacao": "Extraordinário: despesa imprevisível e urgente (guerra, comoção interna, calamidade). Na União, é aberto por medida provisória e dispensa indicação prévia de recursos.",
@@ -159,11 +159,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 4.320/1964, pertencem ao exercício financeiro:",
   "alternativas": {
-   "A": "as receitas lançadas e as despesas pagas.",
-   "B": "as receitas previstas e as despesas liquidadas.",
+   "A": "as receitas nele lançadas e as despesas nele efetivamente pagas.",
+   "B": "as receitas nele previstas e as despesas nele liquidadas.",
    "C": "as receitas nele arrecadadas e as despesas nele legalmente empenhadas.",
-   "D": "as receitas e despesas efetivamente pagas.",
-   "E": "as receitas arrecadadas e as despesas pagas."
+   "D": "as receitas e as despesas nele efetivamente pagas e recolhidas.",
+   "E": "as receitas nele arrecadadas e as despesas nele efetivamente pagas."
   },
   "correta": "C",
   "explicacao": "Regime misto: receita pelo regime de caixa (arrecadada) e despesa pelo de competência (empenhada).",
@@ -233,10 +233,10 @@
   "enunciado": "A construção de uma escola e a compra de um barco escolar classificam-se como:",
   "alternativas": {
    "A": "investimentos (despesas de capital).",
-   "B": "transferências correntes.",
-   "C": "inversões financeiras.",
-   "D": "despesas de custeio.",
-   "E": "despesas correntes."
+   "B": "transferências correntes (despesas correntes).",
+   "C": "inversões financeiras (despesas de capital).",
+   "D": "despesas de custeio (despesas correntes).",
+   "E": "transferências de capital (despesas de capital)."
   },
   "correta": "A",
   "explicacao": "Obras e equipamentos são investimentos, despesa de capital. Inversão financeira é, por exemplo, comprar imóvel já pronto ou participar de empresa.",
@@ -355,11 +355,11 @@
   "texto_base_id": null,
   "enunciado": "As emendas ao projeto de LOA somente podem ser aprovadas se indicarem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, EXCLUÍDAS as que incidam sobre:",
   "alternativas": {
-   "A": "material de consumo e diárias.",
-   "B": "obras e equipamentos.",
-   "C": "publicidade institucional.",
+   "A": "material de consumo, diárias, passagens, serviços de terceiros e locação de imóveis.",
+   "B": "obras, instalações, equipamentos e material permanente.",
+   "C": "publicidade institucional, eventos e serviços de comunicação.",
    "D": "dotações de pessoal e encargos, serviço da dívida e transferências constitucionais.",
-   "E": "investimentos das estatais."
+   "E": "investimentos das empresas estatais e inversões financeiras."
   },
   "correta": "D",
   "explicacao": "Além de compatíveis com o PPA e a LDO, as emendas precisam indicar recursos de anulação de despesa, excluídas as dotações de pessoal e encargos, serviço da dívida e transferências constitucionais.",
@@ -379,10 +379,10 @@
   "texto_base_id": null,
   "enunciado": "A transposição, o remanejamento ou a transferência de recursos de uma programação para outra exigem prévia autorização legislativa, salvo no âmbito de:",
   "alternativas": {
-   "A": "saúde.",
-   "B": "segurança pública.",
-   "C": "assistência social.",
-   "D": "educação básica.",
+   "A": "saúde, por ato do Executivo.",
+   "B": "segurança pública, por ato do Executivo.",
+   "C": "assistência social e saúde, por ato do Executivo.",
+   "D": "educação básica, por ato do Executivo.",
    "E": "ciência, tecnologia e inovação, por ato do Executivo."
   },
   "correta": "E",
@@ -403,11 +403,11 @@
   "texto_base_id": null,
   "enunciado": "A escola tem verba para merenda, mas ela acabou em outubro. Para reforçar essa dotação, utiliza-se crédito:",
   "alternativas": {
-   "A": "especial, autorizado por lei específica.",
-   "B": "extraordinário, aberto por medida provisória.",
+   "A": "especial, autorizado por lei específica e aberto por decreto do Executivo.",
+   "B": "extraordinário, aberto por medida provisória, por se tratar de despesa urgente.",
    "C": "suplementar, autorizado por lei (que pode ser a própria LOA) e aberto por decreto do Executivo.",
-   "D": "especial, aberto por decreto sem autorização legislativa.",
-   "E": "suplementar, aberto por lei específica sem decreto."
+   "D": "especial, aberto por decreto do Executivo sem prévia autorização legislativa.",
+   "E": "suplementar, aberto diretamente por lei específica, dispensado o decreto."
   },
   "correta": "C",
   "explicacao": "Suplementar soma ao que já existe: autorizado por lei, que pode ser a própria LOA, e aberto por decreto. Especial é para despesa nova, com lei específica.",
@@ -429,10 +429,10 @@
   "enunciado": "Quanto à vigência dos créditos adicionais, é correto afirmar:",
   "alternativas": {
    "A": "vigoram no exercício em que forem abertos, mas os especiais e extraordinários autorizados nos últimos 4 meses podem ser reabertos no exercício seguinte, pelo saldo.",
-   "B": "os suplementares autorizados nos últimos 4 meses do ano podem ser reabertos no exercício seguinte.",
-   "C": "todos podem ser reabertos no exercício seguinte, pelo saldo.",
-   "D": "vigoram por 4 anos, acompanhando o PPA.",
-   "E": "os extraordinários nunca podem ser reabertos."
+   "B": "vigoram no exercício em que forem abertos, mas os suplementares autorizados nos últimos 4 meses podem ser reabertos no exercício seguinte.",
+   "C": "vigoram no exercício em que forem abertos, e todos podem ser reabertos no exercício seguinte, pelo saldo, em qualquer caso.",
+   "D": "vigoram por 4 anos, acompanhando o PPA, e os especiais autorizados no último ano podem ser reabertos pelo saldo.",
+   "E": "vigoram no exercício em que forem abertos, e os extraordinários nunca podem ser reabertos no exercício seguinte."
   },
   "correta": "A",
   "explicacao": "Regra: vigência no exercício da abertura. Exceção: especiais e extraordinários autorizados nos últimos 4 meses, reabertos no ano seguinte pelo saldo. Suplementar não tem essa exceção.",

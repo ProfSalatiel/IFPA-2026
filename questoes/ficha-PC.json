@@ -35,10 +35,10 @@
   "texto_base_id": null,
   "enunciado": "É princípio e diretriz da gestão dos cargos do PCCTAE, nos termos do art. 3º da Lei 11.091/2005:",
   "alternativas": {
-   "A": "a vedação de acesso a atividades de direção e chefia.",
-   "B": "a investidura nos cargos por livre nomeação do dirigente.",
-   "C": "a avaliação de desempenho como processo punitivo.",
-   "D": "a desvinculação entre desenvolvimento do servidor e objetivos institucionais.",
+   "A": "a vedação de acesso a atividades de direção, assessoramento, chefia e coordenação aos servidores técnico-administrativos.",
+   "B": "a investidura em cada cargo por livre nomeação do dirigente, dispensado o concurso público de provas ou de provas e títulos.",
+   "C": "a avaliação do desempenho funcional como processo punitivo, desvinculado do planejamento e do desenvolvimento institucional.",
+   "D": "a desvinculação entre o desenvolvimento do servidor e os objetivos institucionais, por meio de programas definidos pelo MEC.",
    "E": "o reconhecimento do saber não instituído resultante da atuação profissional na dinâmica de ensino, de pesquisa e de extensão."
   },
   "correta": "E",
@@ -58,11 +58,11 @@
   "texto_base_id": null,
   "enunciado": "Nos termos da Lei 11.091/2005, ambiente organizacional é:",
   "alternativas": {
-   "A": "a posição do servidor na escala de vencimentos.",
-   "B": "o conjunto de cargos de mesma hierarquia classificados por escolaridade.",
+   "A": "a posição do servidor na escala de vencimentos, definida pelo nível de capacitação e pelo padrão de vencimento.",
+   "B": "o conjunto de cargos de mesma hierarquia, classificados a partir do requisito de escolaridade, da experiência e da responsabilidade, que orienta a política salarial.",
    "C": "a área específica de atuação do servidor, integrada por atividades afins ou complementares, que orienta a política de desenvolvimento de pessoal.",
-   "D": "o conjunto de princípios que regulam o desenvolvimento profissional.",
-   "E": "o conjunto de pessoas que usufruem dos serviços da instituição."
+   "D": "o conjunto de princípios, diretrizes e normas que regulam o desenvolvimento profissional dos servidores.",
+   "E": "o conjunto de pessoas que usufruem direta ou indiretamente dos serviços prestados pela instituição."
   },
   "correta": "C",
   "explicacao": "Art. 5º, VI. As outras definem nível de classificação (II), padrão de vencimento (III), plano de carreira (I) e usuários (VII).",
@@ -104,11 +104,11 @@
   "texto_base_id": null,
   "enunciado": "Na redação vigente da Lei 11.091/2005, os cargos do PCCTAE são organizados em:",
   "alternativas": {
-   "A": "quatro níveis de classificação, com dezesseis padrões.",
+   "A": "quatro níveis de classificação (A, B, C e D), cada um estruturado em dezesseis padrões de vencimento.",
    "B": "cinco níveis de classificação (A, B, C, D e E), cada um estruturado em dezenove padrões de vencimento.",
-   "C": "três níveis de classificação, com dez padrões.",
-   "D": "cinco níveis de classificação, com dez padrões.",
-   "E": "seis níveis de classificação, com dezenove padrões."
+   "C": "três níveis de classificação (A, B e C), cada um estruturado em dez padrões de vencimento.",
+   "D": "cinco níveis de classificação (A, B, C, D e E), cada um estruturado em dez padrões de vencimento.",
+   "E": "seis níveis de classificação (A, B, C, D, E e F), cada um estruturado em dezenove padrões de vencimento."
   },
   "correta": "B",
   "explicacao": "Arts. 7º e 7º-A (Lei 15.141/2025).",
@@ -127,10 +127,10 @@
   "texto_base_id": null,
   "enunciado": "O ingresso nos cargos do PCCTAE ocorre:",
   "alternativas": {
-   "A": "no padrão inicial do nível E, para todos os cargos.",
-   "B": "em qualquer padrão, conforme a experiência comprovada.",
-   "C": "no último padrão do nível, se houver pós-graduação.",
-   "D": "por processo seletivo simplificado.",
+   "A": "no padrão inicial do nível E, para todos os cargos, mediante concurso público de provas ou de provas e títulos.",
+   "B": "em qualquer padrão do respectivo nível, conforme a experiência profissional comprovada pelo candidato.",
+   "C": "no último padrão do respectivo nível, se o candidato possuir pós-graduação, mediante concurso de títulos.",
+   "D": "no padrão inicial do respectivo nível de classificação, mediante processo seletivo simplificado.",
    "E": "no padrão inicial do respectivo nível de classificação, mediante concurso público de provas ou de provas e títulos."
   },
   "correta": "E",
@@ -150,11 +150,11 @@
   "texto_base_id": null,
   "enunciado": "A partir de 1º/1/2025, a progressão por mérito profissional no PCCTAE consiste na mudança para o padrão imediatamente subsequente:",
   "alternativas": {
-   "A": "a cada dois anos, independentemente de avaliação.",
+   "A": "a cada dois anos de efetivo exercício, independentemente de resultado em programa de avaliação de desempenho.",
    "B": "a cada doze meses de efetivo exercício, desde que o servidor apresente o resultado fixado em programa de avaliação de desempenho.",
-   "C": "a cada dezoito meses, mediante certificação em curso.",
-   "D": "a cada cinco anos de efetivo exercício.",
-   "E": "a cada três anos, após o estágio probatório."
+   "C": "a cada dezoito meses de efetivo exercício, mediante certificação em programa de capacitação compatível.",
+   "D": "a cada cinco anos de efetivo exercício, cumprida a carga horária mínima em ações de desenvolvimento.",
+   "E": "a cada três anos de efetivo exercício, após a aprovação no estágio probatório e na avaliação de desempenho."
   },
   "correta": "B",
   "explicacao": "Art. 10-B, § 1º. A regra de dois anos (art. 10, § 2º) foi revogada.",
@@ -174,10 +174,10 @@
   "enunciado": "A aceleração da progressão por capacitação, na redação atual da Lei 11.091/2005, exige certificação em programa compatível com o cargo e o interstício de:",
   "alternativas": {
    "A": "cinco anos de efetivo exercício, cumprida a carga horária mínima em ações de desenvolvimento.",
-   "B": "doze meses de efetivo exercício.",
-   "C": "dezoito meses de efetivo exercício.",
-   "D": "três anos de efetivo exercício.",
-   "E": "dez anos de efetivo exercício."
+   "B": "doze meses de efetivo exercício, desde que apresentado resultado em avaliação de desempenho.",
+   "C": "dezoito meses de efetivo exercício, dispensada a carga horária mínima em ações de desenvolvimento.",
+   "D": "três anos de efetivo exercício, cumprida a carga horária mínima em ações de desenvolvimento.",
+   "E": "dez anos de efetivo exercício, dispensada a carga horária mínima em ações de desenvolvimento."
   },
   "correta": "A",
   "explicacao": "Art. 10-B, § 3º. Cada evento de capacitação é computado uma única vez (§ 5º).",
@@ -196,11 +196,11 @@
   "texto_base_id": null,
   "enunciado": "O Incentivo à Qualificação, previsto na Lei 11.091/2005, é devido ao servidor:",
   "alternativas": {
-   "A": "que completar dez anos de efetivo exercício.",
-   "B": "que concluir o estágio probatório.",
-   "C": "que ocupar cargo de direção.",
+   "A": "que completar dez anos de efetivo exercício no cargo, independentemente de sua escolaridade.",
+   "B": "que concluir o estágio probatório com resultado satisfatório na avaliação especial de desempenho.",
+   "C": "que ocupar cargo de direção ou função gratificada, enquanto durar o exercício da função.",
    "D": "que possuir educação formal superior ao exigido para o cargo de que é titular.",
-   "E": "que obtiver nota máxima na avaliação de desempenho."
+   "E": "que obtiver nota máxima na avaliação de desempenho por dois ciclos consecutivos."
   },
   "correta": "D",
   "explicacao": "Art. 11 e art. 12-A, § 2º.",
@@ -219,11 +219,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre os percentuais do Incentivo à Qualificação, a Lei 11.091/2005 estabelece que:",
   "alternativas": {
-   "A": "não se incorporam à aposentadoria.",
-   "B": "são acumuláveis entre si.",
+   "A": "não são acumuláveis e não serão incorporados aos respectivos proventos de aposentadoria e pensão.",
+   "B": "são acumuláveis entre si e serão incorporados aos respectivos proventos de aposentadoria e pensão.",
    "C": "não são acumuláveis e serão incorporados aos respectivos proventos de aposentadoria e pensão.",
-   "D": "incidem sobre a remuneração total do servidor.",
-   "E": "dependem do nível de classificação do cargo."
+   "D": "incidem sobre a remuneração total do servidor e não se incorporam aos proventos de aposentadoria.",
+   "E": "dependem do nível de classificação do cargo e são acumuláveis apenas com a progressão por mérito."
   },
   "correta": "C",
   "explicacao": "Art. 12-A, §§ 2º e 3º.",
@@ -242,11 +242,11 @@
   "texto_base_id": null,
   "enunciado": "O Reconhecimento de Saberes e Competências (RSC-PCCTAE), introduzido na Lei 11.091/2005:",
   "alternativas": {
-   "A": "é concedido a aposentados e pensionistas.",
-   "B": "é concedido pelo MEC, para fins de progressão por mérito.",
-   "C": "substitui a avaliação de desempenho.",
+   "A": "é concedido a aposentados e pensionistas, em três níveis, exclusivamente para fins de progressão por mérito.",
+   "B": "é concedido pelo MEC, em seis níveis de complexidade crescente, para fins de progressão por mérito profissional.",
+   "C": "é concedido pela instituição de lotação e substitui a avaliação de desempenho para fins de progressão.",
    "D": "é concedido pela instituição de lotação, em seis níveis de complexidade crescente, exclusivamente para fins de Incentivo à Qualificação.",
-   "E": "dá direito a mudança de nível de classificação."
+   "E": "é concedido pela instituição de lotação, em seis níveis, e dá direito à mudança de nível de classificação."
   },
   "correta": "D",
   "explicacao": "Art. 12-B, §§ 1º a 3º, e art. 12-C.",
@@ -266,10 +266,10 @@
   "enunciado": "Segundo o Decreto 9.991/2019, o Plano de Desenvolvimento de Pessoas (PDP) de cada órgão ou entidade:",
   "alternativas": {
    "A": "é elaborado anualmente, para vigorar no exercício seguinte, e encaminhado ao órgão central do SIPEC até 30 de setembro.",
-   "B": "é elaborado a cada quatro anos, junto com o PPA.",
-   "C": "é aprovado pelo órgão central até 30 de junho.",
-   "D": "é dispensado nas autarquias e fundações.",
-   "E": "é elaborado pela Enap para todos os órgãos."
+   "B": "é elaborado a cada quatro anos, junto com o PPA, e encaminhado ao órgão central do SIPEC até 30 de setembro.",
+   "C": "é elaborado anualmente, para vigorar no mesmo exercício, e aprovado pelo órgão central do SIPEC até 30 de junho.",
+   "D": "é elaborado anualmente pela Administração direta, dispensado nas autarquias e fundações públicas federais.",
+   "E": "é elaborado pela Enap para todos os órgãos, a cada dois anos, e aprovado pelo Ministro de Estado da área."
   },
   "correta": "A",
   "explicacao": "Arts. 3º e 5º, § 1º.",
@@ -334,10 +334,10 @@
   "texto_base_id": null,
   "enunciado": "O número de servidores em gozo simultâneo de licença para capacitação não poderá ser superior a:",
   "alternativas": {
-   "A": "um terço dos servidores do setor.",
-   "B": "dez por cento dos servidores, arredondado para baixo.",
-   "C": "dois por cento dos servidores.",
-   "D": "vinte por cento dos servidores da unidade.",
+   "A": "um terço dos servidores em exercício no setor, arredondado para o inteiro imediatamente inferior.",
+   "B": "dez por cento dos servidores em exercício no órgão, arredondado para o inteiro imediatamente inferior.",
+   "C": "dois por cento dos servidores em exercício no órgão, arredondado para o inteiro imediatamente superior.",
+   "D": "vinte por cento dos servidores em exercício na unidade, arredondado para o inteiro imediatamente superior.",
    "E": "cinco por cento dos servidores em exercício no órgão, arredondado para o inteiro imediatamente superior."
   },
   "correta": "E",
@@ -357,11 +357,11 @@
   "texto_base_id": null,
   "enunciado": "Um servidor que ocupa função de confiança obtém afastamento de 60 dias consecutivos para ação de desenvolvimento. Pelo Decreto 9.991/2019, ele:",
   "alternativas": {
-   "A": "tem a remuneração integral suspensa.",
-   "B": "mantém a função e todas as gratificações.",
-   "C": "perde o cargo efetivo.",
+   "A": "tem a remuneração integral suspensa durante o afastamento, mantidas apenas as parcelas ligadas ao desempenho.",
+   "B": "mantém a função de confiança e todas as gratificações e adicionais vinculados à atividade ou ao local de trabalho.",
+   "C": "perde o cargo efetivo, podendo ser reconduzido ao final da ação de desenvolvimento, se houver vaga.",
    "D": "deve requerer a dispensa da função, e ficam suspensos os adicionais vinculados à atividade ou ao local, exceto parcelas ligadas ao desempenho.",
-   "E": "só pode se afastar se renunciar ao cargo efetivo."
+   "E": "só pode se afastar se renunciar ao cargo efetivo, mantidos os adicionais vinculados ao local de trabalho."
   },
   "correta": "D",
   "explicacao": "Art. 18, §§ 1º e 2º (afastamento superior a trinta dias).",
@@ -380,11 +380,11 @@
   "texto_base_id": null,
   "enunciado": "No Programa de Gestão e Desempenho (PGD) do Decreto 11.072/2022:",
   "alternativas": {
-   "A": "só podem participar servidores efetivos estáveis.",
-   "B": "o controle de frequência é mantido por ponto eletrônico.",
+   "A": "só podem participar servidores efetivos estáveis, e o controle de assiduidade é mantido por ponto eletrônico.",
+   "B": "o controle de frequência é mantido por ponto eletrônico, cumulado com o controle de entregas e resultados.",
    "C": "o controle de assiduidade e pontualidade é substituído pelo controle de entregas e resultados.",
-   "D": "a adesão é direito subjetivo do servidor.",
-   "E": "os militares das Forças Armadas estão incluídos."
+   "D": "a adesão é direito subjetivo do servidor, e o controle de assiduidade é substituído pelo de horas trabalhadas.",
+   "E": "os militares das Forças Armadas estão incluídos, e o controle de assiduidade é feito pela chefia imediata."
   },
   "correta": "C",
   "explicacao": "Art. 3º, § 1º. A instituição é discricionária (art. 3º, § 2º); participam efetivos, comissionados, empregados, temporários e estagiários (art. 2º).",
@@ -406,7 +406,7 @@
    "A": "a administração custeia internet e energia do servidor.",
    "B": "a estrutura física e tecnológica necessária é providenciada e custeada pelo próprio agente público.",
    "C": "é vedado o regime de execução parcial.",
-   "D": "o teletrabalhador recebe adicional de insalubridade em regime integral.",
+   "D": "o teletrabalhador recebe adicional de insalubridade em regime integral e tem os equipamentos custeados pelo órgão.",
    "E": "depende apenas da vontade do servidor."
   },
   "correta": "B",
@@ -426,10 +426,10 @@
   "texto_base_id": null,
   "enunciado": "O teletrabalho com residência no exterior, segundo o Decreto 11.072/2022, é admitido:",
   "alternativas": {
-   "A": "sem prazo determinado.",
-   "B": "para qualquer agente público, inclusive estagiários.",
-   "C": "para servidor em estágio probatório, em regime parcial.",
-   "D": "apenas para ocupantes de cargo em comissão.",
+   "A": "para qualquer servidor efetivo, sem prazo determinado, em regime de execução parcial ou integral.",
+   "B": "para qualquer agente público, inclusive estagiários e empregados, em regime de execução integral.",
+   "C": "para servidor em estágio probatório, em regime de execução parcial, por até dois anos.",
+   "D": "apenas para ocupantes de cargo em comissão, em regime de execução integral, sem prazo determinado.",
    "E": "somente para servidor efetivo que tenha concluído o estágio probatório, em regime de execução integral."
   },
   "correta": "E",

@@ -35,11 +35,11 @@
   "texto_base_id": null,
   "enunciado": "Conforme o Código de Ética, a publicidade de qualquer ato administrativo constitui requisito de eficácia e moralidade, ressalvados os casos de:",
   "alternativas": {
-   "A": "atos de mero expediente.",
-   "B": "qualquer pedido do servidor interessado.",
+   "A": "atos de mero expediente, cuja publicação fica a critério da chefia imediata do servidor.",
+   "B": "qualquer pedido do servidor interessado, desde que fundamentado em razões de foro íntimo.",
    "C": "segurança nacional, investigações policiais ou interesse superior do Estado e da Administração Pública.",
-   "D": "atos praticados fora do horário de expediente.",
-   "E": "decisão discricionária do chefe imediato."
+   "D": "atos praticados fora do horário de expediente ou em regime de plantão na repartição.",
+   "E": "decisão discricionária do chefe imediato, independentemente de motivação expressa."
   },
   "correta": "C",
   "explicacao": "Item VII.",
@@ -81,11 +81,11 @@
   "texto_base_id": null,
   "enunciado": "É dever fundamental do servidor público, segundo o Código de Ética:",
   "alternativas": {
-   "A": "cumprir qualquer ordem do superior, ainda que ilegal.",
+   "A": "cumprir qualquer ordem do superior hierárquico, ainda que manifestamente ilegal, para preservar a disciplina do serviço.",
    "B": "resistir a todas as pressões de superiores, contratantes e interessados que visem obter vantagens indevidas, e denunciá-las.",
-   "C": "manter sigilo sobre ato contrário ao interesse público.",
-   "D": "exercer suas prerrogativas funcionais sem qualquer moderação.",
-   "E": "dificultar a fiscalização para proteger o órgão."
+   "C": "manter sigilo sobre ato ou fato contrário ao interesse público de que tenha conhecimento, por lealdade à instituição.",
+   "D": "exercer suas prerrogativas funcionais sem qualquer moderação, em defesa dos interesses do próprio órgão.",
+   "E": "dificultar a fiscalização dos órgãos de controle quando isso puder proteger a imagem da repartição."
   },
   "correta": "B",
   "explicacao": "Item XIV, alínea i. Também são deveres comunicar ato contrário ao interesse público (m), facilitar a fiscalização (s) e exercer com moderação as prerrogativas (t).",
@@ -105,10 +105,10 @@
   "enunciado": "É vedado ao servidor público, segundo o Código de Ética:",
   "alternativas": {
    "A": "usar informações privilegiadas obtidas no serviço em benefício próprio, de parentes, de amigos ou de terceiros.",
-   "B": "ser assíduo e frequente ao serviço.",
-   "C": "divulgar o Código de Ética aos colegas.",
-   "D": "comunicar aos superiores fato contrário ao interesse público.",
-   "E": "tratar o público com cortesia e urbanidade."
+   "B": "ser assíduo e frequente ao serviço, ainda que isso implique recusar convites de superiores.",
+   "C": "divulgar e informar a todos os integrantes da sua classe sobre a existência do Código de Ética.",
+   "D": "comunicar imediatamente aos superiores todo e qualquer ato ou fato contrário ao interesse público.",
+   "E": "tratar cuidadosamente os usuários do serviço, com cortesia, urbanidade e atenção às suas limitações."
   },
   "correta": "A",
   "explicacao": "Item XV, alínea m. As demais alternativas são deveres (item XIV).",
@@ -127,11 +127,11 @@
   "texto_base_id": null,
   "enunciado": "Uma servidora, por espírito de solidariedade, deixa de relatar erro grave cometido por colega contra as normas do Código. Essa conduta:",
   "alternativas": {
-   "A": "só é vedada se houver ordem expressa da chefia.",
-   "B": "é dever de lealdade previsto no Código.",
-   "C": "é permitida se o erro não causar prejuízo financeiro.",
+   "A": "só é vedada se houver ordem expressa da chefia para que o erro seja comunicado à comissão.",
+   "B": "é dever de lealdade previsto no Código, que valoriza a solidariedade entre os colegas.",
+   "C": "é permitida se o erro do colega não causar prejuízo financeiro ao órgão ou a terceiros.",
    "D": "é vedada, por configurar conivência com erro ou infração ao Código de Ética.",
-   "E": "é indiferente para o Código de Ética."
+   "E": "é indiferente para o Código de Ética, sendo matéria exclusiva do regime disciplinar."
   },
   "correta": "D",
   "explicacao": "Item XV, alínea c.",
@@ -174,10 +174,10 @@
   "texto_base_id": null,
   "enunciado": "Para fins de apuração do comprometimento ético, o Código de Ética entende por servidor público:",
   "alternativas": {
-   "A": "somente o ocupante de cargo em comissão.",
-   "B": "apenas o ocupante de cargo efetivo estável.",
-   "C": "somente quem recebe remuneração dos cofres públicos.",
-   "D": "apenas o servidor da administração direta.",
+   "A": "somente o ocupante de cargo em comissão ou função de confiança, de natureza permanente, com retribuição financeira, excluídos os que prestam serviços temporários ou excepcionais.",
+   "B": "apenas o ocupante de cargo efetivo estável, ligado direta ou indiretamente a órgão do poder estatal.",
+   "C": "somente quem preste serviços de natureza permanente e receba remuneração dos cofres públicos.",
+   "D": "apenas o servidor da administração direta, excluídos os que atuam em autarquias, fundações e empresas estatais.",
    "E": "todo aquele que preste serviços de natureza permanente, temporária ou excepcional, ainda que sem retribuição financeira, ligado a órgão do poder estatal."
   },
   "correta": "E",
@@ -198,10 +198,10 @@
   "enunciado": "A Comissão de Ética Pública (CEP) é integrada por:",
   "alternativas": {
    "A": "sete brasileiros designados pelo Presidente da República, com mandato de três anos, não coincidentes, permitida uma única recondução.",
-   "B": "cinco membros eleitos pelos servidores, com mandato de dois anos.",
-   "C": "três servidores efetivos, com mandato de três anos, sem recondução.",
-   "D": "sete membros designados pelo Ministro da Casa Civil, com mandato de quatro anos.",
-   "E": "nove brasileiros, com mandatos coincidentes de três anos."
+   "B": "cinco brasileiros eleitos pelos servidores federais, com mandato de dois anos, permitida uma única recondução.",
+   "C": "três servidores efetivos designados pelo Presidente da República, com mandato de três anos, vedada a recondução.",
+   "D": "sete membros designados pelo Ministro da Casa Civil, com mandato de quatro anos, coincidentes, sem recondução.",
+   "E": "nove brasileiros designados pelo Presidente da República, com mandatos coincidentes de três anos."
   },
   "correta": "A",
   "explicacao": "Art. 3º, caput. A atuação não é remunerada (§ 1º).",
@@ -220,11 +220,11 @@
   "texto_base_id": null,
   "enunciado": "As Comissões de Ética de que trata o Decreto 1.171/1994 são compostas, segundo o Decreto 6.029/2007, por:",
   "alternativas": {
-   "A": "cinco membros titulares, eleitos pelos servidores, com mandato de dois anos.",
-   "B": "sete membros titulares, designados pelo Presidente da República.",
+   "A": "cinco membros titulares e cinco suplentes, eleitos pelos servidores do órgão, com mandatos coincidentes de dois anos.",
+   "B": "sete membros titulares, designados pelo Presidente da República, com mandatos não coincidentes de três anos.",
    "C": "três membros titulares e três suplentes, do quadro permanente, designados pelo dirigente máximo, com mandatos não coincidentes de três anos.",
-   "D": "três membros titulares, sem suplentes, com mandato de quatro anos.",
-   "E": "dois titulares e dois suplentes, ocupantes de cargo em comissão."
+   "D": "três membros titulares, sem suplentes, ocupantes de cargo em comissão, com mandatos coincidentes de quatro anos.",
+   "E": "dois membros titulares e dois suplentes, ocupantes de cargo em comissão, designados pelo Ministro de Estado."
   },
   "correta": "C",
   "explicacao": "Art. 5º.",
@@ -289,10 +289,10 @@
   "texto_base_id": null,
   "enunciado": "Concluindo pela existência de falta ética, a Comissão de Ética poderá, além das providências do Código de Ética:",
   "alternativas": {
-   "A": "impor multa civil ao servidor.",
-   "B": "aplicar diretamente a pena de demissão.",
-   "C": "aplicar suspensão de até 90 dias.",
-   "D": "cassar a aposentadoria do servidor.",
+   "A": "impor multa civil ao servidor e encaminhar cópia do processo ao Ministério Público Federal, para a propositura da ação penal cabível.",
+   "B": "aplicar diretamente a pena de demissão ao servidor, assegurados o contraditório e a ampla defesa, e registrar a decisão nos assentamentos.",
+   "C": "aplicar suspensão de até 90 dias e determinar o registro da penalidade nos assentamentos funcionais do servidor, para fins de progressão.",
+   "D": "cassar a aposentadoria ou a disponibilidade do servidor e comunicar a decisão ao órgão central do Sistema de Correição do Executivo.",
    "E": "sugerir a exoneração de cargo ou função de confiança e encaminhar sugestão de exame de eventuais transgressões disciplinares à CGU ou ao Sistema de Correição."
   },
   "correta": "E",
@@ -433,11 +433,11 @@
   "texto_base_id": null,
   "enunciado": "Na administração pública, o ato praticado em conformidade com a lei, mas contrário à moralidade administrativa, é:",
   "alternativas": {
-   "A": "válido, pois a legalidade basta.",
+   "A": "válido, pois a legalidade basta para assegurar a validade de qualquer ato da administração.",
    "B": "inválido, pois a moralidade é princípio constitucional da administração.",
-   "C": "válido, se praticado por autoridade competente.",
-   "D": "inválido apenas se houver dano ao erário.",
-   "E": "válido, desde que publicado."
+   "C": "válido, se praticado por autoridade competente e com a forma prescrita em lei.",
+   "D": "inválido apenas se houver dano ao erário comprovado em processo administrativo.",
+   "E": "válido, desde que publicado no órgão oficial e motivado pela autoridade."
   },
   "correta": "B",
   "explicacao": "A moralidade é princípio constitucional (CF, art. 37): o ato legal mas imoral é inválido.",
@@ -482,7 +482,7 @@
   "enunciado": "Um servidor deixa de atender um cidadão porque discorda de suas opiniões políticas. Considerando a ética na função pública, essa conduta:",
   "alternativas": {
    "A": "viola a impessoalidade, pois os valores pessoais do servidor não podem se sobrepor ao interesse público.",
-   "B": "é legítima, pois o servidor tem liberdade de consciência no exercício do cargo.",
+   "B": "é legítima, pois o servidor tem liberdade de consciência e de convicção política no exercício do cargo e pode recusar o atendimento.",
    "C": "é antiética apenas se ocorrer fora do horário de serviço.",
    "D": "não tem relevância ética, por não envolver dinheiro público.",
    "E": "é permitida, desde que o servidor informe a chefia."

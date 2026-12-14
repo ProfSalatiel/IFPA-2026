@@ -256,10 +256,10 @@
   "texto_base_id": null,
   "enunciado": "Dos atos abaixo, o único que pode ser objeto de revogação é:",
   "alternativas": {
-   "A": "ato vinculado.",
-   "B": "ato já consumado.",
-   "C": "ato que gerou direito adquirido.",
-   "D": "certidão (ato enunciativo).",
+   "A": "licença para construir já concedida (ato vinculado).",
+   "B": "ato já consumado, que exauriu seus efeitos.",
+   "C": "ato que gerou direito adquirido ao particular.",
+   "D": "certidão de tempo de serviço (ato enunciativo).",
    "E": "autorização de uso de bem público ainda em vigor."
   },
   "correta": "E",
@@ -331,10 +331,10 @@
   "enunciado": "Segundo o princípio da legalidade, assinale a alternativa correta.",
   "alternativas": {
    "A": "O administrador só pode fazer o que a lei autoriza, enquanto o particular pode fazer tudo o que a lei não proíbe.",
-   "B": "O particular só pode fazer o que a lei autoriza.",
-   "C": "O administrador pode fazer tudo o que a lei não proíbe.",
-   "D": "Administrador e particular estão sujeitos à mesma regra de liberdade.",
-   "E": "A legalidade foi incluída na Constituição pela EC 19/1998."
+   "B": "O particular só pode fazer o que a lei autoriza, enquanto o administrador pode fazer tudo o que a lei não proíbe.",
+   "C": "O administrador pode fazer tudo o que a lei não proíbe, assim como o particular, em igualdade de condições.",
+   "D": "Administrador e particular só podem fazer o que a lei expressamente autoriza, sem distinção entre eles.",
+   "E": "A legalidade foi incluída na Constituição pela EC 19/1998, junto com o princípio da eficiência."
   },
   "correta": "A",
   "explicacao": "Legalidade administrativa: só o que a lei autoriza. Particular: tudo o que a lei não proíbe. Quem veio com a EC 19/1998 foi a eficiência.",
@@ -522,11 +522,11 @@
   "texto_base_id": null,
   "enunciado": "O atributo da imperatividade NÃO está presente:",
   "alternativas": {
-   "A": "nas multas de trânsito.",
-   "B": "nas interdições de estabelecimentos.",
+   "A": "nas multas de trânsito aplicadas pela autoridade.",
+   "B": "nas interdições de estabelecimentos irregulares.",
    "C": "nos atos que conferem direitos solicitados pelo particular, como licenças e permissões.",
    "D": "nas ordens de demolição de construção irregular.",
-   "E": "nos atos punitivos em geral."
+   "E": "nos atos punitivos aplicados a servidores e particulares, como advertências, suspensões e multas administrativas."
   },
   "correta": "C",
   "explicacao": "Imperatividade impõe obrigações independentemente de concordância. Não existe nos atos que conferem direitos pedidos pelo particular.",
@@ -619,11 +619,11 @@
   "texto_base_id": null,
   "enunciado": "Jurados e mesários eleitorais são classificados como:",
   "alternativas": {
-   "A": "agentes políticos.",
-   "B": "servidores estatutários.",
-   "C": "empregados públicos.",
+   "A": "agentes políticos (exercem funções de governo).",
+   "B": "servidores estatutários (ocupam cargo efetivo).",
+   "C": "empregados públicos (regidos pela CLT).",
    "D": "particulares em colaboração (honoríficos).",
-   "E": "servidores temporários."
+   "E": "servidores temporários (contratados por prazo determinado)."
   },
   "correta": "D",
   "explicacao": "Particulares em colaboração: honoríficos (jurados, mesários), delegados (concessionários, tabeliães), credenciados e gestores de negócio.",
@@ -648,7 +648,7 @@
    "B": "O controle judicial alcança o mérito do ato administrativo.",
    "C": "Pela tese da dupla garantia, a vítima deve processar o Estado ou a prestadora, e não diretamente o agente.",
    "D": "A teoria do risco integral, sem excludentes, é a regra no Brasil.",
-   "E": "A concessionária responde objetivamente apenas perante os usuários do serviço."
+   "E": "A concessionária de serviço público responde objetivamente apenas perante os usuários do serviço, e não perante terceiros não usuários."
   },
   "correta": "C",
   "explicacao": "Tema 940 do STF: vítima processa o Estado; ele cobra do agente em regresso, se houver dolo ou culpa. O TC só aprecia (com parecer prévio) as contas do chefe do Executivo; o Judiciário controla só a legalidade; a regra é o risco administrativo; a concessionária responde também perante não usuários.",

@@ -36,10 +36,10 @@
   "enunciado": "De acordo com a LDB, os docentes incumbir-se-ão de:",
   "alternativas": {
    "A": "participar da elaboração da proposta pedagógica do estabelecimento de ensino e elaborar e cumprir plano de trabalho.",
-   "B": "administrar o pessoal e os recursos materiais e financeiros da escola.",
-   "C": "instituir os Conselhos Escolares do sistema.",
-   "D": "definir as normas da gestão democrática.",
-   "E": "organizar o sistema estadual de ensino."
+   "B": "administrar o pessoal e os recursos materiais e financeiros do estabelecimento de ensino.",
+   "C": "instituir os Conselhos Escolares e definir as normas de gestão democrática do sistema de ensino.",
+   "D": "elaborar a proposta orçamentária da escola e prestar contas dos recursos ao sistema de ensino.",
+   "E": "organizar o sistema estadual de ensino e baixar normas complementares para as escolas."
   },
   "correta": "A",
   "explicacao": "Art. 13, I e II. Administrar pessoal e recursos é incumbência do estabelecimento (art. 12, II).",
@@ -58,11 +58,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o art. 13 da LDB, os docentes devem participar integralmente:",
   "alternativas": {
-   "A": "apenas das aulas, sem atividades de planejamento.",
+   "A": "das aulas previstas no calendário, ficando o planejamento a cargo da coordenação pedagógica.",
    "B": "dos períodos dedicados ao planejamento, à avaliação e ao desenvolvimento profissional.",
-   "C": "das reuniões do Conselho Nacional de Educação.",
-   "D": "da elaboração do orçamento do sistema de ensino.",
-   "E": "do recenseamento escolar."
+   "C": "das reuniões do Conselho Nacional de Educação e das conferências municipais de educação.",
+   "D": "da elaboração do orçamento do sistema de ensino e da prestação de contas da escola.",
+   "E": "do recenseamento escolar e da chamada pública dos alunos em idade de escolarização."
   },
   "correta": "B",
   "explicacao": "Art. 13, V.",
@@ -81,10 +81,10 @@
   "texto_base_id": null,
   "enunciado": "Quanto aos alunos de menor rendimento, a LDB atribui:",
   "alternativas": {
-   "A": "a recuperação apenas ao final do ano letivo, vedados estudos paralelos.",
-   "B": "exclusivamente às famílias a responsabilidade pela recuperação.",
-   "C": "ao Conselho Tutelar a organização da recuperação.",
-   "D": "à União a execução direta da recuperação nas escolas.",
+   "A": "aos estabelecimentos, a recuperação apenas ao final do ano letivo, vedados os estudos paralelos.",
+   "B": "exclusivamente às famílias a responsabilidade pela recuperação, com apoio do Conselho Tutelar.",
+   "C": "ao Conselho Tutelar a organização da recuperação, quando a infrequência superar 30% do permitido.",
+   "D": "à União a execução direta da recuperação, por meio de programas nacionais nas escolas.",
    "E": "aos estabelecimentos, prover meios para a recuperação, e aos docentes, estabelecer estratégias de recuperação."
   },
   "correta": "E",
@@ -127,11 +127,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a LDB, a educação básica poderá organizar-se em:",
   "alternativas": {
-   "A": "grupos não seriados, apenas na educação infantil.",
-   "B": "séries anuais, exclusivamente.",
-   "C": "ciclos, exclusivamente, vedada a seriação.",
-   "D": "períodos semestrais, apenas no ensino médio.",
-   "E": "séries anuais, períodos semestrais, ciclos, alternância regular de períodos de estudos, grupos não seriados ou outra forma, sempre que o interesse do processo de aprendizagem recomendar."
+   "A": "grupos não seriados apenas na educação infantil, devendo o ensino fundamental e o médio adotar séries anuais ou períodos semestrais.",
+   "B": "séries anuais, exclusivamente, para garantir a uniformidade nacional, a transferência entre escolas e a reclassificação dos alunos.",
+   "C": "ciclos ou alternância regular de períodos de estudos, exclusivamente, vedada a seriação anual em qualquer etapa da educação básica.",
+   "D": "séries anuais ou ciclos, e períodos semestrais ou alternância regular de períodos de estudos apenas no ensino médio, mediante autorização prévia do Conselho Nacional de Educação.",
+   "E": "séries anuais, períodos semestrais, ciclos, alternância regular de períodos de estudos, grupos não seriados ou outra forma, quando o interesse da aprendizagem recomendar."
   },
   "correta": "E",
   "explicacao": "Art. 23, caput.",
@@ -173,11 +173,11 @@
   "texto_base_id": null,
   "enunciado": "Entre as medidas de valorização dos profissionais da educação, a LDB prevê:",
   "alternativas": {
-   "A": "progressão funcional baseada apenas no tempo de serviço.",
-   "B": "ingresso por indicação da comunidade escolar.",
+   "A": "progressão funcional baseada apenas no tempo de serviço, sem considerar a titulação.",
+   "B": "ingresso por indicação da comunidade escolar, homologada pelo conselho escolar.",
    "C": "período reservado a estudos, planejamento e avaliação, incluído na carga de trabalho.",
-   "D": "planejamento fora da carga de trabalho, sem remuneração.",
-   "E": "dispensa de formação continuada após o estágio probatório."
+   "D": "período de planejamento cumprido fora da carga de trabalho, sem remuneração adicional.",
+   "E": "dispensa de formação continuada após a aprovação no estágio probatório."
   },
   "correta": "C",
   "explicacao": "Art. 67, V. O ingresso é exclusivamente por concurso de provas e títulos (I) e a progressão considera titulação e avaliação de desempenho (IV).",
@@ -196,11 +196,11 @@
   "texto_base_id": null,
   "enunciado": "Para a LDB, a experiência docente é:",
   "alternativas": {
-   "A": "vedada como critério de seleção.",
-   "B": "dispensável para a direção de escola.",
-   "C": "exigida apenas para professores da educação superior.",
+   "A": "vedada como critério de seleção, por violar a igualdade entre os candidatos a funções de magistério.",
+   "B": "dispensável para a direção de escola, bastando a formação em administração escolar.",
+   "C": "exigida apenas dos professores da educação superior, nos termos das normas de cada instituição.",
    "D": "pré-requisito para o exercício profissional de quaisquer outras funções de magistério, nos termos das normas de cada sistema.",
-   "E": "substituída por curso de gestão escolar."
+   "E": "substituível por curso de gestão escolar para o exercício das demais funções de magistério."
   },
   "correta": "D",
   "explicacao": "Art. 67, parágrafo único.",
@@ -219,11 +219,11 @@
   "texto_base_id": null,
   "enunciado": "Pelo art. 15 da LDB, os sistemas de ensino assegurarão às unidades escolares públicas de educação básica:",
   "alternativas": {
-   "A": "autonomia plena, sem sujeição às normas financeiras.",
+   "A": "autonomia plena pedagógica, administrativa e financeira, sem sujeição às normas gerais de direito financeiro público.",
    "B": "progressivos graus de autonomia pedagógica e administrativa e de gestão financeira, observadas as normas gerais de direito financeiro público.",
-   "C": "autonomia apenas pedagógica.",
-   "D": "autonomia para criar cursos superiores.",
-   "E": "autonomia para definir o calendário nacional."
+   "C": "progressivos graus de autonomia apenas pedagógica, ficando a gestão administrativa e financeira a cargo do sistema de ensino.",
+   "D": "progressivos graus de autonomia para criar cursos de educação superior, observadas as normas do sistema federal de ensino.",
+   "E": "autonomia administrativa para definir o calendário escolar, sem observar o mínimo de dias letivos fixado pela LDB."
   },
   "correta": "B",
   "explicacao": "Art. 15.",

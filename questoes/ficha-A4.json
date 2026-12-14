@@ -277,11 +277,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre o ciclo de vida de um projeto, é correto afirmar:",
   "alternativas": {
-   "A": "o custo é máximo no início e cai continuamente.",
+   "A": "o custo e o número de pessoas são máximos no início, caem na execução, e a influência das partes interessadas é maior no encerramento.",
    "B": "o custo e o número de pessoas são baixos no início, sobem na execução e caem no encerramento, e a influência das partes interessadas é maior no início.",
-   "C": "a influência das partes interessadas é maior no encerramento.",
-   "D": "o número de pessoas é constante em todas as fases.",
-   "E": "o projeto não tem fase de encerramento."
+   "C": "o custo é baixo no início e máximo no encerramento, e a influência das partes interessadas cresce ao longo de todo o projeto.",
+   "D": "o número de pessoas é constante em todas as fases, e a influência das partes interessadas é a mesma do início ao fim.",
+   "E": "o custo e o número de pessoas crescem continuamente, pois o projeto não tem fase de encerramento definida."
   },
   "correta": "B",
   "explicacao": "Curva de custo e pessoal: baixa, alta, baixa. Influência dos stakeholders: maior no início.",
@@ -325,11 +325,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o PMBOK, os grupos de processos de gerenciamento de projetos são:",
   "alternativas": {
-   "A": "estratégico, tático e operacional.",
-   "B": "planejar, executar, verificar e agir.",
-   "C": "o quê, por quê, onde, quando e quem.",
+   "A": "estratégico, tático e operacional, cada um a cargo de um nível hierárquico.",
+   "B": "planejar, executar, verificar e agir, repetidos em ciclos de melhoria contínua.",
+   "C": "o quê, por quê, onde, quando, quem, como e quanto custa.",
    "D": "iniciação, planejamento, execução, monitoramento e controle, e encerramento.",
-   "E": "corrente, intermediário e permanente."
+   "E": "corrente, intermediário e permanente, conforme a frequência de uso."
   },
   "correta": "D",
   "explicacao": "PDCA, 5W2H, níveis de planejamento e três idades são outros conceitos.",
@@ -352,7 +352,7 @@
    "A": "desde que adotem os comandos da lei por meio de atos normativos próprios.",
    "B": "automaticamente, sem qualquer ato.",
    "C": "nunca, pois é lei só da União.",
-   "D": "apenas aos Municípios com mais de 100 mil habitantes.",
+   "D": "apenas aos Municípios com mais de 100 mil habitantes, de forma automática, independentemente de ato normativo próprio.",
    "E": "só às suas empresas que não prestem serviço público."
   },
   "correta": "A",
@@ -397,11 +397,11 @@
   "texto_base_id": null,
   "enunciado": "Um ribeirinho do Marajó, sem internet em casa, quer pedir um serviço do IFPA. Pela Lei 14.129/2021:",
   "alternativas": {
-   "A": "ele deve pagar taxa para ser atendido pessoalmente.",
-   "B": "ele só pode ser atendido por aplicativo.",
-   "C": "o atendimento presencial foi extinto.",
+   "A": "ele deve pagar taxa para ser atendido pessoalmente, pois o canal digital passou a ser a regra gratuita.",
+   "B": "ele só pode ser atendido por aplicativo, cabendo ao IFPA fornecer o acesso à internet em sua comunidade, já que o atendimento presencial deixou de ser direito do usuário.",
+   "C": "o atendimento presencial foi extinto, e o pedido deve ser feito por terceiro com acesso à internet.",
    "D": "a prestação digital deve usar tecnologias de amplo acesso, inclusive para áreas rurais e isoladas, sem prejuízo do direito ao atendimento presencial.",
-   "E": "o serviço só será prestado se ele tiver certificado digital."
+   "E": "o serviço só será prestado se ele tiver certificado digital, emitido gratuitamente pelo órgão."
   },
   "correta": "D",
   "explicacao": "Art. 14 e art. 3º, XVI (permanência do atendimento presencial).",
@@ -469,11 +469,11 @@
   "texto_base_id": null,
   "enunciado": "O painel de monitoramento do desempenho dos serviços, previsto na Lei 14.129/2021, deve conter no mínimo:",
   "alternativas": {
-   "A": "somente o número de reclamações na ouvidoria.",
-   "B": "salário dos servidores e lista de cargos vagos.",
+   "A": "somente o número de reclamações recebidas pela ouvidoria e o tempo médio de resposta a cada uma delas.",
+   "B": "salário dos servidores, lista de cargos vagos e grau de satisfação dos usuários com o atendimento.",
    "C": "solicitações em andamento e concluídas anualmente, tempo médio de atendimento e grau de satisfação dos usuários.",
-   "D": "o orçamento anual do órgão, apenas.",
-   "E": "o ranking dos servidores mais produtivos."
+   "D": "o orçamento anual do órgão, o número de servidores lotados e as solicitações concluídas no ano.",
+   "E": "o ranking dos servidores mais produtivos, o tempo médio de atendimento e o número de reclamações."
   },
   "correta": "C",
   "explicacao": "Art. 22, I a III.",
@@ -493,7 +493,7 @@
   "texto_base_id": null,
   "enunciado": "Sobre o pedido de abertura de bases de dados previsto na Lei 14.129/2021, é correto afirmar:",
   "alternativas": {
-   "A": "o recurso contra o indeferimento deve ser apresentado em 30 dias.",
+   "A": "apenas o titular dos dados pode pedir, devendo justificar o motivo, e o recurso contra o indeferimento deve ser apresentado em 30 dias.",
    "B": "só servidores públicos podem pedir.",
    "C": "o requerente deve justificar o interesse.",
    "D": "qualquer interessado pode pedir, e são vedadas exigências sobre os motivos do pedido.",
@@ -517,10 +517,10 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 14.129/2021, as notificações e intimações por meio eletrônico ao usuário:",
   "alternativas": {
-   "A": "substituem sempre a comunicação pessoal sem qualquer opção.",
-   "B": "são obrigatórias para todos os cidadãos.",
-   "C": "só valem se houver leitura confirmada.",
-   "D": "dispensam a guarda de dados de envio.",
+   "A": "substituem sempre a comunicação pessoal, sem qualquer opção do usuário, desde que haja cadastro.",
+   "B": "são obrigatórias para todos os cidadãos que possuam endereço eletrônico cadastrado no órgão.",
+   "C": "só valem se houver leitura confirmada pelo usuário, que não pode desistir após optar.",
+   "D": "dependem de opção do usuário e dispensam a guarda dos dados de envio e recebimento.",
    "E": "dependem de opção do usuário, que pode desistir a qualquer momento sem fundamentação."
   },
   "correta": "E",

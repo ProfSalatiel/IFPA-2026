@@ -58,11 +58,11 @@
   "texto_base_id": null,
   "enunciado": "A Lei 8.112/1990 assegura às pessoas com deficiência a reserva de:",
   "alternativas": {
-   "A": "exatamente 10% das vagas.",
-   "B": "no mínimo 5% das vagas, em qualquer cargo.",
+   "A": "exatamente 10% das vagas oferecidas no concurso, em todos os cargos do órgão.",
+   "B": "no mínimo 5% das vagas oferecidas no concurso, em qualquer cargo, sem exceção.",
    "C": "até 20% das vagas oferecidas no concurso, em cargos com atribuições compatíveis.",
-   "D": "até 30% das vagas.",
-   "E": "no mínimo 20% das vagas."
+   "D": "até 30% das vagas oferecidas no concurso, em cargos com atribuições compatíveis.",
+   "E": "no mínimo 20% das vagas oferecidas no concurso, em qualquer cargo efetivo."
   },
   "correta": "C",
   "explicacao": "Art. 5º, § 2º: até 20%.",
@@ -106,11 +106,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 8.112/1990, o concurso público terá validade de:",
   "alternativas": {
-   "A": "2 anos, prorrogável sucessivas vezes.",
+   "A": "2 anos, prorrogável sucessivas vezes, a critério da Administração.",
    "B": "até 2 anos, prorrogável uma única vez por igual período.",
-   "C": "até 4 anos, improrrogável.",
-   "D": "1 ano, prorrogável por mais 2.",
-   "E": "até 2 anos, improrrogável."
+   "C": "até 4 anos, improrrogável, contados da homologação do resultado.",
+   "D": "até 1 ano, prorrogável uma única vez por até 2 anos.",
+   "E": "até 2 anos, improrrogável, contados da homologação do resultado."
   },
   "correta": "B",
   "explicacao": "Art. 12.",
@@ -130,11 +130,11 @@
   "texto_base_id": null,
   "enunciado": "Pela Lei 8.112/1990, os prazos para posse e para entrar em exercício são, respectivamente:",
   "alternativas": {
-   "A": "30 dias da nomeação e 30 dias da posse.",
-   "B": "15 dias da publicação e 30 dias da posse.",
+   "A": "30 dias da nomeação e 30 dias da posse, prorrogáveis uma vez.",
+   "B": "15 dias da publicação do ato de provimento e 30 dias da posse.",
    "C": "30 dias da publicação do ato de provimento e 15 dias da posse.",
-   "D": "15 dias da publicação e 15 dias da posse.",
-   "E": "45 dias da publicação e 15 dias da posse."
+   "D": "15 dias da publicação do ato de provimento e 15 dias da posse.",
+   "E": "45 dias da publicação do ato de provimento e 15 dias da posse."
   },
   "correta": "C",
   "explicacao": "Posse: 30 dias (art. 13, § 1º). Exercício: 15 dias da posse (art. 15, § 1º).",
@@ -177,11 +177,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre a posse na Lei 8.112/1990, é correto afirmar:",
   "alternativas": {
-   "A": "Pode ocorrer por procuração genérica.",
+   "A": "Pode ocorrer por procuração genérica e ocorre em todas as formas de provimento.",
    "B": "Pode ocorrer mediante procuração específica, e só há posse no provimento por nomeação.",
-   "C": "Ocorre em todas as formas de provimento.",
-   "D": "Dispensa declaração de bens.",
-   "E": "Independe de inspeção médica oficial."
+   "C": "Ocorre em todas as formas de provimento e dispensa a apresentação de declaração de bens.",
+   "D": "Dispensa declaração de bens e pode ocorrer independentemente de inspeção médica oficial.",
+   "E": "Independe de inspeção médica oficial e não admite, em nenhuma hipótese, procuração."
   },
   "correta": "B",
   "explicacao": "Art. 13, §§ 3º e 4º; declaração de bens (§ 5º); inspeção médica (art. 14).",
@@ -200,10 +200,10 @@
   "texto_base_id": null,
   "enunciado": "A Lei 8.112/1990 fixa a jornada do servidor respeitando:",
   "alternativas": {
-   "A": "duração máxima de 36 horas semanais.",
-   "B": "duração máxima de 44 horas semanais.",
-   "C": "duração mínima de 30 horas semanais.",
-   "D": "jornada de 12 horas diárias, com folga.",
+   "A": "duração máxima de 36 horas semanais e limites de 4 e 6 horas diárias.",
+   "B": "duração máxima de 44 horas semanais e limites de 8 e 10 horas diárias.",
+   "C": "duração mínima de 30 horas semanais e limite de 10 horas diárias.",
+   "D": "duração máxima de 40 horas semanais e jornada de 12 horas diárias, com folga.",
    "E": "duração máxima de 40 horas semanais e limites de 6 e 8 horas diárias."
   },
   "correta": "E",
@@ -223,11 +223,11 @@
   "texto_base_id": null,
   "enunciado": "São fatores avaliados no estágio probatório, segundo a Lei 8.112/1990:",
   "alternativas": {
-   "A": "disciplina, filiação partidária e responsabilidade.",
-   "B": "pontualidade, titulação, antiguidade e simpatia.",
-   "C": "assiduidade, idade, escolaridade e produtividade.",
+   "A": "assiduidade, disciplina, filiação partidária, produtividade e responsabilidade.",
+   "B": "pontualidade, titulação, antiguidade, capacidade de iniciativa e produtividade.",
+   "C": "assiduidade, idade, escolaridade, capacidade de iniciativa e produtividade.",
    "D": "assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade.",
-   "E": "produtividade e antiguidade, apenas."
+   "E": "produtividade, antiguidade, titulação e responsabilidade, apenas."
   },
   "correta": "D",
   "explicacao": "Art. 20, I a V.",
@@ -339,11 +339,11 @@
   "texto_base_id": null,
   "enunciado": "Remoção, na Lei 8.112/1990, é:",
   "alternativas": {
-   "A": "a passagem para cargo de maior responsabilidade.",
-   "B": "o deslocamento do cargo para outro órgão do mesmo Poder.",
-   "C": "o retorno do servidor aposentado.",
+   "A": "a passagem do servidor para cargo de maior responsabilidade, dentro da mesma carreira, por merecimento.",
+   "B": "o deslocamento do cargo de provimento efetivo, ocupado ou vago, para outro órgão do mesmo Poder.",
+   "C": "o retorno à atividade do servidor aposentado, por insubsistência dos motivos da aposentadoria.",
    "D": "o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede.",
-   "E": "a cessão para outro ente federativo."
+   "E": "a cessão do servidor para outro ente federativo, sempre a pedido e com ônus para o cessionário."
   },
   "correta": "D",
   "explicacao": "Art. 36. Deslocar o cargo para outro órgão é redistribuição (art. 37).",
@@ -362,11 +362,11 @@
   "texto_base_id": null,
   "enunciado": "Servidora do IFPA pede remoção para outro campus, em outra cidade, por motivo de saúde do filho dependente, comprovado por junta médica oficial. Pela Lei 8.112/1990, essa remoção é:",
   "alternativas": {
-   "A": "a pedido, a critério da Administração.",
-   "B": "de ofício, no interesse da Administração.",
+   "A": "a pedido, a critério da Administração, que pode negá-la por conveniência do serviço.",
+   "B": "de ofício, no interesse da Administração, sem necessidade de pedido da servidora.",
    "C": "a pedido, para outra localidade, independentemente do interesse da Administração.",
-   "D": "proibida, pois só vale para saúde do próprio servidor.",
-   "E": "possível apenas por permuta."
+   "D": "proibida, pois essa hipótese só vale para a saúde do próprio servidor, comprovada por junta.",
+   "E": "possível apenas por permuta com outro servidor que concorde em trocar de campus."
   },
   "correta": "C",
   "explicacao": "Art. 36, parágrafo único, III, b.",
@@ -385,11 +385,11 @@
   "texto_base_id": null,
   "enunciado": "O substituto de cargo de chefia recebe a retribuição correspondente nos afastamentos ou impedimentos do titular:",
   "alternativas": {
-   "A": "superiores a sessenta dias, pelo período integral.",
-   "B": "de qualquer duração, desde o primeiro dia.",
-   "C": "superiores a quinze dias.",
+   "A": "superiores a sessenta dias, paga pelo período integral do afastamento do titular.",
+   "B": "de qualquer duração, paga desde o primeiro dia de afastamento ou impedimento do titular.",
+   "C": "superiores a quinze dias consecutivos, paga pelo período integral do afastamento.",
    "D": "superiores a trinta dias consecutivos, paga na proporção dos dias que excederem esse período.",
-   "E": "nunca, pois a substituição é gratuita."
+   "E": "em nenhuma hipótese, pois a substituição é encargo inerente ao cargo do substituto."
   },
   "correta": "D",
   "explicacao": "Art. 38, § 2º.",
@@ -409,10 +409,10 @@
   "enunciado": "Na Lei 8.112/1990, remuneração é:",
   "alternativas": {
    "A": "o vencimento do cargo efetivo acrescido das vantagens pecuniárias permanentes estabelecidas em lei.",
-   "B": "apenas o vencimento básico.",
-   "C": "o vencimento mais as indenizações.",
-   "D": "a soma de todas as parcelas, inclusive diárias.",
-   "E": "o valor pago aos aposentados."
+   "B": "o vencimento básico do cargo efetivo, excluídas quaisquer vantagens pecuniárias permanentes.",
+   "C": "o vencimento do cargo efetivo acrescido das indenizações, como diárias e ajuda de custo.",
+   "D": "a soma de todas as parcelas pagas ao servidor, inclusive diárias, transporte e ajuda de custo.",
+   "E": "o valor pago ao servidor aposentado, calculado sobre o vencimento do último cargo ocupado."
   },
   "correta": "A",
   "explicacao": "Art. 41.",
@@ -431,10 +431,10 @@
   "texto_base_id": null,
   "enunciado": "Nas reposições e indenizações ao erário parceladas a pedido do servidor, cada parcela não pode ser inferior a:",
   "alternativas": {
-   "A": "um salário mínimo.",
-   "B": "5% da remuneração.",
-   "C": "20% da remuneração.",
-   "D": "30% da remuneração.",
+   "A": "um salário mínimo vigente, independentemente do valor da remuneração.",
+   "B": "5% da remuneração, provento ou pensão, em parcelas mensais.",
+   "C": "20% da remuneração, provento ou pensão, em parcelas mensais.",
+   "D": "30% da remuneração, provento ou pensão, em parcelas mensais.",
    "E": "10% da remuneração, provento ou pensão."
   },
   "correta": "E",
@@ -524,11 +524,11 @@
   "texto_base_id": null,
   "enunciado": "O adicional noturno, na Lei 8.112/1990, é devido pelo serviço prestado entre:",
   "alternativas": {
-   "A": "22 horas e 6 horas, com acréscimo de 50%.",
-   "B": "20 horas e 6 horas, com acréscimo de 20%.",
+   "A": "22 horas de um dia e 6 horas do dia seguinte, com acréscimo de 50% e hora de 60 minutos.",
+   "B": "20 horas de um dia e 6 horas do dia seguinte, com acréscimo de 20% e hora de 52 minutos e 30 segundos.",
    "C": "22 horas de um dia e 5 horas do dia seguinte, com acréscimo de 25% e hora de 52 minutos e 30 segundos.",
-   "D": "21 horas e 5 horas, com acréscimo de 25% e hora de 60 minutos.",
-   "E": "23 horas e 5 horas, com acréscimo de 30%."
+   "D": "21 horas de um dia e 5 horas do dia seguinte, com acréscimo de 25% e hora de 60 minutos.",
+   "E": "23 horas de um dia e 5 horas do dia seguinte, com acréscimo de 30% e hora de 50 minutos."
   },
   "correta": "C",
   "explicacao": "Art. 75.",
@@ -547,11 +547,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre férias na Lei 8.112/1990, assinale a correta.",
   "alternativas": {
-   "A": "Faltas ao serviço podem ser descontadas das férias.",
-   "B": "São 30 dias, acumuláveis por até 3 períodos.",
-   "C": "Para o primeiro período aquisitivo bastam 6 meses de exercício.",
+   "A": "São 30 dias, e as faltas injustificadas ao serviço podem ser descontadas do período de férias, que pode ser acumulado por até 3 períodos.",
+   "B": "São 30 dias, que podem ser acumuladas por até 3 períodos e parceladas em até duas etapas.",
+   "C": "Para o primeiro período aquisitivo bastam 6 meses de exercício, e o parcelamento é vedado.",
    "D": "São 30 dias, que podem ser acumuladas até o máximo de 2 períodos por necessidade do serviço, e parceladas em até três etapas.",
-   "E": "Só podem ser parceladas em duas etapas."
+   "E": "São 30 dias, que nunca podem ser acumuladas, e só podem ser parceladas em duas etapas."
   },
   "correta": "D",
   "explicacao": "Art. 77, caput, §§ 1º, 2º e 3º: 12 meses para o primeiro período; faltas não vão à conta das férias.",
@@ -595,10 +595,10 @@
   "enunciado": "Após cada quinquênio de efetivo exercício, o servidor pode afastar-se, no interesse da Administração e com remuneração, para capacitação profissional, por até:",
   "alternativas": {
    "A": "3 meses, sem acumulação dos períodos.",
-   "B": "6 meses, acumuláveis.",
-   "C": "1 mês por ano.",
-   "D": "3 meses, acumuláveis.",
-   "E": "12 meses."
+   "B": "6 meses, acumuláveis entre os quinquênios.",
+   "C": "1 mês por ano de efetivo exercício.",
+   "D": "3 meses, acumuláveis entre os quinquênios.",
+   "E": "12 meses, sem acumulação dos períodos."
   },
   "correta": "A",
   "explicacao": "Art. 87 e parágrafo único.",
@@ -618,11 +618,11 @@
   "texto_base_id": null,
   "enunciado": "A licença para tratar de interesses particulares, na Lei 8.112/1990:",
   "alternativas": {
-   "A": "pode durar até 2 anos, com remuneração.",
+   "A": "pode durar até 2 anos consecutivos, com remuneração, e é concedida inclusive no estágio probatório.",
    "B": "pode durar até 3 anos consecutivos, sem remuneração, e não é concedida a quem está em estágio probatório.",
-   "C": "é concedida inclusive no estágio probatório.",
-   "D": "não pode ser interrompida antes do fim.",
-   "E": "é direito do servidor, sem análise da Administração."
+   "C": "pode durar até 3 anos consecutivos, com remuneração, e é concedida inclusive no estágio probatório.",
+   "D": "pode durar até 5 anos consecutivos, sem remuneração, e não pode ser interrompida antes do fim.",
+   "E": "é direito subjetivo do servidor, sem análise da Administração, e dura no máximo 1 ano."
   },
   "correta": "B",
   "explicacao": "Art. 91.",
@@ -641,11 +641,11 @@
   "texto_base_id": null,
   "enunciado": "Servidor do IFPA eleito vereador, havendo compatibilidade de horário:",
   "alternativas": {
-   "A": "será exonerado.",
-   "B": "será afastado do cargo, obrigatoriamente.",
-   "C": "deverá optar pela remuneração.",
+   "A": "será exonerado do cargo efetivo, pois é vedado acumular cargo público e mandato eletivo.",
+   "B": "será afastado do cargo obrigatoriamente, sendo-lhe facultado optar pela sua remuneração.",
+   "C": "deverá optar entre a remuneração do cargo efetivo e o subsídio do mandato de vereador.",
    "D": "perceberá as vantagens de seu cargo, sem prejuízo da remuneração do cargo eletivo.",
-   "E": "ficará em licença sem remuneração."
+   "E": "ficará em licença sem remuneração durante todo o mandato, contando o tempo só para aposentadoria."
   },
   "correta": "D",
   "explicacao": "Art. 94, III, a. Sem compatibilidade, afasta-se e opta pela remuneração (alínea b).",
@@ -664,11 +664,11 @@
   "texto_base_id": null,
   "enunciado": "Para afastamento para mestrado no País, a Lei 8.112/1990 exige que o servidor seja titular de cargo efetivo há pelo menos:",
   "alternativas": {
-   "A": "2 anos, fora do estágio probatório.",
-   "B": "4 anos, sem licença nos 4 anos anteriores.",
+   "A": "2 anos, fora do estágio probatório, sem licença para tratar de interesses particulares no último ano.",
+   "B": "4 anos, sem licença para assuntos particulares ou capacitação nos 4 anos anteriores.",
    "C": "3 anos, sem licença para assuntos particulares ou capacitação nos 2 anos anteriores.",
-   "D": "5 anos.",
-   "E": "1 ano."
+   "D": "5 anos, sem afastamento para pós-graduação nos 5 anos anteriores à solicitação.",
+   "E": "1 ano, sem licença para assuntos particulares ou capacitação nos 2 anos anteriores."
   },
   "correta": "C",
   "explicacao": "Art. 96-A, § 2º: mestrado 3 anos; doutorado 4 anos.",
@@ -711,11 +711,11 @@
   "texto_base_id": null,
   "enunciado": "De acordo com a Lei 8.112/1990, o prazo para interposição de pedido de reconsideração ou de recurso é de:",
   "alternativas": {
-   "A": "10 dias, a contar da ciência.",
+   "A": "10 dias, a contar da publicação ou da ciência da decisão.",
    "B": "30 dias, a contar da publicação ou da ciência da decisão.",
-   "C": "15 dias.",
-   "D": "5 dias úteis.",
-   "E": "120 dias."
+   "C": "15 dias, a contar da publicação ou da ciência da decisão.",
+   "D": "5 dias úteis, a contar da publicação da decisão.",
+   "E": "120 dias, a contar da publicação ou da ciência da decisão."
   },
   "correta": "B",
   "explicacao": "Art. 108. Atenção: no processo administrativo geral da Lei 9.784, o recurso é em 10 dias.",
@@ -781,11 +781,11 @@
   "texto_base_id": null,
   "enunciado": "O chefe de um setor do campus Abaetetuba nomeia o próprio irmão para uma função de confiança sob sua chefia imediata. Pela Lei 8.112/1990, essa conduta:",
   "alternativas": {
-   "A": "é permitida, se o irmão for concursado.",
-   "B": "é permitida, pois irmão é parente de terceiro grau.",
+   "A": "é permitida, desde que o irmão seja servidor concursado e preencha os requisitos da função.",
+   "B": "é permitida, pois o irmão é parente em terceiro grau, fora do alcance da vedação legal.",
    "C": "é proibida, pois veda-se manter sob chefia imediata cônjuge, companheiro ou parente até o segundo grau civil.",
-   "D": "só é proibida para parentes até o primeiro grau.",
-   "E": "é permitida em funções de confiança, proibida só em cargos em comissão."
+   "D": "só é proibida para parentes até o primeiro grau, como pais e filhos, alcançando o irmão.",
+   "E": "é permitida em funções de confiança, sendo proibida apenas em cargos em comissão."
   },
   "correta": "C",
   "explicacao": "Art. 117, VIII. Irmão é parente de segundo grau.",
@@ -896,11 +896,11 @@
   "texto_base_id": null,
   "enunciado": "Havendo conveniência para o serviço, a suspensão pode ser convertida em multa na base de:",
   "alternativas": {
-   "A": "25% por dia de remuneração.",
-   "B": "100% por dia de vencimento, com afastamento do servidor.",
+   "A": "25% por dia de vencimento ou remuneração, ficando o servidor afastado do serviço.",
+   "B": "100% por dia de vencimento, ficando o servidor afastado do exercício do cargo.",
    "C": "50% por dia de vencimento ou remuneração, ficando o servidor obrigado a permanecer em serviço.",
-   "D": "50% do vencimento mensal, em parcela única.",
-   "E": "30% por dia, sem obrigação de trabalhar."
+   "D": "50% do vencimento mensal, em parcela única, ficando o servidor dispensado do serviço.",
+   "E": "30% por dia de vencimento, sem obrigação de o servidor permanecer em serviço."
   },
   "correta": "C",
   "explicacao": "Art. 130, § 2º.",
@@ -921,10 +921,10 @@
   "enunciado": "As penalidades de advertência e de suspensão têm seus registros cancelados, se o servidor não praticar nova infração, após, respectivamente:",
   "alternativas": {
    "A": "3 e 5 anos de efetivo exercício.",
-   "B": "5 e 3 anos.",
-   "C": "2 e 4 anos.",
-   "D": "1 e 2 anos.",
-   "E": "3 e 10 anos."
+   "B": "5 e 3 anos de efetivo exercício.",
+   "C": "2 e 4 anos de efetivo exercício.",
+   "D": "1 e 2 anos de efetivo exercício.",
+   "E": "3 e 10 anos de efetivo exercício."
   },
   "correta": "A",
   "explicacao": "Art. 131. O cancelamento não tem efeito retroativo.",
@@ -945,11 +945,11 @@
   "texto_base_id": null,
   "enunciado": "Pela Lei 8.112/1990, configura inassiduidade habitual:",
   "alternativas": {
-   "A": "a falta por 30 dias interpolados em 6 meses.",
-   "B": "a ausência intencional por mais de 30 dias consecutivos.",
+   "A": "a falta ao serviço, sem causa justificada, por 30 dias, interpoladamente, durante 6 meses.",
+   "B": "a ausência intencional do servidor ao serviço por mais de 30 dias consecutivos.",
    "C": "a falta ao serviço, sem causa justificada, por 60 dias, interpoladamente, durante 12 meses.",
-   "D": "a ausência por mais de 60 dias consecutivos.",
-   "E": "três atrasos no mesmo mês."
+   "D": "a falta ao serviço, sem causa justificada, por mais de 60 dias consecutivos.",
+   "E": "a falta ao serviço, sem causa justificada, por 45 dias, interpoladamente, durante 12 meses."
   },
   "correta": "C",
   "explicacao": "Art. 139. Ausência intencional por mais de 30 dias consecutivos é abandono de cargo (art. 138).",
@@ -991,11 +991,11 @@
   "texto_base_id": null,
   "enunciado": "Pela Lei 8.112/1990, a advertência e a suspensão de até 30 dias são aplicadas:",
   "alternativas": {
-   "A": "exclusivamente pelo Presidente da República.",
+   "A": "exclusivamente pelo Presidente da República, após parecer do órgão de assessoramento jurídico.",
    "B": "pelos chefes de repartição e outras autoridades, na forma dos regimentos ou regulamentos.",
-   "C": "pelo Ministro de Estado, em qualquer caso.",
-   "D": "pela comissão de processo disciplinar.",
-   "E": "pelo Conselho Superior do órgão."
+   "C": "pelo Ministro de Estado a que o servidor estiver vinculado, em qualquer caso.",
+   "D": "pela comissão de processo disciplinar, ao final do relatório conclusivo.",
+   "E": "pelo Conselho Superior do órgão, por maioria absoluta de seus membros."
   },
   "correta": "B",
   "explicacao": "Art. 141, III. Suspensão acima de 30 dias: autoridade imediatamente inferior às do inciso I (II). Demissão: Presidente da República e equivalentes (I).",
@@ -1038,10 +1038,10 @@
   "texto_base_id": null,
   "enunciado": "Sobre a prescrição da ação disciplinar na Lei 8.112/1990, assinale a correta.",
   "alternativas": {
-   "A": "Extinta a punibilidade pela prescrição, nada é registrado nos assentamentos.",
-   "B": "O prazo começa a correr da data do fato, em qualquer caso.",
-   "C": "A instauração do PAD suspende, mas não interrompe, a prescrição.",
-   "D": "Infrações também capituladas como crime prescrevem sempre em 5 anos.",
+   "A": "O prazo começa a correr da data do fato, e a abertura de sindicância apenas suspende a prescrição por 30 dias.",
+   "B": "O prazo começa a correr da data do fato, em qualquer caso, e a instauração do PAD não interfere na prescrição.",
+   "C": "O prazo começa a correr da data em que o fato se tornou conhecido, e a instauração do PAD suspende, mas não interrompe, a prescrição.",
+   "D": "Infrações também capituladas como crime prescrevem sempre em 5 anos, contados da data em que o fato ocorreu.",
    "E": "O prazo começa a correr da data em que o fato se tornou conhecido, e a abertura de sindicância ou a instauração de PAD a interrompe."
   },
   "correta": "E",
@@ -1061,11 +1061,11 @@
   "texto_base_id": null,
   "enunciado": "Da sindicância pode resultar, segundo a Lei 8.112/1990:",
   "alternativas": {
-   "A": "demissão, desde que assegurada ampla defesa.",
+   "A": "arquivamento, advertência ou demissão, desde que assegurada ampla defesa ao servidor.",
    "B": "arquivamento, advertência ou suspensão de até 30 dias, ou instauração de processo disciplinar.",
-   "C": "suspensão de até 90 dias.",
-   "D": "cassação de aposentadoria.",
-   "E": "destituição de cargo em comissão."
+   "C": "arquivamento, advertência ou suspensão de até 90 dias, ou instauração de processo disciplinar.",
+   "D": "advertência, suspensão de até 60 dias ou cassação de aposentadoria ou disponibilidade.",
+   "E": "suspensão de até 30 dias, destituição de cargo em comissão ou instauração de inquérito."
   },
   "correta": "B",
   "explicacao": "Art. 145. Prazo: 30 dias, prorrogável por igual período.",
@@ -1084,11 +1084,11 @@
   "texto_base_id": null,
   "enunciado": "Como medida cautelar, a autoridade instauradora do PAD pode afastar o servidor do exercício do cargo:",
   "alternativas": {
-   "A": "por prazo indeterminado, até o fim do processo.",
-   "B": "por até 30 dias, sem remuneração.",
-   "C": "por até 120 dias, com remuneração, improrrogável.",
+   "A": "por prazo indeterminado, até o fim do processo, com remuneração integral.",
+   "B": "por até 30 dias, sem remuneração, prorrogável por igual prazo.",
+   "C": "por até 120 dias, sem prejuízo da remuneração, improrrogável.",
    "D": "por até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo.",
-   "E": "por até 90 dias, com metade da remuneração."
+   "E": "por até 90 dias, com metade da remuneração, prorrogável uma vez."
   },
   "correta": "D",
   "explicacao": "Art. 147 e parágrafo único.",
@@ -1131,10 +1131,10 @@
   "texto_base_id": null,
   "enunciado": "O prazo para conclusão do processo disciplinar, na Lei 8.112/1990, é de:",
   "alternativas": {
-   "A": "60 dias, improrrogável.",
-   "B": "30 dias, prorrogável por igual prazo.",
-   "C": "120 dias, improrrogável.",
-   "D": "90 dias, prorrogável por 30.",
+   "A": "60 dias, contados da publicação do ato que constituir a comissão, improrrogável.",
+   "B": "30 dias, contados da publicação do ato que constituir a comissão, prorrogável por igual prazo.",
+   "C": "120 dias, contados da ciência do fato pela autoridade, improrrogável.",
+   "D": "90 dias, contados da citação do indiciado, prorrogável por mais 30 dias.",
    "E": "60 dias, contados da publicação do ato que constituir a comissão, prorrogável por igual prazo."
   },
   "correta": "E",
@@ -1155,11 +1155,11 @@
   "texto_base_id": null,
   "enunciado": "No PAD, o prazo para apresentar defesa escrita é de:",
   "alternativas": {
-   "A": "15 dias em qualquer caso.",
-   "B": "5 dias para um indiciado e 10 para dois ou mais.",
+   "A": "15 dias em qualquer caso, contados da citação do indiciado.",
+   "B": "5 dias, havendo um indiciado, e 10 dias comum, havendo dois ou mais.",
    "C": "10 dias, havendo um indiciado, e 20 dias comum, havendo dois ou mais.",
-   "D": "10 dias em qualquer caso.",
-   "E": "20 dias para um indiciado e 30 para dois ou mais."
+   "D": "10 dias em qualquer caso, ainda que haja dois ou mais indiciados.",
+   "E": "20 dias, havendo um indiciado, e 30 dias comum, havendo dois ou mais."
   },
   "correta": "C",
   "explicacao": "Art. 161, §§ 1º e 2º. Prorrogável pelo dobro (§ 3º); citação por edital: 15 dias (art. 163).",
@@ -1178,11 +1178,11 @@
   "texto_base_id": null,
   "enunciado": "A autoridade julgadora proferirá sua decisão no prazo de:",
   "alternativas": {
-   "A": "60 dias.",
-   "B": "10 dias.",
-   "C": "30 dias.",
+   "A": "60 dias, contados do recebimento do processo.",
+   "B": "10 dias, contados do recebimento do processo.",
+   "C": "30 dias, contados da entrega do relatório.",
    "D": "20 dias, contados do recebimento do processo.",
-   "E": "5 dias."
+   "E": "5 dias, contados da entrega do relatório."
   },
   "correta": "D",
   "explicacao": "Art. 167. No rito sumário, o julgamento é em 5 dias (art. 133, § 4º).",
@@ -1202,10 +1202,10 @@
   "texto_base_id": null,
   "enunciado": "No rito sumário para apurar acumulação ilegal, a Lei 8.112/1990 prevê:",
   "alternativas": {
-   "A": "demissão automática, sem defesa.",
-   "B": "comissão de três servidores e prazo de 60 dias.",
-   "C": "defesa em 10 dias e julgamento em 20 dias.",
-   "D": "prazo de 10 dias para opção, prorrogável.",
+   "A": "demissão automática do servidor, sem defesa, e prazo de 30 dias para conclusão, improrrogável.",
+   "B": "comissão de três servidores estáveis e prazo de 60 dias para conclusão, prorrogável por igual prazo.",
+   "C": "defesa escrita em 10 dias e julgamento em 20 dias, sem possibilidade de opção pelo servidor.",
+   "D": "prazo de 10 dias para opção, prorrogável, e conclusão do processo em 90 dias, improrrogável.",
    "E": "prazo de 30 dias para conclusão, prorrogável por até 15 dias, e opção até o último dia do prazo de defesa como boa-fé."
   },
   "correta": "E",
@@ -1225,11 +1225,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre a revisão do processo disciplinar, a Lei 8.112/1990 estabelece que:",
   "alternativas": {
-   "A": "a simples alegação de injustiça basta para a revisão.",
-   "B": "só pode ser pedida em até 5 anos.",
+   "A": "pode ocorrer a qualquer tempo, e a simples alegação de injustiça da penalidade basta para a revisão.",
+   "B": "só pode ser pedida em até 5 anos da decisão, desde que apresentados fatos novos pelo requerente.",
    "C": "pode ocorrer a qualquer tempo, a pedido ou de ofício, com fatos novos, e não pode resultar em agravamento da penalidade.",
-   "D": "o ônus da prova cabe à Administração.",
-   "E": "pode agravar a penalidade, se houver novas provas."
+   "D": "pode ocorrer a pedido ou de ofício, cabendo à Administração o ônus da prova no processo revisional.",
+   "E": "pode ocorrer a qualquer tempo, com fatos novos, e pode agravar a penalidade se surgirem novas provas."
   },
   "correta": "C",
   "explicacao": "Arts. 174, 175, 176 e 182, parágrafo único.",

@@ -110,10 +110,10 @@
   "enunciado": "O princípio segundo o qual documentos de uma mesma origem não devem ser misturados aos de outra origem é o da:",
   "alternativas": {
    "A": "proveniência (respeito aos fundos).",
-   "B": "temporalidade.",
-   "C": "universalidade.",
-   "D": "publicidade.",
-   "E": "indivisibilidade."
+   "B": "temporalidade (prazos de guarda).",
+   "C": "universalidade (acesso amplo).",
+   "D": "publicidade (acesso público).",
+   "E": "indivisibilidade (integridade)."
   },
   "correta": "A",
   "explicacao": "Princípio da proveniência ou respeito aos fundos.",
@@ -133,10 +133,10 @@
   "texto_base_id": null,
   "enunciado": "A estrutura básica de um relatório compreende:",
   "alternativas": {
-   "A": "cabeçalho, vocativo e fecho.",
-   "B": "número, data, origem, destino e assunto.",
-   "C": "campos padronizados para preenchimento e instruções.",
-   "D": "linhas e colunas que permitem cálculos.",
+   "A": "cabeçalho, vocativo, texto e fecho, com assinatura e identificação do signatário.",
+   "B": "número, data, origem, destino e assunto, conforme o registro feito no protocolo, seguidos de despacho da chefia e assinatura do responsável.",
+   "C": "campos padronizados para preenchimento, ordem lógica e instruções de preenchimento.",
+   "D": "linhas e colunas que organizam os dados e permitem cálculos, controle e análise.",
    "E": "introdução (objetivo e período), desenvolvimento (fatos, dados, análise) e conclusão (resultados e recomendações)."
   },
   "correta": "E",
@@ -271,23 +271,23 @@
   "ficha": "A1",
   "bloco": "Específicos",
   "cargo": "301",
-  "assunto": "Protocolo",
+  "assunto": "Planilha",
   "tags": [
    "conceito"
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "O setor que faz o recebimento, o registro, a classificação, a distribuição, o controle da tramitação e a expedição de documentos de um órgão é o:",
+  "enunciado": "Para controlar os documentos recebidos pelo setor de um campus do IFPA, organizando os dados em linhas e colunas e permitindo cálculos e análise, o instrumento mais adequado é a(o):",
   "alternativas": {
-   "A": "arquivo permanente.",
-   "B": "protocolo.",
-   "C": "almoxarifado.",
-   "D": "setor de pessoal.",
-   "E": "arquivo intermediário."
+   "A": "formulário.",
+   "B": "planilha.",
+   "C": "relatório.",
+   "D": "ofício.",
+   "E": "despacho."
   },
   "correta": "B",
-  "explicacao": "O protocolo é a porta de entrada e saída da correspondência do órgão.",
-  "artigo": "Ficha ALEPA 09, item 3",
+  "explicacao": "Planilha organiza dados em linhas e colunas e permite cálculos, controle e análise, como o controle de documentos recebidos. O formulário uniformiza a coleta de dados; o relatório relata fatos para apoiar decisões.",
+  "artigo": "Ficha ALEPA 09, item 2",
   "_n301": true
  },
  {
@@ -319,22 +319,22 @@
   "ficha": "A1",
   "bloco": "Específicos",
   "cargo": "301",
-  "assunto": "Relatório",
+  "assunto": "Documentos e controle",
   "tags": [
-   "conceito"
+   "assertivas"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A estrutura básica de um relatório administrativo compreende:",
+  "enunciado": "Analise as assertivas sobre documentos administrativos e assinale a alternativa correta.\nI. O relatório deve ser escrito em linguagem impessoal e objetiva.\nII. O formulário deve ter campos claros, ordem lógica e instruções de preenchimento.\nIII. O documento oficial pode conter rasuras, desde que rubricadas pelo servidor responsável.\nIV. O controle de envio pode usar guia ou livro de remessa e recibo de quem recebe.",
   "alternativas": {
-   "A": "somente uma tabela de dados.",
-   "B": "cabeçalho, vocativo e fecho, apenas.",
-   "C": "introdução (objetivo e período), desenvolvimento (fatos, dados e análise) e conclusão (resultados e recomendações).",
-   "D": "ementa, preâmbulo e artigos.",
-   "E": "assunto e assinatura, apenas."
+   "A": "Apenas I e II.",
+   "B": "Apenas II e III.",
+   "C": "Apenas I, II e IV.",
+   "D": "Apenas III e IV.",
+   "E": "I, II, III e IV."
   },
   "correta": "C",
-  "explicacao": "Relatório: relato de fatos para informar e apoiar decisões, com linguagem impessoal e objetiva.",
+  "explicacao": "III está errada: o documento oficial deve ser legível e sem rasuras. As demais estão na ficha.",
   "artigo": "Ficha ALEPA 09, item 2",
   "_n301": true
  },
@@ -352,10 +352,10 @@
   "enunciado": "O formulário, como documento administrativo, serve principalmente para:",
   "alternativas": {
    "A": "uniformizar a coleta de dados, agilizar o trabalho e reduzir erros.",
-   "B": "registrar opiniões pessoais do servidor.",
-   "C": "substituir o protocolo.",
-   "D": "comunicar-se com autoridades superiores.",
-   "E": "arquivar documentos permanentes."
+   "B": "registrar opiniões pessoais do servidor sobre os fatos ocorridos no setor.",
+   "C": "substituir o registro no protocolo e a guia de remessa de documentos.",
+   "D": "comunicar-se oficialmente com autoridades de hierarquia superior.",
+   "E": "relatar fatos e atividades, com introdução, desenvolvimento e conclusão."
   },
   "correta": "A",
   "explicacao": "Formulário: documento padronizado com campos claros, ordem lógica e instruções de preenchimento.",
@@ -375,11 +375,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 8.159/1991, a gestão de documentos compreende os procedimentos de produção, tramitação, uso, avaliação e arquivamento:",
   "alternativas": {
-   "A": "apenas de documentos sigilosos.",
-   "B": "apenas na fase permanente.",
-   "C": "somente de documentos digitais.",
+   "A": "apenas dos documentos sigilosos, nas fases corrente e intermediária, visando à sua eliminação.",
+   "B": "apenas na fase permanente, visando à preservação dos documentos de valor histórico.",
+   "C": "somente de documentos digitais, nas fases corrente e intermediária, visando à sua migração.",
    "D": "nas fases corrente e intermediária, visando à eliminação ou ao recolhimento para guarda permanente.",
-   "E": "exclusivamente nos arquivos privados."
+   "E": "exclusivamente nos arquivos privados, visando ao recolhimento para guarda permanente."
   },
   "correta": "D",
   "explicacao": "Gestão de documentos: fases corrente e intermediária.",

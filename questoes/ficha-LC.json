@@ -108,11 +108,11 @@
   "texto_base_id": null,
   "enunciado": "Comparando concessão e permissão de serviço público, é correto afirmar:",
   "alternativas": {
-   "A": "a concessão é formalizada por ato unilateral e dispensa licitação.",
-   "B": "a permissão exige concorrência ou diálogo competitivo.",
-   "C": "a concessão pode ser outorgada a pessoa física.",
+   "A": "a concessão é formalizada por ato unilateral, dispensa licitação e pode ser outorgada a pessoa física.",
+   "B": "a permissão exige concorrência ou diálogo competitivo e só pode ser outorgada a pessoa jurídica.",
+   "C": "a concessão pode ser outorgada a pessoa física e é formalizada por contrato de adesão, precário.",
    "D": "a permissão é formalizada por contrato de adesão, é precária e revogável e pode ser outorgada a pessoa física ou jurídica.",
-   "E": "ambas são precárias e discricionárias, como a autorização."
+   "E": "ambas são precárias e discricionárias, como a autorização, e dispensam a realização de licitação."
   },
   "correta": "D",
   "explicacao": "Concessão: contrato, concorrência ou diálogo competitivo, PJ ou consórcio, prazo determinado. Permissão: contrato de adesão, qualquer modalidade cabível, PF ou PJ, precária e revogável. Autorização: ato unilateral, sem licitação.",
@@ -231,11 +231,11 @@
   "texto_base_id": null,
   "enunciado": "Para o Decreto 10.024/2019, bens e serviços comuns são aqueles cujos padrões de desempenho e qualidade:",
   "alternativas": {
-   "A": "só podem ser fornecidos por um único fornecedor.",
-   "B": "exigem alta complexidade técnica.",
+   "A": "só podem ser fornecidos por um único fornecedor, por meio de especificações exclusivas.",
+   "B": "exigem alta complexidade técnica e não podem ser definidos por especificações usuais.",
    "C": "podem ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.",
-   "D": "custam menos que determinado valor.",
-   "E": "dependem de notória especialização."
+   "D": "custam menos que determinado valor fixado em regulamento, independentemente das especificações.",
+   "E": "dependem de notória especialização do fornecedor, comprovada por atestados técnicos."
   },
   "correta": "C",
   "explicacao": "Alta heterogeneidade ou complexidade técnica caracteriza bens e serviços especiais.",
@@ -280,10 +280,10 @@
   "enunciado": "Sobre a impugnação do edital no pregão eletrônico (Decreto 10.024/2019), é correto afirmar:",
   "alternativas": {
    "A": "qualquer pessoa pode impugnar até 3 dias úteis antes da sessão, e a impugnação não tem efeito suspensivo, como regra.",
-   "B": "só licitantes cadastrados podem impugnar.",
-   "C": "a impugnação sempre suspende o certame.",
-   "D": "o prazo é de 8 dias úteis antes da sessão.",
-   "E": "o pregoeiro tem 10 dias úteis para decidir."
+   "B": "só licitantes cadastrados no sistema podem impugnar, até 3 dias úteis antes da sessão.",
+   "C": "qualquer pessoa pode impugnar, e a impugnação sempre suspende o certame até a decisão.",
+   "D": "qualquer pessoa pode impugnar até 8 dias úteis antes da data fixada para a sessão pública, e a impugnação suspende o certame até a decisão.",
+   "E": "só licitantes podem impugnar, e o pregoeiro tem 10 dias úteis para decidir a impugnação."
   },
   "correta": "A",
   "explicacao": "Art. 24 e §§: decisão em 2 dias úteis; efeito suspensivo só excepcional e motivado.",
@@ -303,11 +303,11 @@
   "texto_base_id": null,
   "enunciado": "No modo de disputa aberto do pregão eletrônico, a etapa de lances dura:",
   "alternativas": {
-   "A": "15 minutos, seguidos de período aleatório de até 10 minutos.",
+   "A": "15 minutos, seguidos de período aleatório de até 10 minutos, sem prorrogação.",
    "B": "10 minutos, com prorrogação automática de 2 minutos se houver lance nos 2 minutos finais.",
-   "C": "5 minutos improrrogáveis.",
-   "D": "30 minutos, com prorrogação de 5 minutos.",
-   "E": "o tempo que o pregoeiro quiser, sem regra."
+   "C": "5 minutos, improrrogáveis, seguidos do encerramento automático da etapa.",
+   "D": "30 minutos, com prorrogação automática de 5 minutos a cada novo lance.",
+   "E": "o tempo definido pelo pregoeiro na sessão, sem prorrogação automática."
   },
   "correta": "B",
   "explicacao": "15 minutos + aleatório de até 10 é o modo aberto e fechado (art. 33).",
@@ -351,11 +351,11 @@
   "texto_base_id": null,
   "enunciado": "Encerrada a habilitação de um pregão do IFPA, uma empresa não manifestou na sessão a intenção de recorrer e dias depois enviou recurso. Pelo Decreto 10.024/2019:",
   "alternativas": {
-   "A": "o recurso deve ser aceito, pois o prazo é de 30 dias.",
+   "A": "o recurso deve ser aceito, pois o prazo para a interposição é de 30 dias, contados da habilitação.",
    "B": "houve decadência do direito de recorrer, pois a intenção deve ser manifestada imediata e motivadamente na sessão.",
-   "C": "o pregoeiro deve anular a licitação.",
-   "D": "o recurso tem efeito suspensivo automático.",
-   "E": "a empresa pode recorrer a qualquer tempo antes da homologação."
+   "C": "o pregoeiro deve anular a licitação, pois o recurso apresentado tardiamente revela vício no certame.",
+   "D": "o recurso deve ser conhecido e tem efeito suspensivo automático até a decisão da autoridade.",
+   "E": "a empresa pode recorrer a qualquer tempo antes da homologação, independentemente de manifestação."
   },
   "correta": "B",
   "explicacao": "Art. 44: intenção imediata; razões em 3 dias e contrarrazões em 3 dias; sem manifestação, decadência (§3º).",
@@ -375,10 +375,10 @@
   "texto_base_id": null,
   "enunciado": "No pregão eletrônico pelo critério de menor preço, o valor estimado da contratação:",
   "alternativas": {
-   "A": "é público desde o planejamento.",
-   "B": "deve sempre constar do aviso do edital.",
-   "C": "nunca é divulgado.",
-   "D": "é definido pelos licitantes.",
+   "A": "é público desde o planejamento e deve constar obrigatoriamente do aviso do edital.",
+   "B": "deve sempre constar do aviso do edital, sendo público desde o planejamento, e só pode ser alterado após a sessão pública.",
+   "C": "nunca é divulgado, nem mesmo após o encerramento do envio de lances.",
+   "D": "é definido pelos licitantes durante a etapa de lances, a partir da menor proposta.",
    "E": "tem caráter sigiloso, salvo se constar do edital, tornando-se público após o encerramento do envio de lances."
   },
   "correta": "E",

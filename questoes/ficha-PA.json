@@ -12,11 +12,11 @@
   "texto_base_id": null,
   "enunciado": "A Lei 9.784/1999 aplica-se:",
   "alternativas": {
-   "A": "a todos os Estados e Municípios, obrigatoriamente.",
-   "B": "somente à Administração direta do Poder Executivo federal.",
+   "A": "a todos os Estados e Municípios, obrigatoriamente, e aos Poderes Legislativo e Judiciário da União, inclusive em sua função típica.",
+   "B": "somente à Administração direta do Poder Executivo federal, excluídas as autarquias, fundações e os demais Poderes da União.",
    "C": "à Administração federal direta e indireta e também aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa.",
-   "D": "apenas às autarquias e fundações federais.",
-   "E": "ao Poder Judiciário em sua função jurisdicional."
+   "D": "apenas às autarquias e fundações federais, excluídos os órgãos da Administração direta e os Poderes Legislativo e Judiciário.",
+   "E": "à Administração federal direta e indireta e ao Poder Judiciário em sua função jurisdicional, excluído o Poder Legislativo."
   },
   "correta": "C",
   "explicacao": "Art. 1º, caput e § 1º.",
@@ -59,10 +59,10 @@
   "texto_base_id": null,
   "enunciado": "NÃO está entre os princípios expressos no art. 2º da Lei 9.784/1999:",
   "alternativas": {
-   "A": "interesse público.",
-   "B": "razoabilidade.",
-   "C": "segurança jurídica.",
-   "D": "motivação.",
+   "A": "interesse público, que orienta o atendimento a fins de interesse geral.",
+   "B": "razoabilidade, que veda medidas superiores às estritamente necessárias.",
+   "C": "segurança jurídica, que veda a aplicação retroativa de nova interpretação.",
+   "D": "motivação, com indicação dos pressupostos de fato e de direito da decisão.",
    "E": "publicidade irrestrita, sem ressalva de sigilo."
   },
   "correta": "E",
@@ -83,10 +83,10 @@
   "enunciado": "É direito do administrado, segundo a Lei 9.784/1999:",
   "alternativas": {
    "A": "fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação por força de lei.",
-   "B": "ser obrigatoriamente representado por advogado.",
-   "C": "não prestar informações solicitadas.",
-   "D": "ter vista dos autos apenas após a decisão final.",
-   "E": "dispensar a apresentação de documentos em qualquer caso."
+   "B": "ser obrigatoriamente representado por advogado em todos os atos do processo administrativo.",
+   "C": "deixar de prestar as informações que lhe forem solicitadas, sem qualquer consequência.",
+   "D": "ter vista dos autos e obter cópias de documentos apenas após a decisão final.",
+   "E": "dispensar a apresentação de documentos e expor os fatos sem compromisso com a verdade."
   },
   "correta": "A",
   "explicacao": "Art. 3º, IV. Prestar informações é dever (art. 4º, IV); vista dos autos é direito durante o processo (art. 3º, II).",
@@ -105,11 +105,11 @@
   "texto_base_id": null,
   "enunciado": "São capazes, para fins de processo administrativo na Lei 9.784/1999, os maiores de:",
   "alternativas": {
-   "A": "14 anos, assistidos.",
-   "B": "16 anos.",
-   "C": "21 anos.",
+   "A": "14 anos, desde que assistidos por seus representantes legais.",
+   "B": "16 anos, ressalvada previsão especial em ato normativo próprio.",
+   "C": "21 anos, ressalvada previsão especial em ato normativo próprio.",
    "D": "18 anos, ressalvada previsão especial em ato normativo próprio.",
-   "E": "18 anos, sem exceção."
+   "E": "18 anos, sem qualquer exceção prevista em ato normativo próprio."
   },
   "correta": "D",
   "explicacao": "Art. 10.",
@@ -129,11 +129,11 @@
   "texto_base_id": null,
   "enunciado": "De acordo com a Lei 9.784/1999, NÃO podem ser objeto de delegação:",
   "alternativas": {
-   "A": "a decisão em primeira instância de qualquer matéria.",
-   "B": "a instrução de processos e a emissão de pareceres.",
+   "A": "a decisão em primeira instância de qualquer matéria, a instrução de processos e a emissão de pareceres técnicos.",
+   "B": "a instrução de processos, a emissão de pareceres e a intimação dos interessados, por serem atos de mero expediente.",
    "C": "a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva.",
-   "D": "a intimação dos interessados.",
-   "E": "a realização de audiência pública."
+   "D": "a intimação dos interessados, a realização de audiência pública e a edição de atos de caráter normativo.",
+   "E": "a realização de audiência pública, a decisão de recursos administrativos e a emissão de pareceres jurídicos."
   },
   "correta": "C",
   "explicacao": "Art. 13, I a III.",
@@ -152,10 +152,10 @@
   "texto_base_id": null,
   "enunciado": "A avocação, na Lei 9.784/1999, é:",
   "alternativas": {
-   "A": "o mesmo que delegação.",
-   "B": "sempre proibida.",
-   "C": "permitida de forma permanente, sem justificativa.",
-   "D": "a transferência de competência a órgão superior por lei.",
+   "A": "o mesmo que delegação, permitida em caráter permanente para transferir competência a órgão inferior.",
+   "B": "sempre proibida, pois a competência é irrenunciável e só pode ser transferida por lei específica.",
+   "C": "permitida de forma permanente, sem necessidade de justificativa, de competência de órgão de mesma hierarquia ou de hierarquia superior, por ato discricionário.",
+   "D": "a transferência definitiva de competência a órgão hierarquicamente superior, mediante lei ou decreto.",
    "E": "permitida em caráter excepcional e por motivos relevantes devidamente justificados, temporariamente, de competência de órgão hierarquicamente inferior."
   },
   "correta": "E",
@@ -223,11 +223,11 @@
   "texto_base_id": null,
   "enunciado": "Inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo devem ser praticados, segundo a Lei 9.784/1999, no prazo de:",
   "alternativas": {
-   "A": "30 dias.",
-   "B": "10 dias, improrrogáveis.",
-   "C": "15 dias, prorrogáveis por igual período.",
+   "A": "30 dias, salvo motivo de força maior, podendo ser dilatado até o dobro mediante comprovada justificação.",
+   "B": "10 dias, improrrogáveis, contados da ciência do fato pela autoridade responsável pelo processo.",
+   "C": "15 dias, salvo motivo de força maior, podendo ser prorrogado por igual período mediante justificação.",
    "D": "5 dias, salvo motivo de força maior, podendo ser dilatado até o dobro mediante comprovada justificação.",
-   "E": "3 dias úteis."
+   "E": "3 dias úteis, salvo motivo de força maior, podendo ser dilatado até o triplo mediante justificação."
   },
   "correta": "D",
   "explicacao": "Art. 24 e parágrafo único.",
@@ -269,10 +269,10 @@
   "texto_base_id": null,
   "enunciado": "Sobre a intimação no processo administrativo federal, assinale a correta.",
   "alternativas": {
-   "A": "A intimação só pode ser feita por via postal.",
-   "B": "O desatendimento importa confissão ficta.",
-   "C": "A intimação irregular é sempre válida.",
-   "D": "Interessados desconhecidos não precisam ser intimados.",
+   "A": "A intimação só pode ser feita por via postal com aviso de recebimento, vedada a ciência no processo.",
+   "B": "O desatendimento da intimação importa reconhecimento da verdade dos fatos, mas não renúncia a direito.",
+   "C": "A intimação feita sem observância das prescrições legais é válida, ainda que o interessado não compareça.",
+   "D": "Os interessados desconhecidos ou com domicílio indefinido não precisam ser intimados no processo.",
    "E": "O desatendimento da intimação não importa reconhecimento da verdade dos fatos nem renúncia a direito."
   },
   "correta": "E",
@@ -294,10 +294,10 @@
   "enunciado": "O parecer de órgão consultivo, quando obrigatório, deve ser emitido no prazo máximo de:",
   "alternativas": {
    "A": "15 dias, salvo norma especial ou comprovada necessidade de maior prazo.",
-   "B": "5 dias.",
-   "C": "10 dias.",
-   "D": "30 dias.",
-   "E": "60 dias."
+   "B": "5 dias, salvo norma especial ou comprovada necessidade de maior prazo.",
+   "C": "10 dias, salvo norma especial ou comprovada necessidade de maior prazo.",
+   "D": "30 dias, salvo norma especial ou comprovada necessidade de maior prazo.",
+   "E": "60 dias, improrrogáveis, contados do recebimento do processo."
   },
   "correta": "A",
   "explicacao": "Art. 42. Se vinculante e não emitido, o processo para; se não vinculante, pode prosseguir.",
@@ -316,11 +316,11 @@
   "texto_base_id": null,
   "enunciado": "Encerrada a instrução, o interessado tem direito de manifestar-se no prazo máximo de:",
   "alternativas": {
-   "A": "30 dias.",
-   "B": "5 dias.",
-   "C": "15 dias.",
+   "A": "30 dias, salvo se outro prazo for legalmente fixado.",
+   "B": "5 dias, salvo se outro prazo for legalmente fixado.",
+   "C": "15 dias, salvo se outro prazo for legalmente fixado.",
    "D": "10 dias, salvo se outro prazo for legalmente fixado.",
-   "E": "3 dias úteis."
+   "E": "3 dias úteis, improrrogáveis, em qualquer caso."
   },
   "correta": "D",
   "explicacao": "Art. 44.",
@@ -340,11 +340,11 @@
   "texto_base_id": null,
   "enunciado": "Concluída a instrução, a Administração tem o prazo de até:",
   "alternativas": {
-   "A": "10 dias.",
-   "B": "60 dias, improrrogáveis.",
+   "A": "10 dias para decidir, salvo prorrogação por igual período expressamente motivada.",
+   "B": "60 dias para decidir, improrrogáveis, contados do encerramento da instrução.",
    "C": "30 dias para decidir, salvo prorrogação por igual período expressamente motivada.",
-   "D": "15 dias, prorrogáveis por mais 15.",
-   "E": "5 dias."
+   "D": "15 dias para decidir, prorrogáveis por mais 15 dias, independentemente de motivação.",
+   "E": "5 dias para decidir, salvo prorrogação por igual período expressamente motivada."
   },
   "correta": "C",
   "explicacao": "Art. 49.",
@@ -387,11 +387,11 @@
   "texto_base_id": null,
   "enunciado": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em:",
   "alternativas": {
-   "A": "5 anos, inclusive havendo má-fé.",
-   "B": "2 anos, contados da ciência.",
-   "C": "10 anos, em qualquer caso.",
+   "A": "5 anos, contados da data em que foram praticados, inclusive havendo comprovada má-fé.",
+   "B": "2 anos, contados da ciência do vício pela Administração, salvo comprovada má-fé.",
+   "C": "10 anos, contados da data em que foram praticados, em qualquer caso.",
    "D": "5 anos, contados da data em que foram praticados, salvo comprovada má-fé.",
-   "E": "120 dias."
+   "E": "120 dias, contados da publicação do ato, salvo comprovada má-fé."
   },
   "correta": "D",
   "explicacao": "Art. 54. Efeitos patrimoniais contínuos: conta-se do primeiro pagamento (§ 1º).",
@@ -410,11 +410,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 9.784/1999, a Administração:",
   "alternativas": {
-   "A": "não pode anular os próprios atos, só o Judiciário.",
-   "B": "pode anular atos por conveniência e deve revogar atos ilegais.",
+   "A": "não pode anular os próprios atos eivados de vício de legalidade, competência exclusiva do Poder Judiciário, mas pode revogá-los por conveniência ou oportunidade, ainda que haja direitos adquiridos.",
+   "B": "pode anular seus atos por conveniência ou oportunidade e deve revogar os atos eivados de vício de legalidade.",
    "C": "deve anular seus próprios atos quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.",
-   "D": "deve revogar todo ato com vício de legalidade.",
-   "E": "pode convalidar qualquer ato, mesmo com prejuízo a terceiros."
+   "D": "deve revogar todo ato com vício de legalidade e pode anulá-lo por motivo de conveniência, ainda que haja direito adquirido.",
+   "E": "pode convalidar qualquer ato com defeito, ainda que acarrete lesão ao interesse público ou prejuízo a terceiros."
   },
   "correta": "C",
   "explicacao": "Art. 53. Convalidação só sem lesão ao interesse público nem prejuízo a terceiros (art. 55).",
@@ -434,11 +434,11 @@
   "texto_base_id": null,
   "enunciado": "Salvo disposição legal específica, o prazo para interposição de recurso administrativo na Lei 9.784/1999 é de:",
   "alternativas": {
-   "A": "30 dias.",
+   "A": "30 dias, contado a partir da ciência ou divulgação oficial da decisão recorrida.",
    "B": "10 dias, contado a partir da ciência ou divulgação oficial da decisão recorrida.",
-   "C": "15 dias.",
-   "D": "5 dias úteis.",
-   "E": "20 dias."
+   "C": "15 dias, contado a partir da ciência ou divulgação oficial da decisão recorrida.",
+   "D": "5 dias úteis, contado a partir da publicação da decisão recorrida.",
+   "E": "20 dias, contado a partir da ciência ou divulgação oficial da decisão recorrida."
   },
   "correta": "B",
   "explicacao": "Art. 59. Atenção: na Lei 8.112 o recurso do servidor é em 30 dias (art. 108).",
@@ -481,10 +481,10 @@
   "enunciado": "O recurso administrativo NÃO será conhecido quando interposto, EXCETO:",
   "alternativas": {
    "A": "por quem tenha direitos indiretamente afetados pela decisão.",
-   "B": "fora do prazo.",
-   "C": "perante órgão incompetente.",
-   "D": "por quem não seja legitimado.",
-   "E": "após exaurida a esfera administrativa."
+   "B": "fora do prazo estabelecido em lei para a interposição.",
+   "C": "perante órgão incompetente para apreciar a matéria.",
+   "D": "por quem não seja legitimado para recorrer da decisão.",
+   "E": "após exaurida a esfera administrativa do processo."
   },
   "correta": "A",
   "explicacao": "Quem tem direitos indiretamente afetados é legitimado (art. 58, II). As demais são hipóteses de não conhecimento (art. 63).",
@@ -505,7 +505,7 @@
   "alternativas": {
    "A": "o processo vá ao Judiciário.",
    "B": "o recurso seja automaticamente arquivado.",
-   "C": "a autoridade fique proibida de modificar a decisão.",
+   "C": "a autoridade fique proibida de modificar a decisão recorrida em prejuízo do recorrente.",
    "D": "o gravame seja aplicado sem aviso prévio.",
    "E": "ele seja cientificado para que formule alegações antes da decisão."
   },
@@ -526,11 +526,11 @@
   "texto_base_id": null,
   "enunciado": "Na contagem dos prazos da Lei 9.784/1999:",
   "alternativas": {
-   "A": "os prazos se suspendem nos feriados.",
-   "B": "inclui-se o dia do começo e exclui-se o do vencimento.",
-   "C": "contam-se apenas os dias úteis.",
+   "A": "inclui-se o dia do começo e o do vencimento, e os prazos em dias se suspendem nos feriados.",
+   "B": "inclui-se o dia do começo e exclui-se o do vencimento, e os prazos em dias contam-se de modo contínuo.",
+   "C": "exclui-se o dia do começo e inclui-se o do vencimento, e os prazos contam-se apenas em dias úteis.",
    "D": "exclui-se o dia do começo e inclui-se o do vencimento, e os prazos em dias contam-se de modo contínuo.",
-   "E": "os prazos em meses contam-se sempre como 30 dias."
+   "E": "exclui-se o dia do começo e o do vencimento, e os prazos em meses contam-se sempre como 30 dias."
   },
   "correta": "D",
   "explicacao": "Art. 66, caput e § 2º.",
@@ -549,11 +549,11 @@
   "texto_base_id": null,
   "enunciado": "Têm prioridade na tramitação dos processos administrativos, segundo a Lei 9.784/1999:",
   "alternativas": {
-   "A": "servidores públicos.",
-   "B": "apenas pessoas com mais de 65 anos.",
+   "A": "servidores públicos federais, gestantes, lactantes e pessoas com idade igual ou superior a 65 anos, mediante requerimento.",
+   "B": "apenas pessoas com idade superior a 65 anos, excluídas as pessoas com deficiência.",
    "C": "pessoa com idade igual ou superior a 60 anos, pessoa com deficiência e portador de doença grave listada na lei.",
-   "D": "gestantes e lactantes, exclusivamente.",
-   "E": "quem pagar taxa de urgência."
+   "D": "gestantes e lactantes, exclusivamente, e quem comprovar urgência por meio de laudo.",
+   "E": "quem pagar taxa de urgência e pessoa com idade igual ou superior a 70 anos."
   },
   "correta": "C",
   "explicacao": "Art. 69-A. O interessado deve requerer e provar a condição.",

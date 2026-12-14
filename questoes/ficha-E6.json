@@ -36,10 +36,10 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 10.048/2000, os doadores de sangue:",
   "alternativas": {
-   "A": "só têm prioridade em hospitais públicos.",
-   "B": "têm prioridade sobre todos os demais beneficiários.",
-   "C": "não têm direito a atendimento prioritário.",
-   "D": "são atendidos com comprovante válido por 60 dias.",
+   "A": "têm prioridade apenas em hospitais e hemocentros públicos, com comprovante válido por 120 dias.",
+   "B": "têm prioridade sobre todos os demais beneficiários, mediante comprovante de doação recente.",
+   "C": "não têm direito a atendimento prioritário, por não estarem na lista original da lei.",
+   "D": "são atendidos antes dos idosos, com comprovante de doação válido por 60 dias.",
    "E": "são atendidos após os demais beneficiários, com comprovante de doação válido por 120 dias."
   },
   "correta": "E",
@@ -59,11 +59,11 @@
   "texto_base_id": null,
   "enunciado": "Na secretaria do campus não há guichê específico para atendimento prioritário. Chega uma gestante enquanto o servidor atende um aluno. Pela Lei 10.048/2000 e pelo Decreto 5.296/2004, a gestante deve ser atendida:",
   "alternativas": {
-   "A": "na ordem normal da fila, pois não há guichê específico.",
-   "B": "interrompendo-se o atendimento em andamento.",
+   "A": "na ordem normal da fila, pois a prioridade depende da existência de guichê específico.",
+   "B": "interrompendo-se o atendimento em andamento, por se tratar de prioridade absoluta.",
    "C": "imediatamente após o atendimento em andamento, antes de qualquer outra pessoa.",
-   "D": "somente se houver senha preferencial impressa.",
-   "E": "após todos os idosos presentes na fila comum."
+   "D": "somente se houver senha preferencial impressa, emitida pelo sistema de atendimento.",
+   "E": "após todos os idosos presentes na fila comum, que têm preferência sobre as gestantes."
   },
   "correta": "C",
   "explicacao": "Sem posto específico, o beneficiário é atendido logo após o atendimento em andamento, antes de qualquer outra pessoa.",
@@ -83,7 +83,7 @@
   "texto_base_id": null,
   "enunciado": "Pela Lei 10.048/2000, a concessionária de serviço público que mantiver veículo sem as condições de acessibilidade e de assentos reservados fica sujeita a multa de:",
   "alternativas": {
-   "A": "R$ 2.500,00 fixos, sem agravamento na reincidência.",
+   "A": "R$ 2.500,00 fixos por veículo, sem agravamento na reincidência, além da cassação da concessão.",
    "B": "R$ 1.000,00 a R$ 5.000,00 por veículo.",
    "C": "R$ 500,00 por dia de atraso.",
    "D": "R$ 500,00 a R$ 2.500,00 por veículo, elevada ao dobro na reincidência.",
@@ -107,11 +107,11 @@
   "texto_base_id": null,
   "enunciado": "A Lei 10.098/2000 classifica as barreiras em:",
   "alternativas": {
-   "A": "físicas, morais, econômicas e sociais.",
+   "A": "físicas, atitudinais, econômicas e sociais, conforme o ambiente em que ocorrem.",
    "B": "urbanísticas, arquitetônicas, nos transportes e nas comunicações e na informação.",
-   "C": "naturais, artificiais e tecnológicas.",
-   "D": "internas e externas.",
-   "E": "permanentes e temporárias."
+   "C": "naturais, artificiais e tecnológicas, conforme a origem do obstáculo à pessoa.",
+   "D": "internas e externas, conforme estejam dentro ou fora das edificações.",
+   "E": "permanentes e temporárias, conforme a duração do obstáculo à circulação."
   },
   "correta": "B",
   "explicacao": "Art. 2º, II, alíneas a a d.",
@@ -153,7 +153,7 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 10.098/2000, considera-se pessoa com mobilidade reduzida aquela que tem dificuldade de movimentação, permanente ou temporária, incluindo:",
   "alternativas": {
-   "A": "apenas pessoas com deficiência física permanente.",
+   "A": "apenas pessoas com deficiência física permanente, excluídos idosos, gestantes e obesos.",
    "B": "idoso, gestante, lactante, pessoa com criança de colo e obeso.",
    "C": "somente idosos acima de 80 anos.",
    "D": "pessoas com deficiência visual ou auditiva.",
@@ -224,7 +224,7 @@
   "enunciado": "Nos estacionamentos de uso público, a Lei 10.098/2000 e o Decreto 5.296/2004 reservam, para veículos que transportem pessoas com deficiência:",
   "alternativas": {
    "A": "10% das vagas.",
-   "B": "5% das vagas, com no mínimo duas.",
+   "B": "5% do total de vagas, com no mínimo duas vagas sinalizadas.",
    "C": "2% do total de vagas, com no mínimo uma vaga.",
    "D": "1% das vagas, sem mínimo.",
    "E": "uma vaga a cada 50."
@@ -270,11 +270,11 @@
   "texto_base_id": null,
   "enunciado": "Na construção, ampliação ou reforma de edifícios públicos ou privados de uso coletivo, a Lei 10.098/2000 exige, entre os requisitos mínimos de acessibilidade:",
   "alternativas": {
-   "A": "pelo menos um acesso ao interior livre de barreiras e pelo menos um itinerário que comunique horizontal e verticalmente as dependências.",
-   "B": "elevador em todas as edificações, inclusive térreas.",
-   "C": "todas as entradas livres de barreiras.",
-   "D": "dois banheiros acessíveis por pavimento.",
-   "E": "rampas em todas as salas, independentemente do projeto."
+   "A": "pelo menos um acesso ao interior livre de barreiras e um itinerário que comunique horizontal e verticalmente as dependências.",
+   "B": "elevador em todas as edificações, inclusive térreas, e rampas em todas as entradas do prédio, dispensado o itinerário acessível entre as dependências internas.",
+   "C": "todas as entradas e saídas livres de barreiras e banheiros acessíveis em todas as salas.",
+   "D": "dois banheiros acessíveis por pavimento e um elevador para cada cinquenta usuários.",
+   "E": "rampas em todas as salas, independentemente do projeto arquitetônico aprovado."
   },
   "correta": "A",
   "explicacao": "Art. 11, parágrafo único, II e III: pelo menos um acesso e pelo menos um itinerário acessíveis.",
@@ -293,11 +293,11 @@
   "texto_base_id": null,
   "enunciado": "Para eliminar barreiras na comunicação, a Lei 10.098/2000 determina que o Poder Público:",
   "alternativas": {
-   "A": "exija que pessoas surdas levem intérprete próprio.",
-   "B": "proíba o uso de Libras em repartições públicas.",
+   "A": "exija que as pessoas surdas compareçam às repartições acompanhadas de intérprete próprio.",
+   "B": "restrinja o uso da Libras às escolas especiais e aos serviços de saúde especializados.",
    "C": "implemente a formação de profissionais intérpretes de escrita em braile, de Libras e de guias-intérpretes.",
-   "D": "ofereça Libras apenas em escolas especiais.",
-   "E": "substitua a Libras por legendas em todos os casos."
+   "D": "ofereça a Libras apenas nas escolas especiais, mediante convênio com entidades de surdos.",
+   "E": "substitua a Libras por legendas escritas em todos os serviços de atendimento ao público."
   },
   "correta": "C",
   "explicacao": "Art. 18.",
@@ -316,11 +316,11 @@
   "texto_base_id": null,
   "enunciado": "Pelo Decreto 5.296/2004, considera-se deficiência auditiva a perda bilateral, parcial ou total, de:",
   "alternativas": {
-   "A": "20 decibéis ou mais, em qualquer frequência.",
+   "A": "20 decibéis ou mais, aferida por audiograma em qualquer frequência, em um ou nos dois ouvidos.",
    "B": "41 decibéis ou mais, aferida por audiograma nas frequências de 500Hz, 1.000Hz, 2.000Hz e 3.000Hz.",
-   "C": "60 decibéis ou mais, apenas no melhor ouvido.",
-   "D": "41 decibéis ou mais, unilateral.",
-   "E": "30 decibéis, aferida por exame clínico."
+   "C": "60 decibéis ou mais, aferida por audiograma apenas no melhor ouvido, com aparelho auditivo.",
+   "D": "41 decibéis ou mais, unilateral, aferida por audiograma nas frequências de 500Hz a 3.000Hz.",
+   "E": "30 decibéis ou mais, aferida por exame clínico, dispensado o audiograma."
   },
   "correta": "B",
   "explicacao": "Art. 5º, § 1º, I, b.",
@@ -387,11 +387,11 @@
   "texto_base_id": null,
   "enunciado": "O IFPA pede autorização para abrir um novo curso em um campus. Pelo art. 24 do Decreto 5.296/2004, o estabelecimento deve comprovar, entre outros pontos:",
   "alternativas": {
-   "A": "que não há alunos com deficiência matriculados.",
-   "B": "apenas a existência de rampa na entrada principal.",
-   "C": "acessibilidade arquitetônica, urbanística e na comunicação, ajudas técnicas para quem tem deficiência ou mobilidade reduzida e normas internas contra discriminação, com sanções.",
-   "D": "convênio com escola especial da região.",
-   "E": "laudo de todos os alunos com deficiência."
+   "A": "que não há alunos com deficiência matriculados no campus, o que dispensa adaptações imediatas.",
+   "B": "apenas a existência de rampa na entrada principal e de vaga reservada no estacionamento, ficando as demais adaptações e as normas internas para o curso seguinte.",
+   "C": "acessibilidade arquitetônica, urbanística e na comunicação, ajudas técnicas e normas internas contra discriminação, com sanções.",
+   "D": "convênio com escola especial da região para o atendimento dos estudantes com deficiência.",
+   "E": "laudo de todos os alunos com deficiência e plano de transferência para instituição especializada."
   },
   "correta": "C",
   "explicacao": "Art. 24, § 1º, I a III.",
@@ -435,9 +435,9 @@
   "alternativas": {
    "A": "divulgação, em lugar visível, do direito de atendimento prioritário.",
    "B": "assentos de uso preferencial sinalizados.",
-   "C": "serviços de atendimento para pessoas com deficiência auditiva prestados por intérpretes de Libras.",
+   "C": "serviços de atendimento a pessoas com deficiência auditiva prestados por intérpretes de Libras.",
    "D": "admissão de entrada e permanência de cão-guia.",
-   "E": "dispensa de documentos de identificação para o atendimento."
+   "E": "dispensa de documentos de identificação para a realização do atendimento."
   },
   "correta": "E",
   "explicacao": "Os itens do art. 6º, § 1º incluem assentos, Libras, cão-guia, divulgação do direito, entre outros. Dispensa de documentos não está.",
@@ -457,10 +457,10 @@
   "enunciado": "Em auditório com lotação de até 1.000 lugares, o Decreto 5.296/2004 exige:",
   "alternativas": {
    "A": "2% de espaços para cadeira de rodas e 2% de assentos para pessoas com deficiência ou mobilidade reduzida, com no mínimo um de cada.",
-   "B": "1% de espaços para cadeira de rodas, sem mínimo.",
-   "C": "20 espaços para cadeira de rodas, fixos.",
-   "D": "5% de assentos reservados para obesos.",
-   "E": "10% de espaços para cadeira de rodas."
+   "B": "1% de espaços para cadeira de rodas e 1% de assentos para pessoas com mobilidade reduzida, sem mínimo garantido.",
+   "C": "20 espaços fixos para cadeira de rodas, independentemente da lotação, e assentos reservados conforme a procura.",
+   "D": "5% de assentos reservados para pessoas obesas e 2% de espaços para cadeira de rodas, com no mínimo um.",
+   "E": "10% de espaços para cadeira de rodas, sem reserva de assentos para pessoas com mobilidade reduzida."
   },
   "correta": "A",
   "explicacao": "Art. 23, § 1º, I. Acima de 1.000: 20 espaços mais 1% do que exceder.",
@@ -479,11 +479,11 @@
   "texto_base_id": null,
   "enunciado": "Pela Lei 10.048/2000, os acompanhantes ou atendentes pessoais das pessoas com prioridade de atendimento:",
   "alternativas": {
-   "A": "são atendidos após todos os demais usuários.",
-   "B": "não têm qualquer direito de atendimento junto ao titular.",
-   "C": "têm prioridade própria, mesmo desacompanhados.",
+   "A": "são atendidos após todos os demais usuários, pois a prioridade é pessoal.",
+   "B": "não têm qualquer direito de atendimento junto ao titular da prioridade.",
+   "C": "têm prioridade própria, mesmo quando comparecem desacompanhados do titular.",
    "D": "serão atendidos junto e acessoriamente aos titulares da prioridade.",
-   "E": "devem apresentar laudo médico próprio."
+   "E": "devem apresentar laudo médico próprio para serem atendidos com prioridade."
   },
   "correta": "D",
   "explicacao": "Art. 1º, § 1º.",
@@ -505,9 +505,9 @@
   "alternativas": {
    "A": "serão elevadas ao dobro.",
    "B": "serão reduzidas à metade.",
-   "C": "serão convertidas em advertência.",
-   "D": "serão triplicadas.",
-   "E": "ficarão suspensas."
+   "C": "serão convertidas em multa diária.",
+   "D": "serão elevadas ao triplo.",
+   "E": "ficarão suspensas por um ano."
   },
   "correta": "A",
   "explicacao": "Art. 6º, parágrafo único.",
@@ -527,11 +527,11 @@
   "texto_base_id": null,
   "enunciado": "A Lei 10.098/2000 considera pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que:",
   "alternativas": {
-   "A": "é sempre temporário.",
-   "B": "impede, por si só, qualquer participação social.",
-   "C": "em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições.",
-   "D": "decorre apenas de doença congênita.",
-   "E": "dispensa qualquer relação com o ambiente."
+   "A": "é sempre temporário e, por si só, impede a participação da pessoa na vida social.",
+   "B": "impede, por si só, qualquer participação social, independentemente do ambiente.",
+   "C": "em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade.",
+   "D": "decorre apenas de doença congênita, comprovada por laudo médico e avaliação social.",
+   "E": "dispensa qualquer relação com o ambiente, sendo definido apenas pelo diagnóstico clínico."
   },
   "correta": "C",
   "explicacao": "Art. 2º, III.",
@@ -551,11 +551,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 10.098/2000, produtos, equipamentos, dispositivos, recursos, metodologias, estratégias, práticas e serviços que promovam a funcionalidade, a autonomia e a inclusão social constituem:",
   "alternativas": {
-   "A": "desenho universal.",
+   "A": "desenho universal ou desenho inclusivo.",
    "B": "tecnologia assistiva ou ajuda técnica.",
-   "C": "mobiliário urbano.",
-   "D": "elemento de urbanização.",
-   "E": "barreira tecnológica."
+   "C": "mobiliário urbano ou elemento de apoio.",
+   "D": "elemento de urbanização acessível.",
+   "E": "comunicação aumentativa e alternativa."
   },
   "correta": "B",
   "explicacao": "Art. 2º, VIII.",
@@ -575,11 +575,11 @@
   "texto_base_id": null,
   "enunciado": "Para a Lei 10.098/2000, a comunicação abrange, entre outras formas:",
   "alternativas": {
-   "A": "exclusivamente os sistemas informatizados.",
-   "B": "apenas a língua portuguesa escrita.",
-   "C": "somente a linguagem oral.",
-   "D": "apenas os meios de radiodifusão.",
-   "E": "a Língua Brasileira de Sinais, o Braille, a sinalização tátil, os caracteres ampliados e a comunicação aumentativa e alternativa."
+   "A": "exclusivamente os sistemas informatizados, os meios digitais de informação e os dispositivos multimídia.",
+   "B": "apenas a língua portuguesa escrita, em documentos impressos e digitais, com caracteres ampliados.",
+   "C": "somente a linguagem oral, inclusive por sistemas de som, voz digitalizada e dispositivos de áudio.",
+   "D": "apenas os meios de radiodifusão de sons e imagens, com legendas, janela de Libras e audiodescrição.",
+   "E": "a Libras, o Braille, a sinalização tátil, os caracteres ampliados e a comunicação aumentativa e alternativa."
   },
   "correta": "E",
   "explicacao": "Art. 2º, IX.",
@@ -599,11 +599,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Lei 10.098/2000, os locais de espetáculos, conferências e aulas devem dispor de:",
   "alternativas": {
-   "A": "apenas rampas de acesso.",
+   "A": "apenas rampas de acesso ao palco e à plateia, dispensada a reserva de espaços para cadeira de rodas e de lugares específicos.",
    "B": "espaços reservados para pessoas em cadeira de rodas e lugares específicos para pessoas com deficiência auditiva e visual, inclusive acompanhante.",
-   "C": "somente assentos para obesos.",
-   "D": "intérprete de Libras em todas as atividades, obrigatoriamente.",
-   "E": "apenas estacionamento reservado."
+   "C": "somente assentos reservados para pessoas obesas e para gestantes, sem lugar para acompanhante e sem espaços para cadeira de rodas.",
+   "D": "intérprete de Libras em todas as atividades e audiodescrição em todas as sessões, dispensada a reserva de espaços físicos.",
+   "E": "apenas estacionamento reservado e banheiro acessível no pavimento térreo, sem espaços reservados na plateia."
   },
   "correta": "B",
   "explicacao": "Art. 12.",
@@ -623,11 +623,11 @@
   "texto_base_id": null,
   "enunciado": "Quanto aos edifícios de uso público, a Lei 10.098/2000 determina que a Administração Pública federal direta e indireta:",
   "alternativas": {
-   "A": "destine, anualmente, dotação orçamentária para adaptações, eliminações e supressões de barreiras arquitetônicas existentes nos edifícios de sua propriedade ou administração.",
-   "B": "está dispensada de adaptar edifícios antigos.",
-   "C": "só deve adaptar edifícios construídos após 2015.",
-   "D": "transfira aos Municípios a obrigação de adaptar seus prédios.",
-   "E": "adapte apenas prédios com mais de dez pavimentos."
+   "A": "destine, anualmente, dotação orçamentária para eliminar barreiras arquitetônicas nos edifícios de sua propriedade ou administração.",
+   "B": "fica dispensada de adaptar os edifícios antigos, devendo garantir acessibilidade apenas nas novas construções.",
+   "C": "só deve adaptar os edifícios construídos após a publicação da lei, mediante convênio com os Municípios.",
+   "D": "transfira aos Municípios a obrigação de adaptar os prédios federais situados em seu território.",
+   "E": "adapte apenas os prédios com mais de dez pavimentos, por meio de licitação específica."
   },
   "correta": "A",
   "explicacao": "Art. 23.",
@@ -671,11 +671,11 @@
   "texto_base_id": null,
   "enunciado": "No conceito de deficiência física do Decreto 5.296/2004:",
   "alternativas": {
-   "A": "exige-se sempre a perda total de um membro.",
-   "B": "incluem-se todas as deformidades estéticas.",
-   "C": "não se incluem o nanismo e a paralisia cerebral.",
+   "A": "exige-se sempre a perda total de um membro ou segmento do corpo, comprovada por laudo.",
+   "B": "incluem-se todas as deformidades estéticas, ainda que não produzam dificuldades funcionais.",
+   "C": "não se incluem o nanismo e a paralisia cerebral, tratados como mobilidade reduzida.",
    "D": "não se incluem as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções.",
-   "E": "incluem-se apenas as deficiências adquiridas após os 18 anos."
+   "E": "incluem-se apenas as deficiências adquiridas após os 18 anos, por acidente ou doença."
   },
   "correta": "D",
   "explicacao": "Art. 5º, § 1º, I, a.",
@@ -695,11 +695,11 @@
   "texto_base_id": null,
   "enunciado": "Em uma unidade de saúde, chegam ao mesmo tempo uma idosa de 70 anos com dor leve e um jovem com ferimento grave. Pelo Decreto 5.296/2004:",
   "alternativas": {
-   "A": "o atendimento deve seguir a ordem de chegada.",
-   "B": "a idosa tem prioridade absoluta, independentemente da gravidade.",
+   "A": "o atendimento deve seguir a ordem de chegada, pois os dois chegaram ao mesmo tempo.",
+   "B": "a idosa tem prioridade absoluta, independentemente da gravidade do caso do jovem.",
    "C": "nos serviços de emergência, a prioridade fica condicionada à avaliação médica em face da gravidade dos casos.",
-   "D": "o jovem só é atendido após todos os prioritários.",
-   "E": "a prioridade é decidida por sorteio."
+   "D": "o jovem só pode ser atendido depois de todos os beneficiários da prioridade presentes, pois a lei não admite exceção nos serviços de emergência.",
+   "E": "a prioridade é definida pelo setor de triagem administrativa, por ordem de idade."
   },
   "correta": "C",
   "explicacao": "Art. 6º, § 3º.",
@@ -747,7 +747,7 @@
    "B": "no mínimo uma cabine para cada sexo em cada pavimento, com entrada independente.",
    "C": "uma cabine a cada três pavimentos.",
    "D": "cabines apenas no térreo.",
-   "E": "uma cabine por sexo em todo o prédio, sem entrada independente."
+   "E": "uma única cabine por sexo em todo o prédio, sem entrada independente, no pavimento térreo."
   },
   "correta": "B",
   "explicacao": "Art. 22, § 1º.",
@@ -815,11 +815,11 @@
   "texto_base_id": null,
   "enunciado": "Nas edificações de uso público ou coletivo, em caso de instalação de elevador novo, o Decreto 5.296/2004 exige:",
   "alternativas": {
-   "A": "apenas sinalização sonora.",
-   "B": "que todos os elevadores tenham ascensorista.",
-   "C": "elevador acessível apenas em prédios com mais de dez andares.",
-   "D": "elevador panorâmico.",
-   "E": "pelo menos um elevador com cabine acessível e informação em braile nas botoeiras externas indicando o andar."
+   "A": "apenas sinalização sonora nos pavimentos e em todas as cabines instaladas.",
+   "B": "que todos os elevadores tenham ascensorista treinado para atender pessoas com deficiência.",
+   "C": "elevador com cabine acessível apenas nos prédios com mais de dez pavimentos.",
+   "D": "elevador panorâmico e plataforma elevatória em todos os acessos do prédio.",
+   "E": "pelo menos um elevador com cabine acessível e informação em braile nas botoeiras externas."
   },
   "correta": "E",
   "explicacao": "Art. 27, caput e §§ 1º e 2º.",
@@ -839,11 +839,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a LDB, o atendimento educacional especializado gratuito aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação é:",
   "alternativas": {
-   "A": "restrito ao ensino fundamental.",
+   "A": "restrito ao ensino fundamental, preferencialmente em classes especiais da rede regular.",
    "B": "transversal a todos os níveis, etapas e modalidades, preferencialmente na rede regular de ensino.",
-   "C": "oferecido exclusivamente em escolas especiais.",
-   "D": "facultativo para o poder público.",
-   "E": "oferecido apenas a partir dos 6 anos."
+   "C": "oferecido exclusivamente em escolas especiais, mediante convênio com o poder público.",
+   "D": "facultativo para o poder público, conforme a disponibilidade de cada rede de ensino.",
+   "E": "oferecido apenas a partir dos 6 anos, transversal ao ensino fundamental e médio."
   },
   "correta": "B",
   "explicacao": "Art. 4º, III. A oferta de educação especial começa na educação infantil e se estende ao longo da vida (art. 58, § 3º).",
@@ -863,11 +863,11 @@
   "texto_base_id": null,
   "enunciado": "A LDB prevê que o atendimento educacional será feito em classes, escolas ou serviços especializados:",
   "alternativas": {
-   "A": "sempre que, em função das condições específicas dos alunos, não for possível a sua integração nas classes comuns de ensino regular.",
-   "B": "como regra para todos os alunos com deficiência.",
-   "C": "apenas por escolha da escola, sem considerar o aluno.",
-   "D": "somente na educação superior.",
-   "E": "nunca, pois é vedado."
+   "A": "sempre que, em função das condições específicas dos alunos, não for possível a integração nas classes comuns.",
+   "B": "como regra para todos os alunos com deficiência, ficando a classe comum como exceção.",
+   "C": "apenas por escolha da escola, conforme sua estrutura, sem considerar as condições do aluno.",
+   "D": "somente na educação superior, por meio de núcleos de acessibilidade das instituições.",
+   "E": "nunca, pois a LDB veda qualquer atendimento fora das classes comuns do ensino regular."
   },
   "correta": "A",
   "explicacao": "Art. 58, § 2º. Quando necessário, há serviços de apoio especializado na escola regular (§ 1º).",
@@ -887,11 +887,11 @@
   "texto_base_id": null,
   "enunciado": "Entre as garantias que os sistemas de ensino devem assegurar aos educandos da educação especial, a LDB prevê:",
   "alternativas": {
-   "A": "exclusão dos programas sociais suplementares.",
-   "B": "reprovação automática dos que não atingirem o nível exigido.",
-   "C": "currículo idêntico ao dos demais, sem adaptação.",
-   "D": "professores sem formação específica.",
-   "E": "terminalidade específica para os que não puderem atingir o nível exigido para a conclusão do ensino fundamental, e aceleração para os superdotados."
+   "A": "exclusão dos programas sociais suplementares, substituídos pelo atendimento especializado.",
+   "B": "reprovação automática dos que não atingirem o nível exigido no ensino fundamental, com encaminhamento obrigatório à escola especial, e vedação de aceleração.",
+   "C": "currículo idêntico ao dos demais alunos, sem adaptação de métodos, técnicas e recursos.",
+   "D": "professores sem formação específica, desde que acompanhados por profissional de apoio.",
+   "E": "terminalidade específica para quem não puder atingir o nível exigido no ensino fundamental, e aceleração para os superdotados."
   },
   "correta": "E",
   "explicacao": "Art. 59, I a V.",
@@ -911,11 +911,11 @@
   "texto_base_id": null,
   "enunciado": "Na educação bilíngue de surdos, segundo a LDB:",
   "alternativas": {
-   "A": "a oferta começa apenas no ensino fundamental.",
-   "B": "a matrícula em escolas regulares é vedada.",
+   "A": "a oferta começa apenas no ensino fundamental, aos 6 anos, e termina no ensino médio.",
+   "B": "a matrícula em escolas e classes regulares é vedada, devendo ocorrer obrigatoriamente em escola bilíngue, por decisão da secretaria de educação.",
    "C": "é garantida a matrícula em escolas e classes regulares, conforme decisão do estudante ou de seus pais ou responsáveis.",
-   "D": "a Libras é ensinada como segunda língua.",
-   "E": "não há participação das entidades de surdos na contratação de professores."
+   "D": "a Libras é ensinada como segunda língua, e o português escrito como primeira língua.",
+   "E": "as entidades de surdos não participam dos processos de contratação de professores."
   },
   "correta": "C",
   "explicacao": "Art. 60-A, §§ 2º e 3º; art. 60-B, parágrafo único.",

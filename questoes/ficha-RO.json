@@ -12,11 +12,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Manual de Redação da Presidência da República, o fecho \"Respeitosamente\" é empregado para:",
   "alternativas": {
-   "A": "autoridades de mesma hierarquia.",
-   "B": "particulares.",
+   "A": "autoridades de mesma hierarquia ou de hierarquia inferior, inclusive particulares.",
+   "B": "particulares e autoridades de hierarquia inferior, exceto o Presidente da República.",
    "C": "autoridades de hierarquia superior, inclusive o Presidente da República.",
-   "D": "subordinados.",
-   "E": "qualquer destinatário, por ser o fecho padrão."
+   "D": "subordinados e autoridades de mesma hierarquia, como forma de cortesia.",
+   "E": "qualquer destinatário, por ser o único fecho previsto no padrão ofício."
   },
   "correta": "C",
   "explicacao": "\"Respeitosamente\": hierarquia superior (inclusive o Presidente). \"Atenciosamente\": mesma hierarquia ou inferior. Comunicações assinadas pelo Presidente não têm fecho.",

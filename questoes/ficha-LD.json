@@ -12,11 +12,11 @@
   "texto_base_id": null,
   "enunciado": "De acordo com a LDB, a educação tem por finalidade:",
   "alternativas": {
-   "A": "exclusivamente a qualificação para o mercado de trabalho.",
+   "A": "exclusivamente a qualificação para o mercado de trabalho, conforme as demandas do setor produtivo local.",
    "B": "o pleno desenvolvimento do educando, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.",
-   "C": "a formação religiosa e moral do educando.",
-   "D": "a preparação para o ingresso na educação superior.",
-   "E": "a formação de quadros especiais para a administração pública."
+   "C": "a formação religiosa e moral do educando, segundo os valores da família e da comunidade em que vive.",
+   "D": "a preparação para o ingresso na educação superior, por meio de exames nacionais e processos seletivos.",
+   "E": "a formação de quadros especializados para a administração pública, nos três níveis da Federação."
   },
   "correta": "B",
   "explicacao": "Art. 2º.",
@@ -82,11 +82,11 @@
   "texto_base_id": null,
   "enunciado": "Pela LDB, o acesso à educação básica obrigatória é direito público subjetivo e pode ser exigido:",
   "alternativas": {
-   "A": "somente pelo Ministério Público.",
-   "B": "apenas pelos pais ou responsáveis do estudante.",
+   "A": "somente pelo Ministério Público, por meio de ação civil pública ajuizada perante a Justiça estadual.",
+   "B": "apenas pelos pais ou responsáveis legais do estudante e pelo Conselho Tutelar, vedada a atuação de associações comunitárias, sindicatos e entidades de classe.",
    "C": "por qualquer cidadão, grupo de cidadãos, associação comunitária, organização sindical, entidade de classe e pelo Ministério Público.",
-   "D": "apenas pelo Conselho Tutelar.",
-   "E": "somente pela Defensoria Pública."
+   "D": "apenas pelo Conselho Tutelar, após esgotada a via administrativa junto à secretaria de educação.",
+   "E": "somente pela Defensoria Pública, em favor de famílias que comprovem insuficiência de recursos."
   },
   "correta": "C",
   "explicacao": "Art. 5º, caput.",
@@ -153,11 +153,11 @@
   "texto_base_id": null,
   "enunciado": "São princípios da gestão democrática do ensino público na educação básica, segundo o art. 14 da LDB:",
   "alternativas": {
-   "A": "participação apenas dos professores nas decisões da escola.",
-   "B": "escolha do diretor exclusivamente por indicação política.",
+   "A": "participação exclusiva dos professores na elaboração do projeto pedagógico, sem a presença da comunidade nos Conselhos Escolares.",
+   "B": "escolha do diretor exclusivamente por indicação do chefe do Executivo e elaboração do projeto pedagógico pela secretaria de educação.",
    "C": "participação dos profissionais da educação na elaboração do projeto pedagógico e participação das comunidades escolar e local em Conselhos Escolares e Fóruns.",
-   "D": "eleição direta para todos os cargos da secretaria de educação.",
-   "E": "centralização das decisões pedagógicas no MEC."
+   "D": "eleição direta para todos os cargos da secretaria de educação e participação apenas dos pais nos Conselhos Escolares e Fóruns.",
+   "E": "centralização das decisões pedagógicas no MEC e participação da comunidade local apenas em caráter consultivo e eventual."
   },
   "correta": "C",
   "explicacao": "Art. 14, I e II.",
@@ -176,10 +176,10 @@
   "texto_base_id": null,
   "enunciado": "Sobre o Conselho Escolar, na LDB, é correto afirmar:",
   "alternativas": {
-   "A": "É facultativo e só existe nas escolas privadas.",
-   "B": "É órgão apenas consultivo, presidido pelo secretário municipal.",
-   "C": "É composto apenas por professores eleitos.",
-   "D": "Tem o diretor como membro eleito pelos estudantes.",
+   "A": "É órgão facultativo e consultivo, presidido pelo secretário municipal de educação e composto apenas por representantes dos pais.",
+   "B": "É órgão apenas consultivo, com o diretor como membro eleito pelos estudantes e representantes indicados pela secretaria.",
+   "C": "É órgão deliberativo composto apenas por professores eleitos, sem participação de estudantes, pais ou comunidade local.",
+   "D": "É órgão fiscalizador, com o diretor como membro eleito pelos pais e representantes indicados pelo Conselho Tutelar.",
    "E": "É órgão deliberativo, com o diretor como membro nato e representantes eleitos de profissionais, estudantes, pais e comunidade local."
   },
   "correta": "E",
@@ -200,10 +200,10 @@
   "enunciado": "Pelo art. 15 da LDB, as unidades escolares públicas de educação básica têm:",
   "alternativas": {
    "A": "progressivos graus de autonomia pedagógica, administrativa e de gestão financeira.",
-   "B": "autonomia plena para cobrar mensalidades.",
-   "C": "autonomia apenas pedagógica, nunca financeira.",
-   "D": "autonomia para criar cursos superiores.",
-   "E": "nenhuma autonomia, dependendo sempre da secretaria."
+   "B": "autonomia plena para fixar e cobrar mensalidades, desde que aprovadas pelo Conselho Escolar.",
+   "C": "autonomia apenas pedagógica, vedada qualquer forma de gestão administrativa ou financeira.",
+   "D": "autonomia administrativa para criar cursos superiores e expedir diplomas de graduação.",
+   "E": "nenhuma autonomia, dependendo sempre de autorização prévia da secretaria de educação."
   },
   "correta": "A",
   "explicacao": "Art. 15.",
@@ -223,11 +223,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a LDB, a carga horária mínima anual no ensino médio é de:",
   "alternativas": {
-   "A": "800 horas, em no mínimo 200 dias.",
+   "A": "800 horas, distribuídas por no mínimo 200 dias de efetivo trabalho escolar.",
    "B": "1.000 horas, distribuídas por no mínimo 200 dias de efetivo trabalho escolar.",
-   "C": "1.400 horas, em no mínimo 180 dias.",
-   "D": "1.200 horas, em no mínimo 220 dias.",
-   "E": "800 horas, em no mínimo 180 dias."
+   "C": "1.400 horas, distribuídas por no mínimo 180 dias de efetivo trabalho escolar.",
+   "D": "1.200 horas, distribuídas por no mínimo 220 dias de efetivo trabalho escolar.",
+   "E": "1.000 horas, distribuídas por no mínimo 180 dias de efetivo trabalho escolar."
   },
   "correta": "B",
   "explicacao": "Art. 24, I: 800 h no fundamental e 1.000 h no médio, em no mínimo 200 dias. As 1.400 h são a meta de ampliação progressiva (§ 1º).",
@@ -270,11 +270,11 @@
   "texto_base_id": null,
   "enunciado": "A verificação do rendimento escolar, na LDB, observa:",
   "alternativas": {
-   "A": "avaliação apenas quantitativa, por notas de 0 a 10.",
-   "B": "prevalência das provas finais sobre o desempenho ao longo do ano.",
+   "A": "avaliação periódica e somativa, com prevalência dos aspectos quantitativos sobre os qualitativos e das notas finais sobre o desempenho ao longo do período.",
+   "B": "avaliação contínua e cumulativa, com prevalência das provas finais sobre os resultados obtidos ao longo do período e vedação de estudos de recuperação.",
    "C": "avaliação contínua e cumulativa, com prevalência dos aspectos qualitativos sobre os quantitativos e dos resultados ao longo do período sobre os de eventuais provas finais.",
-   "D": "proibição de estudos de recuperação.",
-   "E": "proibição de aproveitamento de estudos concluídos com êxito."
+   "D": "avaliação exclusivamente por notas de 0 a 10, vedados a aceleração de estudos, o avanço nas séries e o aproveitamento de estudos concluídos com êxito.",
+   "E": "avaliação anual e classificatória, com prevalência dos aspectos quantitativos e recuperação apenas ao final do ano letivo, nunca de forma paralela."
   },
   "correta": "C",
   "explicacao": "Art. 24, V, a. A lei prevê ainda aceleração, avanço, aproveitamento de estudos e recuperação, de preferência paralela.",
@@ -293,11 +293,11 @@
   "texto_base_id": null,
   "enunciado": "Na educação infantil, a LDB prevê:",
   "alternativas": {
-   "A": "avaliação com notas para promoção ao ensino fundamental.",
+   "A": "avaliação por meio de notas, com objetivo de promoção ao ensino fundamental, e frequência mínima de 75% do total de horas.",
    "B": "avaliação mediante acompanhamento e registro do desenvolvimento, sem objetivo de promoção, e frequência mínima de 60%.",
-   "C": "frequência mínima de 75% e reprovação ao final da pré-escola.",
-   "D": "carga horária mínima de 1.000 horas anuais.",
-   "E": "atendimento mínimo de 2 horas diárias no turno parcial."
+   "C": "avaliação mediante registro do desenvolvimento, com reprovação ao final da pré-escola, e frequência mínima de 75%.",
+   "D": "avaliação mediante acompanhamento do desenvolvimento e carga horária mínima anual de 1.000 horas, sem controle de frequência.",
+   "E": "avaliação mediante provas semestrais, sem objetivo de promoção, e atendimento mínimo de 2 horas diárias no turno parcial."
   },
   "correta": "B",
   "explicacao": "Art. 31, I e IV. Carga mínima: 800 h; turno parcial de no mínimo 4 h e integral de 7 h.",
@@ -340,10 +340,10 @@
   "enunciado": "É facultativa a prática da educação física, segundo a LDB, ao aluno que:",
   "alternativas": {
    "A": "cumpra jornada de trabalho igual ou superior a seis horas, ou seja maior de trinta anos, ou tenha prole.",
-   "B": "tenha mais de dezoito anos de idade.",
-   "C": "estude no turno noturno, em qualquer caso.",
-   "D": "esteja no ensino médio integrado.",
-   "E": "tenha nota acima de oito nas demais disciplinas."
+   "B": "tenha mais de dezoito anos de idade, ou estude no turno noturno, ou curse o ensino médio integrado.",
+   "C": "estude no turno noturno, em qualquer caso, ou tenha nota superior a oito nas demais disciplinas.",
+   "D": "esteja no ensino médio integrado, ou cumpra jornada de trabalho de no mínimo quatro horas diárias.",
+   "E": "seja maior de vinte e cinco anos, ou resida em zona rural, ou esteja matriculado em curso a distância."
   },
   "correta": "A",
   "explicacao": "Art. 26, § 3º, I, II e VI (entre outras hipóteses, como o serviço militar).",
@@ -385,11 +385,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre o ensino fundamental, a LDB determina que:",
   "alternativas": {
-   "A": "não admite organização em ciclos.",
-   "B": "será obrigatoriamente bilíngue em todas as escolas.",
-   "C": "será a distância como regra.",
+   "A": "não admite organização em ciclos nem progressão continuada, devendo ser seriado em todas as redes de ensino.",
+   "B": "será obrigatoriamente bilíngue em todas as escolas, com língua estrangeira moderna desde o primeiro ano.",
+   "C": "será ministrado a distância como regra, admitido o ensino presencial apenas nas comunidades indígenas.",
    "D": "será ministrado em língua portuguesa, assegurada às comunidades indígenas a utilização de suas línguas maternas.",
-   "E": "proíbe a progressão continuada."
+   "E": "será ministrado exclusivamente em língua portuguesa, vedado às comunidades indígenas o uso de suas línguas maternas."
   },
   "correta": "D",
   "explicacao": "Art. 32, § 3º. Admite ciclos (§ 1º) e progressão continuada (§ 2º); é presencial, com EaD só como complementação ou emergência (§ 4º).",
@@ -408,10 +408,10 @@
   "texto_base_id": null,
   "enunciado": "Na redação dada pela Lei 14.945/2024, a carga horária mínima total da formação geral básica do ensino médio é de:",
   "alternativas": {
-   "A": "1.200 horas, no máximo.",
-   "B": "1.800 horas em qualquer caso.",
-   "C": "3.000 horas, das quais 1.200 de itinerários.",
-   "D": "2.100 horas, ou 2.400 na formação técnica.",
+   "A": "1.800 horas, ou 1.200 horas na formação técnica e profissional, com até 600 horas de itinerários formativos.",
+   "B": "3.000 horas, ou 2.400 horas na formação técnica e profissional, sem possibilidade de aprofundamento.",
+   "C": "2.100 horas, ou 2.400 horas na formação técnica e profissional, com até 300 horas de aprofundamento.",
+   "D": "2.400 horas em qualquer caso, inclusive na formação técnica e profissional, vedado o aprofundamento.",
    "E": "2.400 horas, ou 2.100 horas na formação técnica e profissional, com até 300 horas de aprofundamento."
   },
   "correta": "E",
@@ -455,10 +455,10 @@
   "enunciado": "Segundo a LDB, a educação profissional técnica de nível médio é desenvolvida nas formas:",
   "alternativas": {
    "A": "articulada com o ensino médio e subsequente, esta destinada a quem já concluiu o ensino médio.",
-   "B": "integrada e a distância, apenas.",
-   "C": "concomitante e livre.",
-   "D": "subsequente, destinada a quem cursa o ensino fundamental.",
-   "E": "sequencial e modular, apenas."
+   "B": "integrada e a distância, apenas, ambas destinadas a quem ainda cursa o ensino fundamental.",
+   "C": "concomitante e livre, esta destinada a quem não pretende concluir o ensino médio regular.",
+   "D": "articulada com o ensino médio e subsequente, esta destinada a quem cursa o ensino fundamental.",
+   "E": "sequencial e modular, apenas, ambas ofertadas exclusivamente pelas instituições privadas."
   },
   "correta": "A",
   "explicacao": "Art. 36-B. A articulada pode ser integrada ou concomitante (art. 36-C).",
@@ -524,11 +524,11 @@
   "texto_base_id": null,
   "enunciado": "A educação profissional e tecnológica, conforme a LDB, abrange os cursos de:",
   "alternativas": {
-   "A": "graduação tecnológica apenas.",
-   "B": "ensino médio regular e licenciaturas.",
-   "C": "aprendizagem e estágio supervisionado.",
+   "A": "graduação tecnológica e pós-graduação lato sensu, apenas, excluídos os cursos de formação inicial e continuada, de qualificação profissional e os técnicos de nível médio.",
+   "B": "ensino médio regular, licenciaturas e bacharelados, além da educação profissional técnica de nível médio na forma subsequente.",
+   "C": "aprendizagem profissional, estágio supervisionado e cursos livres sem certificação, ofertados apenas pelo Sistema S.",
    "D": "formação inicial e continuada ou qualificação profissional; educação profissional técnica de nível médio; e educação profissional tecnológica de graduação e pós-graduação.",
-   "E": "cursos livres sem certificação."
+   "E": "formação inicial e continuada, educação profissional técnica de nível médio e licenciaturas, excluída a graduação tecnológica."
   },
   "correta": "D",
   "explicacao": "Art. 39, § 2º, I a III.",
@@ -549,10 +549,10 @@
   "enunciado": "Um pescador de Curralinho domina técnicas de manejo de pescado aprendidas no trabalho. Pela LDB, esse conhecimento:",
   "alternativas": {
    "A": "pode ser objeto de avaliação, reconhecimento e certificação para prosseguimento ou conclusão de estudos.",
-   "B": "não pode ser reconhecido, pois não foi adquirido na escola.",
-   "C": "só vale se ele refizer todo o curso técnico.",
-   "D": "é certificado automaticamente, sem avaliação.",
-   "E": "só pode ser reconhecido no ensino superior."
+   "B": "não pode ser reconhecido, pois a certificação depende de frequência em curso regular na escola.",
+   "C": "só pode ser validado se ele cursar integralmente o curso técnico correspondente na instituição.",
+   "D": "é certificado automaticamente pelo IFPA, dispensada qualquer forma de avaliação do pescador.",
+   "E": "só pode ser reconhecido para fins de ingresso no ensino superior, nunca na educação básica."
   },
   "correta": "A",
   "explicacao": "Art. 41: o conhecimento adquirido, inclusive no trabalho, pode ser avaliado, reconhecido e certificado.",
@@ -571,11 +571,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a LDB, orientam a organização dos cursos e itinerários por eixos tecnológicos:",
   "alternativas": {
-   "A": "os planos municipais de educação.",
-   "B": "a BNCC do ensino fundamental.",
+   "A": "os planos municipais de educação e as diretrizes fixadas pelos conselhos estaduais, revistos a cada dez anos.",
+   "B": "a Base Nacional Comum Curricular do ensino fundamental e os catálogos elaborados por cada instituição de ensino.",
    "C": "o Catálogo Nacional de Cursos Técnicos (CNCT) e o Catálogo Nacional de Cursos Superiores de Tecnologia (CNCST), mantidos e atualizados pelo MEC.",
-   "D": "as resoluções do Conselho Tutelar.",
-   "E": "os regimentos internos de cada campus, exclusivamente."
+   "D": "as resoluções dos conselhos estaduais de educação e o Catálogo Brasileiro de Ocupações, mantido pelo setor produtivo.",
+   "E": "os regimentos internos de cada campus, exclusivamente, aprovados pelo conselho superior de cada instituição."
   },
   "correta": "C",
   "explicacao": "Art. 42-A, §§ 3º e 4º.",
@@ -594,11 +594,11 @@
   "texto_base_id": null,
   "enunciado": "Na educação superior, a LDB fixa ano letivo regular de, no mínimo:",
   "alternativas": {
-   "A": "220 dias letivos.",
-   "B": "180 dias, incluídos os exames.",
-   "C": "200 dias, incluídos os exames finais.",
+   "A": "220 dias letivos, incluído o tempo reservado aos exames finais e às atividades de recuperação.",
+   "B": "180 dias de trabalho acadêmico efetivo, incluído o tempo reservado aos exames finais.",
+   "C": "200 dias letivos, incluído o tempo reservado aos exames finais e aos processos seletivos.",
    "D": "200 dias de trabalho acadêmico efetivo, excluído o tempo reservado aos exames finais.",
-   "E": "100 dias por semestre, incluídos os exames."
+   "E": "100 dias por semestre, incluído o tempo reservado às provas e aos exames finais."
   },
   "correta": "D",
   "explicacao": "Art. 47, caput.",
@@ -640,11 +640,11 @@
   "texto_base_id": null,
   "enunciado": "A LDB define a educação especial como modalidade de educação escolar oferecida:",
   "alternativas": {
-   "A": "exclusivamente em escolas especiais.",
+   "A": "exclusivamente em escolas especiais, para educandos com deficiência, vedado o atendimento na rede regular de ensino.",
    "B": "preferencialmente na rede regular de ensino, para educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação.",
-   "C": "apenas na educação infantil.",
-   "D": "somente a partir do ensino fundamental.",
-   "E": "apenas a alunos com deficiência física."
+   "C": "preferencialmente na rede regular de ensino, apenas na educação infantil, para educandos com deficiência física ou sensorial.",
+   "D": "obrigatoriamente em classes especiais, somente a partir do ensino fundamental, para educandos com deficiência intelectual.",
+   "E": "preferencialmente em instituições conveniadas, apenas para alunos com deficiência física, excluídas as altas habilidades."
   },
   "correta": "B",
   "explicacao": "Art. 58, caput. Começa na educação infantil e se estende ao longo da vida (§ 3º).",

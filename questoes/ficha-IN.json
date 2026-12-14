@@ -234,7 +234,7 @@
    "A": "o POP3 é usado para enviar e-mails.",
    "B": "o IMAP recebe as mensagens mantendo-as no servidor, sincronizando entre dispositivos.",
    "C": "o DNS distribui endereços IP automaticamente.",
-   "D": "o HTTPS é usado para transferência de arquivos sem criptografia.",
+   "D": "o HTTPS é usado para transferência de arquivos sem criptografia, substituindo o FTP nas redes locais.",
    "E": "o SMTP recebe e baixa as mensagens para o computador."
   },
   "correta": "B",
@@ -256,11 +256,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre a navegação anônima (InPrivate no Edge), é correto afirmar que ela:",
   "alternativas": {
-   "A": "esconde o usuário do provedor de internet e do empregador.",
-   "B": "apaga os favoritos e os downloads ao fechar a janela.",
-   "C": "impede os sites visitados de identificar o acesso.",
+   "A": "esconde do provedor de internet e do empregador os sites que o usuário acessou durante a sessão.",
+   "B": "apaga os favoritos criados e os arquivos baixados durante a sessão assim que a janela é fechada.",
+   "C": "impede que os sites visitados identifiquem o acesso e registrem o endereço do usuário.",
    "D": "não salva histórico, cookies nem dados de formulário no computador depois de fechada.",
-   "E": "é aberta por Ctrl + Shift + T no Chrome."
+   "E": "é aberta pelo atalho Ctrl + Shift + T, que também reabre as guias fechadas por engano."
   },
   "correta": "D",
   "explicacao": "Não guarda dados no computador, mas não deixa ninguém anônimo na rede; downloads e favoritos continuam salvos. Chrome e Edge: Ctrl + Shift + N (Ctrl + Shift + T reabre a última aba fechada).",
@@ -353,11 +353,11 @@
   "texto_base_id": null,
   "enunciado": "A computação em nuvem pode ser definida como:",
   "alternativas": {
-   "A": "o uso de programas instalados apenas no disco rígido do computador, sem acesso à internet.",
+   "A": "o uso de programas instalados apenas no disco rígido do computador, sem necessidade de acesso à internet.",
    "B": "o uso, por meio da internet, de recursos computacionais como armazenamento, processamento e programas, mantidos em servidores de um provedor.",
-   "C": "um tipo de memória volátil usada pelo processador.",
-   "D": "uma rede local restrita a um único prédio.",
-   "E": "um antivírus que funciona sem servidores."
+   "C": "um tipo de memória volátil usada pelo processador para guardar dados temporários durante o processamento, apagada quando o computador é desligado.",
+   "D": "uma rede local restrita a um único prédio, que compartilha impressoras e arquivos entre os computadores.",
+   "E": "um programa antivírus que analisa os arquivos do computador sem depender de servidores externos."
   },
   "correta": "B",
   "explicacao": "Nuvem é acessar pela internet recursos que ficam em servidores do provedor, pagando em geral pelo uso.",
@@ -570,10 +570,10 @@
   "enunciado": "Sobre a nuvem privada, é correto afirmar:",
   "alternativas": {
    "A": "é exclusiva de uma organização, podendo estar instalada no próprio prédio ou em um provedor.",
-   "B": "obrigatoriamente fica nas dependências físicas da organização.",
-   "C": "é compartilhada por qualquer cliente que pague pelo uso.",
-   "D": "é a combinação de nuvem pública e comunitária.",
-   "E": "não utiliza servidores."
+   "B": "obrigatoriamente fica nas dependências físicas da própria organização que a utiliza.",
+   "C": "é compartilhada por qualquer cliente que pague pelo uso dos recursos do provedor.",
+   "D": "é a combinação de nuvem pública e comunitária, gerenciada por várias organizações.",
+   "E": "dispensa o uso de servidores, funcionando apenas nos computadores dos usuários."
   },
   "correta": "A",
   "explicacao": "O que define a nuvem privada é o uso exclusivo, não o local.",
@@ -617,11 +617,11 @@
   "texto_base_id": null,
   "enunciado": "Um servidor mantém a pasta de trabalho sincronizada com o OneDrive no computador e no celular. Ele apaga por engano um arquivo no computador. Nesse caso:",
   "alternativas": {
-   "A": "o arquivo continua intacto no celular, pois a sincronização só copia arquivos novos.",
+   "A": "o arquivo continua intacto no celular, pois a sincronização só replica arquivos novos e alterações de conteúdo.",
    "B": "a exclusão é sincronizada e o arquivo some também nos outros dispositivos, podendo ser recuperado, por um tempo, na lixeira da nuvem.",
-   "C": "o arquivo é apagado permanentemente, sem qualquer forma de recuperação.",
-   "D": "o OneDrive impede a exclusão de arquivos sincronizados.",
-   "E": "a sincronização funciona como backup, preservando uma cópia separada."
+   "C": "o arquivo é apagado permanentemente de todos os dispositivos, sem qualquer forma de recuperação pelo usuário.",
+   "D": "o OneDrive impede a exclusão de arquivos sincronizados, exigindo antes a interrupção da sincronização.",
+   "E": "a sincronização funciona como backup, preservando no celular uma cópia separada e independente do arquivo."
   },
   "correta": "B",
   "explicacao": "Sincronizar replica também a exclusão. A lixeira e o histórico de versões ajudam, mas sincronização não é backup.",
@@ -1150,7 +1150,7 @@
    "B": "um hub de trabalho em equipe do Microsoft 365, que reúne chat, reuniões, arquivos e aplicativos.",
    "C": "um navegador de internet da Microsoft.",
    "D": "um antivírus nativo do Windows.",
-   "E": "um serviço de armazenamento pessoal, privado até o usuário compartilhar."
+   "E": "um serviço de armazenamento pessoal de arquivos, privado até o usuário decidir compartilhá-los."
   },
   "correta": "B",
   "explicacao": "Teams é o hub de colaboração do Microsoft 365. O serviço de arquivos pessoais privados é o OneDrive.",
@@ -1171,10 +1171,10 @@
   "enunciado": "Segundo a Microsoft, ao criar uma equipe no Teams, é criado automaticamente, entre outros itens:",
   "alternativas": {
    "A": "um site do SharePoint com biblioteca de documentos para os arquivos da equipe.",
-   "B": "uma nova conta do Gmail para cada membro.",
-   "C": "um servidor de e-mail local na máquina do proprietário.",
-   "D": "uma pasta no Google Drive do proprietário.",
-   "E": "uma licença do Windows para cada membro."
+   "B": "uma nova conta do Gmail para cada membro, usada para receber as notificações da equipe.",
+   "C": "um servidor de e-mail local, instalado na máquina do proprietário da equipe.",
+   "D": "uma pasta compartilhada no Google Drive do proprietário, para os arquivos da equipe.",
+   "E": "uma licença adicional do Windows e do Office para cada membro adicionado à equipe."
   },
   "correta": "A",
   "explicacao": "A equipe gera um grupo do Microsoft 365, um site do SharePoint, caixa de correio e calendário do Exchange e um bloco do OneNote.",
@@ -1242,7 +1242,7 @@
   "texto_base_id": null,
   "enunciado": "Sobre os tipos de canal do Microsoft Teams, segundo a tabela de comparação da Microsoft, assinale a correta.",
   "alternativas": {
-   "A": "O canal privado pode ser compartilhado diretamente com outras equipes.",
+   "A": "O canal privado pode ser compartilhado diretamente com outras equipes, e convidados não participam de canais privados.",
    "B": "O canal padrão tem um site do SharePoint dedicado só para ele.",
    "C": "Convidados podem participar de canais padrão e privados, mas não de canais compartilhados.",
    "D": "Reuniões agendadas só podem ser criadas em canais privados.",
@@ -1290,11 +1290,11 @@
   "texto_base_id": null,
   "enunciado": "Em uma reunião do Microsoft Teams, a pessoa com a função de participante pode:",
   "alternativas": {
-   "A": "remover outros participantes.",
-   "B": "compartilhar a tela para todos.",
+   "A": "remover outros participantes e admitir pessoas que estão no lobby da reunião.",
+   "B": "compartilhar a tela para todos, mesmo quando o organizador restringe essa opção.",
    "C": "falar, mostrar seu vídeo e participar do chat da reunião.",
-   "D": "iniciar a gravação da reunião.",
-   "E": "silenciar os demais participantes."
+   "D": "iniciar e interromper a gravação da reunião, mesmo sendo convidado externo.",
+   "E": "silenciar os demais participantes e alterar as funções de cada um na reunião."
   },
   "correta": "C",
   "explicacao": "Pela tabela da Microsoft, o participante fala, mostra vídeo e usa o chat, mas não compartilha conteúdo, não remove, não silencia e não grava.",
@@ -1362,11 +1362,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre a gravação de reuniões no Microsoft Teams, é correto afirmar:",
   "alternativas": {
-   "A": "várias pessoas podem gravar a mesma reunião ao mesmo tempo, cada uma com sua cópia.",
+   "A": "várias pessoas podem gravar a mesma reunião ao mesmo tempo, e cada uma recebe sua própria cópia da gravação.",
    "B": "todos os participantes são avisados quando a gravação começa, e ela continua mesmo que a pessoa que a iniciou saia da reunião.",
-   "C": "convidados de outra organização podem iniciar a gravação livremente.",
-   "D": "a gravação só começa se o organizador estiver presente.",
-   "E": "a gravação não pode ser feita somente com áudio."
+   "C": "convidados de outra organização podem iniciar a gravação livremente, sem aviso aos demais participantes.",
+   "D": "a gravação só começa se o organizador estiver presente e é interrompida assim que ele sai da reunião.",
+   "E": "a gravação não pode ser feita somente com áudio e não gera aviso aos participantes quando começa."
   },
   "correta": "B",
   "explicacao": "Só uma pessoa grava por vez; todos são notificados; convidados e externos não gravam; o organizador não precisa estar presente; dá para gravar só áudio.",
@@ -1482,11 +1482,11 @@
   "texto_base_id": null,
   "enunciado": "No Google Meet, a gravação de uma reunião é salva:",
   "alternativas": {
-   "A": "no OneDrive de quem iniciou a gravação.",
+   "A": "no OneDrive de quem iniciou a gravação, na pasta \"Gravações\".",
    "B": "no Google Drive do organizador da reunião, na pasta \"Google Meet\".",
-   "C": "no computador de cada participante.",
-   "D": "no YouTube, de forma pública.",
-   "E": "no SharePoint da organização."
+   "C": "no computador de cada participante, na pasta \"Downloads\".",
+   "D": "no YouTube do organizador, de forma pública e automática.",
+   "E": "no SharePoint da organização, na biblioteca de documentos."
   },
   "correta": "B",
   "explicacao": "Drive do organizador, pasta Google Meet, uma subpasta por reunião. O e-mail com o link vai para o organizador e para quem iniciou a gravação.",
@@ -1554,11 +1554,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre a transcrição de reuniões no Google Meet, é correto afirmar:",
   "alternativas": {
-   "A": "inclui o chat e as palavras faladas.",
+   "A": "inclui as palavras faladas e as mensagens do chat, salvas no mesmo documento da transcrição.",
    "B": "inclui somente as palavras faladas; para ter o chat, é preciso gravar a reunião.",
-   "C": "pode ser pausada e retomada no mesmo arquivo.",
-   "D": "fica salva no computador de quem ativou.",
-   "E": "continua mesmo depois que todos saem da reunião."
+   "C": "pode ser pausada e retomada várias vezes, sempre no mesmo arquivo de transcrição.",
+   "D": "fica salva no computador de quem a ativou, e não no Google Drive do organizador.",
+   "E": "continua sendo gerada mesmo depois que todos os participantes saem da reunião."
   },
   "correta": "B",
   "explicacao": "A transcrição traz só a fala, vai para o Drive do organizador, não pode ser pausada (só parada e reiniciada) e para quando todos saem.",
@@ -1579,10 +1579,10 @@
   "enunciado": "No Google Meet, as salas temáticas:",
   "alternativas": {
    "A": "permitem ao organizador dividir os participantes em grupos durante a reunião, e não podem ser gravadas.",
-   "B": "são criadas por qualquer participante, pelo celular.",
-   "C": "guardam para sempre as mensagens de chat enviadas nelas.",
-   "D": "permitem transmissão ao vivo de cada grupo.",
-   "E": "só existem em contas pessoais gratuitas."
+   "B": "podem ser criadas por qualquer participante, inclusive pelo celular, e são gravadas automaticamente.",
+   "C": "guardam para sempre as mensagens de chat enviadas nelas, mesmo depois que a reunião termina.",
+   "D": "permitem a transmissão ao vivo de cada grupo e a gravação separada de cada sala temática.",
+   "E": "só existem em contas pessoais gratuitas, e não nas contas de instituições de ensino."
   },
   "correta": "A",
   "explicacao": "Criadas pelo organizador no computador; sem gravação nem transmissão ao vivo; as mensagens são excluídas quando a sessão termina.",
@@ -1602,11 +1602,11 @@
   "texto_base_id": null,
   "enunciado": "Um órgão usa reuniões no Microsoft Teams e no Google Meet. Sobre onde ficam as gravações dessas reuniões comuns (fora de canais), é correto afirmar:",
   "alternativas": {
-   "A": "no Teams, no Google Drive; no Meet, no OneDrive.",
-   "B": "nos dois casos, no computador de quem gravou.",
+   "A": "no Teams, no Google Drive do organizador; no Meet, no OneDrive do organizador.",
+   "B": "nos dois casos, no computador de quem gravou, na pasta de vídeos do sistema.",
    "C": "no Teams, no OneDrive do organizador; no Meet, no Google Drive do organizador.",
-   "D": "nos dois casos, no SharePoint.",
-   "E": "no Teams, no YouTube; no Meet, no Dropbox."
+   "D": "nos dois casos, no site do SharePoint da organização, na biblioteca de documentos.",
+   "E": "no Teams, no SharePoint da organização; no Meet, no computador de quem gravou."
   },
   "correta": "C",
   "explicacao": "Cada ferramenta usa a nuvem da própria empresa: OneDrive (Microsoft) e Google Drive (Google), sempre do organizador.",

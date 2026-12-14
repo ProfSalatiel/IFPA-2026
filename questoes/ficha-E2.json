@@ -13,10 +13,10 @@
   "enunciado": "De acordo com o Decreto 5.154/2004, a educação profissional será desenvolvida por meio de cursos e programas de:",
   "alternativas": {
    "A": "educação básica profissionalizante; licenciaturas; e cursos sequenciais.",
-   "B": "aprendizagem industrial; ensino médio regular; e cursos livres de curta duração.",
-   "C": "formação inicial; ensino técnico subsequente; e pós-graduação stricto sensu exclusivamente.",
+   "B": "aprendizagem industrial vinculada ao Sistema S; ensino médio regular com disciplinas técnicas optativas; e cursos livres de curta duração.",
+   "C": "formação inicial e continuada de trabalhadores; educação profissional técnica de nível médio, apenas na forma subsequente; e pós-graduação stricto sensu acadêmica.",
    "D": "qualificação profissional, inclusive formação inicial e continuada de trabalhadores; educação profissional técnica de nível médio; e educação profissional tecnológica de graduação e de pós-graduação.",
-   "E": "qualificação profissional e educação profissional técnica de nível médio, apenas, ficando a graduação tecnológica a cargo das universidades."
+   "E": "qualificação profissional, inclusive formação inicial e continuada de trabalhadores, e educação profissional técnica de nível médio, ficando a graduação tecnológica a cargo das universidades."
   },
   "correta": "D",
   "explicacao": "O art. 1º lista três tipos: qualificação profissional (incluindo FIC), técnica de nível médio e tecnológica de graduação e pós-graduação.",
@@ -174,11 +174,11 @@
   "texto_base_id": null,
   "enunciado": "No Decreto 5.154/2004, \"etapa com terminalidade\" é:",
   "alternativas": {
-   "A": "a conclusão intermediária de curso técnico de nível médio ou tecnológico de graduação que caracterize uma qualificação para o trabalho, claramente definida e com identidade própria.",
-   "B": "o último semestre do curso técnico, obrigatoriamente dedicado ao estágio.",
-   "C": "a etapa em que o aluno conclui o ensino médio antes do curso técnico.",
-   "D": "o trancamento definitivo da matrícula com direito a certificado.",
-   "E": "a certificação de conhecimentos adquiridos fora da escola."
+   "A": "a conclusão intermediária de curso técnico ou tecnológico que caracterize uma qualificação para o trabalho, claramente definida e com identidade própria.",
+   "B": "o último módulo do curso técnico de nível médio, obrigatoriamente dedicado ao estágio supervisionado, sem o qual não há diploma.",
+   "C": "a etapa em que o estudante conclui a formação geral do ensino médio antes de iniciar a parte técnica do curso.",
+   "D": "o trancamento definitivo da matrícula, que dá ao estudante direito a certificado das disciplinas cursadas até então.",
+   "E": "a certificação de conhecimentos adquiridos fora da escola, inclusive no trabalho, para prosseguimento ou conclusão de estudos."
   },
   "correta": "A",
   "explicacao": "Definição do art. 6º, § 1º. Essas etapas dão direito a certificados de qualificação para o trabalho.",
@@ -197,7 +197,7 @@
   "texto_base_id": null,
   "enunciado": "Para obter o diploma de técnico de nível médio, segundo o Decreto 5.154/2004, o aluno deve:",
   "alternativas": {
-   "A": "apenas concluir a parte técnica, mesmo sem o ensino médio.",
+   "A": "apenas concluir a parte técnica do curso, mesmo sem ter concluído o ensino médio, mediante estágio supervisionado.",
    "B": "concluir a educação profissional técnica de nível médio e o ensino médio.",
    "C": "concluir a parte técnica e um estágio de 400 horas.",
    "D": "ser aprovado em exame nacional do MEC.",
@@ -291,10 +291,10 @@
   "texto_base_id": null,
   "enunciado": "Pelo Decreto 5.840/2006, em 2006 as instituições federais de educação profissional deveriam disponibilizar ao PROEJA, no mínimo:",
   "alternativas": {
-   "A": "30% das vagas dos cursos subsequentes.",
-   "B": "20% das vagas de ingresso.",
-   "C": "50% das vagas de ingresso.",
-   "D": "5% das vagas totais da instituição.",
+   "A": "30% das vagas dos cursos subsequentes, tendo como referência as matrículas do ano anterior.",
+   "B": "20% do total das vagas de ingresso, tendo como referência as matrículas do mesmo ano.",
+   "C": "50% das vagas de ingresso dos cursos noturnos, com ampliação gradual a partir de 2007.",
+   "D": "5% das vagas totais da instituição, tendo como referência o número de docentes efetivos.",
    "E": "10% do total das vagas de ingresso, tendo como referência as matrículas do ano anterior."
   },
   "correta": "E",
@@ -314,11 +314,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Decreto 5.840/2006, os cursos e programas do PROEJA devem ser oferecidos a partir de:",
   "alternativas": {
-   "A": "projetos pedagógicos separados para a formação geral e a profissional.",
+   "A": "projetos pedagógicos separados para a formação geral e a profissional, articulados apenas no calendário.",
    "B": "construção prévia de projeto pedagógico integrado único, inclusive quando houver articulação entre instituições.",
-   "C": "adesão a material didático padronizado pelo MEC.",
-   "D": "autorização prévia do Conselho Nacional de Educação para cada turma.",
-   "E": "convênio obrigatório com o Sistema S."
+   "C": "adesão a material didático padronizado e distribuído pelo MEC a todas as instituições ofertantes.",
+   "D": "autorização prévia do Conselho Nacional de Educação para cada turma ou campus ofertante.",
+   "E": "convênio obrigatório com entidades do Sistema S, que respondem pela formação profissional."
   },
   "correta": "B",
   "explicacao": "Art. 1º, § 4º: projeto pedagógico integrado único, em qualquer caso.",
@@ -337,11 +337,11 @@
   "texto_base_id": null,
   "enunciado": "Dona Benedita concluiu, com aproveitamento, um curso técnico de nível médio do PROEJA no campus de Breves. Pelo Decreto 5.840/2006, ela:",
   "alternativas": {
-   "A": "só pode seguir para curso superior após mais um ano de estudos.",
-   "B": "recebe apenas certificado de qualificação, sem conclusão do ensino médio.",
-   "C": "precisa fazer o ENCCEJA para ter o ensino médio reconhecido.",
+   "A": "só pode seguir para curso superior após cursar mais um ano de ensino médio regular na rede estadual.",
+   "B": "recebe apenas certificado de qualificação profissional, pois a conclusão do ensino médio exige exame à parte.",
+   "C": "precisa fazer o ENCCEJA para que a conclusão do ensino médio seja reconhecida para fins de nível superior.",
    "D": "faz jus a diploma com validade nacional, que habilita na área profissional e atesta a conclusão do ensino médio.",
-   "E": "recebe diploma válido apenas no estado do Pará."
+   "E": "recebe diploma de técnico válido apenas no estado do Pará, por ter sido expedido por instituição local."
   },
   "correta": "D",
   "explicacao": "Art. 6º: diploma com validade nacional, habilitação profissional e conclusão do ensino médio, permitindo seguir para o nível superior.",
@@ -434,7 +434,7 @@
    "A": "é permitida, conforme parâmetros definidos em ato do Ministro de Estado da Educação.",
    "B": "é vedada em qualquer hipótese.",
    "C": "depende de lei específica.",
-   "D": "é permitida apenas na educação tecnológica de pós-graduação.",
+   "D": "é permitida apenas na educação profissional tecnológica de pós-graduação, mediante autorização do Conselho Nacional de Educação.",
    "E": "depende de aprovação do Congresso Nacional."
   },
   "correta": "A",
@@ -447,23 +447,23 @@
   "ficha": "E2",
   "bloco": "Específicos",
   "cargo": "412",
-  "assunto": "Formação inicial e continuada",
+  "assunto": "Formas de oferta (CNE/CP 1/2021)",
   "tags": [
-   "números"
+   "conceito"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Quando organizados em trajetórias de formação, os cursos de formação inicial e continuada terão, para a formação inicial, carga horária mínima de:",
+  "enunciado": "De acordo com a Resolução CNE/CP nº 1/2021, na oferta de cursos técnicos nas formas concomitante e subsequente, caso o diagnóstico avaliativo evidencie necessidade, assinale a alternativa que indica o que deve ser feito.",
   "alternativas": {
-   "A": "800 horas.",
-   "B": "200 horas.",
-   "C": "400 horas.",
-   "D": "160 horas.",
-   "E": "1.200 horas."
+   "A": "O estudante deve ser transferido para a forma integrada, com matrícula única na mesma instituição.",
+   "B": "O curso deve ser convertido em qualificação profissional técnica, com 20% da carga horária da habilitação.",
+   "C": "O estudante deve ser dispensado da parte profissional até concluir todas as etapas do Ensino Médio.",
+   "D": "Devem ser introduzidos conhecimentos e habilidades inerentes à Educação Básica, para complementação e atualização de estudos.",
+   "E": "A instituição deve aplicar exame de proficiência eliminatório antes de confirmar a matrícula no curso técnico."
   },
   "correta": "D",
-  "explicacao": "Art. 3º, § 1º (redação do Decreto 8.268/2014).",
-  "artigo": "Decreto 5.154/2004, art. 3º, § 1º",
+  "explicacao": "Art. 16, § 4º: nas formas concomitante (II) e subsequente (IV), se o diagnóstico mostrar necessidade, entram conhecimentos da Educação Básica para complementar e atualizar os estudos, garantindo o perfil profissional de conclusão.",
+  "artigo": "Res. CNE/CP 1/2021, art. 16, § 4º",
   "_lote2": true
  },
  {
@@ -503,10 +503,10 @@
   "texto_base_id": null,
   "enunciado": "Duas instituições distintas firmam convênio para planejar e desenvolver projeto pedagógico unificado, cada aluno com matrículas distintas em cada uma. Pelo Decreto 5.154/2004, trata-se da forma:",
   "alternativas": {
-   "A": "concomitante, na mesma instituição.",
-   "B": "integrada, com matrícula única.",
-   "C": "subsequente.",
-   "D": "integrada, em instituições distintas.",
+   "A": "concomitante, na mesma instituição, com matrículas distintas para cada curso.",
+   "B": "integrada, com matrícula única, oferecida em uma só instituição de ensino.",
+   "C": "subsequente, destinada a quem já concluiu o ensino médio em outra instituição.",
+   "D": "integrada, em instituições distintas, com matrícula única e projeto unificado.",
    "E": "concomitante, mediante convênio de intercomplementaridade."
   },
   "correta": "E",
@@ -527,11 +527,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo o Decreto 5.154/2004, as etapas com terminalidade deverão:",
   "alternativas": {
-   "A": "conduzir sempre ao diploma de técnico de nível médio.",
-   "B": "ser independentes, sem relação com o itinerário formativo.",
+   "A": "conduzir sempre ao diploma de técnico de nível médio, ainda que o estudante não conclua o ensino médio.",
+   "B": "ser independentes entre si, sem relação com o itinerário formativo nem com o perfil profissional de conclusão.",
    "C": "estar articuladas entre si, compondo os itinerários formativos e os respectivos perfis profissionais de conclusão.",
-   "D": "existir apenas nos cursos de formação inicial e continuada.",
-   "E": "dispensar a conclusão com aproveitamento."
+   "D": "existir apenas nos cursos de formação inicial e continuada, sendo vedadas nos cursos técnicos de nível médio.",
+   "E": "dispensar a conclusão com aproveitamento, bastando a frequência mínima exigida para cada etapa."
   },
   "correta": "C",
   "explicacao": "Art. 6º, § 2º. Elas geram certificados de qualificação para o trabalho (art. 6º, caput); o diploma depende da conclusão do curso (art. 7º).",
@@ -551,11 +551,11 @@
   "texto_base_id": null,
   "enunciado": "Além da rede federal, o PROEJA pode ser adotado, segundo o Decreto 5.840/2006:",
   "alternativas": {
-   "A": "pelas instituições públicas dos sistemas estaduais e municipais e pelas entidades privadas nacionais de serviço social, aprendizagem e formação profissional vinculadas ao sistema sindical.",
-   "B": "somente por escolas privadas com fins lucrativos.",
-   "C": "apenas por universidades federais.",
-   "D": "exclusivamente pelos Institutos Federais.",
-   "E": "apenas por escolas municipais de educação infantil."
+   "A": "pelas instituições públicas dos sistemas estaduais e municipais e pelas entidades privadas de serviço social, aprendizagem e formação profissional vinculadas ao sistema sindical.",
+   "B": "somente pelas escolas privadas com fins lucrativos, mediante credenciamento prévio no Ministério da Educação, convênio com a rede federal e autorização do conselho estadual de educação.",
+   "C": "apenas pelas universidades federais que mantenham colégios de aplicação, vedada a adesão das redes estaduais e municipais de ensino.",
+   "D": "exclusivamente pelos Institutos Federais, vedada a adesão das redes estaduais, das redes municipais e das entidades do Sistema S.",
+   "E": "apenas pelas redes municipais, por serem as responsáveis prioritárias pela educação de jovens e adultos no ensino fundamental."
   },
   "correta": "A",
   "explicacao": "Art. 1º, § 3º.",
@@ -601,7 +601,7 @@
   "alternativas": {
    "A": "no Plano Plurianual da União.",
    "B": "no plano de desenvolvimento institucional da instituição federal de ensino.",
-   "C": "no regimento interno do Conselho Nacional de Educação.",
+   "C": "no regimento interno do Conselho Nacional de Educação e no plano plurianual da União, aprovados pelo Congresso.",
    "D": "no estatuto do servidor.",
    "E": "no plano de carreira dos docentes."
   },
@@ -623,10 +623,10 @@
   "texto_base_id": null,
   "enunciado": "Quanto à conclusão dos cursos e programas do PROEJA, o Decreto 5.840/2006 determina que:",
   "alternativas": {
-   "A": "não conferem diploma com validade nacional.",
-   "B": "só podem ser concluídos após o prazo mínimo de quatro anos.",
-   "C": "a conclusão antecipada é vedada.",
-   "D": "a conclusão depende de exame nacional aplicado pelo MEC.",
+   "A": "não conferem diploma com validade nacional, pois dependem de reconhecimento pelo conselho estadual de educação, e só podem ser concluídos ao final do prazo previsto no projeto.",
+   "B": "só podem ser concluídos após o prazo mínimo de quatro anos, independentemente do aproveitamento demonstrado.",
+   "C": "vedam a conclusão antecipada, ainda que o estudante demonstre aproveitamento e atinja os objetivos do curso.",
+   "D": "a conclusão depende de aprovação em exame nacional aplicado pelo MEC ao final de cada etapa do programa.",
    "E": "devem prever a possibilidade de conclusão a qualquer tempo, desde que demonstrado aproveitamento e atingidos os objetivos do nível de ensino."
   },
   "correta": "E",
@@ -647,11 +647,11 @@
   "texto_base_id": null,
   "enunciado": "Sobre o PROEJA, assinale a alternativa correta.",
   "alternativas": {
-   "A": "O comitê nacional de acompanhamento tem função deliberativa e executiva.",
+   "A": "O comitê nacional de acompanhamento do programa tem função deliberativa e executiva sobre as ofertas.",
    "B": "As áreas profissionais escolhidas serão, preferencialmente, as de maior sintonia com as demandas de nível local e regional.",
-   "C": "A expedição de diplomas cabe exclusivamente ao MEC.",
+   "C": "A expedição de certificados e diplomas cabe exclusivamente ao MEC, e não às instituições ofertantes.",
    "D": "As áreas profissionais são definidas pelo Ministério do Trabalho, sem participação das instituições.",
-   "E": "O programa é restrito ao ensino fundamental."
+   "E": "O programa é restrito ao ensino fundamental, cabendo ao ensino médio regular a formação profissional."
   },
   "correta": "B",
   "explicacao": "Art. 5º, parágrafo único. O comitê é consultivo (art. 9º) e os certificados e diplomas são expedidos pelas instituições ofertantes (art. 5º).",
@@ -695,11 +695,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a LDB, os cursos de educação profissional e tecnológica:",
   "alternativas": {
-   "A": "não podem ser articulados ao ensino regular.",
-   "B": "devem ser organizados exclusivamente por disciplinas isoladas.",
+   "A": "não podem ser articulados ao ensino regular, devendo ocorrer sempre em instituições especializadas.",
+   "B": "devem ser organizados exclusivamente por disciplinas isoladas, vedada a organização em itinerários.",
    "C": "poderão ser organizados por eixos tecnológicos, possibilitando a construção de diferentes itinerários formativos.",
-   "D": "não admitem certificação de conhecimentos adquiridos no trabalho.",
-   "E": "são ofertados apenas por instituições federais."
+   "D": "não admitem a certificação de conhecimentos adquiridos no trabalho para prosseguimento de estudos.",
+   "E": "são ofertados apenas por instituições federais, cabendo às redes estaduais somente o ensino médio."
   },
   "correta": "C",
   "explicacao": "Art. 39, § 1º; arts. 40 e 41.",
@@ -719,10 +719,10 @@
   "texto_base_id": null,
   "enunciado": "De acordo com a LDB, as instituições de educação profissional e tecnológica oferecerão, além dos seus cursos regulares, cursos especiais abertos à comunidade, condicionada a matrícula:",
   "alternativas": {
-   "A": "à indicação de empresa conveniada.",
-   "B": "à conclusão do ensino médio.",
-   "C": "à aprovação em concurso público.",
-   "D": "ao pagamento de taxa de matrícula.",
+   "A": "à indicação de empresa conveniada que garanta estágio ao estudante.",
+   "B": "à conclusão do ensino médio, comprovada no ato da matrícula.",
+   "C": "à aprovação em processo seletivo público de provas e títulos.",
+   "D": "ao pagamento de taxa, por se tratar de oferta extraordinária.",
    "E": "à capacidade de aproveitamento, e não necessariamente ao nível de escolaridade."
   },
   "correta": "E",
@@ -743,11 +743,11 @@
   "texto_base_id": null,
   "enunciado": "Os diplomas de cursos de educação profissional técnica de nível médio, quando registrados, segundo a LDB:",
   "alternativas": {
-   "A": "dependem de revalidação pelo CNE.",
-   "B": "terão validade apenas no Estado em que foram expedidos.",
-   "C": "não habilitam ao prosseguimento de estudos.",
+   "A": "dependem de revalidação pelo CNE para terem validade fora do sistema de ensino de origem.",
+   "B": "terão validade apenas no Estado em que foram expedidos, salvo convênio entre os sistemas.",
+   "C": "não habilitam ao prosseguimento de estudos, servindo apenas para o exercício profissional.",
    "D": "terão validade nacional e habilitarão ao prosseguimento de estudos na educação superior.",
-   "E": "valem apenas para o mercado de trabalho local."
+   "E": "valem apenas para o mercado de trabalho local, sem efeitos para a educação superior."
   },
   "correta": "D",
   "explicacao": "Art. 36-D, caput.",
@@ -767,11 +767,11 @@
   "texto_base_id": null,
   "enunciado": "A LDB prevê que as instituições de educação superior deverão:",
   "alternativas": {
-   "A": "recusar o aproveitamento de estudos técnicos.",
+   "A": "recusar o aproveitamento de estudos técnicos, por se tratar de níveis de ensino distintos.",
    "B": "aproveitar experiências e conhecimentos desenvolvidos na educação profissional técnica de nível médio, nos termos do regulamento.",
-   "C": "aceitar apenas diplomas de cursos tecnológicos.",
-   "D": "exigir novo ensino médio do técnico egresso.",
-   "E": "aproveitar apenas disciplinas de formação geral."
+   "C": "aceitar apenas diplomas de cursos tecnológicos de graduação para fins de aproveitamento de estudos, vedado o aproveitamento de experiências da educação profissional técnica.",
+   "D": "exigir do técnico egresso nova conclusão do ensino médio regular antes do ingresso na graduação.",
+   "E": "aproveitar apenas as disciplinas de formação geral cursadas, desconsiderando a formação técnica."
   },
   "correta": "B",
   "explicacao": "Art. 39, § 4º.",
@@ -791,11 +791,11 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Resolução CNE/CP nº 1/2021, a Educação Profissional e Tecnológica é:",
   "alternativas": {
-   "A": "etapa da Educação Básica posterior ao Ensino Médio.",
+   "A": "etapa da Educação Básica posterior ao Ensino Médio, organizada por áreas profissionais.",
    "B": "modalidade educacional que perpassa todos os níveis da educação nacional, organizada por eixos tecnológicos.",
-   "C": "nível de ensino exclusivo da Educação Superior.",
-   "D": "modalidade restrita ao Ensino Médio integrado.",
-   "E": "forma de ensino livre, sem regulação dos sistemas de ensino."
+   "C": "nível de ensino exclusivo da Educação Superior, organizado por cursos superiores de tecnologia.",
+   "D": "modalidade restrita ao Ensino Médio integrado, organizada pelos componentes da BNCC.",
+   "E": "forma de ensino livre, sem regulação dos sistemas de ensino nem vínculo com eixos tecnológicos."
   },
   "correta": "B",
   "explicacao": "Art. 2º: integrada às demais modalidades e às dimensões do trabalho, da ciência, da cultura e da tecnologia.",
@@ -839,11 +839,11 @@
   "texto_base_id": null,
   "enunciado": "Pela Resolução CNE/CP nº 1/2021, a EPT é desenvolvida por meio de cursos e programas de:",
   "alternativas": {
-   "A": "ensino fundamental, médio e superior.",
-   "B": "apenas cursos técnicos de nível médio.",
-   "C": "apenas cursos superiores de tecnologia.",
-   "D": "qualificação profissional (incluindo formação inicial e continuada), Educação Profissional Técnica de Nível Médio e Educação Profissional Tecnológica de graduação e pós-graduação.",
-   "E": "cursos livres e cursos de idiomas."
+   "A": "ensino fundamental profissionalizante, ensino médio técnico na forma subsequente e cursos superiores de bacharelado e licenciatura, excluídos os cursos de qualificação profissional e de pós-graduação.",
+   "B": "apenas cursos técnicos de nível médio, nas formas integrada, concomitante e subsequente ao Ensino Médio.",
+   "C": "apenas cursos superiores de tecnologia e programas de mestrado e doutorado profissional.",
+   "D": "qualificação profissional, inclusive FIC; Educação Profissional Técnica de Nível Médio; e Educação Profissional Tecnológica de graduação e pós-graduação.",
+   "E": "cursos livres, cursos de idiomas e programas de aprendizagem profissional vinculados ao Sistema S."
   },
   "correta": "D",
   "explicacao": "Art. 4º, I a III, com base no art. 39, § 2º, da LDB e no Decreto 5.154/2004.",
@@ -887,8 +887,8 @@
   "texto_base_id": null,
   "enunciado": "Sobre as formas de oferta do curso técnico na Resolução CNE/CP nº 1/2021, é correto afirmar:",
   "alternativas": {
-   "A": "a subsequente é para quem ainda cursa o Ensino Médio.",
-   "B": "a concomitante exige matrícula única na mesma instituição.",
+   "A": "a subsequente é oferecida a quem ainda cursa o Ensino Médio, com matrícula em outra instituição.",
+   "B": "a concomitante exige matrícula única na mesma instituição, para quem já concluiu o Fundamental.",
    "C": "a integrada é oferecida a quem concluiu o Ensino Fundamental, com matrícula única na mesma instituição.",
    "D": "a concomitante intercomplementar dispensa convênio entre instituições.",
    "E": "a integrada pode ter matrículas distintas em instituições diferentes."
@@ -935,11 +935,11 @@
   "texto_base_id": null,
   "enunciado": "Para a Resolução CNE/CP nº 1/2021, competência profissional é a capacidade pessoal de:",
   "alternativas": {
-   "A": "memorizar conteúdos técnicos para provas.",
+   "A": "memorizar conhecimentos técnicos, normas de segurança e procedimentos para demonstrar domínio nas avaliações escritas do curso.",
    "B": "mobilizar, articular, integrar e colocar em ação conhecimentos, habilidades, atitudes, valores e emoções para responder aos desafios do mundo do trabalho.",
-   "C": "executar tarefas repetitivas sob supervisão.",
-   "D": "obter diploma de nível superior.",
-   "E": "dominar uma única ferramenta tecnológica."
+   "C": "executar tarefas padronizadas sob supervisão, conforme as instruções definidas pelo setor produtivo e pelos manuais técnicos.",
+   "D": "obter diploma de nível superior na área profissional, condição indispensável para o exercício de funções técnicas no mercado.",
+   "E": "dominar uma ferramenta tecnológica específica, comprovada por certificação emitida por empresa ou fabricante do equipamento."
   },
   "correta": "B",
   "explicacao": "Art. 7º, § 3º.",
@@ -960,10 +960,10 @@
   "enunciado": "Segundo a Resolução CNE/CP nº 1/2021, orientam a organização dos cursos de EPT e dão visibilidade às ofertas:",
   "alternativas": {
    "A": "o Catálogo Nacional de Cursos Técnicos (CNCT) e o Catálogo Nacional de Cursos Superiores de Tecnologia (CNCST).",
-   "B": "a BNCC do Ensino Fundamental.",
-   "C": "o Censo Escolar e o Saeb.",
-   "D": "o Plano Plurianual.",
-   "E": "a CLT e a CBO exclusivamente."
+   "B": "a BNCC do Ensino Fundamental e os referenciais curriculares elaborados pelas secretarias estaduais.",
+   "C": "o Censo Escolar da Educação Básica e os resultados do Saeb, divulgados anualmente pelo Inep.",
+   "D": "o Plano Plurianual e a Lei de Diretrizes Orçamentárias da União, aprovados pelo Congresso.",
+   "E": "a Classificação Brasileira de Ocupações (CBO) e a CLT, exclusivamente, mantidas pelo Ministério do Trabalho."
   },
   "correta": "A",
   "explicacao": "Art. 5º, § 3º. O MEC mantém os catálogos atualizados (art. 9º).",
@@ -983,11 +983,11 @@
   "texto_base_id": null,
   "enunciado": "Cursos experimentais que não constam nos catálogos devem ser submetidos a avaliação e reconhecimento no prazo de:",
   "alternativas": {
-   "A": "2 anos para ambos.",
-   "B": "6 anos para técnicos e 3 anos para superiores de tecnologia.",
+   "A": "2 anos, tanto para cursos técnicos de nível médio quanto para cursos superiores de tecnologia.",
+   "B": "6 anos para cursos técnicos de nível médio e 3 anos para cursos superiores de tecnologia.",
    "C": "3 anos para cursos técnicos de nível médio e 6 anos para cursos superiores de tecnologia.",
-   "D": "5 anos para ambos.",
-   "E": "1 ano para técnicos e 4 anos para tecnológicos."
+   "D": "5 anos, tanto para cursos técnicos de nível médio quanto para cursos superiores de tecnologia.",
+   "E": "1 ano para cursos técnicos de nível médio e 4 anos para cursos superiores de tecnologia."
   },
   "correta": "C",
   "explicacao": "Art. 10, III, contados da oferta inicial.",
@@ -1103,11 +1103,11 @@
   "texto_base_id": null,
   "enunciado": "A avaliação da aprendizagem na EPT, segundo a Resolução CNE/CP nº 1/2021, é:",
   "alternativas": {
-   "A": "exclusivamente quantitativa.",
-   "B": "somente somativa, ao final do curso.",
+   "A": "exclusivamente quantitativa, com notas que permitam classificar os estudantes da turma.",
+   "B": "somente somativa, aplicada ao final do curso para certificar o perfil de conclusão.",
    "C": "diagnóstica, formativa e somativa, com prevalência dos aspectos qualitativos sobre os quantitativos.",
-   "D": "classificatória e eliminatória.",
-   "E": "realizada apenas pelo setor produtivo."
+   "D": "classificatória e eliminatória, com prevalência dos resultados das provas finais.",
+   "E": "realizada pelo setor produtivo, com prevalência dos aspectos quantitativos sobre os qualitativos."
   },
   "correta": "C",
   "explicacao": "Art. 45. Pode haver nivelamento de estudos (parágrafo único).",
@@ -1128,10 +1128,10 @@
   "enunciado": "Professor graduado, não licenciado, da parte profissional, pode ter seus saberes reconhecidos como equivalentes à licenciatura por certificação de competência, desde que tenha no mínimo:",
   "alternativas": {
    "A": "5 anos de efetivo exercício como professor de educação profissional.",
-   "B": "2 anos de exercício em qualquer docência.",
-   "C": "10 anos de experiência no mercado.",
-   "D": "3 anos de mestrado.",
-   "E": "1 ano de estágio probatório."
+   "B": "2 anos de efetivo exercício em qualquer docência, inclusive fora da educação profissional.",
+   "C": "10 anos de experiência profissional no mercado de trabalho, na área do curso.",
+   "D": "3 anos de mestrado profissional concluído na área da habilitação técnica.",
+   "E": "1 ano de efetivo exercício na docência, concluído o estágio probatório."
   },
   "correta": "A",
   "explicacao": "Art. 53, § 2º, III.",
@@ -1152,10 +1152,10 @@
   "enunciado": "Para o itinerário de formação técnica e profissional do Ensino Médio, a Resolução CNE/CP nº 1/2021 admite para a docência:",
   "alternativas": {
    "A": "profissionais com notório saber reconhecido pelos sistemas de ensino, mediante avaliação de competências.",
-   "B": "qualquer pessoa, sem avaliação.",
-   "C": "somente doutores.",
-   "D": "apenas servidores efetivos com 10 anos de casa.",
-   "E": "estudantes do próprio curso."
+   "B": "qualquer profissional com experiência no setor produtivo, dispensada a avaliação.",
+   "C": "somente docentes com doutorado na área do curso, aprovados em concurso público.",
+   "D": "apenas servidores efetivos com 10 anos de exercício em instituição federal de ensino.",
+   "E": "estudantes do próprio curso, como monitores, sob supervisão do coordenador."
   },
   "correta": "A",
   "explicacao": "Art. 54, em atenção ao art. 36, V, da LDB.",
