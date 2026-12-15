@@ -34,7 +34,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre as parcerias público-privadas (Lei 11.079/2004), é INCORRETO afirmar:",
+  "enunciado": "Sobre as parcerias público-privadas (Lei nº 11.079/2004), é INCORRETO afirmar:",
   "alternativas": {
    "A": "Na concessão patrocinada, há cobrança de tarifa dos usuários somada à contraprestação pública.",
    "B": "Na concessão administrativa, a administração é a usuária direta ou indireta do serviço.",
@@ -58,7 +58,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A Secretaria de Assistência Social elabora uma proposta de parceria com uma organização da sociedade civil para atender famílias ribeirinhas, com repasse de recursos públicos. Segundo a Lei 13.019/2014, o instrumento adequado é o:",
+  "enunciado": "A Secretaria de Assistência Social elabora uma proposta de parceria com uma organização da sociedade civil para atender famílias ribeirinhas, com repasse de recursos públicos. Segundo a Lei nº 13.019/2014, o instrumento adequado é o:",
   "alternativas": {
    "A": "termo de colaboração.",
    "B": "termo de fomento.",
@@ -82,7 +82,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "NÃO é modalidade de licitação prevista na Lei 14.133/2021:",
+  "enunciado": "NÃO é modalidade de licitação prevista na Lei nº 14.133/2021:",
   "alternativas": {
    "A": "pregão.",
    "B": "concorrência.",
@@ -108,7 +108,7 @@
   "texto_base_id": null,
   "enunciado": "Comparando concessão e permissão de serviço público, é correto afirmar:",
   "alternativas": {
-   "A": "a concessão é formalizada por ato unilateral, dispensa licitação e pode ser outorgada a pessoa física.",
+   "A": "a concessão é formalizada por ato unilateral, é precária, dispensa licitação e pode ser outorgada a pessoa física ou jurídica.",
    "B": "a permissão exige concorrência ou diálogo competitivo e só pode ser outorgada a pessoa jurídica.",
    "C": "a concessão pode ser outorgada a pessoa física e é formalizada por contrato de adesão, precário.",
    "D": "a permissão é formalizada por contrato de adesão, é precária e revogável e pode ser outorgada a pessoa física ou jurídica.",
@@ -131,7 +131,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Na Lei 14.133/2021, como regra, a fase de julgamento:",
+  "enunciado": "Na Lei nº 14.133/2021, como regra, a fase de julgamento:",
   "alternativas": {
    "A": "ocorre depois da habilitação.",
    "B": "ocorre antes da habilitação.",
@@ -180,7 +180,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Analise as afirmativas sobre a Lei 14.133/2021.\nI. Os acréscimos ou supressões unilaterais podem chegar a 25%, e a 50% nos acréscimos em reforma de edifício ou equipamento.\nII. A declaração de inidoneidade varia de 3 a 6 anos e vale para todos os entes.\nIII. O impedimento de licitar e contratar pode durar até 5 anos, em todos os entes.\nEstá correto o que se afirma APENAS em:",
+  "enunciado": "Analise as afirmativas sobre a Lei nº 14.133/2021.\nI. Os acréscimos ou supressões unilaterais podem chegar a 25%, e a 50% nos acréscimos em reforma de edifício ou equipamento.\nII. A declaração de inidoneidade varia de 3 a 6 anos e vale para todos os entes.\nIII. O impedimento de licitar e contratar pode durar até 5 anos, em todos os entes.\nEstá correto o que se afirma APENAS em:",
   "alternativas": {
    "A": "I.",
    "B": "II.",
@@ -205,7 +205,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo o Decreto 10.024/2019, o pregão eletrônico NÃO se aplica a:",
+  "enunciado": "Segundo o Decreto nº 10.024/2019, o pregão eletrônico NÃO se aplica a:",
   "alternativas": {
    "A": "serviços comuns de engenharia.",
    "B": "aquisição de bens comuns.",
@@ -229,7 +229,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Para o Decreto 10.024/2019, bens e serviços comuns são aqueles cujos padrões de desempenho e qualidade:",
+  "enunciado": "Para o Decreto nº 10.024/2019, bens e serviços comuns são aqueles cujos padrões de desempenho e qualidade:",
   "alternativas": {
    "A": "só podem ser fornecidos por um único fornecedor, por meio de especificações exclusivas.",
    "B": "exigem alta complexidade técnica e não podem ser definidos por especificações usuais.",
@@ -249,20 +249,21 @@
   "cargo": "comum",
   "assunto": "Prazos do pregão",
   "tags": [
-   "números"
+   "números",
+   "assertivas"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "No pregão eletrônico, o prazo para apresentação de propostas, contado da publicação do aviso do edital, não será inferior a:",
+  "enunciado": "Sobre licitações, de acordo com a Lei nº 14.133/2021 e o Decreto nº 10.024/2019, analise as assertivas a seguir e assinale a alternativa correta.\nI. Na Lei nº 14.133/2021, como regra, a fase de julgamento ocorre antes da habilitação.\nII. No pregão eletrônico, o prazo para apresentação de propostas não será inferior a 8 dias úteis da publicação do aviso.\nIII. Havendo recurso no pregão, quem adjudica o objeto é o pregoeiro.\nIV. No modo de disputa aberto, a etapa de lances dura 10 minutos, com prorrogação automática de 2 minutos.",
   "alternativas": {
-   "A": "2 dias úteis.",
-   "B": "5 dias corridos.",
-   "C": "3 dias úteis.",
-   "D": "15 dias corridos.",
-   "E": "8 dias úteis."
+   "A": "I, II, III e IV.",
+   "B": "Apenas II e IV.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e IV.",
+   "E": "Apenas I, II e IV."
   },
   "correta": "E",
-  "explicacao": "Art. 25. Esclarecimento e impugnação: até 3 dias úteis antes da sessão, resposta em 2 dias úteis.",
+  "explicacao": "Gabarito: Apenas I, II e IV. III errada: havendo recurso, a adjudicação cabe à autoridade competente.",
   "artigo": "Decreto 10.024/2019, art. 25",
   "_gov": true
  },
@@ -277,7 +278,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre a impugnação do edital no pregão eletrônico (Decreto 10.024/2019), é correto afirmar:",
+  "enunciado": "Sobre a impugnação do edital no pregão eletrônico (Decreto nº 10.024/2019), é correto afirmar:",
   "alternativas": {
    "A": "qualquer pessoa pode impugnar até 3 dias úteis antes da sessão, e a impugnação não tem efeito suspensivo, como regra.",
    "B": "só licitantes cadastrados no sistema podem impugnar, até 3 dias úteis antes da sessão.",
@@ -303,7 +304,7 @@
   "texto_base_id": null,
   "enunciado": "No modo de disputa aberto do pregão eletrônico, a etapa de lances dura:",
   "alternativas": {
-   "A": "15 minutos, seguidos de período aleatório de até 10 minutos, sem prorrogação.",
+   "A": "15 minutos, seguidos de período aleatório de até 10 minutos, sem prorrogação automática.",
    "B": "10 minutos, com prorrogação automática de 2 minutos se houver lance nos 2 minutos finais.",
    "C": "5 minutos, improrrogáveis, seguidos do encerramento automático da etapa.",
    "D": "30 minutos, com prorrogação automática de 5 minutos a cada novo lance.",
@@ -349,11 +350,11 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Encerrada a habilitação de um pregão do IFPA, uma empresa não manifestou na sessão a intenção de recorrer e dias depois enviou recurso. Pelo Decreto 10.024/2019:",
+  "enunciado": "Encerrada a habilitação de um pregão do IFPA, uma empresa não manifestou na sessão a intenção de recorrer e dias depois enviou recurso. Pelo Decreto nº 10.024/2019:",
   "alternativas": {
    "A": "o recurso deve ser aceito, pois o prazo para a interposição é de 30 dias, contados da habilitação.",
    "B": "houve decadência do direito de recorrer, pois a intenção deve ser manifestada imediata e motivadamente na sessão.",
-   "C": "o pregoeiro deve anular a licitação, pois o recurso apresentado tardiamente revela vício no certame.",
+   "C": "o pregoeiro deve anular a licitação, pois o recurso apresentado tardiamente revela vício no certame que contamina todos os atos.",
    "D": "o recurso deve ser conhecido e tem efeito suspensivo automático até a decisão da autoridade.",
    "E": "a empresa pode recorrer a qualquer tempo antes da homologação, independentemente de manifestação."
   },

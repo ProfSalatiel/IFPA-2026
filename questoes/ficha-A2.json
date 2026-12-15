@@ -24,28 +24,27 @@
   "cargo": "301"
  },
  {
-  "id": "A2-002",
   "ficha": "A2",
   "bloco": "Específicos",
   "cargo": "301",
-  "assunto": "Gestão por competências",
+  "assunto": "Habilidades (Katz)",
   "tags": [
    "conceito"
   ],
-  "dificuldade": 2,
+  "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Na gestão por competências, a sigla CHA representa:",
+  "enunciado": "Segundo Katz, a habilidade do administrador relacionada à capacidade de lidar com pessoas, importante em todos os níveis da organização, é a habilidade:",
   "alternativas": {
-   "A": "capacitação, hierarquia e avaliação.",
-   "B": "controle, hierarquia e autoridade.",
-   "C": "cargos, horários e atribuições.",
-   "D": "conhecimentos, habilidades e atitudes.",
-   "E": "competência, honestidade e assiduidade."
+   "A": "humana.",
+   "B": "técnica.",
+   "C": "conceitual.",
+   "D": "operacional.",
+   "E": "estratégica."
   },
-  "correta": "D",
-  "explicacao": "Identificam-se as competências necessárias, mapeiam-se as existentes e trabalha-se a lacuna (gap).",
-  "artigo": "Ficha ALEPA 09, item 5",
-  "_n301": true
+  "correta": "A",
+  "explicacao": "Katz: técnica (mais na base), humana (todos os níveis) e conceitual (mais no topo).",
+  "artigo": "Ficha A01 (Drive), item 1",
+  "id": "A2-002"
  },
  {
   "id": "A2-003",
@@ -63,7 +62,7 @@
    "A": "rito sumário.",
    "B": "restrição tripla.",
    "C": "valor secundário.",
-   "D": "amplitude administrativa.",
+   "D": "amplitude administrativa da chefia.",
    "E": "lacuna (gap) de competências."
   },
   "correta": "E",
@@ -84,7 +83,7 @@
   "texto_base_id": null,
   "enunciado": "Um usuário chega irritado ao setor de protocolo do campus. Segundo as boas práticas de atendimento, o servidor deve:",
   "alternativas": {
-   "A": "pedir que o usuário volte outro dia, sem explicação, para que se acalme antes do atendimento.",
+   "A": "pedir que o usuário volte outro dia, sem explicação, para que se acalme antes de ser atendido pelo setor de protocolo.",
    "B": "manter a calma, ouvir, demonstrar interesse em resolver e indicar o canal correto, como a ouvidoria.",
    "C": "responder no mesmo tom, para impor respeito, e depois encaminhá-lo à chefia do setor.",
    "D": "prometer uma solução que não depende dele, apenas para encerrar a conversa rapidamente.",
@@ -118,5 +117,741 @@
   "explicacao": "Identificar órgão e nome; recados com nome, telefone, assunto, data e hora.",
   "artigo": "Ficha ALEPA 09, item 4",
   "_n301": true
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Habilidades (Katz)",
+  "tags": [
+   "assertivas"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Analise as assertivas sobre as habilidades do administrador, segundo Katz, e assinale a alternativa correta.\nI. As habilidades técnicas são mais importantes nos níveis mais baixos da organização.\nII. As habilidades conceituais são mais importantes no topo da organização.\nIII. As habilidades humanas importam apenas no nível intermediário.\nIV. A habilidade conceitual envolve visão do todo e capacidade de abstração.",
+  "alternativas": {
+   "A": "Apenas I e II.",
+   "B": "Apenas I, II e IV.",
+   "C": "Apenas II e III.",
+   "D": "Apenas III e IV.",
+   "E": "I, II, III e IV."
+  },
+  "correta": "B",
+  "explicacao": "III está errada: a habilidade humana é importante em todos os níveis.",
+  "artigo": "Ficha A01 (Drive), item 1",
+  "id": "A2-006"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Papéis (Mintzberg)",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O diretor de um campus concede entrevista à rádio de Breves para explicar à comunidade o novo processo seletivo. Segundo Mintzberg, ele exerce o papel de:",
+  "alternativas": {
+   "A": "figura de proa, do grupo de papéis decisórios.",
+   "B": "disseminador, do grupo de papéis interpessoais.",
+   "C": "negociador, do grupo de papéis informacionais.",
+   "D": "ligação, do grupo de papéis decisórios.",
+   "E": "porta-voz, do grupo de papéis informacionais."
+  },
+  "correta": "E",
+  "explicacao": "Transmitir informação para fora da organização é o papel de porta-voz, informacional. O disseminador repassa para dentro.",
+  "artigo": "Ficha A01 (Drive), item 1",
+  "id": "A2-007"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Papéis (Mintzberg)",
+  "tags": [
+   "V ou F"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) O papel de líder pertence ao grupo dos papéis interpessoais.\n( ) O papel de negociador pertence ao grupo dos papéis informacionais.\n( ) No papel de monitor, o administrador recolhe informações.\n( ) O papel de controlador de distúrbios pertence ao grupo dos papéis informacionais.",
+  "alternativas": {
+   "A": "V, V, F, F.",
+   "B": "F, F, V, V.",
+   "C": "V, F, F, V.",
+   "D": "V, F, V, F.",
+   "E": "F, V, V, F."
+  },
+  "correta": "D",
+  "explicacao": "Negociador e controlador de distúrbios são papéis decisórios.",
+  "artigo": "Ficha A01 (Drive), item 1",
+  "id": "A2-008"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Eficiência e eficácia",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Considerando os conceitos de eficiência e eficácia, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Eficiência é fazer certo as coisas, com bom uso dos recursos; eficácia é alcançar o resultado pretendido.",
+   "B": "Eficiência é alcançar o resultado pretendido; eficácia é usar bem os recursos disponíveis no processo de trabalho.",
+   "C": "Eficiência e eficácia são sinônimos, e ambas medem o impacto da ação na sociedade atendida pelo órgão.",
+   "D": "Eficácia é fazer certo as coisas; eficiência é gerar impacto duradouro na vida da comunidade atendida.",
+   "E": "Eficiência mede o impacto social da ação, e eficácia mede apenas o cumprimento dos prazos do cronograma."
+  },
+  "correta": "A",
+  "explicacao": "Eficiência: fazer certo as coisas (recursos). Eficácia: fazer as coisas certas (resultado).",
+  "artigo": "Ficha A01 (Drive), item 1",
+  "id": "A2-009"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Comportamento organizacional",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O comportamento organizacional é estudado em três níveis de análise, que são:",
+  "alternativas": {
+   "A": "estratégico, tático e operacional.",
+   "B": "planejamento, execução e controle.",
+   "C": "indivíduo, grupo e organização.",
+   "D": "artefatos, valores e pressupostos.",
+   "E": "corrente, intermediário e permanente."
+  },
+  "correta": "C",
+  "explicacao": "Indivíduo (percepção, motivação), grupo (normas, papéis, coesão) e organização (estrutura, cultura, mudança).",
+  "artigo": "Ficha A01 (Drive), item 2",
+  "id": "A2-010"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Cultura (Schein)",
+  "tags": [
+   "autor"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo Schein, o nível da cultura organizacional mais profundo, inconsciente e difícil de mudar é o dos:",
+  "alternativas": {
+   "A": "artefatos visíveis, como layout e rituais.",
+   "B": "valores compartilhados e declarados.",
+   "C": "climas organizacionais momentâneos.",
+   "D": "organogramas e normas escritas.",
+   "E": "pressupostos básicos."
+  },
+  "correta": "E",
+  "explicacao": "Schein: artefatos (visível), valores compartilhados (declarado) e pressupostos básicos (inconsciente, mais profundo).",
+  "artigo": "Ficha A01 (Drive), item 2",
+  "id": "A2-011"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Bases de poder",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um chefe de setor obtém obediência porque pode aplicar advertências a quem descumprir suas ordens. Segundo French e Raven, essa base de poder é a:",
+  "alternativas": {
+   "A": "coercitiva.",
+   "B": "de referência.",
+   "C": "de competência.",
+   "D": "de recompensa.",
+   "E": "de perito."
+  },
+  "correta": "A",
+  "explicacao": "Coercitivo: capacidade de punir. Referência: admiração; competência ou perito: conhecimento; recompensa: premiar.",
+  "artigo": "Ficha A01 (Drive), item 2",
+  "id": "A2-012"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Bases de poder",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre as bases de poder de French e Raven, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O poder de referência decorre do cargo ocupado, e o legítimo decorre da admiração dos liderados.",
+   "B": "O poder coercitivo baseia-se no conhecimento técnico, e o de recompensa, no carisma do líder.",
+   "C": "Os poderes de competência e de referência decorrem da pessoa, e não da posição que ela ocupa.",
+   "D": "Os poderes legítimo, coercitivo e de recompensa decorrem da pessoa, e não da posição ocupada.",
+   "E": "O poder de competência decorre da capacidade de premiar, e o coercitivo, da identificação pessoal."
+  },
+  "correta": "C",
+  "explicacao": "Legítimo, coercitivo e de recompensa vêm da posição; competência e referência, da pessoa.",
+  "artigo": "Ficha A01 (Drive), item 2",
+  "id": "A2-013"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Liderança situacional",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma servidora recém-empossada, sem experiência e insegura com as rotinas do protocolo, precisa de orientação próxima. Pela liderança situacional de Hersey e Blanchard, o estilo indicado é:",
+  "alternativas": {
+   "A": "delegar, transferindo a ela as decisões e a execução das tarefas.",
+   "B": "determinar, com muita ênfase na tarefa e pouca no relacionamento.",
+   "C": "compartilhar, decidindo tudo junto com ela desde o primeiro dia.",
+   "D": "liberal, deixando que ela descubra sozinha como fazer o trabalho.",
+   "E": "democrático, submetendo cada rotina à votação de toda a equipe."
+  },
+  "correta": "B",
+  "explicacao": "Baixa maturidade: determinar (muita tarefa, pouco relacionamento). Alta maturidade: delegar.",
+  "artigo": "Ficha A01 (Drive), item 2",
+  "id": "A2-014"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Liderança",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O líder que inspira a equipe, muda valores e estimula intelectualmente os liderados exerce liderança:",
+  "alternativas": {
+   "A": "transacional.",
+   "B": "autocrática.",
+   "C": "liberal (laissez-faire).",
+   "D": "transformacional.",
+   "E": "coercitiva."
+  },
+  "correta": "D",
+  "explicacao": "Transformacional: inspira e muda valores. Transacional: troca recompensa por desempenho.",
+  "artigo": "Ficha A01 (Drive), item 2",
+  "id": "A2-015"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Negociação",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Duas coordenações disputam a mesma sala e, na negociação, buscam ampliar as opções (dividir horários, usar outro espaço) para que ambas saiam ganhando. Trata-se de negociação:",
+  "alternativas": {
+   "A": "integrativa, que busca o ganha-ganha.",
+   "B": "distributiva, que busca o ganha-ganha.",
+   "C": "distributiva, de soma zero, ganha-perde.",
+   "D": "integrativa, de soma zero, ganha-perde.",
+   "E": "coercitiva, que impõe a vontade de um lado."
+  },
+  "correta": "A",
+  "explicacao": "Integrativa amplia o bolo (ganha-ganha); distributiva divide um bolo fixo (soma zero, ganha-perde).",
+  "artigo": "Ficha A01 (Drive), item 2",
+  "id": "A2-016"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Negociação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na negociação, a sigla BATNA (em português, MAANA) designa:",
+  "alternativas": {
+   "A": "o acordo mínimo que as partes são obrigadas a aceitar ao final da negociação.",
+   "B": "a melhor alternativa à negociação, ou seja, o que fazer se não houver acordo.",
+   "C": "a técnica de dividir um bolo fixo entre as partes, típica da negociação integrativa.",
+   "D": "o preço máximo que o comprador declara à outra parte logo no início da conversa.",
+   "E": "a mediação obrigatória por terceiro quando as partes não chegam a nenhum acordo."
+  },
+  "correta": "B",
+  "explicacao": "BATNA ou MAANA: melhor alternativa à negociação de um acordo.",
+  "artigo": "Ficha A01 (Drive), item 2",
+  "id": "A2-017"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Motivação (Maslow)",
+  "tags": [
+   "sequência"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Na hierarquia de necessidades de Maslow, da base para o topo, a ordem correta é:",
+  "alternativas": {
+   "A": "segurança, fisiológicas, sociais, autorrealização e estima.",
+   "B": "fisiológicas, sociais, segurança, estima e autorrealização.",
+   "C": "fisiológicas, segurança, estima, sociais e autorrealização.",
+   "D": "fisiológicas, segurança, sociais, estima e autorrealização.",
+   "E": "sociais, fisiológicas, segurança, estima e autorrealização."
+  },
+  "correta": "D",
+  "explicacao": "Fisiológicas, segurança, sociais, estima, autorrealização. Necessidade satisfeita deixa de motivar.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-018"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Motivação (Herzberg)",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um campus aumentou o valor de um auxílio e melhorou a climatização das salas, mas os servidores não se mostraram mais motivados. Pela teoria de Herzberg, isso se explica porque:",
+  "alternativas": {
+   "A": "salário e condições de trabalho são fatores motivacionais, que só atuam após a autorrealização.",
+   "B": "as necessidades fisiológicas só são satisfeitas depois das de estima, segundo a hierarquia.",
+   "C": "a motivação depende só da comparação com os colegas, como prevê a teoria dos dois fatores.",
+   "D": "condições de trabalho são fatores intrínsecos, ligados ao conteúdo do cargo e ao crescimento.",
+   "E": "salário e condições de trabalho são fatores higiênicos, que evitam a insatisfação mas não motivam."
+  },
+  "correta": "E",
+  "explicacao": "Herzberg: higiênicos (extrínsecos: salário, condições) evitam insatisfação; motivacionais (intrínsecos) geram satisfação.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-019"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Motivação (McGregor)",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Um gestor acredita que os servidores não gostam de trabalhar e precisam de controle rígido e supervisão constante. Essa visão corresponde, segundo McGregor, à:",
+  "alternativas": {
+   "A": "Teoria Y.",
+   "B": "teoria da equidade.",
+   "C": "Teoria X.",
+   "D": "teoria dos dois fatores.",
+   "E": "teoria da expectativa."
+  },
+  "correta": "C",
+  "explicacao": "Teoria X: as pessoas não gostam de trabalhar e precisam de controle. Teoria Y: gostam de trabalhar e buscam responsabilidade.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-020"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Motivação (McClelland)",
+  "tags": [
+   "autor"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo McClelland, as necessidades aprendidas que motivam as pessoas são as de:",
+  "alternativas": {
+   "A": "segurança, estima e autorrealização.",
+   "B": "realização, poder e afiliação.",
+   "C": "expectativa, instrumentalidade e valência.",
+   "D": "higiene, motivação e reconhecimento.",
+   "E": "existência, relacionamento e crescimento."
+  },
+  "correta": "B",
+  "explicacao": "McClelland: realização, poder e afiliação.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-021"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Motivação (Vroom)",
+  "tags": [
+   "autor"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na teoria da expectativa de Vroom, a valência corresponde:",
+  "alternativas": {
+   "A": "ao valor que a pessoa atribui à recompensa.",
+   "B": "à crença de que o esforço gera desempenho.",
+   "C": "à crença de que o desempenho gera recompensa.",
+   "D": "à comparação entre o que dá e o que recebe.",
+   "E": "à necessidade aprendida de exercer influência."
+  },
+  "correta": "A",
+  "explicacao": "Motivação = expectativa (esforço gera desempenho) × instrumentalidade (desempenho gera recompensa) × valência (valor da recompensa).",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-022"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Motivação (Adams)",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Um servidor percebe que trabalha mais que um colega e recebe o mesmo reconhecimento, e por isso se desmotiva. Essa situação é explicada pela teoria:",
+  "alternativas": {
+   "A": "da expectativa, de Vroom.",
+   "B": "dos dois fatores, de Herzberg.",
+   "C": "da hierarquia, de Maslow.",
+   "D": "das necessidades, de McClelland.",
+   "E": "da equidade, de Adams."
+  },
+  "correta": "E",
+  "explicacao": "Adams: a pessoa compara o que dá e recebe com o que os outros dão e recebem.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-023"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Teorias de motivação",
+  "tags": [
+   "assertivas"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Analise as assertivas sobre teorias de motivação e assinale a alternativa correta.\nI. Para Maslow, uma necessidade satisfeita deixa de motivar.\nII. Para Herzberg, reconhecimento e responsabilidade são fatores higiênicos.\nIII. Na Teoria Y, as pessoas gostam de trabalhar e buscam responsabilidade.\nIV. Para Vroom, a motivação depende de expectativa, instrumentalidade e valência.",
+  "alternativas": {
+   "A": "Apenas I e II.",
+   "B": "Apenas II e IV.",
+   "C": "Apenas I, II e III.",
+   "D": "Apenas I, III e IV.",
+   "E": "I, II, III e IV."
+  },
+  "correta": "D",
+  "explicacao": "II errada: reconhecimento e responsabilidade são fatores motivacionais.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-024"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Processos de gestão de pessoas",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Segundo Chiavenato, recrutamento e seleção integram o processo de:",
+  "alternativas": {
+   "A": "aplicar pessoas.",
+   "B": "recompensar pessoas.",
+   "C": "agregar pessoas.",
+   "D": "manter pessoas.",
+   "E": "monitorar pessoas."
+  },
+  "correta": "C",
+  "explicacao": "Agregar: recrutamento e seleção.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-025"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Processos de gestão de pessoas",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Assinale a alternativa que relaciona corretamente o processo de gestão de pessoas (Chiavenato) a uma de suas atividades.",
+  "alternativas": {
+   "A": "Agregar: remuneração, benefícios e incentivos.",
+   "B": "Recompensar: higiene, segurança e qualidade de vida.",
+   "C": "Manter: recrutamento, seleção e entrevistas.",
+   "D": "Monitorar: desenho de cargos e avaliação de desempenho.",
+   "E": "Desenvolver: treinamento e desenvolvimento."
+  },
+  "correta": "E",
+  "explicacao": "Agregar: recrutamento e seleção. Aplicar: cargos e avaliação. Recompensar: remuneração. Desenvolver: treinamento. Manter: higiene, segurança, qualidade de vida. Monitorar: bancos de dados.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-026"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Recrutamento e seleção",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre recrutamento e seleção, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O recrutamento interno é mais barato e motivador, mas não renova as ideias da organização.",
+   "B": "O recrutamento externo é mais barato e rápido, mas desmotiva quem já está na organização.",
+   "C": "A seleção atrai candidatos, e o recrutamento escolhe entre eles o mais adequado ao cargo.",
+   "D": "O recrutamento interno traz ideias novas, sendo, porém, o mais caro e demorado de todos.",
+   "E": "Entrevistas, provas e dinâmicas são técnicas de recrutamento, e não de seleção de pessoas."
+  },
+  "correta": "A",
+  "explicacao": "Recrutamento atrai; seleção escolhe. Interno: barato e motivador, não renova. Externo: traz ideias novas, mais caro e demorado.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-027"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Treinamento",
+  "tags": [
+   "sequência"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "As etapas do processo de treinamento são, na ordem:",
+  "alternativas": {
+   "A": "programação, diagnóstico, avaliação e execução.",
+   "B": "diagnóstico, programação, execução e avaliação.",
+   "C": "execução, diagnóstico, programação e avaliação.",
+   "D": "diagnóstico, execução, programação e avaliação.",
+   "E": "recrutamento, seleção, integração e avaliação."
+  },
+  "correta": "B",
+  "explicacao": "Diagnóstico (levantamento de necessidades), programação, execução e avaliação.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-028"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Treinamento e desenvolvimento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Diferencia o treinamento do desenvolvimento de pessoas o fato de o treinamento:",
+  "alternativas": {
+   "A": "ser de longo prazo e voltado à carreira futura.",
+   "B": "dispensar o levantamento de necessidades.",
+   "C": "ser de curto prazo e voltado ao cargo atual.",
+   "D": "ser feito somente após recrutamento externo.",
+   "E": "ser voltado apenas aos ocupantes de chefia."
+  },
+  "correta": "C",
+  "explicacao": "Treinamento: curto prazo, cargo atual. Desenvolvimento: longo prazo, carreira.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-029"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Avaliação de desempenho",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "No campus Abaetetuba, cada servidor é avaliado pela chefia, pelos colegas, pelos subordinados e pelos usuários do serviço. Esse método é a avaliação:",
+  "alternativas": {
+   "A": "por escolha forçada.",
+   "B": "por incidentes críticos.",
+   "C": "por escalas gráficas.",
+   "D": "360 graus.",
+   "E": "por comparação aos pares."
+  },
+  "correta": "D",
+  "explicacao": "360 graus: chefia, pares, subordinados e clientes.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-030"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Avaliação de desempenho",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O método de avaliação de desempenho que registra os fatos muito bons e muito ruins do comportamento do avaliado é o dos:",
+  "alternativas": {
+   "A": "incidentes críticos.",
+   "B": "escalas gráficas.",
+   "C": "360 graus.",
+   "D": "pesquisa de campo.",
+   "E": "comparação aos pares."
+  },
+  "correta": "A",
+  "explicacao": "Incidentes críticos: registra os extremos, muito bons e muito ruins.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-031"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Erros de avaliação",
+  "tags": [
+   "V ou F"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) No efeito halo, um traço marcante do avaliado contamina a avaliação inteira.\n( ) Na tendência central, o avaliador atribui nota média a todos.\n( ) No erro de recência, o avaliador considera apenas os fatos do início do período.\n( ) O estereótipo é um dos erros do avaliador.",
+  "alternativas": {
+   "A": "V, F, F, V.",
+   "B": "F, V, V, F.",
+   "C": "V, V, F, V.",
+   "D": "V, V, V, F.",
+   "E": "F, F, V, V."
+  },
+  "correta": "C",
+  "explicacao": "Recência: o avaliador só lembra do que aconteceu por último.",
+  "artigo": "Ficha A01 (Drive), item 3",
+  "id": "A2-032"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Ética e moral",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre ética e moral, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "A ética e a moral são sinônimos, pois ambas reúnem normas fixas que não variam no tempo nem de uma cultura para outra.",
+   "B": "A moral reúne normas e costumes de um grupo, que variam no tempo e na cultura; a ética é a reflexão sobre a conduta.",
+   "C": "A moral é a reflexão filosófica sobre a conduta e tende à universalidade; a ética são os costumes próprios de cada grupo.",
+   "D": "A ética profissional dispensa códigos escritos, pois se confunde com os costumes pessoais de cada servidor do órgão.",
+   "E": "A moral é universal e imutável, e a ética muda conforme a vontade de cada profissional, sem relação com seus deveres."
+  },
+  "correta": "B",
+  "explicacao": "Ética: reflexão sobre a conduta, tende à universalidade. Moral: normas e costumes de um grupo, variáveis.",
+  "artigo": "Ficha A02 (Drive), item 4",
+  "id": "A2-033"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Responsabilidade social",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Sobre responsabilidade social das organizações, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Limita-se ao cumprimento das obrigações legais e tributárias, sem relação com o meio ambiente ou com os trabalhadores.",
+   "B": "Aplica-se apenas às empresas privadas com fins lucrativos, ficando a administração pública fora do seu alcance.",
+   "C": "Equivale às ações de marketing da organização, dispensando transparência com as partes interessadas envolvidas.",
+   "D": "Envolve compromisso voluntário, além da obrigação legal, com a sociedade, os trabalhadores e o meio ambiente.",
+   "E": "Abrange somente o pilar econômico da sustentabilidade, excluídos os pilares social e ambiental do tripé."
+  },
+  "correta": "D",
+  "explicacao": "Responsabilidade social: compromisso voluntário, além da lei, ligado ao tripé econômico, social e ambiental, com transparência.",
+  "artigo": "Ficha A02 (Drive), item 4",
+  "id": "A2-034"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Assédio moral",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Um grupo de servidores passa a ridicularizar e isolar, de forma repetida, a nova chefe do setor, desqualificando suas decisões em público. Trata-se de assédio moral:",
+  "alternativas": {
+   "A": "vertical descendente.",
+   "B": "horizontal.",
+   "C": "sexual.",
+   "D": "misto, por haver colegas.",
+   "E": "vertical ascendente."
+  },
+  "correta": "E",
+  "explicacao": "Subordinados contra chefe: vertical ascendente. Chefe contra subordinado: descendente. Entre colegas: horizontal.",
+  "artigo": "Ficha A02 (Drive), item 4",
+  "id": "A2-035"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Assédio",
+  "tags": [
+   "V ou F"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) A cobrança legítima de metas, feita com respeito, configura assédio moral.\n( ) O assédio sexual pode ocorrer uma única vez.\n( ) O assédio moral costuma ser repetitivo e prolongado.\n( ) O assédio horizontal é praticado pelo chefe contra o subordinado.",
+  "alternativas": {
+   "A": "V, V, F, F.",
+   "B": "F, F, V, V.",
+   "C": "V, F, V, F.",
+   "D": "F, V, V, F.",
+   "E": "F, V, F, V."
+  },
+  "correta": "D",
+  "explicacao": "Cobrança legítima e respeitosa não é assédio. Horizontal é entre colegas; chefe contra subordinado é vertical descendente.",
+  "artigo": "Ficha A02 (Drive), item 4",
+  "id": "A2-036"
+ },
+ {
+  "ficha": "A2",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Assédio sexual",
+  "tags": [
+   "lei"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo o Código Penal (art. 216-A), configura assédio sexual:",
+  "alternativas": {
+   "A": "o conflito pontual entre colegas sobre a divisão de tarefas do setor, sem conotação sexual ou hierárquica.",
+   "B": "constranger alguém com o intuito de obter vantagem sexual, prevalecendo-se de superioridade hierárquica.",
+   "C": "a cobrança de metas feita pela chefia, com respeito, durante reunião realizada com toda a equipe do setor.",
+   "D": "somente a conduta repetida e prolongada, praticada por subordinado contra o seu superior hierárquico imediato.",
+   "E": "o isolamento proposital de um servidor da equipe, com sobrecarga de tarefas, praticado pelos próprios colegas."
+  },
+  "correta": "B",
+  "explicacao": "Art. 216-A: constranger com intuito de vantagem ou favorecimento sexual, prevalecendo-se de condição de superior hierárquico ou ascendência. Pode ser um ato só.",
+  "artigo": "Ficha A02 (Drive), item 4",
+  "id": "A2-037"
  }
 ]

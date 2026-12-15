@@ -35,7 +35,7 @@
   "texto_base_id": null,
   "enunciado": "O gestor de uma escola já comparou os resultados de um procedimento com a meta e verificou que ficaram abaixo do esperado. Segundo o ciclo PDCA, o próximo passo é:",
   "alternativas": {
-   "A": "planejar novas metas sem analisar as causas.",
+   "A": "planejar novas metas para o próximo ciclo, sem analisar as causas.",
    "B": "agir corretivamente sobre as causas do desvio (Act).",
    "C": "encerrar o ciclo definitivamente.",
    "D": "executar novamente o mesmo plano (Do).",
@@ -277,7 +277,7 @@
   "texto_base_id": null,
   "enunciado": "Sobre o ciclo de vida de um projeto, é correto afirmar:",
   "alternativas": {
-   "A": "o custo e o número de pessoas são máximos no início, caem na execução, e a influência das partes interessadas é maior no encerramento.",
+   "A": "o custo e o número de pessoas são máximos no início, caem na execução e voltam a subir no encerramento, e a influência das partes interessadas é maior no fim.",
    "B": "o custo e o número de pessoas são baixos no início, sobem na execução e caem no encerramento, e a influência das partes interessadas é maior no início.",
    "C": "o custo é baixo no início e máximo no encerramento, e a influência das partes interessadas cresce ao longo de todo o projeto.",
    "D": "o número de pessoas é constante em todas as fases, e a influência das partes interessadas é a mesma do início ao fim.",
@@ -347,7 +347,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "A Lei 14.129/2021 (Governo Digital) aplica-se aos Estados e Municípios:",
+  "enunciado": "A Lei nº 14.129/2021 (Governo Digital) aplica-se aos Estados e Municípios:",
   "alternativas": {
    "A": "desde que adotem os comandos da lei por meio de atos normativos próprios.",
    "B": "automaticamente, sem qualquer ato.",
@@ -371,7 +371,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Na Lei 14.129/2021, o acesso do cidadão a serviço público prestado por meio digital, sem necessidade de mediação humana, é chamado de:",
+  "enunciado": "Na Lei nº 14.129/2021, o acesso do cidadão a serviço público prestado por meio digital, sem necessidade de mediação humana, é chamado de:",
   "alternativas": {
    "A": "transparência ativa.",
    "B": "autosserviço.",
@@ -395,7 +395,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Um ribeirinho do Marajó, sem internet em casa, quer pedir um serviço do IFPA. Pela Lei 14.129/2021:",
+  "enunciado": "Um ribeirinho do Marajó, sem internet em casa, quer pedir um serviço do IFPA. Pela Lei nº 14.129/2021:",
   "alternativas": {
    "A": "ele deve pagar taxa para ser atendido pessoalmente, pois o canal digital passou a ser a regra gratuita.",
    "B": "ele só pode ser atendido por aplicativo, cabendo ao IFPA fornecer o acesso à internet em sua comunidade, já que o atendimento presencial deixou de ser direito do usuário.",
@@ -419,11 +419,11 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 14.129/2021, documentos nato-digitais assinados eletronicamente:",
+  "enunciado": "Segundo a Lei nº 14.129/2021, documentos nato-digitais assinados eletronicamente:",
   "alternativas": {
    "A": "valem por apenas 5 anos.",
    "B": "valem só como cópia simples.",
-   "C": "precisam ser impressos e autenticados em cartório.",
+   "C": "precisam ser impressos e autenticados em cartório para ter validade.",
    "D": "não têm validade em processo administrativo.",
    "E": "são considerados originais para todos os efeitos legais."
   },
@@ -443,7 +443,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Pela Lei 14.129/2021, o número suficiente para identificação do cidadão nos bancos de dados de serviços públicos é o:",
+  "enunciado": "Pela Lei nº 14.129/2021, o número suficiente para identificação do cidadão nos bancos de dados de serviços públicos é o:",
   "alternativas": {
    "A": "número do RG.",
    "B": "título de eleitor.",
@@ -467,9 +467,9 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "O painel de monitoramento do desempenho dos serviços, previsto na Lei 14.129/2021, deve conter no mínimo:",
+  "enunciado": "O painel de monitoramento do desempenho dos serviços, previsto na Lei nº 14.129/2021, deve conter no mínimo:",
   "alternativas": {
-   "A": "somente o número de reclamações recebidas pela ouvidoria e o tempo médio de resposta a cada uma delas.",
+   "A": "somente o número de reclamações recebidas pela ouvidoria, o tempo médio de resposta a cada uma delas e o nome dos servidores responsáveis.",
    "B": "salário dos servidores, lista de cargos vagos e grau de satisfação dos usuários com o atendimento.",
    "C": "solicitações em andamento e concluídas anualmente, tempo médio de atendimento e grau de satisfação dos usuários.",
    "D": "o orçamento anual do órgão, o número de servidores lotados e as solicitações concluídas no ano.",
@@ -491,7 +491,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre o pedido de abertura de bases de dados previsto na Lei 14.129/2021, é correto afirmar:",
+  "enunciado": "Sobre o pedido de abertura de bases de dados previsto na Lei nº 14.129/2021, é correto afirmar:",
   "alternativas": {
    "A": "apenas o titular dos dados pode pedir, devendo justificar o motivo, e o recurso contra o indeferimento deve ser apresentado em 30 dias.",
    "B": "só servidores públicos podem pedir.",
@@ -515,7 +515,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 14.129/2021, as notificações e intimações por meio eletrônico ao usuário:",
+  "enunciado": "Segundo a Lei nº 14.129/2021, as notificações e intimações por meio eletrônico ao usuário:",
   "alternativas": {
    "A": "substituem sempre a comunicação pessoal, sem qualquer opção do usuário, desde que haja cadastro.",
    "B": "são obrigatórias para todos os cidadãos que possuam endereço eletrônico cadastrado no órgão.",
@@ -527,5 +527,327 @@
   "explicacao": "Art. 42 e §2º. Os dados de envio e recebimento são guardados por pelo menos 5 anos (art. 43, V).",
   "artigo": "Lei 14.129/2021, arts. 42 e 43",
   "_gov": true
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Qualidade total",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "São princípios da Gestão da Qualidade Total (TQM):",
+  "alternativas": {
+   "A": "foco no produto, controle apenas final e decisão do gerente geral.",
+   "B": "foco no cliente, melhoria contínua e decisão baseada em fatos.",
+   "C": "foco no custo, inspeção por amostragem e decisão intuitiva do chefe.",
+   "D": "foco no fornecedor, padronização rígida e trabalho isolado por setor.",
+   "E": "foco na hierarquia, metas individuais e gestão por cargos e funções."
+  },
+  "correta": "B",
+  "explicacao": "TQM: foco no cliente, melhoria contínua, participação de todos, decisão baseada em fatos, gestão por processos.",
+  "artigo": "Ficha A01 (Drive), item 5",
+  "id": "A4-023"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Qualidade: autores",
+  "tags": [
+   "autor"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Os conceitos de zero defeito, trilogia da qualidade (planejamento, controle e melhoria) e 14 pontos são associados, respectivamente, a:",
+  "alternativas": {
+   "A": "Crosby, Juran e Deming.",
+   "B": "Deming, Crosby e Juran.",
+   "C": "Juran, Deming e Crosby.",
+   "D": "Ishikawa, Juran e Crosby.",
+   "E": "Crosby, Deming e Ishikawa."
+  },
+  "correta": "A",
+  "explicacao": "Crosby: zero defeito. Juran: trilogia. Deming: 14 pontos e PDCA.",
+  "artigo": "Ficha A01 (Drive), item 5",
+  "id": "A4-024"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Ferramentas da qualidade",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No diagrama de Ishikawa, as categorias de causas conhecidas como 6M são:",
+  "alternativas": {
+   "A": "missão, meta, método, mercado, marketing e manutenção.",
+   "B": "método, mercado, mão de obra, missão, meio ambiente, meta e manutenção.",
+   "C": "método, máquina, mão de obra, material, meio ambiente e medida.",
+   "D": "máquina, manutenção, material, marketing, medida e missão.",
+   "E": "mão de obra, mercado, meta, material, manutenção e medida."
+  },
+  "correta": "C",
+  "explicacao": "6M: método, máquina, mão de obra, material, meio ambiente e medida.",
+  "artigo": "Ficha A01 (Drive), item 5",
+  "id": "A4-025"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Ferramentas da qualidade",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Na secretaria acadêmica, 80% das reclamações vêm de 20% das causas. A ferramenta que ordena essas causas para priorizar as mais importantes é o:",
+  "alternativas": {
+   "A": "diagrama de Ishikawa.",
+   "B": "fluxograma do processo.",
+   "C": "diagrama de dispersão.",
+   "D": "brainstorming.",
+   "E": "diagrama de Pareto."
+  },
+  "correta": "E",
+  "explicacao": "Pareto: 80% dos problemas vêm de 20% das causas; ordena para priorizar.",
+  "artigo": "Ficha A01 (Drive), item 5",
+  "id": "A4-026"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "5S",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Ao descartar do setor tudo o que não é utilizado, o servidor aplica o senso do 5S chamado:",
+  "alternativas": {
+   "A": "Seiton (ordenação).",
+   "B": "Seiso (limpeza).",
+   "C": "Seiri (utilização).",
+   "D": "Seiketsu (saúde).",
+   "E": "Shitsuke (autodisciplina)."
+  },
+  "correta": "C",
+  "explicacao": "Seiri: utilização, descarte.",
+  "artigo": "Ficha A01 (Drive), item 5",
+  "id": "A4-027"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "5S",
+  "tags": [
+   "assertivas"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Analise as assertivas sobre o programa 5S e assinale a alternativa correta.\nI. Seiton refere-se à ordenação.\nII. Seiso refere-se à limpeza.\nIII. Shitsuke refere-se à padronização.\nIV. Seiketsu refere-se à saúde e à padronização.",
+  "alternativas": {
+   "A": "Apenas I e II.",
+   "B": "Apenas I, III e IV.",
+   "C": "Apenas II e III.",
+   "D": "I, II, III e IV.",
+   "E": "Apenas I, II e IV."
+  },
+  "correta": "E",
+  "explicacao": "III errada: Shitsuke é autodisciplina.",
+  "artigo": "Ficha A01 (Drive), item 5",
+  "id": "A4-028"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão de riscos",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Por causa de forte temporal, um campus cancela a viagem de barco que levaria estudantes a uma visita técnica, para não correr o risco de acidente. Na gestão de riscos, essa resposta é:",
+  "alternativas": {
+   "A": "transferir o risco.",
+   "B": "evitar o risco.",
+   "C": "aceitar o risco.",
+   "D": "mitigar o risco.",
+   "E": "compartilhar o risco."
+  },
+  "correta": "B",
+  "explicacao": "Evitar: não fazer a atividade. Transferir: seguro ou terceirização. Mitigar: reduzir. Aceitar.",
+  "artigo": "Ficha A01 (Drive), item 6",
+  "id": "A4-029"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão de riscos",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Instalar extintores e treinar brigadistas para diminuir a chance e o impacto de um incêndio no campus é resposta ao risco do tipo:",
+  "alternativas": {
+   "A": "mitigar (reduzir).",
+   "B": "evitar (não fazer a atividade).",
+   "C": "transferir (contratar seguro).",
+   "D": "aceitar (não agir sobre ele).",
+   "E": "compartilhar (terceirizar)."
+  },
+  "correta": "A",
+  "explicacao": "Mitigar ou reduzir: diminuir probabilidade ou impacto.",
+  "artigo": "Ficha A01 (Drive), item 6",
+  "id": "A4-030"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão de riscos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Na gestão de riscos, o risco que permanece depois da aplicação dos controles é o risco:",
+  "alternativas": {
+   "A": "inerente.",
+   "B": "aceito.",
+   "C": "transferido.",
+   "D": "residual.",
+   "E": "evitado."
+  },
+  "correta": "D",
+  "explicacao": "Inerente: antes dos controles. Residual: depois.",
+  "artigo": "Ficha A01 (Drive), item 6",
+  "id": "A4-031"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão de riscos",
+  "tags": [
+   "V ou F"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) Na análise de riscos, consideram-se probabilidade e impacto.\n( ) Risco é a possibilidade de um evento afetar os objetivos.\n( ) O risco inerente é o que existe depois dos controles.\n( ) Contratar seguro é forma de transferir o risco.",
+  "alternativas": {
+   "A": "V, F, F, V.",
+   "B": "F, V, V, F.",
+   "C": "V, V, F, V.",
+   "D": "V, V, V, F.",
+   "E": "F, F, V, V."
+  },
+  "correta": "C",
+  "explicacao": "Inerente é antes dos controles; residual, depois.",
+  "artigo": "Ficha A01 (Drive), item 6",
+  "id": "A4-032"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão por processos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na gestão por processos, processo é:",
+  "alternativas": {
+   "A": "um esforço temporário e único, com início e fim definidos, para criar um produto exclusivo.",
+   "B": "o registro formal de um documento no protocolo, com número único e controle de tramitação.",
+   "C": "a divisão vertical da organização em departamentos, com chefias e níveis hierárquicos.",
+   "D": "um conjunto de metas e indicadores usados para medir o impacto das ações na sociedade.",
+   "E": "um conjunto de atividades que transforma entradas em saídas com valor para o cliente."
+  },
+  "correta": "E",
+  "explicacao": "Processo: atividades que transformam entradas em saídas com valor. Esforço temporário e único é projeto.",
+  "artigo": "Ficha A01 (Drive), item 6",
+  "id": "A4-033"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Gestão por processos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No ciclo BPM, o mapeamento da situação atual e o desenho da situação futura são chamados, respectivamente, de:",
+  "alternativas": {
+   "A": "as is e to be.",
+   "B": "to be e as is.",
+   "C": "as is e as was.",
+   "D": "to do e to be.",
+   "E": "as is e to do."
+  },
+  "correta": "A",
+  "explicacao": "Ciclo BPM: mapear (as is), analisar, redesenhar (to be), implementar, monitorar.",
+  "artigo": "Ficha A01 (Drive), item 6",
+  "id": "A4-034"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Governo aberto",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "São pilares do governo aberto:",
+  "alternativas": {
+   "A": "sigilo, centralização, hierarquia e controle rígido das informações.",
+   "B": "transparência, participação cidadã, prestação de contas e inovação.",
+   "C": "transparência, sigilo das decisões, hierarquia e marketing oficial.",
+   "D": "privatização, terceirização, desburocratização e cobrança de taxas.",
+   "E": "participação restrita, prestação de contas anual e controle interno."
+  },
+  "correta": "B",
+  "explicacao": "Governo aberto: transparência, participação cidadã, prestação de contas e inovação.",
+  "artigo": "Ficha A01 (Drive), item 6",
+  "id": "A4-035"
+ },
+ {
+  "ficha": "A4",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Governo aberto",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre o governo aberto, é correto afirmar que o Brasil:",
+  "alternativas": {
+   "A": "aderiu à Parceria para Governo Aberto somente em 2021.",
+   "B": "criou sozinho a Parceria para Governo Aberto, em 2000.",
+   "C": "não participa de iniciativas internacionais de governo aberto.",
+   "D": "é cofundador da Parceria para Governo Aberto, criada em 1988.",
+   "E": "é cofundador da Parceria para Governo Aberto, criada em 2011."
+  },
+  "correta": "E",
+  "explicacao": "Parceria para Governo Aberto (2011), da qual o Brasil é cofundador.",
+  "artigo": "Ficha A01 (Drive), item 6",
+  "id": "A4-036"
  }
 ]

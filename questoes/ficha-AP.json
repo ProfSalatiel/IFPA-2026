@@ -65,7 +65,7 @@
    "B": "pode adotar qualquer forma societária e tem capital exclusivamente público.",
    "C": "tem sua criação autorizada por lei, personalidade de direito privado e forma de sociedade anônima.",
    "D": "integra a administração direta.",
-   "E": "tem suas causas, quando da União, julgadas na Justiça Federal, como a empresa pública."
+   "E": "tem suas causas, quando da União, julgadas sempre na Justiça Federal, como ocorre com a empresa pública federal."
   },
   "correta": "C",
   "explicacao": "Sociedade de economia mista: direito privado, autorizada por lei, maioria do capital votante com o poder público, sempre S.A., Justiça Estadual. Capital 100% público e qualquer forma societária é a empresa pública.",
@@ -108,9 +108,9 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A Organização Social (Lei 9.637/98) se vincula ao poder público por meio de:",
+  "enunciado": "A Organização Social (Lei nº 9.637/98) se vincula ao poder público por meio de:",
   "alternativas": {
-   "A": "termo de parceria, com qualificação vinculada.",
+   "A": "termo de parceria, com qualificação vinculada pelo Ministério.",
    "B": "contrato de concessão.",
    "C": "convênio obrigatório.",
    "D": "contrato de gestão, com qualificação discricionária.",
@@ -132,7 +132,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre os consórcios públicos (Lei 11.107/2005), é correto afirmar:",
+  "enunciado": "Sobre os consórcios públicos (Lei nº 11.107/2005), é correto afirmar:",
   "alternativas": {
    "A": "nascem de protocolo de intenções ratificado por lei de cada ente consorciado.",
    "B": "só podem assumir personalidade de direito privado.",
@@ -225,20 +225,21 @@
   "bloco": "Gestão Pública",
   "assunto": "Extinção dos atos",
   "tags": [
-   "comparação"
+   "comparação",
+   "assertivas"
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "A extinção de ato válido por razões de conveniência e oportunidade, com efeitos ex nunc, denomina-se:",
+  "enunciado": "Sobre os atos administrativos, analise as assertivas a seguir e assinale a alternativa correta.\nI. A revogação extingue ato válido por razões de conveniência e oportunidade, com efeitos ex nunc.\nII. A autoexecutoriedade permite à administração executar seus atos diretamente, sem ordem judicial.\nIII. A morte de um servidor e a construção de uma escola são exemplos de atos administrativos.\nIV. Competência, finalidade e forma são elementos sempre vinculados do ato administrativo.",
   "alternativas": {
-   "A": "anulação.",
-   "B": "cassação.",
-   "C": "revogação.",
-   "D": "contraposição.",
-   "E": "caducidade."
+   "A": "I, II, III e IV.",
+   "B": "Apenas II e IV.",
+   "C": "Apenas I, II e IV.",
+   "D": "Apenas I e II.",
+   "E": "Apenas I e IV."
   },
   "correta": "C",
-  "explicacao": "Revogação: ato válido, conveniência e oportunidade, só a administração, ex nunc. Anulação: ilegalidade, ex tunc. Cassação: beneficiário descumpriu condições. Caducidade: lei nova incompatível.",
+  "explicacao": "Gabarito: Apenas I, II e IV. III errada: são fatos administrativos, acontecimentos materiais sem manifestação de vontade.",
   "artigo": "Extinção dos atos",
   "cargo": "comum",
   "_alepa": true
@@ -303,7 +304,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre a Lei 13.869/2019, é correto afirmar:",
+  "enunciado": "Sobre a Lei nº 13.869/2019, é correto afirmar:",
   "alternativas": {
    "A": "a perda do cargo é efeito automático de qualquer condenação.",
    "B": "os crimes nela previstos admitem a forma culposa.",
@@ -378,7 +379,7 @@
   "texto_base_id": null,
   "enunciado": "A obrigatoriedade de licitar e de realizar concurso público decorre, mais diretamente, do princípio da:",
   "alternativas": {
-   "A": "supremacia do interesse público, que fundamenta as prerrogativas.",
+   "A": "supremacia do interesse público, que fundamenta as restrições e sujeições.",
    "B": "indisponibilidade do interesse público, que fundamenta as restrições.",
    "C": "autotutela.",
    "D": "segurança jurídica.",
@@ -430,7 +431,7 @@
    "B": "são pessoas de direito público.",
    "C": "devem contratar pessoal mediante concurso público.",
    "D": "recebem contribuições parafiscais e prestam contas ao TCU.",
-   "E": "são obrigados a seguir integralmente a Lei 14.133/2021."
+   "E": "são obrigados a seguir integralmente a Lei 14.133/2021 em suas compras."
   },
   "correta": "D",
   "explicacao": "Sistema S: direito privado, sem fins lucrativos, criados com autorização legal; contribuições parafiscais; prestam contas ao TCU; sem concurso; regulamento próprio de compras. É paraestatal, não administração indireta.",
@@ -448,10 +449,10 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre a Lei 13.303/2016 (Lei das Estatais), assinale a alternativa INCORRETA.",
+  "enunciado": "Sobre a Lei nº 13.303/2016 (Lei das Estatais), assinale a alternativa INCORRETA.",
   "alternativas": {
    "A": "Estabelece requisitos técnicos para dirigentes e conselheiros.",
-   "B": "Prevê conselho de administração, comitê de auditoria e área de compliance.",
+   "B": "Prevê conselho de administração, comitê de auditoria estatutário e área de compliance.",
    "C": "Aplica-se a empresas públicas e sociedades de economia mista.",
    "D": "Determina que as estatais sigam integralmente a Lei 14.133/2021 em suas licitações.",
    "E": "Prevê vedações à nomeação de políticos e dirigentes partidários recentes."
@@ -501,7 +502,7 @@
    "A": "ambas são discricionárias e precárias.",
    "B": "a licença é vinculada e definitiva; a autorização é discricionária e precária.",
    "C": "a licença é discricionária; a autorização é vinculada.",
-   "D": "a autorização para construir é o exemplo típico de ato vinculado.",
+   "D": "a autorização é vinculada e definitiva; a licença é discricionária e precária.",
    "E": "o porte de arma é exemplo de licença."
   },
   "correta": "B",
@@ -572,7 +573,7 @@
   "enunciado": "Sobre o poder de polícia, é correto afirmar:",
   "alternativas": {
    "A": "seus atributos são a vinculação, a tipicidade e a imperatividade.",
-   "B": "pode ser integralmente delegado a particulares, inclusive a fase de ordem.",
+   "B": "pode ser integralmente delegado a particulares, inclusive a fase de ordem, por meio de contrato.",
    "C": "seu ciclo compreende ordem, consentimento, fiscalização e sanção, sendo a ordem indelegável.",
    "D": "alcança apenas os servidores públicos.",
    "E": "dispensa qualquer limite de proporcionalidade."
@@ -595,7 +596,7 @@
   "texto_base_id": null,
   "enunciado": "Um aluno se fere numa briga entre colegas dentro de uma escola estadual, durante o horário de aula. Quanto à responsabilidade civil do Estado, é correto afirmar:",
   "alternativas": {
-   "A": "É subjetiva, por se tratar de omissão genérica, exigindo-se prova da culpa do serviço.",
+   "A": "É subjetiva, por se tratar de omissão genérica do Estado, exigindo-se da vítima a prova da culpa do serviço.",
    "B": "É objetiva, por se tratar de omissão específica, já que o Estado tinha o dever especial de guarda do aluno.",
    "C": "Não existe, pois o dano decorreu de fato exclusivo de terceiro.",
    "D": "Segue a teoria do risco integral, que não admite excludentes.",

@@ -14,7 +14,7 @@
   "alternativas": {
    "A": "entre o interesse próprio e o do órgão, prevalecendo o próprio.",
    "B": "apenas entre o legal e o ilegal, pois a moral não integra o Direito.",
-   "C": "entre o conveniente e o inconveniente, conforme a vontade do superior.",
+   "C": "entre o conveniente e o inconveniente, conforme a vontade do superior hierárquico imediato.",
    "D": "somente entre o lícito e o ilícito penal.",
    "E": "não somente entre o legal e o ilegal, mas principalmente entre o honesto e o desonesto."
   },
@@ -36,7 +36,7 @@
   "enunciado": "Conforme o Código de Ética, a publicidade de qualquer ato administrativo constitui requisito de eficácia e moralidade, ressalvados os casos de:",
   "alternativas": {
    "A": "atos de mero expediente, cuja publicação fica a critério da chefia imediata do servidor.",
-   "B": "qualquer pedido do servidor interessado, desde que fundamentado em razões de foro íntimo.",
+   "B": "qualquer pedido do servidor interessado, desde que fundamentado em razões de foro íntimo e aceito pela chefia imediata.",
    "C": "segurança nacional, investigações policiais ou interesse superior do Estado e da Administração Pública.",
    "D": "atos praticados fora do horário de expediente ou em regime de plantão na repartição.",
    "E": "decisão discricionária do chefe imediato, independentemente de motivação expressa."
@@ -108,7 +108,7 @@
    "B": "ser assíduo e frequente ao serviço, ainda que isso implique recusar convites de superiores.",
    "C": "divulgar e informar a todos os integrantes da sua classe sobre a existência do Código de Ética.",
    "D": "comunicar imediatamente aos superiores todo e qualquer ato ou fato contrário ao interesse público.",
-   "E": "tratar cuidadosamente os usuários do serviço, com cortesia, urbanidade e atenção às suas limitações."
+   "E": "tratar cuidadosamente os usuários do serviço, com cortesia, urbanidade, disponibilidade e atenção às suas limitações."
   },
   "correta": "A",
   "explicacao": "Item XV, alínea m. As demais alternativas são deveres (item XIV).",
@@ -145,20 +145,21 @@
   "assunto": "Comissão de Ética: pena",
   "tags": [
    "conceito",
-   "pegadinha"
+   "pegadinha",
+   "V ou F"
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "A pena aplicável ao servidor público pela Comissão de Ética, segundo o Decreto 1.171/1994, é a de:",
+  "enunciado": "Sobre o Código de Ética (Decreto nº 1.171/1994) e o Decreto nº 6.029/2007, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) A pena aplicável pela Comissão de Ética ao servidor é a de censura.\n( ) No processo de apuração ética, o investigado é notificado para manifestar-se, por escrito, em dez dias.\n( ) A Comissão de Ética pode aplicar diretamente a pena de demissão.\n( ) As Comissões de Ética têm três membros titulares e três suplentes, com mandatos não coincidentes de três anos.",
   "alternativas": {
-   "A": "advertência.",
-   "B": "censura.",
-   "C": "suspensão.",
-   "D": "demissão.",
-   "E": "multa."
+   "A": "V, V, F, F.",
+   "B": "V, V, F, V.",
+   "C": "V, V, V, V.",
+   "D": "F, V, F, V.",
+   "E": "V, F, F, V."
   },
   "correta": "B",
-  "explicacao": "Item XXII. Advertência, suspensão e demissão são penas disciplinares da Lei 8.112.",
+  "explicacao": "Gabarito: V, V, F, V. A Comissão de Ética não demite; pode sugerir exoneração de cargo ou função de confiança e encaminhar à apuração disciplinar.",
   "artigo": "Decreto 1.171/1994, item XXII"
  },
  {
@@ -199,7 +200,7 @@
   "alternativas": {
    "A": "sete brasileiros designados pelo Presidente da República, com mandato de três anos, não coincidentes, permitida uma única recondução.",
    "B": "cinco brasileiros eleitos pelos servidores federais, com mandato de dois anos, permitida uma única recondução.",
-   "C": "três servidores efetivos designados pelo Presidente da República, com mandato de três anos, vedada a recondução.",
+   "C": "três servidores efetivos designados pelo Presidente da República, com mandato de três anos, coincidentes, vedada a recondução para o período seguinte.",
    "D": "sete membros designados pelo Ministro da Casa Civil, com mandato de quatro anos, coincidentes, sem recondução.",
    "E": "nove brasileiros designados pelo Presidente da República, com mandatos coincidentes de três anos."
   },
@@ -218,9 +219,9 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "As Comissões de Ética de que trata o Decreto 1.171/1994 são compostas, segundo o Decreto 6.029/2007, por:",
+  "enunciado": "As Comissões de Ética de que trata o Decreto nº 1.171/1994 são compostas, segundo o Decreto nº 6.029/2007, por:",
   "alternativas": {
-   "A": "cinco membros titulares e cinco suplentes, eleitos pelos servidores do órgão, com mandatos coincidentes de dois anos.",
+   "A": "cinco membros titulares e cinco suplentes, eleitos pelos servidores do órgão entre os ocupantes de cargo em comissão, com mandatos coincidentes de dois anos.",
    "B": "sete membros titulares, designados pelo Presidente da República, com mandatos não coincidentes de três anos.",
    "C": "três membros titulares e três suplentes, do quadro permanente, designados pelo dirigente máximo, com mandatos não coincidentes de três anos.",
    "D": "três membros titulares, sem suplentes, ocupantes de cargo em comissão, com mandatos coincidentes de quatro anos.",
@@ -290,7 +291,7 @@
   "enunciado": "Concluindo pela existência de falta ética, a Comissão de Ética poderá, além das providências do Código de Ética:",
   "alternativas": {
    "A": "impor multa civil ao servidor e encaminhar cópia do processo ao Ministério Público Federal, para a propositura da ação penal cabível.",
-   "B": "aplicar diretamente a pena de demissão ao servidor, assegurados o contraditório e a ampla defesa, e registrar a decisão nos assentamentos.",
+   "B": "aplicar diretamente a pena de demissão ao servidor, assegurados o contraditório e a ampla defesa, e registrar a decisão nos assentamentos funcionais e no Portal da Transparência.",
    "C": "aplicar suspensão de até 90 dias e determinar o registro da penalidade nos assentamentos funcionais do servidor, para fins de progressão.",
    "D": "cassar a aposentadoria ou a disponibilidade do servidor e comunicar a decisão ao órgão central do Sistema de Correição do Executivo.",
    "E": "sugerir a exoneração de cargo ou função de confiança e encaminhar sugestão de exame de eventuais transgressões disciplinares à CGU ou ao Sistema de Correição."

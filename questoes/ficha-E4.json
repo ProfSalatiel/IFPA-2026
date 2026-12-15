@@ -12,7 +12,7 @@
   "texto_base_id": null,
   "enunciado": "Na LDB, a classificação em qualquer série ou etapa, exceto a primeira do ensino fundamental, pode ser feita:",
   "alternativas": {
-   "A": "somente por transferência entre escolas públicas, vedada a avaliação feita pela própria escola.",
+   "A": "somente por transferência entre escolas públicas do mesmo sistema, vedada a avaliação feita pela própria escola em qualquer caso.",
    "B": "somente por promoção, para alunos que cursaram com aproveitamento a série anterior na escola.",
    "C": "por promoção, por transferência ou, independentemente de escolarização anterior, mediante avaliação feita pela escola.",
    "D": "apenas mediante exame nacional aplicado pelo Inep a alunos sem escolarização anterior.",
@@ -83,7 +83,7 @@
   "alternativas": {
    "A": "é obrigatória no ensino médio, por ser a última etapa da educação básica.",
    "B": "está correta, pois a LDB determina a prevalência das provas finais sobre o período.",
-   "C": "está correta, pois cabe a cada escola definir livremente os critérios de avaliação.",
+   "C": "está correta, pois cabe a cada escola definir livremente os critérios de avaliação, sem observar regras gerais da LDB.",
    "D": "só é vedada na educação infantil, que não tem avaliação com objetivo de promoção.",
    "E": "contraria a avaliação contínua e cumulativa, com prevalência dos resultados ao longo do período."
   },
@@ -104,7 +104,7 @@
   "texto_base_id": null,
   "enunciado": "Na educação infantil, a avaliação, segundo a LDB:",
   "alternativas": {
-   "A": "exige frequência mínima de 75% do total de horas, condição para a matrícula no ensino fundamental.",
+   "A": "exige frequência mínima de 75% do total de horas, condição obrigatória para a matrícula no ensino fundamental.",
    "B": "tem por objetivo a promoção para o ensino fundamental, mediante registro do desenvolvimento.",
    "C": "é feita por provas bimestrais, com nota mínima para o acesso ao ensino fundamental.",
    "D": "far-se-á mediante acompanhamento e registro do desenvolvimento das crianças, sem o objetivo de promoção.",
@@ -130,7 +130,7 @@
    "A": "devem reprovar automaticamente o aluno que não atingir a média mínima do regimento.",
    "B": "estão proibidos de adotar a progressão continuada, que é exclusiva do regime de ciclos.",
    "C": "podem adotar a progressão continuada, desde que dispensem a avaliação do processo.",
-   "D": "só podem adotar a progressão continuada com autorização do Conselho Nacional de Educação.",
+   "D": "só podem adotar a progressão continuada com autorização prévia do Conselho Nacional de Educação, renovada a cada ano letivo.",
    "E": "podem adotar o regime de progressão continuada, sem prejuízo da avaliação do processo de ensino-aprendizagem."
   },
   "correta": "E",
@@ -144,20 +144,21 @@
   "cargo": "412",
   "assunto": "Conhecimentos informais",
   "tags": [
-   "conceito"
+   "conceito",
+   "V ou F"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a LDB, os conhecimentos e habilidades adquiridos pelos educandos por meios informais:",
+  "enunciado": "Sobre a verificação do rendimento escolar na Lei nº 9.394/1996 (LDB), informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) Na educação infantil, a avaliação tem o objetivo de promoção ao ensino fundamental.\n( ) Os conhecimentos adquiridos por meios informais serão aferidos e reconhecidos mediante exames.\n( ) É possível o avanço nos cursos e nas séries mediante verificação do aprendizado.\n( ) O regimento pode admitir formas de progressão parcial, desde que preservada a sequência do currículo.",
   "alternativas": {
-   "A": "serão aferidos e reconhecidos mediante exames.",
-   "B": "não podem ser considerados pela escola.",
-   "C": "dependem de diploma de curso livre.",
-   "D": "só valem para a educação superior.",
-   "E": "são reconhecidos automaticamente, sem avaliação."
+   "A": "F, V, V, V.",
+   "B": "F, F, V, V.",
+   "C": "F, V, F, V.",
+   "D": "V, V, V, V.",
+   "E": "F, V, V, F."
   },
   "correta": "A",
-  "explicacao": "Art. 38, § 2º. Na EPT, o conhecimento adquirido inclusive no trabalho pode ser avaliado, reconhecido e certificado (art. 41).",
+  "explicacao": "Gabarito: F, V, V, V. Na educação infantil a avaliação é feita por acompanhamento e registro, sem objetivo de promoção.",
   "artigo": "Lei 9.394/1996, arts. 38 e 41"
  },
  {
@@ -200,7 +201,7 @@
    "B": "avaliar apenas a educação infantil, por meio de exame nacional ao fim da pré-escola.",
    "C": "delegar a avaliação aos Municípios, sem participação federal no ensino fundamental.",
    "D": "assegurar processo nacional de avaliação do rendimento escolar no ensino fundamental, médio e superior.",
-   "E": "assegurar avaliação apenas da educação superior, dispensada a da educação profissional."
+   "E": "assegurar processo nacional de avaliação apenas da educação superior, dispensada a do ensino fundamental e médio."
   },
   "correta": "D",
   "explicacao": "Art. 9º, VI; a avaliação da EPT está no art. 9º, VII-A.",
@@ -217,7 +218,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 13.005/2014, o Índice de Desenvolvimento da Educação Básica (Ideb):",
+  "enunciado": "Segundo a Lei nº 13.005/2014, o Índice de Desenvolvimento da Educação Básica (Ideb):",
   "alternativas": {
    "A": "substitui todos os indicadores do sistema de avaliação, que não podem mais ser divulgados isoladamente, cabendo ao Conselho Nacional de Educação o seu cálculo.",
    "B": "agrega os indicadores do sistema de avaliação, sem elidir a divulgação de cada um em separado, cabendo ao Inep seu cálculo.",

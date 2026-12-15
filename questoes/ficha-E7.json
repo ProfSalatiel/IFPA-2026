@@ -6,20 +6,21 @@
   "cargo": "412",
   "assunto": "Vigência",
   "tags": [
-   "números"
+   "números",
+   "V ou F"
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "De acordo com a Lei 13.005/2014, o Plano Nacional de Educação tem vigência de:",
+  "enunciado": "De acordo com a Lei nº 13.005/2014 (PNE), informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) O PNE tem vigência de 10 anos, a contar da publicação da Lei.\n( ) O Inep publica a cada 2 anos estudos para aferir a evolução no cumprimento das metas.\n( ) A União promoverá pelo menos 4 conferências nacionais de educação até o final do decênio.\n( ) A Meta 20 prevê investimento público em educação de 7% do PIB no 5º ano e de 10% do PIB ao final do decênio.",
   "alternativas": {
-   "A": "prazo indeterminado, até a aprovação do próximo plano.",
-   "B": "5 anos, a contar da publicação.",
-   "C": "4 anos, coincidindo com o PPA.",
-   "D": "8 anos, a contar de 2015.",
-   "E": "10 anos, a contar da publicação da Lei."
+   "A": "F, V, F, V.",
+   "B": "V, V, F, F.",
+   "C": "V, V, V, V.",
+   "D": "V, F, F, V.",
+   "E": "V, V, F, V."
   },
   "correta": "E",
-  "explicacao": "Art. 1º: vigência de dez anos a partir da publicação. A ficha E02 lembra que a vigência foi prorrogada pela Lei 14.934/2024, mas a questão segue o texto da Lei 13.005, que é o cobrado no edital.",
+  "explicacao": "Gabarito: V, V, F, V. A União promoverá pelo menos 2 conferências até o final do decênio, com intervalo de até 4 anos entre elas.",
   "artigo": "Lei 13.005/2014, art. 1º"
  },
  {
@@ -33,7 +34,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "NÃO consta entre as diretrizes do PNE (art. 2º da Lei 13.005/2014):",
+  "enunciado": "NÃO consta entre as diretrizes do PNE (art. 2º da Lei nº 13.005/2014):",
   "alternativas": {
    "A": "a priorização do ensino privado na expansão das matrículas da educação superior.",
    "B": "a promoção do princípio da gestão democrática da educação pública.",
@@ -57,7 +58,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "São instâncias de monitoramento contínuo e avaliação periódica do PNE, segundo o art. 5º da Lei 13.005/2014, EXCETO:",
+  "enunciado": "São instâncias de monitoramento contínuo e avaliação periódica do PNE, segundo o art. 5º da Lei nº 13.005/2014, EXCETO:",
   "alternativas": {
    "A": "o Conselho Nacional de Educação (CNE).",
    "B": "o Ministério da Educação (MEC).",
@@ -81,7 +82,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Pela Lei 13.005/2014, o INEP publica estudos para aferir a evolução no cumprimento das metas do PNE:",
+  "enunciado": "Pela Lei nº 13.005/2014, o INEP publica estudos para aferir a evolução no cumprimento das metas do PNE:",
   "alternativas": {
    "A": "a cada 4 anos.",
    "B": "todo ano.",
@@ -104,7 +105,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Quanto às conferências nacionais de educação, a Lei 13.005/2014 estabelece que a União promoverá:",
+  "enunciado": "Quanto às conferências nacionais de educação, a Lei nº 13.005/2014 estabelece que a União promoverá:",
   "alternativas": {
    "A": "uma conferência por ano, coordenada pelo MEC e precedida das etapas estaduais.",
    "B": "pelo menos 2 conferências até o final do decênio, com intervalo de até 4 anos entre elas.",
@@ -151,7 +152,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 13.005/2014, os Estados, o Distrito Federal e os Municípios deveriam elaborar seus planos de educação, ou adequar os já aprovados, no prazo de:",
+  "enunciado": "Segundo a Lei nº 13.005/2014, os Estados, o Distrito Federal e os Municípios deveriam elaborar seus planos de educação, ou adequar os já aprovados, no prazo de:",
   "alternativas": {
    "A": "4 anos contados da publicação da Lei.",
    "B": "2 anos contados da publicação da Lei.",
@@ -175,7 +176,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A Lei 13.005/2014 determina que Estados, DF e Municípios aprovem leis específicas disciplinando a gestão democrática da educação pública em seus sistemas no prazo de:",
+  "enunciado": "A Lei nº 13.005/2014 determina que Estados, DF e Municípios aprovem leis específicas disciplinando a gestão democrática da educação pública em seus sistemas no prazo de:",
   "alternativas": {
    "A": "2 anos contados da publicação da Lei.",
    "B": "1 ano contado da publicação da Lei.",
@@ -198,11 +199,11 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre o Sistema Nacional de Avaliação da Educação Básica, previsto no art. 11 da Lei 13.005/2014, assinale a alternativa correta.",
+  "enunciado": "Sobre o Sistema Nacional de Avaliação da Educação Básica, previsto no art. 11 da Lei nº 13.005/2014, assinale a alternativa correta.",
   "alternativas": {
    "A": "Produzirá indicadores no máximo a cada 5 anos, e o cálculo do Ideb cabe ao Conselho Nacional de Educação.",
    "B": "Produzirá, no máximo a cada 2 anos, indicadores de rendimento e de avaliação institucional, cabendo ao Inep calcular o Ideb.",
-   "C": "É coordenado pelos Estados, sem participação da União, e seus indicadores são divulgados apenas às redes.",
+   "C": "É coordenado pelos Estados, sem participação da União, e seus indicadores, produzidos a cada 5 anos, são divulgados apenas às redes.",
    "D": "Seus indicadores de rendimento dispensam participação mínima de alunos, bastando amostra por rede.",
    "E": "O Ideb substitui a divulgação separada de cada indicador, que fica restrita ao uso interno do MEC."
   },
@@ -221,7 +222,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Para os indicadores de rendimento escolar do sistema de avaliação, a Lei 13.005/2014 exige participação de pelo menos:",
+  "enunciado": "Para os indicadores de rendimento escolar do sistema de avaliação, a Lei nº 13.005/2014 exige participação de pelo menos:",
   "alternativas": {
    "A": "70% dos alunos de cada turma avaliada em cada escola.",
    "B": "50% dos alunos de cada ano escolar avaliado na rede.",
@@ -270,7 +271,7 @@
   "enunciado": "A Meta 11 do PNE prevê:",
   "alternativas": {
    "A": "triplicar as matrículas da educação superior tecnológica, com pelo menos 50% da expansão no segmento público.",
-   "B": "duplicar as matrículas da educação profissional técnica de nível médio, com 25% da expansão no segmento público.",
+   "B": "duplicar as matrículas da educação profissional técnica de nível médio, com pelo menos 25% da expansão no segmento privado.",
    "C": "triplicar as matrículas da educação profissional técnica de nível médio, com pelo menos 50% da expansão no segmento público.",
    "D": "universalizar a educação profissional técnica para a população de 15 a 17 anos, na forma integrada.",
    "E": "oferecer educação profissional técnica em 50% das escolas públicas, atendendo 25% dos alunos do ensino médio."
@@ -333,20 +334,21 @@
   "cargo": "412",
   "assunto": "Meta 6: tempo integral",
   "tags": [
-   "números"
+   "números",
+   "assertivas"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A Meta 6 do PNE trata de educação em tempo integral em, no mínimo:",
+  "enunciado": "Sobre as metas da Lei nº 13.005/2014 (PNE), analise as assertivas a seguir e assinale a alternativa correta.\nI. A Meta 6 trata de educação em tempo integral em no mínimo 50% das escolas públicas, atendendo pelo menos 25% dos alunos.\nII. A Meta 10 prevê oferecer no mínimo 25% das matrículas de EJA na forma integrada à educação profissional.\nIII. A Meta 13 busca elevar a proporção de mestres e doutores na educação superior para 75%, sendo no mínimo 35% doutores.\nIV. A Meta 11 prevê duplicar as matrículas da educação profissional técnica de nível médio.",
   "alternativas": {
-   "A": "50% das escolas públicas, atendendo 50% dos alunos.",
-   "B": "25% das escolas públicas, atendendo 50% dos alunos.",
-   "C": "100% das escolas de ensino médio, atendendo todos os alunos dessa etapa.",
-   "D": "50% das escolas públicas, atendendo pelo menos 25% dos alunos da educação básica.",
-   "E": "30% das escolas públicas, atendendo pelo menos 10% dos alunos da educação básica."
+   "A": "Apenas I e III.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I, II e III.",
+   "E": "I, II, III e IV."
   },
   "correta": "D",
-  "explicacao": "Meta 6: 50% das escolas e 25% dos alunos.",
+  "explicacao": "Gabarito: Apenas I, II e III. IV errada: a Meta 11 prevê triplicar as matrículas, com pelo menos 50% da expansão no segmento público.",
   "artigo": "Lei 13.005/2014, Anexo, Meta 6"
  },
  {
@@ -363,7 +365,7 @@
   "enunciado": "Segundo a Meta 16 do PNE, até o último ano de vigência, deve-se formar em nível de pós-graduação:",
   "alternativas": {
    "A": "50% dos professores da educação básica, garantindo formação continuada a todos os profissionais da educação básica.",
-   "B": "75% dos professores da educação básica, sendo no mínimo 35% doutores, com formação continuada a todos.",
+   "B": "75% dos professores da educação básica, sendo no mínimo 35% doutores, garantindo formação continuada a todos os profissionais.",
    "C": "todos os professores da educação básica em licenciatura na área em que atuam, no prazo de 1 ano.",
    "D": "25% dos professores da educação básica em mestrado, garantindo formação continuada aos demais.",
    "E": "90% dos profissionais do magistério, com especialização obrigatória para o exercício da docência."
@@ -454,7 +456,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 13.005/2014, a União, os Estados, o DF e os Municípios atuarão para alcançar as metas do PNE em regime de:",
+  "enunciado": "Segundo a Lei nº 13.005/2014, a União, os Estados, o DF e os Municípios atuarão para alcançar as metas do PNE em regime de:",
   "alternativas": {
    "A": "concorrência entre os entes.",
    "B": "subordinação dos Municípios à União.",
@@ -478,13 +480,13 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Pela Lei 13.005/2014, o Poder Executivo encaminharia ao Congresso o projeto de lei do PNE seguinte:",
+  "enunciado": "Pela Lei nº 13.005/2014, o Poder Executivo encaminharia ao Congresso o projeto de lei do PNE seguinte:",
   "alternativas": {
    "A": "até o final do primeiro semestre do nono ano de vigência.",
    "B": "até o final do primeiro ano de vigência do plano.",
    "C": "até o último dia de vigência do plano em curso.",
    "D": "até o final do quinto ano de vigência do plano.",
-   "E": "até dois anos após o término da vigência do plano."
+   "E": "até dois anos após o término da vigência do plano atual."
   },
   "correta": "A",
   "explicacao": "Art. 12.",
@@ -502,13 +504,13 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A Lei 13.005/2014 determina que o poder público institua, em lei específica, o Sistema Nacional de Educação, no prazo de:",
+  "enunciado": "A Lei nº 13.005/2014 determina que o poder público institua, em lei específica, o Sistema Nacional de Educação, no prazo de:",
   "alternativas": {
    "A": "10 anos contados da publicação.",
    "B": "1 ano contado da publicação.",
    "C": "5 anos contados da publicação.",
    "D": "2 anos contados da publicação da Lei.",
-   "E": "6 meses contados da publicação."
+   "E": "6 meses contados da publicação da Lei."
   },
   "correta": "D",
   "explicacao": "Art. 13.",
@@ -526,7 +528,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 13.005/2014, o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais dos entes federados:",
+  "enunciado": "Segundo a Lei nº 13.005/2014, o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais dos entes federados:",
   "alternativas": {
    "A": "serão substituídos pelo PNE durante a sua vigência, no que se refere à educação.",
    "B": "não têm relação com o PNE, que depende apenas de recursos vinculados pela Constituição e de transferências voluntárias da União aos demais entes.",
@@ -576,7 +578,7 @@
   "texto_base_id": null,
   "enunciado": "A Meta 8 do PNE prevê elevar a escolaridade média da população de 18 a 29 anos para, no mínimo:",
   "alternativas": {
-   "A": "12 anos de estudo apenas para a população do campo, sem metas de igualdade racial.",
+   "A": "12 anos de estudo apenas para a população do campo e dos 25% mais pobres, sem metas de igualdade racial.",
    "B": "9 anos de estudo até 2016, igualando a escolaridade entre campo e cidade.",
    "C": "15 anos de estudo no último ano de vigência, para toda a população.",
    "D": "8 anos de estudo para a população urbana, reduzindo as desigualdades regionais.",
@@ -628,7 +630,7 @@
    "B": "pós-graduação stricto sensu, obtida em programa de mestrado na área de conhecimento em que atuam.",
    "C": "formação em nível médio na modalidade normal, para atuação em toda a educação básica.",
    "D": "especialização em gestão escolar, obtida em programa de formação continuada da rede.",
-   "E": "qualquer curso superior, obtido em bacharelado ou licenciatura, independentemente da área de atuação."
+   "E": "qualquer curso superior, obtido em bacharelado, tecnologia ou licenciatura, independentemente da área de atuação."
   },
   "correta": "A",
   "explicacao": "Meta 15. A pós-graduação para 50% dos professores é a Meta 16.",
@@ -674,7 +676,7 @@
   "alternativas": {
    "A": "reduzir em 25% o analfabetismo absoluto e em 50% o analfabetismo funcional.",
    "B": "erradicar o analfabetismo absoluto e reduzir em 50% a taxa de analfabetismo funcional.",
-   "C": "erradicar o analfabetismo funcional e reduzir em 50% o analfabetismo absoluto.",
+   "C": "erradicar o analfabetismo funcional e reduzir em 50% a taxa de analfabetismo absoluto.",
    "D": "alfabetizar todas as crianças até o 2º ano do ensino fundamental.",
    "E": "elevar a taxa de alfabetização da população de 15 anos ou mais para 85%."
   },
@@ -700,7 +702,7 @@
    "B": "reduzir a oferta na Rede Federal, transferindo as matrículas para as redes estaduais.",
    "C": "vedar a oferta na modalidade a distância, para garantir a qualidade da formação prática.",
    "D": "substituir a assistência estudantil por bolsas de estágio financiadas pelas empresas.",
-   "E": "desvincular a expansão dos arranjos produtivos locais, priorizando cursos de alta demanda nacional."
+   "E": "desvincular a expansão da oferta dos arranjos produtivos locais, priorizando cursos de alta demanda no mercado nacional."
   },
   "correta": "A",
   "explicacao": "Estratégias 11.4, 11.1, 11.3 e 11.12.",

@@ -11,7 +11,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "De acordo com a Lei 10.048/2000, têm atendimento prioritário, EXCETO:",
+  "enunciado": "De acordo com a Lei nº 10.048/2000, têm atendimento prioritário, EXCETO:",
   "alternativas": {
    "A": "estudantes de escola pública, durante o período letivo.",
    "B": "pessoas idosas com idade igual ou superior a 60 anos.",
@@ -34,7 +34,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 10.048/2000, os doadores de sangue:",
+  "enunciado": "Segundo a Lei nº 10.048/2000, os doadores de sangue:",
   "alternativas": {
    "A": "têm prioridade apenas em hospitais e hemocentros públicos, com comprovante válido por 120 dias.",
    "B": "têm prioridade sobre todos os demais beneficiários, mediante comprovante de doação recente.",
@@ -57,7 +57,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Na secretaria do campus não há guichê específico para atendimento prioritário. Chega uma gestante enquanto o servidor atende um aluno. Pela Lei 10.048/2000 e pelo Decreto 5.296/2004, a gestante deve ser atendida:",
+  "enunciado": "Na secretaria do campus não há guichê específico para atendimento prioritário. Chega uma gestante enquanto o servidor atende um aluno. Pela Lei nº 10.048/2000 e pelo Decreto nº 5.296/2004, a gestante deve ser atendida:",
   "alternativas": {
    "A": "na ordem normal da fila, pois a prioridade depende da existência de guichê específico.",
    "B": "interrompendo-se o atendimento em andamento, por se tratar de prioridade absoluta.",
@@ -81,7 +81,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Pela Lei 10.048/2000, a concessionária de serviço público que mantiver veículo sem as condições de acessibilidade e de assentos reservados fica sujeita a multa de:",
+  "enunciado": "Pela Lei nº 10.048/2000, a concessionária de serviço público que mantiver veículo sem as condições de acessibilidade e de assentos reservados fica sujeita a multa de:",
   "alternativas": {
    "A": "R$ 2.500,00 fixos por veículo, sem agravamento na reincidência, além da cassação da concessão.",
    "B": "R$ 1.000,00 a R$ 5.000,00 por veículo.",
@@ -105,7 +105,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A Lei 10.098/2000 classifica as barreiras em:",
+  "enunciado": "A Lei nº 10.098/2000 classifica as barreiras em:",
   "alternativas": {
    "A": "físicas, atitudinais, econômicas e sociais, conforme o ambiente em que ocorrem.",
    "B": "urbanísticas, arquitetônicas, nos transportes e nas comunicações e na informação.",
@@ -151,7 +151,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 10.098/2000, considera-se pessoa com mobilidade reduzida aquela que tem dificuldade de movimentação, permanente ou temporária, incluindo:",
+  "enunciado": "Segundo a Lei nº 10.098/2000, considera-se pessoa com mobilidade reduzida aquela que tem dificuldade de movimentação, permanente ou temporária, incluindo:",
   "alternativas": {
    "A": "apenas pessoas com deficiência física permanente, excluídos idosos, gestantes e obesos.",
    "B": "idoso, gestante, lactante, pessoa com criança de colo e obeso.",
@@ -174,7 +174,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "\"Concepção de produtos, ambientes, programas e serviços a serem usados por todas as pessoas, sem necessidade de adaptação ou de projeto específico\". Esse é o conceito, na Lei 10.098/2000, de:",
+  "enunciado": "\"Concepção de produtos, ambientes, programas e serviços a serem usados por todas as pessoas, sem necessidade de adaptação ou de projeto específico\". Esse é o conceito, na Lei nº 10.098/2000, de:",
   "alternativas": {
    "A": "desenho universal.",
    "B": "tecnologia assistiva.",
@@ -198,7 +198,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "De acordo com a Lei 10.098/2000, semáforos, postes de sinalização, lixeiras, bancos e quiosques são exemplos de:",
+  "enunciado": "De acordo com a Lei nº 10.098/2000, semáforos, postes de sinalização, lixeiras, bancos e quiosques são exemplos de:",
   "alternativas": {
    "A": "barreiras urbanísticas.",
    "B": "elementos de urbanização.",
@@ -221,7 +221,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Nos estacionamentos de uso público, a Lei 10.098/2000 e o Decreto 5.296/2004 reservam, para veículos que transportem pessoas com deficiência:",
+  "enunciado": "Nos estacionamentos de uso público, a Lei nº 10.098/2000 e o Decreto nº 5.296/2004 reservam, para veículos que transportem pessoas com deficiência:",
   "alternativas": {
    "A": "10% das vagas.",
    "B": "5% do total de vagas, com no mínimo duas vagas sinalizadas.",
@@ -245,7 +245,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Analise de acordo com a Lei 10.098/2000:\nI. Em eventos com banheiros químicos, 10% devem ser acessíveis, com no mínimo uma unidade.\nII. Parques de diversões devem adaptar no mínimo 5% de cada brinquedo e equipamento de lazer, tanto quanto tecnicamente possível.\nIII. Edifícios de uso coletivo devem ter pelo menos um banheiro acessível.\nIV. A lei fixa em 3% o percentual mínimo de habitações acessíveis.\nEstão corretas:",
+  "enunciado": "Analise de acordo com a Lei nº 10.098/2000:\nI. Em eventos com banheiros químicos, 10% devem ser acessíveis, com no mínimo uma unidade.\nII. Parques de diversões devem adaptar no mínimo 5% de cada brinquedo e equipamento de lazer, tanto quanto tecnicamente possível.\nIII. Edifícios de uso coletivo devem ter pelo menos um banheiro acessível.\nIV. A lei fixa em 3% o percentual mínimo de habitações acessíveis.\nEstão corretas:",
   "alternativas": {
    "A": "Apenas I, II e III.",
    "B": "Apenas I e II.",
@@ -268,7 +268,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Na construção, ampliação ou reforma de edifícios públicos ou privados de uso coletivo, a Lei 10.098/2000 exige, entre os requisitos mínimos de acessibilidade:",
+  "enunciado": "Na construção, ampliação ou reforma de edifícios públicos ou privados de uso coletivo, a Lei nº 10.098/2000 exige, entre os requisitos mínimos de acessibilidade:",
   "alternativas": {
    "A": "pelo menos um acesso ao interior livre de barreiras e um itinerário que comunique horizontal e verticalmente as dependências.",
    "B": "elevador em todas as edificações, inclusive térreas, e rampas em todas as entradas do prédio, dispensado o itinerário acessível entre as dependências internas.",
@@ -291,12 +291,12 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Para eliminar barreiras na comunicação, a Lei 10.098/2000 determina que o Poder Público:",
+  "enunciado": "Para eliminar barreiras na comunicação, a Lei nº 10.098/2000 determina que o Poder Público:",
   "alternativas": {
    "A": "exija que as pessoas surdas compareçam às repartições acompanhadas de intérprete próprio.",
    "B": "restrinja o uso da Libras às escolas especiais e aos serviços de saúde especializados.",
    "C": "implemente a formação de profissionais intérpretes de escrita em braile, de Libras e de guias-intérpretes.",
-   "D": "ofereça a Libras apenas nas escolas especiais, mediante convênio com entidades de surdos.",
+   "D": "ofereça a Libras apenas nas escolas especiais, mediante convênio com entidades representativas das pessoas surdas.",
    "E": "substitua a Libras por legendas escritas em todos os serviços de atendimento ao público."
   },
   "correta": "C",
@@ -310,20 +310,21 @@
   "cargo": "412",
   "assunto": "Deficiência auditiva",
   "tags": [
-   "números"
+   "números",
+   "V ou F"
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Pelo Decreto 5.296/2004, considera-se deficiência auditiva a perda bilateral, parcial ou total, de:",
+  "enunciado": "Sobre os conceitos do Decreto nº 5.296/2004, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) Deficiência auditiva é a perda bilateral, parcial ou total, de 41 decibéis ou mais, aferida por audiograma.\n( ) Baixa visão corresponde a acuidade visual entre 0,3 e 0,05 no melhor olho, com a melhor correção óptica.\n( ) Incluem-se na deficiência física as deformidades estéticas, ainda que não produzam dificuldades funcionais.\n( ) Dos assentos reservados em locais de espetáculo, 50% devem ter dimensões para pessoa obesa, garantido no mínimo um.",
   "alternativas": {
-   "A": "20 decibéis ou mais, aferida por audiograma em qualquer frequência, em um ou nos dois ouvidos.",
-   "B": "41 decibéis ou mais, aferida por audiograma nas frequências de 500Hz, 1.000Hz, 2.000Hz e 3.000Hz.",
-   "C": "60 decibéis ou mais, aferida por audiograma apenas no melhor ouvido, com aparelho auditivo.",
-   "D": "41 decibéis ou mais, unilateral, aferida por audiograma nas frequências de 500Hz a 3.000Hz.",
-   "E": "30 decibéis ou mais, aferida por exame clínico, dispensado o audiograma."
+   "A": "F, V, F, V.",
+   "B": "V, V, F, V.",
+   "C": "V, F, F, V.",
+   "D": "V, V, V, V.",
+   "E": "V, V, F, F."
   },
   "correta": "B",
-  "explicacao": "Art. 5º, § 1º, I, b.",
+  "explicacao": "Gabarito: V, V, F, V. Deformidades estéticas e as que não produzam dificuldades para o desempenho de funções não se incluem na deficiência física.",
   "artigo": "Decreto 5.296/2004, art. 5º, § 1º, I, b"
  },
  {
@@ -338,7 +339,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "No Decreto 5.296/2004, a baixa visão corresponde a acuidade visual, no melhor olho e com a melhor correção óptica:",
+  "enunciado": "No Decreto nº 5.296/2004, a baixa visão corresponde a acuidade visual, no melhor olho e com a melhor correção óptica:",
   "alternativas": {
    "A": "menor que 60 graus.",
    "B": "igual ou menor que 0,05.",
@@ -361,7 +362,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "O Decreto 5.296/2004 define deficiência mental como funcionamento intelectual significativamente inferior à média, com limitações associadas a duas ou mais áreas de habilidades adaptativas, manifestado:",
+  "enunciado": "O Decreto nº 5.296/2004 define deficiência mental como funcionamento intelectual significativamente inferior à média, com limitações associadas a duas ou mais áreas de habilidades adaptativas, manifestado:",
   "alternativas": {
    "A": "antes dos vinte e um anos.",
    "B": "antes dos doze anos.",
@@ -385,7 +386,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "O IFPA pede autorização para abrir um novo curso em um campus. Pelo art. 24 do Decreto 5.296/2004, o estabelecimento deve comprovar, entre outros pontos:",
+  "enunciado": "O IFPA pede autorização para abrir um novo curso em um campus. Pelo art. 24 do Decreto nº 5.296/2004, o estabelecimento deve comprovar, entre outros pontos:",
   "alternativas": {
    "A": "que não há alunos com deficiência matriculados no campus, o que dispensa adaptações imediatas.",
    "B": "apenas a existência de rampa na entrada principal e de vaga reservada no estacionamento, ficando as demais adaptações e as normas internas para o curso seguinte.",
@@ -408,7 +409,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Para adaptar edificações de uso público e de uso coletivo já existentes, inclusive estabelecimentos de ensino, o Decreto 5.296/2004 fixa os prazos de, respectivamente:",
+  "enunciado": "Para adaptar edificações de uso público e de uso coletivo já existentes, inclusive estabelecimentos de ensino, o Decreto nº 5.296/2004 fixa os prazos de, respectivamente:",
   "alternativas": {
    "A": "12 meses e 24 meses.",
    "B": "30 meses e 48 meses.",
@@ -431,7 +432,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo o Decreto 5.296/2004, o tratamento diferenciado no atendimento prioritário inclui, EXCETO:",
+  "enunciado": "Segundo o Decreto nº 5.296/2004, o tratamento diferenciado no atendimento prioritário inclui, EXCETO:",
   "alternativas": {
    "A": "divulgação, em lugar visível, do direito de atendimento prioritário.",
    "B": "assentos de uso preferencial sinalizados.",
@@ -454,10 +455,10 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Em auditório com lotação de até 1.000 lugares, o Decreto 5.296/2004 exige:",
+  "enunciado": "Em auditório com lotação de até 1.000 lugares, o Decreto nº 5.296/2004 exige:",
   "alternativas": {
    "A": "2% de espaços para cadeira de rodas e 2% de assentos para pessoas com deficiência ou mobilidade reduzida, com no mínimo um de cada.",
-   "B": "1% de espaços para cadeira de rodas e 1% de assentos para pessoas com mobilidade reduzida, sem mínimo garantido.",
+   "B": "1% de espaços para cadeira de rodas e 1% de assentos para pessoas com mobilidade reduzida, sem mínimo garantido em nenhum dos dois.",
    "C": "20 espaços fixos para cadeira de rodas, independentemente da lotação, e assentos reservados conforme a procura.",
    "D": "5% de assentos reservados para pessoas obesas e 2% de espaços para cadeira de rodas, com no mínimo um.",
    "E": "10% de espaços para cadeira de rodas, sem reserva de assentos para pessoas com mobilidade reduzida."
@@ -477,7 +478,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Pela Lei 10.048/2000, os acompanhantes ou atendentes pessoais das pessoas com prioridade de atendimento:",
+  "enunciado": "Pela Lei nº 10.048/2000, os acompanhantes ou atendentes pessoais das pessoas com prioridade de atendimento:",
   "alternativas": {
    "A": "são atendidos após todos os demais usuários, pois a prioridade é pessoal.",
    "B": "não têm qualquer direito de atendimento junto ao titular da prioridade.",
@@ -497,20 +498,21 @@
   "cargo": "412",
   "assunto": "Lei 10.048: penalidades",
   "tags": [
-   "pegadinha"
+   "pegadinha",
+   "assertivas"
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Na Lei 10.048/2000, em caso de reincidência no descumprimento da lei, as penalidades:",
+  "enunciado": "Sobre a Lei nº 10.048/2000 e a Lei nº 10.098/2000, analise as assertivas a seguir e assinale a alternativa correta.\nI. Na reincidência no descumprimento da Lei nº 10.048/2000, as penalidades serão elevadas ao dobro.\nII. Os acompanhantes das pessoas com prioridade serão atendidos junto e acessoriamente a elas.\nIII. Uma escada sem rampa na entrada de um prédio é exemplo de barreira urbanística.\nIV. Semáforos, postes de sinalização e lixeiras são exemplos de mobiliário urbano.",
   "alternativas": {
-   "A": "serão elevadas ao dobro.",
-   "B": "serão reduzidas à metade.",
-   "C": "serão convertidas em multa diária.",
-   "D": "serão elevadas ao triplo.",
-   "E": "ficarão suspensas por um ano."
+   "A": "Apenas I, II e IV.",
+   "B": "Apenas II e IV.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e IV.",
+   "E": "I, II, III e IV."
   },
   "correta": "A",
-  "explicacao": "Art. 6º, parágrafo único.",
+  "explicacao": "Gabarito: Apenas I, II e IV. III errada: escada sem rampa na entrada de edifício é barreira arquitetônica.",
   "artigo": "Lei 10.048/2000, art. 6º",
   "_lote2": true
  },
@@ -525,13 +527,13 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A Lei 10.098/2000 considera pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que:",
+  "enunciado": "A Lei nº 10.098/2000 considera pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que:",
   "alternativas": {
    "A": "é sempre temporário e, por si só, impede a participação da pessoa na vida social.",
    "B": "impede, por si só, qualquer participação social, independentemente do ambiente.",
    "C": "em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade.",
    "D": "decorre apenas de doença congênita, comprovada por laudo médico e avaliação social.",
-   "E": "dispensa qualquer relação com o ambiente, sendo definido apenas pelo diagnóstico clínico."
+   "E": "dispensa qualquer relação com o ambiente e com as barreiras, sendo definido apenas pelo diagnóstico clínico."
   },
   "correta": "C",
   "explicacao": "Art. 2º, III.",
@@ -549,7 +551,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 10.098/2000, produtos, equipamentos, dispositivos, recursos, metodologias, estratégias, práticas e serviços que promovam a funcionalidade, a autonomia e a inclusão social constituem:",
+  "enunciado": "Segundo a Lei nº 10.098/2000, produtos, equipamentos, dispositivos, recursos, metodologias, estratégias, práticas e serviços que promovam a funcionalidade, a autonomia e a inclusão social constituem:",
   "alternativas": {
    "A": "desenho universal ou desenho inclusivo.",
    "B": "tecnologia assistiva ou ajuda técnica.",
@@ -573,7 +575,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Para a Lei 10.098/2000, a comunicação abrange, entre outras formas:",
+  "enunciado": "Para a Lei nº 10.098/2000, a comunicação abrange, entre outras formas:",
   "alternativas": {
    "A": "exclusivamente os sistemas informatizados, os meios digitais de informação e os dispositivos multimídia.",
    "B": "apenas a língua portuguesa escrita, em documentos impressos e digitais, com caracteres ampliados.",
@@ -597,11 +599,11 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 10.098/2000, os locais de espetáculos, conferências e aulas devem dispor de:",
+  "enunciado": "Segundo a Lei nº 10.098/2000, os locais de espetáculos, conferências e aulas devem dispor de:",
   "alternativas": {
    "A": "apenas rampas de acesso ao palco e à plateia, dispensada a reserva de espaços para cadeira de rodas e de lugares específicos.",
    "B": "espaços reservados para pessoas em cadeira de rodas e lugares específicos para pessoas com deficiência auditiva e visual, inclusive acompanhante.",
-   "C": "somente assentos reservados para pessoas obesas e para gestantes, sem lugar para acompanhante e sem espaços para cadeira de rodas.",
+   "C": "somente assentos reservados para pessoas obesas e para gestantes, sem lugar para acompanhante, sem espaços para cadeira de rodas e sem sinalização.",
    "D": "intérprete de Libras em todas as atividades e audiodescrição em todas as sessões, dispensada a reserva de espaços físicos.",
    "E": "apenas estacionamento reservado e banheiro acessível no pavimento térreo, sem espaços reservados na plateia."
   },
@@ -621,10 +623,10 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Quanto aos edifícios de uso público, a Lei 10.098/2000 determina que a Administração Pública federal direta e indireta:",
+  "enunciado": "Quanto aos edifícios de uso público, a Lei nº 10.098/2000 determina que a Administração Pública federal direta e indireta:",
   "alternativas": {
    "A": "destine, anualmente, dotação orçamentária para eliminar barreiras arquitetônicas nos edifícios de sua propriedade ou administração.",
-   "B": "fica dispensada de adaptar os edifícios antigos, devendo garantir acessibilidade apenas nas novas construções.",
+   "B": "fica dispensada de adaptar os edifícios antigos de sua propriedade, devendo garantir acessibilidade apenas nas novas construções.",
    "C": "só deve adaptar os edifícios construídos após a publicação da lei, mediante convênio com os Municípios.",
    "D": "transfira aos Municípios a obrigação de adaptar os prédios federais situados em seu território.",
    "E": "adapte apenas os prédios com mais de dez pavimentos, por meio de licitação específica."
@@ -649,7 +651,7 @@
   "alternativas": {
    "A": "20% dos brinquedos aquáticos.",
    "B": "2% de cada brinquedo.",
-   "C": "10% do total de brinquedos do parque.",
+   "C": "10% do total de brinquedos do parque, a critério do administrador.",
    "D": "1% de cada equipamento.",
    "E": "5% de cada brinquedo e equipamento de lazer."
   },
@@ -669,10 +671,10 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "No conceito de deficiência física do Decreto 5.296/2004:",
+  "enunciado": "No conceito de deficiência física do Decreto nº 5.296/2004:",
   "alternativas": {
    "A": "exige-se sempre a perda total de um membro ou segmento do corpo, comprovada por laudo.",
-   "B": "incluem-se todas as deformidades estéticas, ainda que não produzam dificuldades funcionais.",
+   "B": "incluem-se todas as deformidades estéticas, ainda que não produzam qualquer dificuldade para o desempenho de funções.",
    "C": "não se incluem o nanismo e a paralisia cerebral, tratados como mobilidade reduzida.",
    "D": "não se incluem as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções.",
    "E": "incluem-se apenas as deficiências adquiridas após os 18 anos, por acidente ou doença."
@@ -693,7 +695,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Em uma unidade de saúde, chegam ao mesmo tempo uma idosa de 70 anos com dor leve e um jovem com ferimento grave. Pelo Decreto 5.296/2004:",
+  "enunciado": "Em uma unidade de saúde, chegam ao mesmo tempo uma idosa de 70 anos com dor leve e um jovem com ferimento grave. Pelo Decreto nº 5.296/2004:",
   "alternativas": {
    "A": "o atendimento deve seguir a ordem de chegada, pois os dois chegaram ao mesmo tempo.",
    "B": "a idosa tem prioridade absoluta, independentemente da gravidade do caso do jovem.",
@@ -717,7 +719,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Pelo Decreto 5.296/2004, as edificações de uso público já existentes tinham prazo para garantir acessibilidade em pelo menos um acesso de:",
+  "enunciado": "Pelo Decreto nº 5.296/2004, as edificações de uso público já existentes tinham prazo para garantir acessibilidade em pelo menos um acesso de:",
   "alternativas": {
    "A": "30 meses.",
    "B": "12 meses.",
@@ -741,7 +743,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Nas edificações de uso público a serem construídas, o Decreto 5.296/2004 exige sanitários acessíveis com:",
+  "enunciado": "Nas edificações de uso público a serem construídas, o Decreto nº 5.296/2004 exige sanitários acessíveis com:",
   "alternativas": {
    "A": "uma única cabine por edifício.",
    "B": "no mínimo uma cabine para cada sexo em cada pavimento, com entrada independente.",
@@ -765,7 +767,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Em local de espetáculos com lotação acima de 1.000 lugares, o Decreto 5.296/2004 exige espaços para pessoas em cadeira de rodas em número de:",
+  "enunciado": "Em local de espetáculos com lotação acima de 1.000 lugares, o Decreto nº 5.296/2004 exige espaços para pessoas em cadeira de rodas em número de:",
   "alternativas": {
    "A": "1% do total de lugares.",
    "B": "2% do total de lugares.",
@@ -789,7 +791,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Dos assentos reservados em locais de espetáculo, o Decreto 5.296/2004 determina que tenham dimensões para pessoa obesa:",
+  "enunciado": "Dos assentos reservados em locais de espetáculo, o Decreto nº 5.296/2004 determina que tenham dimensões para pessoa obesa:",
   "alternativas": {
    "A": "2% do total de assentos do local.",
    "B": "10%, garantido no mínimo um.",
@@ -813,7 +815,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Nas edificações de uso público ou coletivo, em caso de instalação de elevador novo, o Decreto 5.296/2004 exige:",
+  "enunciado": "Nas edificações de uso público ou coletivo, em caso de instalação de elevador novo, o Decreto nº 5.296/2004 exige:",
   "alternativas": {
    "A": "apenas sinalização sonora nos pavimentos e em todas as cabines instaladas.",
    "B": "que todos os elevadores tenham ascensorista treinado para atender pessoas com deficiência.",
@@ -839,7 +841,7 @@
   "texto_base_id": null,
   "enunciado": "Segundo a LDB, o atendimento educacional especializado gratuito aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação é:",
   "alternativas": {
-   "A": "restrito ao ensino fundamental, preferencialmente em classes especiais da rede regular.",
+   "A": "restrito ao ensino fundamental, preferencialmente em classes especiais da rede regular, vedado na educação infantil.",
    "B": "transversal a todos os níveis, etapas e modalidades, preferencialmente na rede regular de ensino.",
    "C": "oferecido exclusivamente em escolas especiais, mediante convênio com o poder público.",
    "D": "facultativo para o poder público, conforme a disponibilidade de cada rede de ensino.",
@@ -865,7 +867,7 @@
   "alternativas": {
    "A": "sempre que, em função das condições específicas dos alunos, não for possível a integração nas classes comuns.",
    "B": "como regra para todos os alunos com deficiência, ficando a classe comum como exceção.",
-   "C": "apenas por escolha da escola, conforme sua estrutura, sem considerar as condições do aluno.",
+   "C": "apenas por escolha da escola, conforme sua estrutura física e de pessoal, sem considerar as condições específicas do aluno.",
    "D": "somente na educação superior, por meio de núcleos de acessibilidade das instituições.",
    "E": "nunca, pois a LDB veda qualquer atendimento fora das classes comuns do ensino regular."
   },

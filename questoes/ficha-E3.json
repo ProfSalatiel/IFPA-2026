@@ -6,20 +6,21 @@
   "cargo": "412",
   "assunto": "Incumbências da escola",
   "tags": [
-   "conceito"
+   "conceito",
+   "assertivas"
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Segundo a LDB, é incumbência dos estabelecimentos de ensino, respeitadas as normas comuns e as do seu sistema:",
+  "enunciado": "Sobre as incumbências previstas na Lei nº 9.394/1996 (LDB), analise as assertivas a seguir e assinale a alternativa correta.\nI. Os estabelecimentos de ensino devem elaborar e executar sua proposta pedagógica.\nII. Os docentes devem participar da elaboração da proposta pedagógica do estabelecimento.\nIII. Os estabelecimentos devem informar pai e mãe, conviventes ou não com seus filhos, sobre a frequência e o rendimento dos alunos.\nIV. Os docentes ficam dispensados dos períodos de planejamento e avaliação quando cumprem integralmente a carga de aulas.",
   "alternativas": {
-   "A": "autorizar o funcionamento de cursos de educação superior.",
-   "B": "elaborar o Plano Nacional de Educação.",
-   "C": "elaborar e executar sua proposta pedagógica.",
-   "D": "definir a base nacional comum curricular.",
-   "E": "coordenar a política nacional de educação."
+   "A": "Apenas I e II.",
+   "B": "Apenas II e III.",
+   "C": "Apenas I, II e III.",
+   "D": "I, II, III e IV.",
+   "E": "Apenas I e III."
   },
   "correta": "C",
-  "explicacao": "Art. 12, I. O PNE cabe à União (art. 9º, I).",
+  "explicacao": "Gabarito: Apenas I, II e III. IV errada: os docentes devem participar integralmente dos períodos dedicados ao planejamento, à avaliação e ao desenvolvimento profissional.",
   "artigo": "Lei 9.394/1996, art. 12"
  },
  {
@@ -37,7 +38,7 @@
   "alternativas": {
    "A": "participar da elaboração da proposta pedagógica do estabelecimento de ensino e elaborar e cumprir plano de trabalho.",
    "B": "administrar o pessoal e os recursos materiais e financeiros do estabelecimento de ensino.",
-   "C": "instituir os Conselhos Escolares e definir as normas de gestão democrática do sistema de ensino.",
+   "C": "instituir os Conselhos Escolares, definir as normas de gestão democrática do sistema e aprovar o calendário escolar.",
    "D": "elaborar a proposta orçamentária da escola e prestar contas dos recursos ao sistema de ensino.",
    "E": "organizar o sistema estadual de ensino e baixar normas complementares para as escolas."
   },
@@ -83,7 +84,7 @@
   "alternativas": {
    "A": "aos estabelecimentos, a recuperação apenas ao final do ano letivo, vedados os estudos paralelos.",
    "B": "exclusivamente às famílias a responsabilidade pela recuperação, com apoio do Conselho Tutelar.",
-   "C": "ao Conselho Tutelar a organização da recuperação, quando a infrequência superar 30% do permitido.",
+   "C": "ao Conselho Tutelar a organização da recuperação dos alunos, quando a infrequência superar 30% do percentual permitido.",
    "D": "à União a execução direta da recuperação, por meio de programas nacionais nas escolas.",
    "E": "aos estabelecimentos, prover meios para a recuperação, e aos docentes, estabelecer estratégias de recuperação."
   },
@@ -105,7 +106,7 @@
   "enunciado": "Segundo a LDB, os estabelecimentos de ensino devem informar sobre a frequência e o rendimento dos alunos:",
   "alternativas": {
    "A": "somente o aluno maior de idade.",
-   "B": "somente o responsável que detém a guarda.",
+   "B": "somente o responsável que detém a guarda judicial.",
    "C": "apenas o Conselho Tutelar.",
    "D": "pai e mãe, conviventes ou não com seus filhos.",
    "E": "apenas o órgão do sistema de ensino."
@@ -148,7 +149,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Na redação da Lei 14.945/2024, a LDB determina que a proposta pedagógica do ensino médio assegure aos estudantes:",
+  "enunciado": "Na redação da Lei nº 14.945/2024, a LDB determina que a proposta pedagógica do ensino médio assegure aos estudantes:",
   "alternativas": {
    "A": "a construção de seus projetos de vida.",
    "B": "a escolha de um único componente curricular.",
@@ -196,7 +197,7 @@
   "texto_base_id": null,
   "enunciado": "Para a LDB, a experiência docente é:",
   "alternativas": {
-   "A": "vedada como critério de seleção, por violar a igualdade entre os candidatos a funções de magistério.",
+   "A": "vedada como critério de seleção, por violar a igualdade entre os candidatos a funções de magistério nos sistemas de ensino.",
    "B": "dispensável para a direção de escola, bastando a formação em administração escolar.",
    "C": "exigida apenas dos professores da educação superior, nos termos das normas de cada instituição.",
    "D": "pré-requisito para o exercício profissional de quaisquer outras funções de magistério, nos termos das normas de cada sistema.",
@@ -221,7 +222,7 @@
   "alternativas": {
    "A": "autonomia plena pedagógica, administrativa e financeira, sem sujeição às normas gerais de direito financeiro público.",
    "B": "progressivos graus de autonomia pedagógica e administrativa e de gestão financeira, observadas as normas gerais de direito financeiro público.",
-   "C": "progressivos graus de autonomia apenas pedagógica, ficando a gestão administrativa e financeira a cargo do sistema de ensino.",
+   "C": "progressivos graus de autonomia apenas pedagógica, ficando a gestão administrativa e financeira a cargo exclusivo do sistema de ensino, sem participação da escola.",
    "D": "progressivos graus de autonomia para criar cursos de educação superior, observadas as normas do sistema federal de ensino.",
    "E": "autonomia administrativa para definir o calendário escolar, sem observar o mínimo de dias letivos fixado pela LDB."
   },

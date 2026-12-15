@@ -87,7 +87,7 @@
   "alternativas": {
    "A": "a realização de operações de crédito que excedam o montante das despesas de capital, salvo créditos suplementares ou especiais aprovados por maioria absoluta.",
    "B": "a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas as repartições e destinações previstas na Constituição.",
-   "C": "o início de programas ou projetos não incluídos na lei orçamentária anual, salvo os autorizados por maioria absoluta do Legislativo.",
+   "C": "o início de programas ou projetos não incluídos na lei orçamentária anual, salvo os autorizados por maioria absoluta do Legislativo em sessão conjunta.",
    "D": "a instituição de fundos de qualquer natureza sem prévia autorização legislativa, salvo os destinados a despesas de capital.",
    "E": "a concessão ou utilização de créditos ilimitados, salvo os créditos suplementares ou especiais aprovados por maioria absoluta."
   },
@@ -157,7 +157,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 4.320/1964, pertencem ao exercício financeiro:",
+  "enunciado": "Segundo a Lei nº 4.320/1964, pertencem ao exercício financeiro:",
   "alternativas": {
    "A": "as receitas nele lançadas e as despesas nele efetivamente pagas.",
    "B": "as receitas nele previstas e as despesas nele liquidadas.",
@@ -381,7 +381,7 @@
   "alternativas": {
    "A": "saúde, por ato do Executivo.",
    "B": "segurança pública, por ato do Executivo.",
-   "C": "assistência social e saúde, por ato do Executivo.",
+   "C": "assistência social e saúde pública, por ato do Executivo.",
    "D": "educação básica, por ato do Executivo.",
    "E": "ciência, tecnologia e inovação, por ato do Executivo."
   },
@@ -404,7 +404,7 @@
   "enunciado": "A escola tem verba para merenda, mas ela acabou em outubro. Para reforçar essa dotação, utiliza-se crédito:",
   "alternativas": {
    "A": "especial, autorizado por lei específica e aberto por decreto do Executivo.",
-   "B": "extraordinário, aberto por medida provisória, por se tratar de despesa urgente.",
+   "B": "extraordinário, aberto por medida provisória, por se tratar de despesa urgente da alimentação escolar.",
    "C": "suplementar, autorizado por lei (que pode ser a própria LOA) e aberto por decreto do Executivo.",
    "D": "especial, aberto por decreto do Executivo sem prévia autorização legislativa.",
    "E": "suplementar, aberto diretamente por lei específica, dispensado o decreto."
@@ -429,7 +429,7 @@
   "enunciado": "Quanto à vigência dos créditos adicionais, é correto afirmar:",
   "alternativas": {
    "A": "vigoram no exercício em que forem abertos, mas os especiais e extraordinários autorizados nos últimos 4 meses podem ser reabertos no exercício seguinte, pelo saldo.",
-   "B": "vigoram no exercício em que forem abertos, mas os suplementares autorizados nos últimos 4 meses podem ser reabertos no exercício seguinte.",
+   "B": "vigoram no exercício em que forem abertos, mas os suplementares e especiais autorizados nos últimos 4 meses podem ser reabertos no exercício seguinte, pelo saldo.",
    "C": "vigoram no exercício em que forem abertos, e todos podem ser reabertos no exercício seguinte, pelo saldo, em qualquer caso.",
    "D": "vigoram por 4 anos, acompanhando o PPA, e os especiais autorizados no último ano podem ser reabertos pelo saldo.",
    "E": "vigoram no exercício em que forem abertos, e os extraordinários nunca podem ser reabertos no exercício seguinte."
@@ -446,20 +446,21 @@
   "bloco": "Gestão Pública",
   "assunto": "Receita e despesa",
   "tags": [
-   "conceito"
+   "conceito",
+   "V ou F"
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "São estágios da receita pública:",
+  "enunciado": "Sobre receita e despesa pública, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) São estágios da receita: previsão, lançamento, arrecadação e recolhimento.\n( ) Operações de crédito e alienação de bens são receitas de capital.\n( ) O empenho para despesa de valor certo paga em parcelas, como um aluguel, é o estimativo.\n( ) A liquidação consiste na verificação do direito adquirido pelo credor.",
   "alternativas": {
-   "A": "empenho, liquidação e pagamento.",
-   "B": "previsão, lançamento, arrecadação e recolhimento.",
-   "C": "fixação, empenho e pagamento.",
-   "D": "previsão, empenho e recolhimento.",
-   "E": "lançamento, liquidação e inscrição em dívida ativa."
+   "A": "V, V, F, F.",
+   "B": "V, V, F, V.",
+   "C": "V, F, F, V.",
+   "D": "V, V, V, V.",
+   "E": "F, V, F, V."
   },
   "correta": "B",
-  "explicacao": "Receita: previsão, lançamento, arrecadação e recolhimento. Despesa: empenho, liquidação e pagamento.",
+  "explicacao": "Gabarito: V, V, F, V. Despesa de valor certo paga em parcelas usa empenho global; o estimativo é para valor não conhecido previamente.",
   "artigo": "Lei 4.320",
   "cargo": "comum",
   "_alepa": true
@@ -530,7 +531,7 @@
    "B": "nos dois quadrimestres seguintes, sendo pelo menos 1/3 no primeiro.",
    "C": "nos três quadrimestres seguintes, em partes iguais.",
    "D": "até o fim do mandato.",
-   "E": "nos dois semestres seguintes, sendo metade no primeiro."
+   "E": "nos dois semestres seguintes, sendo metade no primeiro deles."
   },
   "correta": "B",
   "explicacao": "Dois quadrimestres seguintes, pelo menos 1/3 no primeiro. Medidas da CF: cortar ao menos 20% dos cargos em comissão e funções de confiança, exonerar não estáveis e, por último, estáveis.",

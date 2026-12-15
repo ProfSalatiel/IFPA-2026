@@ -14,7 +14,7 @@
    "A": "contínuo e repetitivo.",
    "B": "temporário e voltado a um resultado único.",
    "C": "permanente e padronizado.",
-   "D": "executado apenas pela alta direção.",
+   "D": "executado apenas pela alta direção da organização.",
    "E": "dispensado de planejamento."
   },
   "correta": "B",
@@ -29,20 +29,21 @@
   "bloco": "Gestão Pública",
   "assunto": "Administração - planejamento",
   "tags": [
-   "comparação"
+   "comparação",
+   "V ou F"
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "O planejamento de longo prazo, que abrange a organização como um todo e é elaborado pela alta direção, é o:",
+  "enunciado": "Sobre planejamento, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) O planejamento estratégico é de longo prazo, abrange toda a organização e é elaborado pela alta direção.\n( ) Programas, projetos e orçamentos são exemplos de planos singulares, usados uma única vez.\n( ) O planejamento operacional é de longo prazo e cabe à alta direção.\n( ) O projeto é temporário e voltado a um resultado único.",
   "alternativas": {
-   "A": "operacional.",
-   "B": "tático.",
-   "C": "departamental.",
-   "D": "singular.",
-   "E": "estratégico."
+   "A": "V, V, F, F.",
+   "B": "F, V, F, V.",
+   "C": "V, V, V, V.",
+   "D": "V, F, F, V.",
+   "E": "V, V, F, V."
   },
   "correta": "E",
-  "explicacao": "Estratégico: organização inteira, longo prazo, alta direção. Tático: cada área, médio prazo. Operacional: cada tarefa, curto prazo.",
+  "explicacao": "Gabarito: V, V, F, V. O planejamento operacional é de curto prazo, detalhado, nos níveis mais baixos.",
   "artigo": "Planejamento",
   "origem": "09-014",
   "cargo": "comum"
@@ -63,7 +64,7 @@
    "A": "ouvir com atenção antes de responder e encaminhar corretamente quando o assunto for de outro setor.",
    "B": "usar termos técnicos para demonstrar conhecimento do serviço.",
    "C": "prometer solução imediata para acalmar o usuário insatisfeito.",
-   "D": "atender primeiro quem chegou, sem exceção, mesmo havendo idosos e gestantes na fila.",
+   "D": "atender primeiro quem chegou, sem exceção, mesmo havendo idosos, gestantes e pessoas com deficiência na fila.",
    "E": "responder rapidamente, antes de o usuário terminar de expor o problema."
   },
   "correta": "A",
@@ -112,7 +113,7 @@
    "B": "a influência das partes interessadas é menor no início.",
    "C": "o custo e o número de pessoas são baixos no início, sobem na execução e caem no encerramento.",
    "D": "a restrição tripla é formada por qualidade, riscos e comunicação.",
-   "E": "o gerente de projetos tem mais autoridade na estrutura funcional do que na projetizada."
+   "E": "o gerente de projetos tem mais autoridade na estrutura funcional do que na projetizada ou na matricial."
   },
   "correta": "C",
   "explicacao": "Custo e pessoal: baixos no início, sobem na execução, caem no fim; a influência das partes é maior no início. Restrição tripla: escopo, tempo e custo. O gerente tem mais autoridade na estrutura projetizada.",
@@ -155,7 +156,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo o Decreto 9.203/2017, governança pública é o conjunto de mecanismos de:",
+  "enunciado": "Segundo o Decreto nº 9.203/2017, governança pública é o conjunto de mecanismos de:",
   "alternativas": {
    "A": "planejamento, organização e direção postos em prática para executar o orçamento e prestar contas da gestão.",
    "B": "liderança, estratégia e controle postos em prática para avaliar, direcionar e monitorar a gestão.",
@@ -179,7 +180,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "NÃO é princípio da governança pública listado no art. 3º do Decreto 9.203/2017:",
+  "enunciado": "NÃO é princípio da governança pública listado no art. 3º do Decreto nº 9.203/2017:",
   "alternativas": {
    "A": "transparência.",
    "B": "capacidade de resposta.",
@@ -203,7 +204,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "No Decreto 9.203/2017, o mecanismo de liderança, de natureza humana ou comportamental, compreende:",
+  "enunciado": "No Decreto nº 9.203/2017, o mecanismo de liderança, de natureza humana ou comportamental, compreende:",
   "alternativas": {
    "A": "auditoria, correição e ouvidoria.",
    "B": "diretrizes, objetivos, planos e ações.",
@@ -227,9 +228,9 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Pelo Decreto 9.203/2017, a gestão de riscos é um processo:",
+  "enunciado": "Pelo Decreto nº 9.203/2017, a gestão de riscos é um processo:",
   "alternativas": {
-   "A": "de natureza permanente, de responsabilidade exclusiva da auditoria interna, que fornece segurança absoluta quanto aos objetivos.",
+   "A": "de natureza permanente, de responsabilidade exclusiva da auditoria interna, conduzido sem participação da alta administração, que fornece segurança absoluta.",
    "B": "eventual, acionado somente depois de constatada uma irregularidade, e conduzido pela unidade de correição do órgão.",
    "C": "de natureza permanente, estabelecido, direcionado e monitorado pela alta administração, que fornece segurança razoável quanto aos objetivos.",
    "D": "de natureza permanente, conduzido pelos servidores de cada setor, que garante segurança absoluta de que nenhum risco ocorrerá.",
@@ -251,12 +252,12 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "O IFPA pretende criar um controle que custaria mais que o prejuízo do risco que ele evita. Pelo Decreto 9.203/2017, os controles internos devem ser:",
+  "enunciado": "O IFPA pretende criar um controle que custaria mais que o prejuízo do risco que ele evita. Pelo Decreto nº 9.203/2017, os controles internos devem ser:",
   "alternativas": {
    "A": "proporcionais aos riscos, observada a relação custo-benefício.",
    "B": "implantados sempre, qualquer que seja o custo.",
    "C": "substituídos por processos sancionadores.",
-   "D": "definidos sem relação com o planejamento estratégico.",
+   "D": "definidos sem relação com o planejamento estratégico do órgão.",
    "E": "aplicados apenas nos projetos, nunca nos processos."
   },
   "correta": "A",
@@ -275,7 +276,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo o Decreto 9.203/2017, o programa de integridade tem por objetivo:",
+  "enunciado": "Segundo o Decreto nº 9.203/2017, o programa de integridade tem por objetivo:",
   "alternativas": {
    "A": "avaliar o desempenho individual dos servidores para fins de progressão e promoção.",
    "B": "punir os servidores condenados por improbidade, sem medidas de prevenção ou detecção.",

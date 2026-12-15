@@ -11,7 +11,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 8.429/1992, com a redação da Lei 14.230/2021, ao agente que pratica ato de improbidade que importa enriquecimento ilícito (art. 9º) aplica-se, entre outras sanções, a suspensão dos direitos políticos por até:",
+  "enunciado": "Segundo a Lei nº 8.429/1992, com a redação da Lei nº 14.230/2021, ao agente que pratica ato de improbidade que importa enriquecimento ilícito (art. 9º) aplica-se, entre outras sanções, a suspensão dos direitos políticos por até:",
   "alternativas": {
    "A": "8 anos.",
    "B": "10 anos.",
@@ -36,7 +36,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Para os atos de improbidade que causam lesão ao erário (art. 10 da Lei 8.429/1992), a lei prevê, entre outras sanções:",
+  "enunciado": "Para os atos de improbidade que causam lesão ao erário (art. 10 da Lei nº 8.429/1992), a lei prevê, entre outras sanções:",
   "alternativas": {
    "A": "suspensão dos direitos políticos até 12 anos e multa civil equivalente ao valor do dano.",
    "B": "suspensão dos direitos políticos até 14 anos e multa civil equivalente ao valor do acréscimo patrimonial.",
@@ -61,7 +61,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Considerando a Lei 8.429/1992, com as alterações da Lei 14.230/2021, é INCORRETO afirmar:",
+  "enunciado": "Considerando a Lei nº 8.429/1992, com as alterações da Lei nº 14.230/2021, é INCORRETO afirmar:",
   "alternativas": {
    "A": "Somente as condutas dolosas configuram ato de improbidade, nos três tipos previstos na lei.",
    "B": "Dolo é a vontade livre e consciente de alcançar o resultado ilícito tipificado.",
@@ -110,7 +110,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Considere as afirmações sobre a Lei 8.429/1992:\nI. O particular, sem a participação de agente público, não pratica ato de improbidade.\nII. Os sócios e cotistas da pessoa jurídica respondem sempre pelos atos de improbidade a ela imputados, independentemente de participação.\nIII. O herdeiro ou sucessor responde pela obrigação de reparar o dano até o limite da herança.\nEstá correto o que se afirma em:",
+  "enunciado": "Considere as afirmações sobre a Lei nº 8.429/1992:\nI. O particular, sem a participação de agente público, não pratica ato de improbidade.\nII. Os sócios e cotistas da pessoa jurídica respondem sempre pelos atos de improbidade a ela imputados, independentemente de participação.\nIII. O herdeiro ou sucessor responde pela obrigação de reparar o dano até o limite da herança.\nEstá correto o que se afirma em:",
   "alternativas": {
    "A": "I, apenas.",
    "B": "I e III, apenas.",
@@ -135,7 +135,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Quanto à natureza dos róis de condutas dos arts. 9º, 10 e 11 da Lei 8.429/1992, após a Lei 14.230/2021, é correto afirmar:",
+  "enunciado": "Quanto à natureza dos róis de condutas dos arts. 9º, 10 e 11 da Lei nº 8.429/1992, após a Lei nº 14.230/2021, é correto afirmar:",
   "alternativas": {
    "A": "os três róis são exemplificativos, admitindo-se outras condutas que se enquadrem em seus caputs.",
    "B": "o rol do art. 11 é taxativo, enquanto os dos arts. 9º e 10 continuam exemplificativos.",
@@ -160,11 +160,11 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre a indisponibilidade de bens na ação de improbidade (art. 16 da Lei 8.429/1992), é correto afirmar:",
+  "enunciado": "Sobre a indisponibilidade de bens na ação de improbidade (art. 16 da Lei nº 8.429/1992), é correto afirmar:",
   "alternativas": {
    "A": "dispensa a demonstração de perigo de dano, que é presumido, e preserva até 40 salários mínimos em conta.",
    "B": "exige a demonstração de perigo de dano irreparável e preserva até 20 salários mínimos depositados em conta.",
-   "C": "exige a demonstração de risco ao resultado útil do processo e jamais pode ser decretada sem a prévia oitiva do réu.",
+   "C": "exige a demonstração de risco ao resultado útil do processo, jamais pode ser decretada sem a prévia oitiva do réu e preserva até 20 salários mínimos.",
    "D": "só pode ser decretada após o trânsito em julgado da sentença, preservados até 40 salários mínimos em conta.",
    "E": "exige a demonstração de perigo de dano irreparável ou de risco ao resultado útil do processo e preserva até 40 salários mínimos em conta."
   },
@@ -184,7 +184,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Considerando a Lei 8.429/1992 e o entendimento do STF nas ADIs 7042 e 7043, tem legitimidade para propor a ação de improbidade administrativa:",
+  "enunciado": "Considerando a Lei nº 8.429/1992 e o entendimento do STF nas ADIs 7042 e 7043, tem legitimidade para propor a ação de improbidade administrativa:",
   "alternativas": {
    "A": "somente o Ministério Público, vedada a propositura pela pessoa jurídica lesada.",
    "B": "qualquer cidadão, por meio de representação, e o Ministério Público.",
@@ -209,7 +209,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 8.429/1992, com a redação atual, o inquérito civil para apuração de ato de improbidade será concluído no prazo de:",
+  "enunciado": "Segundo a Lei nº 8.429/1992, com a redação atual, o inquérito civil para apuração de ato de improbidade será concluído no prazo de:",
   "alternativas": {
    "A": "365 dias corridos, prorrogável uma única vez por igual período.",
    "B": "180 dias corridos, prorrogável sucessivamente por iguais períodos.",
@@ -233,7 +233,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Sobre a responsabilização prevista na Lei 12.846/2013 (Lei Anticorrupção), é correto afirmar:",
+  "enunciado": "Sobre a responsabilização prevista na Lei nº 12.846/2013 (Lei Anticorrupção), é correto afirmar:",
   "alternativas": {
    "A": "A pessoa jurídica responde subjetivamente, exigindo-se a prova de culpa de seus dirigentes, que respondem de forma objetiva.",
    "B": "Os dirigentes respondem objetivamente pelos atos lesivos, e a pessoa jurídica só responde se comprovada a culpa de seus prepostos.",
@@ -258,7 +258,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Na esfera administrativa, a multa da Lei 12.846/2013 é calculada sobre o faturamento bruto. Não sendo possível utilizar esse critério, a multa será de:",
+  "enunciado": "Na esfera administrativa, a multa da Lei nº 12.846/2013 é calculada sobre o faturamento bruto. Não sendo possível utilizar esse critério, a multa será de:",
   "alternativas": {
    "A": "R$ 6 mil a R$ 60 milhões.",
    "B": "R$ 1 mil a R$ 1 milhão.",
@@ -282,7 +282,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "NÃO é requisito para a celebração do acordo de leniência previsto na Lei 12.846/2013:",
+  "enunciado": "NÃO é requisito para a celebração do acordo de leniência previsto na Lei nº 12.846/2013:",
   "alternativas": {
    "A": "ser a pessoa jurídica a primeira a manifestar interesse em cooperar para a apuração do ato ilícito.",
    "B": "cessar completamente seu envolvimento na infração investigada.",
@@ -307,7 +307,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Sobre o acordo de leniência da Lei 12.846/2013, é INCORRETO afirmar:",
+  "enunciado": "Sobre o acordo de leniência da Lei nº 12.846/2013, é INCORRETO afirmar:",
   "alternativas": {
    "A": "Pode reduzir em até 2/3 o valor da multa aplicável.",
    "B": "Isenta a pessoa jurídica da publicação extraordinária da decisão condenatória.",
@@ -331,9 +331,9 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "As infrações previstas na Lei 12.846/2013 prescrevem em:",
+  "enunciado": "As infrações previstas na Lei nº 12.846/2013 prescrevem em:",
   "alternativas": {
-   "A": "8 anos, contados da ocorrência do fato ou, no caso de infração permanente, do dia em que tiver cessado.",
+   "A": "8 anos, contados da ocorrência do fato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.",
    "B": "5 anos, contados da data da ciência da infração ou, no caso de infração permanente, do dia em que tiver cessado.",
    "C": "4 anos, contados da instauração do processo administrativo de responsabilização.",
    "D": "5 anos, contados da ocorrência do fato, em qualquer caso, inclusive na infração permanente.",
@@ -355,9 +355,9 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo o Decreto 11.129/2022, o programa de integridade consiste no conjunto de mecanismos e procedimentos internos de integridade, auditoria, incentivo à denúncia de irregularidades e aplicação efetiva de códigos de ética e de conduta, com o objetivo de:",
+  "enunciado": "Segundo o Decreto nº 11.129/2022, o programa de integridade consiste no conjunto de mecanismos e procedimentos internos de integridade, auditoria, incentivo à denúncia de irregularidades e aplicação efetiva de códigos de ética e de conduta, com o objetivo de:",
   "alternativas": {
-   "A": "substituir a responsabilidade objetiva da empresa pela subjetiva, condicionando a punição à prova de culpa.",
+   "A": "substituir a responsabilidade objetiva da empresa pela subjetiva, condicionando a punição à prova de culpa de seus dirigentes.",
    "B": "prevenir, detectar e remediar desvios, fraudes, irregularidades e atos lesivos, além de fomentar a cultura de integridade.",
    "C": "isentar a empresa da multa administrativa e da publicação extraordinária da decisão condenatória.",
    "D": "dispensar a reparação integral do dano quando a empresa comprovar a existência do programa.",
@@ -379,11 +379,11 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "NÃO é parâmetro de avaliação do programa de integridade, conforme o Decreto 11.129/2022:",
+  "enunciado": "NÃO é parâmetro de avaliação do programa de integridade, conforme o Decreto nº 11.129/2022:",
   "alternativas": {
    "A": "o comprometimento da alta direção.",
    "B": "os treinamentos periódicos.",
-   "C": "os canais de denúncia com proteção ao denunciante de boa-fé.",
+   "C": "os canais de denúncia com proteção ao denunciante de boa-fé contra retaliações.",
    "D": "a existência de código de ética apenas formal, sem aplicação efetiva.",
    "E": "a diligência na contratação de terceiros."
   },
@@ -403,12 +403,12 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "No cálculo da multa previsto no Decreto 11.129/2022, constitui fator que REDUZ o valor (atenuante):",
+  "enunciado": "No cálculo da multa previsto no Decreto nº 11.129/2022, constitui fator que REDUZ o valor (atenuante):",
   "alternativas": {
    "A": "a continuidade dos atos lesivos no tempo.",
    "B": "a tolerância ou ciência da alta direção.",
    "C": "o elevado valor dos contratos envolvidos.",
-   "D": "a ausência de colaboração com a investigação.",
+   "D": "a ausência de colaboração com a investigação ou apuração.",
    "E": "a existência de programa de integridade efetivo."
   },
   "correta": "E",
@@ -427,7 +427,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "O Decreto 11.129/2022:",
+  "enunciado": "O Decreto nº 11.129/2022:",
   "alternativas": {
    "A": "regulamenta a Lei 12.846/2013 no âmbito do Poder Executivo federal, tratando do PAR, do cálculo da multa, do acordo de leniência e do programa de integridade.",
    "B": "regulamenta a Lei de Improbidade Administrativa, tratando da ação de improbidade e da indisponibilidade de bens.",
@@ -452,10 +452,10 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Uma empresa investigada por fraude em licitação comprova que possuía código de ética impresso e arquivado, mas sem treinamentos, canal de denúncia ou monitoramento. À luz da Lei 12.846/2013 e do Decreto 11.129/2022:",
+  "enunciado": "Uma empresa investigada por fraude em licitação comprova que possuía código de ética impresso e arquivado, mas sem treinamentos, canal de denúncia ou monitoramento. À luz da Lei nº 12.846/2013 e do Decreto nº 11.129/2022:",
   "alternativas": {
    "A": "a empresa fica isenta da multa.",
-   "B": "a empresa terá a responsabilidade afastada, por ausência de culpa.",
+   "B": "a empresa terá a responsabilidade afastada, por ausência de culpa de seus dirigentes.",
    "C": "o programa, por não funcionar de fato, não deve ser considerado como atenuante.",
    "D": "a multa será reduzida em 2/3 automaticamente.",
    "E": "a existência do código impede a instauração do PAR."

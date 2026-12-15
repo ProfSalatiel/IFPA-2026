@@ -62,7 +62,7 @@
    "B": "dois anos, improrrogável.",
    "C": "até quatro anos, prorrogável uma vez.",
    "D": "até dois anos, prorrogável uma vez, por igual período.",
-   "E": "até dois anos, prorrogável sucessivas vezes."
+   "E": "até dois anos, prorrogável sucessivas vezes, por igual período."
   },
   "correta": "D",
   "explicacao": "Art. 37, III.",
@@ -132,7 +132,7 @@
    "B": "80% do subsídio dos Ministros do STF.",
    "C": "100% do subsídio do Governador.",
    "D": "95% do subsídio dos Ministros do STJ.",
-   "E": "75% do subsídio dos Deputados Federais."
+   "E": "75% do subsídio mensal dos Deputados Federais."
   },
   "correta": "A",
   "explicacao": "Art. 37, XI.",
@@ -146,20 +146,21 @@
   "assunto": "Acumulação",
   "tags": [
    "regra-exceção",
-   "situação"
+   "situação",
+   "V ou F"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Admite-se a acumulação remunerada de cargos públicos, havendo compatibilidade de horários, no caso de:",
+  "enunciado": "De acordo com o art. 37 da Constituição Federal, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) É permitida a acumulação remunerada de um cargo de professor com outro técnico ou científico, havendo compatibilidade de horários.\n( ) O prazo de validade do concurso público é de até dois anos, prorrogável uma vez, por igual período.\n( ) As funções de confiança podem ser exercidas por qualquer pessoa, ainda que sem vínculo com a Administração.\n( ) É garantido ao servidor público civil o direito à livre associação sindical.",
   "alternativas": {
-   "A": "dois cargos técnicos de nível médio.",
-   "B": "um cargo de professor com outro técnico ou científico.",
-   "C": "dois cargos de assistente em administração.",
-   "D": "um cargo em comissão com dois cargos efetivos.",
-   "E": "três cargos de professor."
+   "A": "V, F, F, V.",
+   "B": "V, V, F, V.",
+   "C": "V, V, F, F.",
+   "D": "F, V, F, V.",
+   "E": "V, V, V, V."
   },
   "correta": "B",
-  "explicacao": "Art. 37, XVI: dois de professor; um de professor com outro técnico ou científico; dois privativos de profissionais de saúde.",
+  "explicacao": "Gabarito: V, V, F, V. As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo (art. 37, V).",
   "artigo": "CF/1988, art. 37, XVI"
  },
  {
@@ -175,7 +176,7 @@
   "texto_base_id": null,
   "enunciado": "Segundo o art. 37, § 4º, da CF, os atos de improbidade administrativa importarão:",
   "alternativas": {
-   "A": "perda da nacionalidade, cassação dos direitos políticos e ressarcimento ao erário, excluída a ação penal cabível.",
+   "A": "perda da nacionalidade, cassação dos direitos políticos, indisponibilidade dos bens e ressarcimento ao erário, excluída a ação penal cabível.",
    "B": "cassação dos direitos políticos, prisão administrativa e indisponibilidade dos bens, sem prejuízo da ação penal.",
    "C": "suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal.",
    "D": "apenas multa civil e ressarcimento ao erário, vedadas a suspensão dos direitos políticos e a perda da função.",
@@ -223,7 +224,7 @@
   "enunciado": "Pela Constituição, são estáveis os servidores nomeados para cargo efetivo em virtude de concurso público após:",
   "alternativas": {
    "A": "três anos de efetivo exercício, dispensada a avaliação especial de desempenho por comissão.",
-   "B": "dois anos de efetivo exercício, sendo condição obrigatória a avaliação especial de desempenho.",
+   "B": "dois anos de efetivo exercício, sendo condição obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.",
    "C": "cinco anos de efetivo exercício, sendo facultativa a avaliação especial de desempenho.",
    "D": "três anos de efetivo exercício, sendo condição obrigatória a avaliação especial de desempenho por comissão.",
    "E": "a posse, imediatamente, sendo a avaliação de desempenho realizada apenas para progressão."
@@ -268,7 +269,7 @@
   "texto_base_id": null,
   "enunciado": "Extinto o cargo ou declarada a sua desnecessidade, o servidor estável:",
   "alternativas": {
-   "A": "ficará em disponibilidade sem remuneração, até seu adequado aproveitamento em outro cargo de igual nível.",
+   "A": "ficará em disponibilidade sem remuneração, até seu adequado aproveitamento em outro cargo de igual nível e atribuições compatíveis.",
    "B": "será exonerado de ofício, sem direito a indenização, podendo concorrer a novo concurso público.",
    "C": "ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.",
    "D": "será aposentado compulsoriamente, com proventos proporcionais ao tempo de contribuição.",
@@ -285,20 +286,21 @@
   "cargo": "comum",
   "assunto": "Mandato eletivo",
   "tags": [
-   "comparação"
+   "comparação",
+   "assertivas"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Ao servidor investido no mandato de Prefeito, a CF determina que:",
+  "enunciado": "Sobre os servidores públicos na Constituição Federal, analise as assertivas a seguir e assinale a alternativa correta.\nI. O servidor investido no mandato de Prefeito será afastado do cargo, sendo-lhe facultado optar pela sua remuneração.\nII. São estáveis, após três anos de efetivo exercício, os nomeados para cargo efetivo em virtude de concurso público.\nIII. A avaliação especial de desempenho por comissão é facultativa para a aquisição da estabilidade.\nIV. Extinto o cargo, o servidor estável fica em disponibilidade sem remuneração.",
   "alternativas": {
-   "A": "ficará afastado sem direito a optar pela remuneração.",
-   "B": "acumulará cargo e mandato, se houver compatibilidade de horário.",
-   "C": "perderá o cargo efetivo.",
-   "D": "será afastado do cargo, sendo-lhe facultado optar pela sua remuneração.",
-   "E": "terá o tempo de afastamento desconsiderado para todos os efeitos."
+   "A": "Apenas II.",
+   "B": "Apenas I.",
+   "C": "Apenas I, II e IV.",
+   "D": "Apenas I e II.",
+   "E": "Apenas I, II e III."
   },
   "correta": "D",
-  "explicacao": "Art. 38, II. O tempo conta para todos os efeitos, exceto promoção por merecimento (IV).",
+  "explicacao": "Gabarito: Apenas I e II. A avaliação especial de desempenho é condição obrigatória; na disponibilidade, a remuneração é proporcional ao tempo de serviço.",
   "artigo": "CF/1988, art. 38"
  },
  {
@@ -401,20 +403,21 @@
   "assunto": "Competências na educação",
   "tags": [
    "competência",
-   "comparação"
+   "comparação",
+   "assertivas"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Pela CF, os Municípios atuarão prioritariamente:",
+  "enunciado": "Sobre a educação na Constituição Federal, analise as assertivas a seguir e assinale a alternativa correta.\nI. A educação é direito de todos e dever do Estado e da família.\nII. Os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil.\nIII. O plano nacional de educação tem duração quadrienal, coincidente com o PPA.\nIV. As universidades obedecem ao princípio da indissociabilidade entre ensino, pesquisa e extensão.",
   "alternativas": {
-   "A": "na educação superior.",
-   "B": "no ensino fundamental e médio.",
-   "C": "no ensino fundamental e na educação infantil.",
-   "D": "no ensino médio e na educação profissional.",
-   "E": "apenas na educação infantil."
+   "A": "I, II, III e IV.",
+   "B": "Apenas I e IV.",
+   "C": "Apenas I, II e IV.",
+   "D": "Apenas I e II.",
+   "E": "Apenas II e IV."
   },
   "correta": "C",
-  "explicacao": "Art. 211, § 2º. Estados e DF: fundamental e médio (§ 3º).",
+  "explicacao": "Gabarito: Apenas I, II e IV. III errada: o PNE tem duração decenal (art. 214).",
   "artigo": "CF/1988, art. 211"
  },
  {
@@ -447,20 +450,21 @@
   "cargo": "comum",
   "assunto": "Fundeb",
   "tags": [
-   "números"
+   "números",
+   "V ou F"
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Do total de cada fundo do Fundeb, a CF destina ao pagamento dos profissionais da educação básica em efetivo exercício proporção não inferior a:",
+  "enunciado": "De acordo com a Constituição Federal, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) Do total de cada fundo do Fundeb, ao menos 70% destina-se ao pagamento dos profissionais da educação básica em efetivo exercício.\n( ) O ingresso dos profissionais da educação nas redes públicas é exclusivamente por concurso público de provas e títulos.\n( ) A pesquisa tecnológica voltar-se-á preponderantemente para a exportação de tecnologia.\n( ) O plano nacional de educação incluirá meta de aplicação de recursos públicos em educação como proporção do PIB.",
   "alternativas": {
-   "A": "70%.",
-   "B": "60%.",
-   "C": "50%.",
-   "D": "80%.",
-   "E": "40%."
+   "A": "V, V, F, V.",
+   "B": "V, F, F, V.",
+   "C": "V, V, V, V.",
+   "D": "F, V, F, V.",
+   "E": "V, V, F, F."
   },
   "correta": "A",
-  "explicacao": "Art. 212-A, XI.",
+  "explicacao": "Gabarito: V, V, F, V. A pesquisa tecnológica volta-se preponderantemente para a solução dos problemas brasileiros e o desenvolvimento do sistema produtivo (art. 218).",
   "artigo": "CF/1988, art. 212-A, XI"
  },
  {

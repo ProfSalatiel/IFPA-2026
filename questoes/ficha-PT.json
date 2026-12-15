@@ -87,7 +87,7 @@
    "B": "o Poder Público e a coletividade.",
    "C": "o dever imposto ao Poder Público.",
    "D": "o bem de uso comum do povo.",
-   "E": "a coletividade e as futuras gerações."
+   "E": "a coletividade e as presentes e futuras gerações."
   },
   "correta": "A",
   "explicacao": "O que deve ser defendido e preservado é o meio ambiente ecologicamente equilibrado. \"Coletividade\" é feminino e não poderia ser retomada por \"o\".",
@@ -301,7 +301,7 @@
   "texto_base_id": "T03",
   "enunciado": "Em \"políticas sociais e econômicas que visem à redução\", a palavra \"que\" é:",
   "alternativas": {
-   "A": "conjunção integrante, iniciando oração substantiva.",
+   "A": "conjunção integrante, iniciando oração substantiva objetiva.",
    "B": "conjunção explicativa.",
    "C": "partícula expletiva, sem função sintática.",
    "D": "pronome relativo, retomando \"políticas sociais e econômicas\".",
@@ -379,7 +379,7 @@
    "B": "censura duramente o cocheiro por se atribuir uma glória que não lhe pertencia.",
    "C": "comenta com ironia o ar de superioridade do cocheiro, que agia como se ele próprio tivesse inventado a novidade.",
    "D": "atribui a superioridade do cocheiro às suas qualidades físicas.",
-   "E": "viu o primeiro bonde elétrico subindo a Praia da Lapa, enquanto ele descia em outro elétrico."
+   "E": "viu o primeiro bonde elétrico subindo a Praia da Lapa, enquanto ele próprio descia em outro elétrico, no dia da inauguração."
   },
   "correta": "C",
   "explicacao": "O cocheiro parecia convicto de ter inventado o bonde elétrico \"e a própria eletricidade\"; o cronista finge simpatia por essas \"glórias de empréstimo\" (ironia). Ele não assistiu à inauguração, diz que não é seu ofício censurar, nega que fossem as prendas físicas e estava num bonde comum.",
@@ -399,7 +399,7 @@
   "texto_base_id": "T04",
   "enunciado": "Em \"Não tendo assistido a inauguração dos bonds elétricos\", considerando a norma-padrão atual, é correto afirmar:",
   "alternativas": {
-   "A": "o verbo assistir, no sentido de ver, é transitivo direto e dispensa preposição, por isso não há crase.",
+   "A": "o verbo assistir, no sentido de ver, é transitivo direto e dispensa preposição, por isso não há crase diante de \"inauguração\".",
    "B": "deveria haver acento grave, pois assistir, no sentido de ver, exige a preposição a, que se funde com o artigo de \"inauguração\".",
    "C": "a crase seria proibida, pois não se usa acento grave antes de palavra feminina regida por verbo.",
    "D": "a crase seria facultativa, pois \"inauguração\" é substantivo abstrato precedido de artigo opcional.",
@@ -449,7 +449,7 @@
   "enunciado": "Em \"Sentia-se nele a convicção de que inventara [...] a própria eletricidade\", o termo \"se\" é:",
   "alternativas": {
    "A": "pronome apassivador, e o verbo concorda com \"a convicção\", sujeito da oração.",
-   "B": "índice de indeterminação do sujeito, por isso o verbo fica no singular.",
+   "B": "índice de indeterminação do sujeito, por isso o verbo fica obrigatoriamente no singular.",
    "C": "pronome reflexivo, indicando que o cocheiro sentia a si mesmo.",
    "D": "conjunção condicional.",
    "E": "conjunção integrante."
@@ -475,7 +475,7 @@
    "A": "\"as impressões da nova tração\".",
    "B": "\"os bonds elétricos\".",
    "C": "\"a inauguração\".",
-   "D": "\"as glórias de empréstimo\".",
+   "D": "\"as glórias de empréstimo\" do cocheiro.",
    "E": "\"as prendas físicas\"."
   },
   "correta": "A",
@@ -546,7 +546,7 @@
   "enunciado": "Mantêm-se o sentido e a correção do primeiro parágrafo se o segmento \"mesmo diante da ampliação de cursos e normas nacionais\" for substituído por:",
   "alternativas": {
    "A": "porque houve ampliação de cursos e normas nacionais.",
-   "B": "para que haja ampliação de cursos e normas nacionais.",
+   "B": "para que houvesse ampliação de cursos e de normas nacionais.",
    "C": "à medida que se ampliam cursos e normas nacionais.",
    "D": "conforme se ampliaram cursos e normas nacionais.",
    "E": "ainda que tenha havido ampliação de cursos e normas nacionais."
@@ -668,7 +668,7 @@
   "enunciado": "Com base nos dados do texto, é correto afirmar:",
   "alternativas": {
    "A": "a maioria dos indivíduos da Classe DE diz entender o que é a tecnologia, como os de ensino superior.",
-   "B": "o percentual dos que já ouviram falar de IA diminuiu de 2025 para este ano, apesar do avanço da tecnologia.",
+   "B": "o percentual dos que já ouviram falar de IA diminuiu de 2025 para este ano, apesar do avanço da tecnologia em todas as classes sociais.",
    "C": "entre quem tem ensino superior, o índice de entendimento é mais que o dobro do registrado entre quem tem apenas o ensino fundamental.",
    "D": "o avanço da IA ocorre de forma homogênea entre as classes sociais e os níveis de escolaridade.",
    "E": "o percentual dos que dizem não entender o termo IA aumentou para 46%, revertendo a tendência anterior."
@@ -838,7 +838,7 @@
    "A": "O deputado foi preso em fragrante.",
    "B": "A Mesa decidiu RETIFICAR a ata, corrigindo o nome do relator.",
    "C": "O juiz expediu o mandato de prisão.",
-   "D": "O servidor infligiu o regimento ao faltar à sessão.",
+   "D": "O servidor INFLIGIU o regimento ao faltar à sessão de ontem.",
    "E": "O jurista iminente proferiu a palestra."
   },
   "correta": "B",
@@ -1271,7 +1271,7 @@
    "A": "\"Aquele servidor é uma máquina.\"",
    "B": "\"O rio é uma estrada.\"",
    "C": "\"Sua voz era veludo.\"",
-   "D": "\"O plenário virou um campo de batalha.\"",
+   "D": "\"O plenário virou um verdadeiro campo de batalha.\"",
    "E": "\"O rio é como uma estrada para os ribeirinhos.\""
   },
   "correta": "E",
@@ -1604,7 +1604,7 @@
   "texto_base_id": null,
   "enunciado": "NÃO admite transposição para a voz passiva, na norma-padrão, a oração:",
   "alternativas": {
-   "A": "A comissão analisou o processo.",
+   "A": "A comissão analisou o processo ontem.",
    "B": "O servidor obedeceu ao regimento.",
    "C": "A Mesa publicou o edital.",
    "D": "Os técnicos revisaram as atas.",
@@ -1700,7 +1700,7 @@
   "texto_base_id": null,
   "enunciado": "Sobre gênero e tipo textual, é correto afirmar:",
   "alternativas": {
-   "A": "ofício, crônica e notícia são tipos textuais, pois têm estrutura linguística predominante fixa.",
+   "A": "ofício, crônica e notícia são tipos textuais, pois têm estrutura linguística predominante fixa e pouca variação.",
    "B": "narração e descrição são gêneros textuais, definidos pela função social que cumprem.",
    "C": "um mesmo gênero não pode conter mais de um tipo textual, sob pena de perder a unidade.",
    "D": "a dissertação expositiva defende obrigatoriamente uma tese, assim como a argumentativa.",
@@ -1728,7 +1728,7 @@
    "B": "discurso indireto.",
    "C": "discurso indireto livre.",
    "D": "função fática.",
-   "E": "descrição objetiva."
+   "E": "descrição objetiva do narrador."
   },
   "correta": "C",
   "explicacao": "Discurso indireto livre: mistura a voz do narrador e a da personagem, sem \"disse\" ou \"pensou\" e sem aspas.",

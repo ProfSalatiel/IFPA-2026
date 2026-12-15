@@ -10,7 +10,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "A tendência pedagógica que enfatiza objetivos instrucionais operacionalizados, instrução programada e eficiência, e que teve seu auge com a Lei 5.692/1971, é a:",
+  "enunciado": "A tendência pedagógica que enfatiza objetivos instrucionais operacionalizados, instrução programada e eficiência, e que teve seu auge com a Lei nº 5.692/1971, é a:",
   "alternativas": {
    "A": "tradicional.",
    "B": "renovada progressivista.",
@@ -171,7 +171,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Durante o regime militar, a Lei 5.692/1971 reorganizou o ensino em 1º e 2º graus e marcou-se por:",
+  "enunciado": "Durante o regime militar, a Lei nº 5.692/1971 reorganizou o ensino em 1º e 2º graus e marcou-se por:",
   "alternativas": {
    "A": "tornar compulsória a profissionalização do ensino de 2º grau.",
    "B": "instituir a primeira Lei de Diretrizes e Bases da educação nacional.",
@@ -290,7 +290,7 @@
   "alternativas": {
    "A": "Deve ser construído coletivamente, com participação da comunidade escolar.",
    "B": "É elaborado pela direção da escola e revisto apenas quando houver exigência legal.",
-   "C": "É um processo permanente, que expressa a identidade e a autonomia da escola.",
+   "C": "É um processo permanente de reflexão, que expressa a identidade, a intencionalidade e a autonomia da escola.",
    "D": "Sua dimensão política expressa o compromisso com a formação do cidadão.",
    "E": "Os docentes participam de sua elaboração, conforme a LDB."
   },
@@ -405,7 +405,7 @@
   "alternativas": {
    "A": "notas do ENEM e do ENADE, numa escala de 0 a 1.000 pontos.",
    "B": "dados de fluxo escolar (aprovação) e médias de desempenho no SAEB, numa escala de 0 a 10.",
-   "C": "taxa de analfabetismo e renda per capita do município, numa escala de 0 a 1.",
+   "C": "taxa de analfabetismo, renda per capita e matrículas do município, numa escala de 0 a 1.",
    "D": "número de matrículas e de professores por escola, numa escala de 0 a 100.",
    "E": "resultados do Censo Escolar sobre infraestrutura, numa escala de 0 a 10."
   },
@@ -424,13 +424,13 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "O Sistema Nacional de Avaliação da Educação Superior (SINAES), instituído pela Lei 10.861/2004, abrange a avaliação:",
+  "enunciado": "O Sistema Nacional de Avaliação da Educação Superior (SINAES), instituído pela Lei nº 10.861/2004, abrange a avaliação:",
   "alternativas": {
    "A": "apenas dos estudantes, por meio do ENEM, com autoavaliação conduzida pela Reitoria.",
    "B": "das escolas de educação básica, por meio do SAEB, com autoavaliação conduzida pelo INEP.",
    "C": "das instituições, dos cursos e do desempenho dos estudantes (ENADE), com autoavaliação conduzida pela CPA.",
    "D": "apenas dos cursos de pós-graduação, com autoavaliação conduzida pela CAPES.",
-   "E": "dos docentes, para fins de progressão, com autoavaliação conduzida pela Comissão de Ética."
+   "E": "dos docentes e técnicos, para fins de progressão na carreira, com autoavaliação conduzida pela Comissão de Ética."
   },
   "correta": "C",
   "explicacao": "SINAES: instituições, cursos e estudantes (ENADE). Na instituição, a autoavaliação é da CPA (Comissão Própria de Avaliação).",
@@ -451,7 +451,7 @@
   "alternativas": {
    "A": "tradicionais, renovados, tecnicistas e progressistas.",
    "B": "diagnósticos, formativos, somativos e institucionais.",
-   "C": "políticos, pedagógicos, administrativos e financeiros.",
+   "C": "políticos, pedagógicos, administrativos, financeiros e institucionais.",
    "D": "da formação profissional, disciplinares, curriculares e experienciais.",
    "E": "cognitivos, afetivos, motores e comportamentais."
   },
@@ -497,7 +497,7 @@
   "alternativas": {
    "A": "em nível superior, em licenciatura, admitida a formação em nível médio, modalidade normal, para a educação infantil e os anos iniciais do fundamental.",
    "B": "em nível superior, em bacharelado ou licenciatura, vedada em qualquer caso a formação em nível médio, inclusive para a educação infantil.",
-   "C": "em nível médio, modalidade normal, para toda a educação básica, admitida a licenciatura apenas para o ensino médio e a educação profissional.",
+   "C": "em nível médio, modalidade normal, para toda a educação básica, admitida a licenciatura apenas para o ensino médio e para a educação profissional técnica.",
    "D": "em nível superior, em licenciatura, admitida a formação em nível médio, modalidade normal, para todo o ensino fundamental e o médio.",
    "E": "em pós-graduação lato sensu, admitida a licenciatura para a educação infantil e os anos iniciais do ensino fundamental."
   },

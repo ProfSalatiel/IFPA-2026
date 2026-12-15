@@ -10,12 +10,12 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 11.091/2005, o regime jurídico dos integrantes do Plano de Carreira dos Cargos Técnico-Administrativos em Educação é:",
+  "enunciado": "Segundo a Lei nº 11.091/2005, o regime jurídico dos integrantes do Plano de Carreira dos Cargos Técnico-Administrativos em Educação é:",
   "alternativas": {
    "A": "o da Lei 8.112/1990, observadas as disposições da Lei 11.091/2005.",
    "B": "o da CLT.",
    "C": "o da Lei 9.784/1999.",
-   "D": "o estatuto próprio de cada instituição federal de ensino.",
+   "D": "o estatuto próprio de cada instituição federal de ensino superior.",
    "E": "o regime especial dos servidores do magistério."
   },
   "correta": "A",
@@ -33,7 +33,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "É princípio e diretriz da gestão dos cargos do PCCTAE, nos termos do art. 3º da Lei 11.091/2005:",
+  "enunciado": "É princípio e diretriz da gestão dos cargos do PCCTAE, nos termos do art. 3º da Lei nº 11.091/2005:",
   "alternativas": {
    "A": "a vedação de acesso a atividades de direção, assessoramento, chefia e coordenação aos servidores técnico-administrativos.",
    "B": "a investidura em cada cargo por livre nomeação do dirigente, dispensado o concurso público de provas ou de provas e títulos.",
@@ -56,7 +56,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Nos termos da Lei 11.091/2005, ambiente organizacional é:",
+  "enunciado": "Nos termos da Lei nº 11.091/2005, ambiente organizacional é:",
   "alternativas": {
    "A": "a posição do servidor na escala de vencimentos, definida pelo nível de capacitação e pelo padrão de vencimento.",
    "B": "o conjunto de cargos de mesma hierarquia, classificados a partir do requisito de escolaridade, da experiência e da responsabilidade, que orienta a política salarial.",
@@ -75,20 +75,21 @@
   "cargo": "comum",
   "assunto": "Conceitos",
   "tags": [
-   "comparação"
+   "comparação",
+   "assertivas"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 11.091/2005, o conjunto de cargos de mesma hierarquia, classificados a partir de requisitos de escolaridade, nível de responsabilidade, conhecimentos, habilidades, formação especializada, experiência, risco e esforço físico, denomina-se:",
+  "enunciado": "De acordo com a Lei nº 11.091/2005 (PCCTAE), analise as assertivas a seguir e assinale a alternativa correta.\nI. Nível de classificação é o conjunto de cargos de mesma hierarquia, classificados a partir de requisitos de escolaridade, entre outros.\nII. Os cargos são organizados em cinco níveis de classificação, cada um com dezenove padrões de vencimento.\nIII. O ingresso ocorre em qualquer padrão do nível, conforme a experiência comprovada do candidato.\nIV. O regime jurídico dos integrantes do plano é o da Lei nº 8.112/1990.",
   "alternativas": {
-   "A": "plano de carreira.",
-   "B": "padrão de vencimento.",
-   "C": "ambiente organizacional.",
-   "D": "nível de classificação.",
-   "E": "cargo."
+   "A": "Apenas I e IV.",
+   "B": "Apenas I e II.",
+   "C": "I, II, III e IV.",
+   "D": "Apenas I, II e IV.",
+   "E": "Apenas II e IV."
   },
   "correta": "D",
-  "explicacao": "Art. 5º, II.",
+  "explicacao": "Gabarito: Apenas I, II e IV. III errada: o ingresso é no padrão inicial do respectivo nível, mediante concurso público.",
   "artigo": "Lei 11.091/2005, art. 5º, II"
  },
  {
@@ -102,7 +103,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Na redação vigente da Lei 11.091/2005, os cargos do PCCTAE são organizados em:",
+  "enunciado": "Na redação vigente da Lei nº 11.091/2005, os cargos do PCCTAE são organizados em:",
   "alternativas": {
    "A": "quatro níveis de classificação (A, B, C e D), cada um estruturado em dezesseis padrões de vencimento.",
    "B": "cinco níveis de classificação (A, B, C, D e E), cada um estruturado em dezenove padrões de vencimento.",
@@ -150,7 +151,7 @@
   "texto_base_id": null,
   "enunciado": "A partir de 1º/1/2025, a progressão por mérito profissional no PCCTAE consiste na mudança para o padrão imediatamente subsequente:",
   "alternativas": {
-   "A": "a cada dois anos de efetivo exercício, independentemente de resultado em programa de avaliação de desempenho.",
+   "A": "a cada dois anos de efetivo exercício, independentemente de resultado em programa de avaliação de desempenho ou de capacitação.",
    "B": "a cada doze meses de efetivo exercício, desde que o servidor apresente o resultado fixado em programa de avaliação de desempenho.",
    "C": "a cada dezoito meses de efetivo exercício, mediante certificação em programa de capacitação compatível.",
    "D": "a cada cinco anos de efetivo exercício, cumprida a carga horária mínima em ações de desenvolvimento.",
@@ -171,7 +172,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "A aceleração da progressão por capacitação, na redação atual da Lei 11.091/2005, exige certificação em programa compatível com o cargo e o interstício de:",
+  "enunciado": "A aceleração da progressão por capacitação, na redação atual da Lei nº 11.091/2005, exige certificação em programa compatível com o cargo e o interstício de:",
   "alternativas": {
    "A": "cinco anos de efetivo exercício, cumprida a carga horária mínima em ações de desenvolvimento.",
    "B": "doze meses de efetivo exercício, desde que apresentado resultado em avaliação de desempenho.",
@@ -194,7 +195,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "O Incentivo à Qualificação, previsto na Lei 11.091/2005, é devido ao servidor:",
+  "enunciado": "O Incentivo à Qualificação, previsto na Lei nº 11.091/2005, é devido ao servidor:",
   "alternativas": {
    "A": "que completar dez anos de efetivo exercício no cargo, independentemente de sua escolaridade.",
    "B": "que concluir o estágio probatório com resultado satisfatório na avaliação especial de desempenho.",
@@ -217,7 +218,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre os percentuais do Incentivo à Qualificação, a Lei 11.091/2005 estabelece que:",
+  "enunciado": "Sobre os percentuais do Incentivo à Qualificação, a Lei nº 11.091/2005 estabelece que:",
   "alternativas": {
    "A": "não são acumuláveis e não serão incorporados aos respectivos proventos de aposentadoria e pensão.",
    "B": "são acumuláveis entre si e serão incorporados aos respectivos proventos de aposentadoria e pensão.",
@@ -240,10 +241,10 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "O Reconhecimento de Saberes e Competências (RSC-PCCTAE), introduzido na Lei 11.091/2005:",
+  "enunciado": "O Reconhecimento de Saberes e Competências (RSC-PCCTAE), introduzido na Lei nº 11.091/2005:",
   "alternativas": {
    "A": "é concedido a aposentados e pensionistas, em três níveis, exclusivamente para fins de progressão por mérito.",
-   "B": "é concedido pelo MEC, em seis níveis de complexidade crescente, para fins de progressão por mérito profissional.",
+   "B": "é concedido pelo MEC, em seis níveis de complexidade crescente, para fins de progressão por mérito profissional e de mudança de nível.",
    "C": "é concedido pela instituição de lotação e substitui a avaliação de desempenho para fins de progressão.",
    "D": "é concedido pela instituição de lotação, em seis níveis de complexidade crescente, exclusivamente para fins de Incentivo à Qualificação.",
    "E": "é concedido pela instituição de lotação, em seis níveis, e dá direito à mudança de nível de classificação."
@@ -263,11 +264,11 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo o Decreto 9.991/2019, o Plano de Desenvolvimento de Pessoas (PDP) de cada órgão ou entidade:",
+  "enunciado": "Segundo o Decreto nº 9.991/2019, o Plano de Desenvolvimento de Pessoas (PDP) de cada órgão ou entidade:",
   "alternativas": {
    "A": "é elaborado anualmente, para vigorar no exercício seguinte, e encaminhado ao órgão central do SIPEC até 30 de setembro.",
    "B": "é elaborado a cada quatro anos, junto com o PPA, e encaminhado ao órgão central do SIPEC até 30 de setembro.",
-   "C": "é elaborado anualmente, para vigorar no mesmo exercício, e aprovado pelo órgão central do SIPEC até 30 de junho.",
+   "C": "é elaborado anualmente, para vigorar no mesmo exercício, e aprovado pelo órgão central do SIPEC até 30 de junho de cada ano.",
    "D": "é elaborado anualmente pela Administração direta, dispensado nas autarquias e fundações públicas federais.",
    "E": "é elaborado pela Enap para todos os órgãos, a cada dois anos, e aprovado pelo Ministro de Estado da área."
   },
@@ -282,20 +283,21 @@
   "cargo": "comum",
   "assunto": "Afastamentos",
   "tags": [
-   "números"
+   "números",
+   "V ou F"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Conforme o Decreto 9.991/2019, os prazos máximos de afastamento para pós-graduação são:",
+  "enunciado": "De acordo com o Decreto nº 9.991/2019, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) Os afastamentos para pós-graduação podem durar até 24 meses no mestrado, 48 no doutorado e 12 no pós-doutorado.\n( ) A licença para capacitação pode ser parcelada em no máximo seis períodos, nenhum inferior a quinze dias.\n( ) O número de servidores em licença para capacitação ao mesmo tempo não pode passar de 10% dos servidores em exercício.\n( ) O PDP é elaborado anualmente, para vigorar no exercício seguinte.",
   "alternativas": {
-   "A": "mestrado até 36 meses, doutorado até 60 meses e pós-doutorado até 24 meses.",
-   "B": "mestrado até 12 meses, doutorado até 24 meses e pós-doutorado até 6 meses.",
-   "C": "mestrado até 24 meses, doutorado até 48 meses e pós-doutorado até 12 meses.",
-   "D": "mestrado até 24 meses, doutorado até 36 meses e pós-doutorado até 24 meses.",
-   "E": "mestrado e doutorado até 48 meses."
+   "A": "F, V, F, V.",
+   "B": "V, F, F, V.",
+   "C": "V, V, F, V.",
+   "D": "V, V, F, F.",
+   "E": "V, V, V, V."
   },
   "correta": "C",
-  "explicacao": "Art. 21. Estudo no exterior: até quatro anos.",
+  "explicacao": "Gabarito: V, V, F, V. O limite simultâneo é de 5% dos servidores em exercício, arredondado para o inteiro imediatamente superior.",
   "artigo": "Decreto 9.991/2019, art. 21"
  },
  {
@@ -309,7 +311,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A licença para capacitação, segundo o Decreto 9.991/2019, poderá ser parcelada em:",
+  "enunciado": "A licença para capacitação, segundo o Decreto nº 9.991/2019, poderá ser parcelada em:",
   "alternativas": {
    "A": "no máximo três períodos, nenhum inferior a trinta dias.",
    "B": "no máximo seis períodos, nenhum inferior a quinze dias.",
@@ -355,10 +357,10 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Um servidor que ocupa função de confiança obtém afastamento de 60 dias consecutivos para ação de desenvolvimento. Pelo Decreto 9.991/2019, ele:",
+  "enunciado": "Um servidor que ocupa função de confiança obtém afastamento de 60 dias consecutivos para ação de desenvolvimento. Pelo Decreto nº 9.991/2019, ele:",
   "alternativas": {
    "A": "tem a remuneração integral suspensa durante o afastamento, mantidas apenas as parcelas ligadas ao desempenho.",
-   "B": "mantém a função de confiança e todas as gratificações e adicionais vinculados à atividade ou ao local de trabalho.",
+   "B": "mantém a função de confiança e todas as gratificações e adicionais vinculados à atividade ou ao local de trabalho, sem qualquer suspensão.",
    "C": "perde o cargo efetivo, podendo ser reconduzido ao final da ação de desenvolvimento, se houver vaga.",
    "D": "deve requerer a dispensa da função, e ficam suspensos os adicionais vinculados à atividade ou ao local, exceto parcelas ligadas ao desempenho.",
    "E": "só pode se afastar se renunciar ao cargo efetivo, mantidos os adicionais vinculados ao local de trabalho."
@@ -378,7 +380,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "No Programa de Gestão e Desempenho (PGD) do Decreto 11.072/2022:",
+  "enunciado": "No Programa de Gestão e Desempenho (PGD) do Decreto nº 11.072/2022:",
   "alternativas": {
    "A": "só podem participar servidores efetivos estáveis, e o controle de assiduidade é mantido por ponto eletrônico.",
    "B": "o controle de frequência é mantido por ponto eletrônico, cumulado com o controle de entregas e resultados.",
@@ -424,12 +426,12 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "O teletrabalho com residência no exterior, segundo o Decreto 11.072/2022, é admitido:",
+  "enunciado": "O teletrabalho com residência no exterior, segundo o Decreto nº 11.072/2022, é admitido:",
   "alternativas": {
    "A": "para qualquer servidor efetivo, sem prazo determinado, em regime de execução parcial ou integral.",
    "B": "para qualquer agente público, inclusive estagiários e empregados, em regime de execução integral.",
    "C": "para servidor em estágio probatório, em regime de execução parcial, por até dois anos.",
-   "D": "apenas para ocupantes de cargo em comissão, em regime de execução integral, sem prazo determinado.",
+   "D": "apenas para ocupantes de cargo em comissão, em regime de execução integral, sem prazo determinado nem exigência de estágio.",
    "E": "somente para servidor efetivo que tenha concluído o estágio probatório, em regime de execução integral."
   },
   "correta": "E",

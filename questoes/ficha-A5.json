@@ -15,7 +15,7 @@
    "A": "pessoalidade, para mostrar a opinião do servidor.",
    "B": "subjetividade, criatividade e informalidade.",
    "C": "uso de gírias para aproximar o cidadão.",
-   "D": "rebuscamento e uso de termos técnicos sempre que possível.",
+   "D": "rebuscamento, uso de termos técnicos sempre que possível e pessoalidade.",
    "E": "clareza, precisão, objetividade, concisão, impessoalidade e formalidade."
   },
   "correta": "E",
@@ -82,7 +82,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Em ofício dirigido ao Reitor do IFPA, o pronome de tratamento e o vocativo adequados são:",
+  "enunciado": "Em ofício dirigido ao Reitor de uma universidade federal, o pronome de tratamento e o vocativo adequados são:",
   "alternativas": {
    "A": "Vossa Santidade e Digníssimo Reitor.",
    "B": "Vossa Excelência e Excelentíssimo Senhor Reitor.",
@@ -134,7 +134,7 @@
   "alternativas": {
    "A": "\"Vossa Senhoria\" foi abolida.",
    "B": "\"Ilustríssimo\" é obrigatório para particulares.",
-   "C": "\"Doutor\" é forma de tratamento obrigatória para autoridades.",
+   "C": "\"Doutor\" passou a ser forma de tratamento obrigatória para todas as autoridades.",
    "D": "\"Digníssimo\" é usado para juízes.",
    "E": "foram abolidas as formas \"Digníssimo\" (DD) e \"Ilustríssimo\" (Ilmo.)."
   },
@@ -231,7 +231,7 @@
    "A": "\"Respeitosamente\" é usado apenas para particulares.",
    "B": "\"Atenciosamente\" é usado para autoridades superiores.",
    "C": "as comunicações assinadas pelo Presidente da República não têm fecho.",
-   "D": "todas as comunicações oficiais terminam com \"Cordialmente\".",
+   "D": "todas as comunicações oficiais terminam com \"Cordialmente\", sem exceção.",
    "E": "o fecho é dispensado em ofícios entre órgãos."
   },
   "correta": "C",
@@ -280,7 +280,7 @@
    "B": "A identificação do expediente fica centralizada, abaixo da data.",
    "C": "O assunto é opcional e vem sem destaque.",
    "D": "O local e a data ficam à direita, com a data por extenso e ponto final.",
-   "E": "Os parágrafos são sempre numerados, inclusive o primeiro e o fecho."
+   "E": "Os parágrafos são sempre numerados, inclusive o primeiro, o vocativo e o fecho."
   },
   "correta": "D",
   "explicacao": "Identificação à esquerda; assunto em negrito com ponto final; dia 1 escreve-se 1º; numeram-se os parágrafos (exceto o primeiro e o fecho) quando há mais de um assunto.",
@@ -334,5 +334,166 @@
   "explicacao": "O e-mail é aceito; para valor documental, exige certificação digital.",
   "artigo": "Manual de Redação da Presidência da República, 3ª ed. (2018)",
   "_n301": true
+ },
+ {
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Atos normativos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre a estrutura dos atos normativos (LC 95/1998), assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Os incisos são indicados por letras minúsculas e desdobram-se em itens, indicados por algarismos romanos.",
+   "B": "As alíneas são indicadas por algarismos arábicos e desdobram-se em incisos, indicados por letras maiúsculas.",
+   "C": "Os incisos são indicados por algarismos romanos e desdobram-se em alíneas, indicadas por letras minúsculas.",
+   "D": "Os parágrafos são indicados por algarismos romanos e desdobram-se em artigos, indicados por letras minúsculas.",
+   "E": "Os itens são indicados por algarismos romanos e desdobram-se em alíneas, indicadas por algarismos arábicos."
+  },
+  "correta": "C",
+  "explicacao": "Artigo → parágrafos e incisos (romanos); incisos → alíneas (letras minúsculas); alíneas → itens (arábicos).",
+  "artigo": "Ficha A02 (Drive), item 1",
+  "id": "A5-015"
+ },
+ {
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Atos normativos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na numeração dos artigos de um ato normativo, usa-se:",
+  "alternativas": {
+   "A": "numeração ordinal em todos os artigos, do primeiro ao último artigo do texto.",
+   "B": "numeração cardinal até o nono e ordinal a partir do décimo (\"Art. 10º\").",
+   "C": "numeração ordinal até o nono e cardinal a partir do décimo (\"Art. 10.\").",
+   "D": "numeração ordinal até o vigésimo e cardinal a partir do vigésimo primeiro.",
+   "E": "numeração cardinal em todos os artigos, inclusive no primeiro (\"Art. 1.\")."
+  },
+  "correta": "C",
+  "explicacao": "Art. 1º a 9º: ordinal. Art. 10 em diante: cardinal.",
+  "artigo": "Ficha A02 (Drive), item 1",
+  "id": "A5-016"
+ },
+ {
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Atos normativos",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Em \"LEI Nº 11.892, DE 29 DE DEZEMBRO DE 2008\", tem-se a parte do ato normativo denominada:",
+  "alternativas": {
+   "A": "ementa.",
+   "B": "preâmbulo.",
+   "C": "cláusula de revogação.",
+   "D": "parte normativa.",
+   "E": "epígrafe."
+  },
+  "correta": "E",
+  "explicacao": "Epígrafe: tipo, número e data. Ementa: resumo do objeto. Preâmbulo: autoria e fundamento.",
+  "artigo": "Ficha A02 (Drive), item 1",
+  "id": "A5-017"
+ },
+ {
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Atos normativos",
+  "tags": [
+   "assertivas"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Analise as assertivas sobre os atos normativos e assinale a alternativa correta.\nI. A parte preliminar compreende epígrafe, ementa e preâmbulo.\nII. O preâmbulo indica a autoria e o fundamento do ato.\nIII. A cláusula de revogação pode ser genérica, sem enumerar as disposições revogadas.\nIV. Quando o artigo tem um só parágrafo, usa-se a expressão \"Parágrafo único\".",
+  "alternativas": {
+   "A": "Apenas I e III.",
+   "B": "Apenas II e III.",
+   "C": "Apenas III e IV.",
+   "D": "Apenas I, II e IV.",
+   "E": "I, II, III e IV."
+  },
+  "correta": "D",
+  "explicacao": "III errada: a revogação deve enumerar expressamente as leis ou disposições revogadas.",
+  "artigo": "Ficha A02 (Drive), item 1",
+  "id": "A5-018"
+ },
+ {
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Exposição de motivos e mensagem",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No padrão ofício, a exposição de motivos e a mensagem são dirigidas, respectivamente:",
+  "alternativas": {
+   "A": "pelo Presidente da República ao Congresso, e pelo Ministro ao Presidente da República.",
+   "B": "pelo Ministro ao Presidente da República, e pelo Presidente ao Congresso Nacional.",
+   "C": "pelo Ministro ao Congresso Nacional, e pelo Presidente da República aos Ministros.",
+   "D": "pelo servidor ao seu chefe imediato, e pelo chefe ao dirigente máximo do órgão.",
+   "E": "pelo Congresso Nacional ao Presidente, e pelo Presidente da República aos Ministros."
+  },
+  "correta": "B",
+  "explicacao": "Exposição de motivos: Ministro ao Presidente. Mensagem: Presidente ao Congresso.",
+  "artigo": "Ficha A02 (Drive), item 1",
+  "id": "A5-019"
+ },
+ {
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Atos normativos",
+  "tags": [
+   "sequência"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na LC 95/1998, o agrupamento de artigos, do menor para o maior, segue a ordem:",
+  "alternativas": {
+   "A": "subseção, seção, capítulo, título, livro e parte.",
+   "B": "seção, subseção, capítulo, título, parte e livro.",
+   "C": "capítulo, seção, subseção, título, livro e parte.",
+   "D": "subseção, capítulo, seção, título, parte e livro.",
+   "E": "seção, capítulo, subseção, livro, título e parte."
+  },
+  "correta": "A",
+  "explicacao": "Subseção, Seção, Capítulo, Título, Livro, Parte.",
+  "artigo": "Ficha A02 (Drive), item 1",
+  "id": "A5-020"
+ },
+ {
+  "ficha": "A5",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Tratamento",
+  "tags": [
+   "V ou F"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) Os tratamentos Digníssimo e Ilustríssimo foram abolidos.\n( ) \"Doutor\" é pronome de tratamento para quem tem curso superior.\n( ) Vossa Senhoria é usado para as demais autoridades e para particulares.\n( ) \"Excelentíssimo Senhor\" é o vocativo de todas as autoridades tratadas por Vossa Excelência.",
+  "alternativas": {
+   "A": "V, F, V, F.",
+   "B": "V, V, F, F.",
+   "C": "F, F, V, V.",
+   "D": "V, F, F, V.",
+   "E": "F, V, V, F."
+  },
+  "correta": "A",
+  "explicacao": "Doutor não é tratamento. Excelentíssimo Senhor só para chefes de Poder.",
+  "artigo": "Ficha A02 (Drive), item 1",
+  "id": "A5-021"
  }
 ]

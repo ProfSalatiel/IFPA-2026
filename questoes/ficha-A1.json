@@ -39,7 +39,7 @@
    "B": "tabela de temporalidade.",
    "C": "ficha de protocolo.",
    "D": "planilha de controle.",
-   "E": "aviso de recebimento."
+   "E": "aviso de recebimento (AR) dos Correios."
   },
   "correta": "B",
   "explicacao": "Tabela de temporalidade: resulta da avaliação e fixa prazos de guarda e destinação final.",
@@ -110,7 +110,7 @@
   "enunciado": "O princípio segundo o qual documentos de uma mesma origem não devem ser misturados aos de outra origem é o da:",
   "alternativas": {
    "A": "proveniência (respeito aos fundos).",
-   "B": "temporalidade (prazos de guarda).",
+   "B": "temporalidade (prazos de guarda e destinação).",
    "C": "universalidade (acesso amplo).",
    "D": "publicidade (acesso público).",
    "E": "indivisibilidade (integridade)."
@@ -373,9 +373,9 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 8.159/1991, a gestão de documentos compreende os procedimentos de produção, tramitação, uso, avaliação e arquivamento:",
+  "enunciado": "Segundo a Lei nº 8.159/1991, a gestão de documentos compreende os procedimentos de produção, tramitação, uso, avaliação e arquivamento:",
   "alternativas": {
-   "A": "apenas dos documentos sigilosos, nas fases corrente e intermediária, visando à sua eliminação.",
+   "A": "apenas dos documentos sigilosos, nas fases corrente e intermediária, visando à sua eliminação imediata após o uso.",
    "B": "apenas na fase permanente, visando à preservação dos documentos de valor histórico.",
    "C": "somente de documentos digitais, nas fases corrente e intermediária, visando à sua migração.",
    "D": "nas fases corrente e intermediária, visando à eliminação ou ao recolhimento para guarda permanente.",
@@ -409,5 +409,235 @@
   "explicacao": "Divide em pares (47-12-58) e lê da direita para a esquerda: primário 58, secundário 12, terciário 47.",
   "artigo": "Ficha ALEPA 09, item 3",
   "_n301": true
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Arquivística e informática",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O GED (gerenciamento eletrônico de documentos) compreende:",
+  "alternativas": {
+   "A": "recebimento, registro, distribuição e expedição de documentos físicos.",
+   "B": "produção, tramitação, avaliação e eliminação de documentos sigilosos.",
+   "C": "microfilmagem, encadernação, restauração e guarda de documentos.",
+   "D": "captura, indexação, armazenamento e recuperação de documentos.",
+   "E": "classificação, temporalidade, recolhimento e descarte de processos."
+  },
+  "correta": "D",
+  "explicacao": "GED: captura, indexação, armazenamento e recuperação.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-018"
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Digitalização",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre a digitalização de documentos, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "A digitalização gera um documento nato-digital, e o original pode ser eliminado logo após a conferência da imagem pelo servidor.",
+   "B": "A digitalização substitui a avaliação documental, dispensando a tabela de temporalidade e o plano de classificação do órgão.",
+   "C": "A digitalização gera um representante digital, e o original de guarda permanente não é eliminado só por ter sido digitalizado.",
+   "D": "O documento digitalizado e o nato-digital são a mesma coisa, pois ambos existem apenas em meio eletrônico no sistema do órgão.",
+   "E": "O original de guarda permanente deve ser eliminado após a digitalização, para liberar espaço físico no arquivo do órgão."
+  },
+  "correta": "C",
+  "explicacao": "Digitalização gera representante digital; o original permanente não é eliminado por isso. Nato-digital já nasce digital.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-019"
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Metadados",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Ao cadastrar um processo no sistema eletrônico, o servidor informa autor, data e assunto do documento, para facilitar a busca e garantir a autenticidade. Essas informações são:",
+  "alternativas": {
+   "A": "backups.",
+   "B": "microfilmes.",
+   "C": "cookies.",
+   "D": "representantes digitais.",
+   "E": "metadados."
+  },
+  "correta": "E",
+  "explicacao": "Metadados: dados sobre o documento (autor, data, assunto), para busca e autenticidade.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-020"
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Nato-digital",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O documento que já é produzido em meio eletrônico, como um ofício elaborado e assinado no sistema, é chamado de:",
+  "alternativas": {
+   "A": "digitalizado.",
+   "B": "nato-digital.",
+   "C": "microfilmado.",
+   "D": "representante digital.",
+   "E": "documento intermediário."
+  },
+  "correta": "B",
+  "explicacao": "Nato-digital nasce digital; digitalizado é a conversão de um documento físico.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-021"
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Arquivo permanente",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Os documentos de arquivo permanente são:",
+  "alternativas": {
+   "A": "alienáveis e eliminados após 5 anos.",
+   "B": "de uso frequente no setor que os produziu.",
+   "C": "eliminados após o fim do valor administrativo.",
+   "D": "transferidos ao arquivo corrente após avaliação.",
+   "E": "inalienáveis e imprescritíveis."
+  },
+  "correta": "E",
+  "explicacao": "Permanente: valor histórico, probatório ou informativo; inalienável e imprescritível.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-022"
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Valores do documento",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "O valor do documento para o órgão que o produziu, ligado às razões administrativas de sua criação, é o valor:",
+  "alternativas": {
+   "A": "secundário.",
+   "B": "histórico.",
+   "C": "primário.",
+   "D": "informativo.",
+   "E": "permanente."
+  },
+  "correta": "C",
+  "explicacao": "Primário: administrativo, para quem produziu. Secundário: histórico, para a sociedade.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-023"
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Eliminação",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Segundo a gestão documental, a eliminação de documentos:",
+  "alternativas": {
+   "A": "depende de autorização da instituição arquivística competente e de listagem publicada.",
+   "B": "pode ser feita pelo chefe do setor a qualquer tempo, desde que falte espaço físico no arquivo.",
+   "C": "dispensa a tabela de temporalidade quando os documentos já tiverem sido digitalizados.",
+   "D": "alcança os documentos de guarda permanente que tenham mais de dez anos de produção.",
+   "E": "depende apenas de registro no protocolo, sem necessidade de publicação de listagem."
+  },
+  "correta": "A",
+  "explicacao": "Eliminação só com autorização da instituição arquivística competente e listagem publicada.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-024"
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Instrumentos de gestão",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Assinale a alternativa que relaciona corretamente o instrumento de gestão documental à sua função.",
+  "alternativas": {
+   "A": "Tabela de temporalidade: organiza os documentos segundo as funções e atividades do órgão.",
+   "B": "Plano de classificação: define os prazos de guarda e a destinação final dos documentos.",
+   "C": "Protocolo: define os prazos de guarda e autoriza a eliminação dos documentos do órgão.",
+   "D": "Plano de classificação: organiza os documentos segundo as funções e atividades do órgão.",
+   "E": "Tabela de temporalidade: registra a entrada, a distribuição e a expedição de documentos."
+  },
+  "correta": "D",
+  "explicacao": "Plano de classificação: organiza por funções e atividades. Tabela de temporalidade: prazos de guarda e destinação.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-025"
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Arquivologia",
+  "tags": [
+   "V ou F"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) O protocolo recebe, registra, classifica, distribui, controla a tramitação e expede documentos.\n( ) O arquivo intermediário guarda os documentos de uso frequente no setor.\n( ) A microfilmagem é meio de preservação com valor legal.\n( ) Pelo princípio da proveniência, documentos de origens diferentes podem ser misturados.",
+  "alternativas": {
+   "A": "V, V, F, F.",
+   "B": "F, F, V, V.",
+   "C": "V, F, F, V.",
+   "D": "F, V, V, F.",
+   "E": "V, F, V, F."
+  },
+  "correta": "E",
+  "explicacao": "Uso frequente é o arquivo corrente. A proveniência proíbe misturar documentos de origens diferentes.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-026"
+ },
+ {
+  "ficha": "A1",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Protocolo",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Nos Institutos Federais, os processos tramitam eletronicamente e recebem um número único de protocolo, conhecido pela sigla:",
+  "alternativas": {
+   "A": "GED.",
+   "B": "CPA.",
+   "C": "NUP.",
+   "D": "PDP.",
+   "E": "PGD."
+  },
+  "correta": "C",
+  "explicacao": "NUP: número único de protocolo.",
+  "artigo": "Ficha A02 (Drive), item 2",
+  "id": "A1-027"
  }
 ]

@@ -136,7 +136,7 @@
    "A": "universalidade.",
    "B": "relatividade (limitabilidade).",
    "C": "indivisibilidade.",
-   "D": "vedação do retrocesso.",
+   "D": "vedação do retrocesso (efeito cliquet).",
    "E": "imprescritibilidade."
   },
   "correta": "B",
@@ -282,7 +282,7 @@
    "A": "os direitos humanos só valem para os cidadãos do Estado que os reconhece.",
    "B": "o Estado é, ao mesmo tempo, quem mais viola e quem deve garantir esses direitos.",
    "C": "os direitos de 1ª dimensão anulam os de 2ª dimensão.",
-   "D": "os tratados internacionais não podem ser incorporados ao direito interno.",
+   "D": "os tratados internacionais de direitos humanos não podem ser incorporados ao direito interno.",
    "E": "os direitos humanos são absolutos, mas podem ser renunciados."
   },
   "correta": "B",
@@ -304,7 +304,7 @@
   "texto_base_id": null,
   "enunciado": "Sobre o debate entre universalismo e relativismo cultural, é correto afirmar:",
   "alternativas": {
-   "A": "o relativismo sustenta que os direitos humanos valem para todos pela simples condição humana.",
+   "A": "o relativismo sustenta que os direitos humanos valem igualmente para todos os povos pela simples condição humana.",
    "B": "os críticos do universalismo apontam o risco de justificar violações em nome da tradição.",
    "C": "a Declaração de Viena (1993) adotou o relativismo cultural.",
    "D": "a Declaração de Viena (1993) adotou o universalismo, considerando as particularidades nacionais e regionais.",
@@ -322,20 +322,21 @@
   "bloco": "Gestão Pública",
   "assunto": "Afirmação histórica",
   "tags": [
-   "datas"
+   "datas",
+   "V ou F"
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "A Declaração Universal dos Direitos Humanos foi proclamada em:",
+  "enunciado": "Sobre a afirmação histórica dos direitos humanos, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) A Declaração Universal dos Direitos Humanos foi proclamada em 1948.\n( ) A Magna Carta, de 1215, é apontada como origem do devido processo legal.\n( ) Os primeiros direitos sociais em Constituições surgiram na Declaração da Virgínia e na Constituição dos EUA.\n( ) O direito ao meio ambiente ecologicamente equilibrado é de terceira dimensão.",
   "alternativas": {
-   "A": "1789.",
-   "B": "1919.",
-   "C": "1993.",
-   "D": "1945.",
-   "E": "1948."
+   "A": "F, V, F, V.",
+   "B": "V, V, F, F.",
+   "C": "V, V, V, V.",
+   "D": "V, F, F, V.",
+   "E": "V, V, F, V."
   },
   "correta": "E",
-  "explicacao": "DUDH: 1948 (a Carta da ONU é de 1945). 1789: Declaração francesa. 1919: Constituição de Weimar. 1993: Declaração de Viena.",
+  "explicacao": "Gabarito: V, V, F, V. Os primeiros direitos sociais constitucionais vieram nas Constituições do México (1917) e de Weimar (1919).",
   "artigo": "Afirmação histórica",
   "cargo": "comum",
   "_alepa": true
@@ -475,7 +476,7 @@
   "texto_base_id": null,
   "enunciado": "Para o positivismo, os direitos humanos:",
   "alternativas": {
-   "A": "decorrem da natureza humana e são anteriores ao Estado.",
+   "A": "decorrem da natureza humana e são anteriores e superiores ao próprio Estado.",
    "B": "só existem como direitos quando previstos em norma escrita.",
    "C": "são conquistas de lutas sociais.",
    "D": "dependem da cultura de cada povo.",
@@ -573,7 +574,7 @@
   "enunciado": "Sobre a quarta dimensão dos direitos humanos, é correto afirmar:",
   "alternativas": {
    "A": "para Bobbio, relaciona-se à biotecnologia e à genética; para Bonavides, à democracia, à informação e ao pluralismo.",
-   "B": "para Bonavides, corresponde ao direito à paz; para Bobbio, à democracia, à informação e ao pluralismo.",
+   "B": "para Bonavides, corresponde ao direito à paz e ao desenvolvimento; para Bobbio, à democracia, à informação e ao pluralismo.",
    "C": "abrange os direitos civis e políticos, ligados ao valor da liberdade e à abstenção do Estado.",
    "D": "corresponde ao valor da fraternidade, abrangendo o meio ambiente e o desenvolvimento.",
    "E": "foi reconhecida pela Magna Carta e consolidada pelas revoluções liberais do século XVIII."

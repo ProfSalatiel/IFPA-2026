@@ -38,7 +38,7 @@
   "alternativas": {
    "A": "Explorador de Arquivos, bloqueio do computador e Gerenciador de Tarefas.",
    "B": "Executar, bloqueio do computador e Configurações.",
-   "C": "Explorador de Arquivos, área de trabalho e Gerenciador de Tarefas.",
+   "C": "Explorador de Arquivos, área de trabalho e Gerenciador de Tarefas do sistema.",
    "D": "Configurações, Executar e Gerenciador de Tarefas.",
    "E": "Explorador de Arquivos, bloqueio do computador e Executar."
   },
@@ -60,7 +60,7 @@
   "texto_base_id": null,
   "enunciado": "Sobre a manipulação de arquivos no Windows, assinale a alternativa INCORRETA.",
   "alternativas": {
-   "A": "Arrastar um arquivo para outra unidade, com o mouse, copia o arquivo.",
+   "A": "Arrastar um arquivo para outra unidade de disco, com o mouse, copia o arquivo para o destino.",
    "B": "Arrastar com a tecla Shift pressionada move o arquivo.",
    "C": "Apagar um atalho (.lnk) não apaga o arquivo original.",
    "D": "F2 renomeia o arquivo ou a pasta selecionada.",
@@ -309,7 +309,7 @@
    "B": "\"Responder\" envia a mensagem com os anexos originais.",
    "C": "Os destinatários em Cco não são vistos pelos outros destinatários.",
    "D": "\"Encaminhar\" envia a mensagem sem os anexos.",
-   "E": "\"Responder a todos\" inclui também os destinatários em Cco."
+   "E": "\"Responder a todos\" inclui também, automaticamente, os destinatários em Cco."
   },
   "correta": "C",
   "explicacao": "Cco: os outros não veem. Cc: todos veem. Responder não leva o anexo; encaminhar leva. Responder a todos vai para o remetente e os do Para e Cc.",
@@ -570,7 +570,7 @@
   "enunciado": "Sobre a nuvem privada, é correto afirmar:",
   "alternativas": {
    "A": "é exclusiva de uma organização, podendo estar instalada no próprio prédio ou em um provedor.",
-   "B": "obrigatoriamente fica nas dependências físicas da própria organização que a utiliza.",
+   "B": "obrigatoriamente fica nas dependências físicas da própria organização que a utiliza, vedado o uso de provedor.",
    "C": "é compartilhada por qualquer cliente que pague pelo uso dos recursos do provedor.",
    "D": "é a combinação de nuvem pública e comunitária, gerenciada por várias organizações.",
    "E": "dispensa o uso de servidores, funcionando apenas nos computadores dos usuários."
@@ -617,7 +617,7 @@
   "texto_base_id": null,
   "enunciado": "Um servidor mantém a pasta de trabalho sincronizada com o OneDrive no computador e no celular. Ele apaga por engano um arquivo no computador. Nesse caso:",
   "alternativas": {
-   "A": "o arquivo continua intacto no celular, pois a sincronização só replica arquivos novos e alterações de conteúdo.",
+   "A": "o arquivo continua intacto no celular, pois a sincronização só replica arquivos novos e alterações de conteúdo, nunca as exclusões.",
    "B": "a exclusão é sincronizada e o arquivo some também nos outros dispositivos, podendo ser recuperado, por um tempo, na lixeira da nuvem.",
    "C": "o arquivo é apagado permanentemente de todos os dispositivos, sem qualquer forma de recuperação pelo usuário.",
    "D": "o OneDrive impede a exclusão de arquivos sincronizados, exigindo antes a interrupção da sincronização.",
@@ -715,7 +715,7 @@
   "alternativas": {
    "A": "o SSD usa memória flash, não tem partes móveis e é mais rápido que o HD.",
    "B": "o HD é mais rápido que o SSD por usar disco magnético.",
-   "C": "a memória RAM guarda os dados mesmo com o computador desligado.",
+   "C": "a memória RAM guarda os dados mesmo com o computador desligado e sem energia.",
    "D": "a ROM é volátil e apaga ao desligar.",
    "E": "o pen drive é dispositivo apenas de saída."
   },
@@ -857,7 +857,7 @@
   "texto_base_id": null,
   "enunciado": "Um usuário excluiu, com a tecla Delete, um arquivo salvo em um pen drive. Esse arquivo:",
   "alternativas": {
-   "A": "vai para a Lixeira e pode ser restaurado.",
+   "A": "vai para a Lixeira do Windows e pode ser restaurado.",
    "B": "fica oculto na mesma pasta.",
    "C": "é excluído diretamente, sem passar pela Lixeira.",
    "D": "vai para a pasta Downloads.",
@@ -909,7 +909,7 @@
    "A": "=SOMA(A1:A10;\"Belém\")",
    "B": "=CONT.SE(A1:A10;\"Belém\")",
    "C": "=SE(A1:A10=\"Belém\";B1:B10)",
-   "D": "=PROCV(\"Belém\";B1:B10;1;0)",
+   "D": "=PROCV(\"Belém\";A1:B10;2;FALSO)",
    "E": "=SOMASE(A1:A10;\"Belém\";B1:B10)"
   },
   "correta": "E",
@@ -982,7 +982,7 @@
    "B": "coluna estreita e referência inválida.",
    "C": "valor não encontrado e divisão por zero.",
    "D": "tipo de dado errado e célula apagada.",
-   "E": "divisão por zero e valor não encontrado."
+   "E": "divisão por zero e valor não encontrado na pesquisa."
   },
   "correta": "A",
   "explicacao": "#DIV/0!: divisão por zero. #NOME?: nome de função errado. #N/D: não encontrado. #REF!: referência inválida. #VALOR!: tipo errado. ####: coluna estreita.",
@@ -1362,7 +1362,7 @@
   "texto_base_id": null,
   "enunciado": "Sobre a gravação de reuniões no Microsoft Teams, é correto afirmar:",
   "alternativas": {
-   "A": "várias pessoas podem gravar a mesma reunião ao mesmo tempo, e cada uma recebe sua própria cópia da gravação.",
+   "A": "várias pessoas podem gravar a mesma reunião ao mesmo tempo, e cada uma recebe sua própria cópia da gravação no seu OneDrive.",
    "B": "todos os participantes são avisados quando a gravação começa, e ela continua mesmo que a pessoa que a iniciou saia da reunião.",
    "C": "convidados de outra organização podem iniciar a gravação livremente, sem aviso aos demais participantes.",
    "D": "a gravação só começa se o organizador estiver presente e é interrompida assim que ele sai da reunião.",
@@ -1435,7 +1435,7 @@
   "enunciado": "Uma forma de iniciar uma videochamada no Google Meet, segundo a ajuda do Google, é:",
   "alternativas": {
    "A": "enviar um SMS para a central do Google.",
-   "B": "abrir o Microsoft Word e clicar em Revisão.",
+   "B": "abrir o Microsoft Word e clicar na guia Revisão.",
    "C": "acessar meet.google.com e clicar em Nova reunião.",
    "D": "instalar o Microsoft Teams.",
    "E": "abrir o Painel de Controle do Windows."
@@ -1482,7 +1482,7 @@
   "texto_base_id": null,
   "enunciado": "No Google Meet, a gravação de uma reunião é salva:",
   "alternativas": {
-   "A": "no OneDrive de quem iniciou a gravação, na pasta \"Gravações\".",
+   "A": "no OneDrive de quem iniciou a gravação, na pasta \"Gravações\" do usuário.",
    "B": "no Google Drive do organizador da reunião, na pasta \"Google Meet\".",
    "C": "no computador de cada participante, na pasta \"Downloads\".",
    "D": "no YouTube do organizador, de forma pública e automática.",
@@ -1508,7 +1508,7 @@
   "alternativas": {
    "A": "apenas a própria câmera.",
    "B": "apenas a tela inteira.",
-   "C": "apenas arquivos do Google Drive.",
+   "C": "apenas arquivos salvos no Google Drive.",
    "D": "somente vídeos do YouTube.",
    "E": "uma guia, uma janela ou a tela inteira."
   },

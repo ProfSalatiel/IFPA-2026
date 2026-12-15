@@ -84,7 +84,7 @@
   "texto_base_id": null,
   "enunciado": "Sobre o padrão ofício adotado pelo Manual de Redação de 2018, assinale a alternativa INCORRETA.",
   "alternativas": {
-   "A": "Ofício, memorando e aviso foram unificados, usando-se apenas \"ofício\".",
+   "A": "O aviso continua sendo o documento próprio para comunicações entre Ministros de Estado.",
    "B": "A exposição de motivos e a mensagem continuam com forma própria.",
    "C": "O local e a data ficam à direita, por extenso, com ponto final.",
    "D": "O e-mail é aceito como comunicação oficial.",
@@ -184,7 +184,7 @@
    "B": "\"Ilustríssimo\" (Ilmo.) é usado para particulares.",
    "C": "\"Doutor\" é forma de tratamento obrigatória para bacharéis em Direito.",
    "D": "\"Doutor\" não é forma de tratamento, mas título acadêmico; \"Digníssimo\" e \"Ilustríssimo\" foram abolidos.",
-   "E": "comunicações assinadas pelo Presidente da República terminam com \"Respeitosamente\"."
+   "E": "as comunicações assinadas pelo Presidente da República terminam com o fecho \"Respeitosamente\", seguido da assinatura."
   },
   "correta": "D",
   "explicacao": "O Manual de 2018 aboliu DD e Ilmo. \"Doutor\" é título acadêmico. Comunicações assinadas pelo Presidente da República não têm fecho.",
@@ -205,7 +205,7 @@
   "enunciado": "Quanto às partes do documento no padrão ofício, está correto:",
   "alternativas": {
    "A": "Identificação: \"Ofício nº 652/2026/SEDUC\", centralizada.",
-   "B": "Local e data: \"Belém, 1 de dezembro de 2026\", à esquerda, sem ponto final.",
+   "B": "Local e data: \"Belém, 1 de dezembro de 2026\", alinhados à esquerda, sem ponto final.",
    "C": "Assunto: \"Assunto: Encaminhamento de relatório.\", em negrito, com ponto final.",
    "D": "Texto: todos os parágrafos numerados, inclusive o primeiro e o fecho.",
    "E": "Endereçamento: \"Ilustríssimo Senhor\" + nome + cargo."

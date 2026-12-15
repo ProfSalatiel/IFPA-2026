@@ -157,7 +157,7 @@
   "enunciado": "A Resolução CNE/CP nº 2/2012 afirma que a Educação Ambiental não é atividade neutra porque:",
   "alternativas": {
    "A": "envolve valores, interesses e visões de mundo, assumindo dimensões política e pedagógica.",
-   "B": "é exclusiva das ciências naturais e deve ser tratada com rigor técnico e imparcial.",
+   "B": "é exclusiva das ciências naturais e deve ser tratada com rigor técnico, de forma neutra e imparcial.",
    "C": "depende apenas de conhecimento técnico sobre ecossistemas e recursos naturais.",
    "D": "deve ser conduzida por profissionais da área ambiental, e não pelos professores.",
    "E": "não se relaciona com o trabalho, o consumo e as desigualdades sociais."
@@ -229,7 +229,7 @@
   "enunciado": "Pela Resolução CNE/CP nº 2/2012, a Educação Ambiental entra nos currículos:",
   "alternativas": {
    "A": "somente em projetos de extensão, fora da organização curricular dos cursos.",
-   "B": "só como disciplina nova e específica, com carga horária própria em cada etapa.",
+   "B": "só como disciplina nova e específica, com carga horária própria em cada etapa e professor com formação na área.",
    "C": "apenas em datas comemorativas, como o Dia Mundial do Meio Ambiente.",
    "D": "pela transversalidade, como conteúdo dos componentes já existentes ou pela combinação dos dois.",
    "E": "apenas no Ensino Médio, como componente da parte diversificada do currículo."
@@ -252,7 +252,7 @@
   "texto_base_id": null,
   "enunciado": "Segundo a Resolução CNE/CEB nº 5/2012, fundamentam os projetos educativos das comunidades indígenas os princípios da:",
   "alternativas": {
-   "A": "assimilação cultural, da integração à sociedade nacional e do ensino em língua portuguesa.",
+   "A": "assimilação cultural, da integração à sociedade nacional, da padronização curricular e do ensino em língua portuguesa.",
    "B": "uniformidade curricular nacional, do monolinguismo em português e da seriação anual.",
    "C": "especificidade, do bilinguismo e multilinguismo, da organização comunitária e da interculturalidade.",
    "D": "seriação obrigatória, do calendário civil e da organização escolar idêntica à urbana.",
@@ -278,7 +278,7 @@
   "alternativas": {
    "A": "a preferência por professores não indígenas, com formação em licenciatura plena.",
    "B": "a exclusividade do atendimento por professores indígenas oriundos da respectiva comunidade.",
-   "C": "a localização da escola fora das terras indígenas, para facilitar o acesso da rede.",
+   "C": "a localização da escola fora das terras indígenas, para facilitar o acesso da rede de ensino.",
    "D": "o ensino ministrado apenas em língua portuguesa, para garantir a integração.",
    "E": "a organização escolar idêntica à das escolas urbanas da mesma rede de ensino."
   },
@@ -328,7 +328,7 @@
    "B": "180 dias letivos e 720 horas, com calendário que deve seguir o ano civil.",
    "C": "200 dias letivos e 1.000 horas, com calendário que deve seguir o ano civil.",
    "D": "150 dias letivos e 600 horas, em razão das atividades produtivas da comunidade.",
-   "E": "calendário livre, sem mínimo de dias e horas, definido pela própria comunidade."
+   "E": "calendário livre, sem mínimo de dias letivos e de horas, definido a cada ano pela própria comunidade indígena."
   },
   "correta": "A",
   "explicacao": "Art. 15, § 6º, III: o calendário respeita atividades produtivas e socioculturais.",
@@ -348,7 +348,7 @@
   "texto_base_id": null,
   "enunciado": "Quanto à Educação Infantil nas comunidades indígenas, a Resolução CNE/CEB nº 5/2012 estabelece que:",
   "alternativas": {
-   "A": "só pode ser oferecida em língua portuguesa, para preparar a criança para o ensino fundamental, após consulta à comunidade.",
+   "A": "só pode ser oferecida em língua portuguesa, para preparar a criança para o ensino fundamental, após consulta à comunidade e à secretaria.",
    "B": "é obrigatória a partir dos 2 anos em todas as aldeias, cabendo à família apenas escolher o turno de atendimento.",
    "C": "é vedada nas aldeias, devendo as crianças frequentar creches e pré-escolas da rede urbana mais próxima.",
    "D": "tem sua oferta decidida apenas pela secretaria de educação, ouvida a Funai, dispensada a consulta à comunidade.",
@@ -396,7 +396,7 @@
   "texto_base_id": null,
   "enunciado": "A formação inicial dos professores indígenas deve ocorrer, segundo a Resolução CNE/CEB nº 5/2012:",
   "alternativas": {
-   "A": "exclusivamente em universidades, em cursos regulares de licenciatura plena fora das aldeias.",
+   "A": "exclusivamente em universidades públicas, em cursos regulares de licenciatura plena oferecidos fora das aldeias.",
    "B": "apenas em cursos de bacharelado, complementados por formação pedagógica a distância.",
    "C": "somente fora das comunidades, em cursos presenciais de licenciatura nas capitais.",
    "D": "em licenciaturas e pedagogias interculturais ou magistério indígena de nível médio, podendo ser em serviço.",
@@ -462,20 +462,21 @@
   "cargo": "412",
   "assunto": "Quilombola: abrangência",
   "tags": [
-   "pegadinha"
+   "pegadinha",
+   "V ou F"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A Educação Escolar Quilombola, pela Resolução CNE/CEB nº 8/2012, destina-se:",
+  "enunciado": "De acordo com a Resolução CNE/CEB nº 8/2012 (Educação Escolar Quilombola), informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) A Educação Escolar Quilombola destina-se às populações quilombolas rurais e urbanas.\n( ) Escola quilombola é aquela localizada em território quilombola.\n( ) Nas escolas quilombolas, é exclusiva a atuação de professores quilombolas.\n( ) O calendário deve adequar-se às peculiaridades locais, sem reduzir as horas letivas da LDB, incluindo o 20 de novembro.",
   "alternativas": {
-   "A": "exclusivamente às escolas privadas mantidas por associações quilombolas.",
-   "B": "somente às comunidades quilombolas rurais com território demarcado.",
-   "C": "apenas às comunidades com título de propriedade da terra já expedido.",
-   "D": "só ao Ensino Fundamental, cabendo ao Ensino Médio as DCNs gerais.",
-   "E": "às populações quilombolas rurais e urbanas."
+   "A": "V, V, V, V.",
+   "B": "F, V, F, V.",
+   "C": "V, F, F, V.",
+   "D": "V, V, F, F.",
+   "E": "V, V, F, V."
   },
   "correta": "E",
-  "explicacao": "Art. 1º, § 1º, III. Abrange todas as etapas e modalidades da Educação Básica, inclusive EPT de nível médio e EJA.",
+  "explicacao": "Gabarito: V, V, F, V. Na quilombola a presença de professores e gestores quilombolas é preferencial; a exclusividade é regra da escola indígena.",
   "artigo": "Res. CNE/CEB 8/2012 (Educação Escolar Quilombola), art. 1º",
   "_quil": true
  },
@@ -544,7 +545,7 @@
    "B": "o trabalho como princípio educativo das ações didático-pedagógicas da escola.",
    "C": "o currículo fechado e uniforme, igual ao das demais escolas da rede.",
    "D": "a dispensa da gestão democrática, substituída pela gestão comunitária.",
-   "E": "a substituição dos saberes tradicionais pelos conhecimentos escolares."
+   "E": "a substituição gradual dos saberes tradicionais pelos conhecimentos escolares."
   },
   "correta": "B",
   "explicacao": "Art. 7º, XVIII. Também: etnodesenvolvimento, superação do racismo, valorização da diversidade étnico-racial.",
@@ -638,7 +639,7 @@
   "alternativas": {
    "A": "criar escolas exclusivas para afrodescendentes, com currículo próprio e diferenciado.",
    "B": "substituir o ensino de História do Brasil pelo ensino de História da África.",
-   "C": "tratar apenas da cultura africana, deixando a temática indígena para normas próprias.",
+   "C": "tratar apenas da história e da cultura africana, deixando a temática indígena para normas próprias de cada sistema.",
    "D": "promover a educação de cidadãos atuantes e conscientes na sociedade multicultural e pluriétnica do Brasil.",
    "E": "limitar o tratamento do tema às atividades do Dia Nacional da Consciência Negra."
   },
@@ -678,20 +679,21 @@
   "cargo": "412",
   "assunto": "ERER: racismo",
   "tags": [
-   "conceito"
+   "conceito",
+   "assertivas"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Pela Resolução CNE/CP nº 1/2004, os casos que caracterizem racismo no ambiente escolar serão tratados como:",
+  "enunciado": "Sobre as DCNs para a Educação das Relações Étnico-Raciais (Resolução CNE/CP nº 1/2004), analise as assertivas a seguir e assinale a alternativa correta.\nI. Os casos de racismo no ambiente escolar serão tratados como crimes imprescritíveis e inafiançáveis.\nII. O ensino de História e Cultura Afro-Brasileira e Africana se fará, em especial, em Educação Artística, Literatura e História do Brasil.\nIII. As diretrizes tratam apenas da cultura africana, deixando a temática indígena para normas próprias.\nIV. O cumprimento das diretrizes pelas instituições será considerado na avaliação das condições de funcionamento.",
   "alternativas": {
-   "A": "crimes imprescritíveis e inafiançáveis, conforme o art. 5º, XLII, da Constituição.",
-   "B": "infrações disciplinares leves, resolvidas pelo regimento escolar com advertência.",
-   "C": "contravenções penais prescritíveis, comunicadas ao Conselho Tutelar.",
-   "D": "conflitos privados entre as partes, resolvidos por mediação na própria escola.",
-   "E": "faltas disciplinares a serem resolvidas pela família, com apoio da coordenação."
+   "A": "Apenas I, II e IV.",
+   "B": "Apenas II e IV.",
+   "C": "I, II, III e IV.",
+   "D": "Apenas I e II.",
+   "E": "Apenas I e IV."
   },
   "correta": "A",
-  "explicacao": "Art. 6º, parágrafo único.",
+  "explicacao": "Gabarito: Apenas I, II e IV. III errada: a meta é a educação de cidadãos atuantes numa sociedade multicultural e pluriétnica.",
   "artigo": "Res. CNE/CP 1/2004 (Relações Étnico-Raciais), art. 6º",
   "_erer": true
  },
@@ -736,7 +738,7 @@
    "B": "é previsto: os estabelecimentos poderão estabelecer canais de comunicação com esses grupos.",
    "C": "depende de autorização prévia do MEC e de parecer do Conselho Nacional de Educação.",
    "D": "só é permitido às universidades, que mantêm os Núcleos de Estudos Afro-Brasileiros.",
-   "E": "exige convênio formal aprovado pelo conselho superior e publicado no Diário Oficial."
+   "E": "exige convênio formal aprovado pelo conselho superior e publicado no Diário Oficial antes de qualquer contato."
   },
   "correta": "B",
   "explicacao": "Art. 4º.",

@@ -10,7 +10,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Os estágios da despesa pública previstos na Lei 4.320/1964 são, na ordem:",
+  "enunciado": "Os estágios da despesa pública previstos na Lei nº 4.320/1964 são, na ordem:",
   "alternativas": {
    "A": "fixação, arrecadação e pagamento.",
    "B": "previsão, lançamento e arrecadação.",
@@ -154,7 +154,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Pelo art. 35 da Lei 4.320/1964, pertencem ao exercício financeiro:",
+  "enunciado": "Pelo art. 35 da Lei nº 4.320/1964, pertencem ao exercício financeiro:",
   "alternativas": {
    "A": "as receitas nele arrecadadas e as despesas nele legalmente empenhadas.",
    "B": "as receitas nele lançadas e as despesas nele efetivamente pagas.",
@@ -178,7 +178,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 4.320/1964, a ordem de pagamento só pode ser dada:",
+  "enunciado": "Segundo a Lei nº 4.320/1964, a ordem de pagamento só pode ser dada:",
   "alternativas": {
    "A": "sem qualquer verificação documental.",
    "B": "antes do empenho.",
@@ -190,5 +190,442 @@
   "explicacao": "Sequência obrigatória: empenho, liquidação e pagamento.",
   "artigo": "Lei 4.320/1964 (Ficha ALEPA 08, item 6)",
   "_n301": true
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Curva ABC",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Na classificação ABC de estoques, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "A classe A reúne muitos itens de pouco valor, que podem ser controlados de forma simples.",
+   "B": "A classe A reúne poucos itens que representam a maior parte do valor e exige controle rigoroso.",
+   "C": "A classe C reúne poucos itens de alto valor acumulado, que exigem o controle mais rigoroso.",
+   "D": "A classe B reúne os itens sem movimentação, que devem ser baixados do patrimônio do órgão.",
+   "E": "Todas as classes recebem o mesmo controle, pois a curva considera só a quantidade de itens."
+  },
+  "correta": "B",
+  "explicacao": "Curva ABC (Pareto): A = cerca de 20% dos itens e 80% do valor, controle rigoroso; C = muitos itens de pouco valor.",
+  "artigo": "Ficha A01 (Drive), item 4",
+  "id": "A3-009"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Ponto de pedido",
+  "tags": [
+   "cálculo"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "O almoxarifado de um campus consome 12 resmas de papel por dia. O fornecedor leva 4 dias para entregar, e o estoque de segurança é de 15 resmas. O ponto de pedido é de:",
+  "alternativas": {
+   "A": "48 resmas.",
+   "B": "51 resmas.",
+   "C": "75 resmas.",
+   "D": "63 resmas.",
+   "E": "31 resmas."
+  },
+  "correta": "D",
+  "explicacao": "Ponto de pedido = consumo médio × tempo de reposição + estoque de segurança = 12 × 4 + 15 = 63.",
+  "artigo": "Ficha A01 (Drive), item 4",
+  "id": "A3-010"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Ponto de pedido",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na administração de materiais, o ponto de pedido corresponde ao:",
+  "alternativas": {
+   "A": "estoque de segurança dividido pelo tempo de reposição, somado ao consumo médio diário.",
+   "B": "consumo médio somado ao tempo de reposição, multiplicado pelo estoque de segurança.",
+   "C": "estoque máximo menos o estoque de segurança, dividido pelo consumo médio diário.",
+   "D": "tempo de reposição multiplicado pelo estoque de segurança, sem considerar o consumo.",
+   "E": "consumo médio multiplicado pelo tempo de reposição, somado ao estoque de segurança."
+  },
+  "correta": "E",
+  "explicacao": "Ponto de pedido = consumo médio × tempo de reposição + estoque de segurança.",
+  "artigo": "Ficha A01 (Drive), item 4",
+  "id": "A3-011"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Avaliação de estoques",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre os métodos de avaliação de estoques, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "No PEPS, o último item que entra no estoque é o primeiro a sair.",
+   "B": "O custo médio ponderado é o método usado no setor público.",
+   "C": "O UEPS é o método preferido pela legislação fiscal brasileira.",
+   "D": "No UEPS, o primeiro item que entra no estoque é o primeiro a sair.",
+   "E": "O PEPS é proibido no setor público, que adota apenas o UEPS."
+  },
+  "correta": "B",
+  "explicacao": "PEPS: primeiro que entra, primeiro que sai. UEPS: último que entra, primeiro que sai, não aceito pela legislação fiscal. Setor público: custo médio ponderado.",
+  "artigo": "Ficha A01 (Drive), item 4",
+  "id": "A3-012"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Just in time",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "A filosofia de produzir e comprar somente quando necessário, mantendo estoque mínimo, é o:",
+  "alternativas": {
+   "A": "just in time.",
+   "B": "estoque de segurança.",
+   "C": "método UEPS.",
+   "D": "inventário rotativo.",
+   "E": "custo médio ponderado."
+  },
+  "correta": "A",
+  "explicacao": "Just in time: comprar e produzir só quando necessário, estoque mínimo.",
+  "artigo": "Ficha A01 (Drive), item 4",
+  "id": "A3-013"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Logística",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Na logística, a etapa que leva os materiais do fornecedor até a organização é a de:",
+  "alternativas": {
+   "A": "distribuição física.",
+   "B": "apoio à operação.",
+   "C": "suprimento.",
+   "D": "cadeia de valor.",
+   "E": "armazenagem final."
+  },
+  "correta": "C",
+  "explicacao": "Suprimento (fornecedor até a organização), apoio à operação e distribuição física (até o usuário).",
+  "artigo": "Ficha A01 (Drive), item 4",
+  "id": "A3-014"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Bens patrimoniais",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "Um campus compra cadeiras com durabilidade superior a dois anos e cartuchos de tinta para impressora. Esses bens classificam-se, respectivamente, como:",
+  "alternativas": {
+   "A": "material de consumo e material permanente, a ser tombado.",
+   "B": "material permanente, ambos tombados no patrimônio do órgão.",
+   "C": "material de consumo, ambos sem registro no patrimônio do órgão.",
+   "D": "material permanente, a ser tombado, e material de consumo.",
+   "E": "material permanente e material de uso temporário, não tombado."
+  },
+  "correta": "D",
+  "explicacao": "Permanente: durabilidade superior a 2 anos, tombado. Consumo: perde a identidade ou se desgasta no uso.",
+  "artigo": "Ficha A01 (Drive), item 4",
+  "id": "A3-015"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Patrimônio",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "São atividades ligadas ao controle do patrimônio, na administração de materiais:",
+  "alternativas": {
+   "A": "registro, tombamento, inventário e baixa.",
+   "B": "recrutamento, seleção, integração e treinamento.",
+   "C": "empenho, liquidação, pagamento e restos a pagar.",
+   "D": "previsão, lançamento, arrecadação e recolhimento.",
+   "E": "mapeamento, análise, redesenho e monitoramento."
+  },
+  "correta": "A",
+  "explicacao": "Patrimônio: registro, tombamento, inventário e baixa.",
+  "artigo": "Ficha A01 (Drive), item 4",
+  "id": "A3-016"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Restos a pagar",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma despesa foi empenhada e liquidada em novembro, mas não foi paga até 31 de dezembro. Ela será inscrita em restos a pagar:",
+  "alternativas": {
+   "A": "não processados, pois já foi liquidada.",
+   "B": "processados, pois já foi liquidada.",
+   "C": "processados, pois foi apenas empenhada.",
+   "D": "não processados, pois não houve empenho.",
+   "E": "extraordinários, por falta de pagamento."
+  },
+  "correta": "B",
+  "explicacao": "Processados: já liquidados. Não processados: só empenhados.",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-017"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Execução da receita",
+  "tags": [
+   "sequência"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "As etapas da execução da receita pública são, na ordem:",
+  "alternativas": {
+   "A": "lançamento, previsão, recolhimento e arrecadação.",
+   "B": "empenho, liquidação, pagamento e recolhimento.",
+   "C": "previsão, arrecadação, lançamento e recolhimento.",
+   "D": "arrecadação, lançamento, previsão e recolhimento.",
+   "E": "previsão, lançamento, arrecadação e recolhimento."
+  },
+  "correta": "E",
+  "explicacao": "Receita: previsão, lançamento, arrecadação, recolhimento.",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-018"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Estágios da despesa",
+  "tags": [
+   "exceto"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Sobre a execução da despesa pública, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "É vedada a realização de despesa sem prévio empenho da dotação.",
+   "B": "A liquidação verifica se o bem foi entregue ou o serviço prestado.",
+   "C": "O pagamento pode ser feito antes da liquidação, se houver urgência.",
+   "D": "O empenho reserva a dotação orçamentária e cria a obrigação.",
+   "E": "Os restos a pagar não processados são despesas só empenhadas."
+  },
+  "correta": "C",
+  "explicacao": "O pagamento só ocorre depois da liquidação. As demais estão corretas.",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-019"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Balanço patrimonial",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 1,
+  "texto_base_id": null,
+  "enunciado": "No balanço patrimonial, é correto afirmar que:",
+  "alternativas": {
+   "A": "o passivo é igual ao ativo somado ao patrimônio líquido.",
+   "B": "o patrimônio líquido é igual ao ativo somado ao passivo.",
+   "C": "o ativo reúne as obrigações da entidade com terceiros.",
+   "D": "o ativo é igual ao passivo somado ao patrimônio líquido.",
+   "E": "o passivo reúne os bens e os direitos da entidade numa data."
+  },
+  "correta": "D",
+  "explicacao": "Ativo (bens e direitos) = Passivo (obrigações com terceiros) + PL (recursos próprios).",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-020"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Balanço patrimonial",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Uma cooperativa de açaí de Igarapé-Miri tem um barco, dinheiro em caixa e um empréstimo bancário. No balanço patrimonial, o barco e o empréstimo aparecem, respectivamente, no:",
+  "alternativas": {
+   "A": "ativo circulante e no patrimônio líquido.",
+   "B": "passivo e no ativo não circulante.",
+   "C": "patrimônio líquido e no ativo circulante.",
+   "D": "ativo não circulante e no passivo.",
+   "E": "ativo circulante e no ativo não circulante."
+  },
+  "correta": "D",
+  "explicacao": "Barco: bem de longo prazo, ativo não circulante. Empréstimo: obrigação com terceiro, passivo.",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-021"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Demonstrações contábeis",
+  "tags": [
+   "V ou F"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) O balanço patrimonial mostra a posição do patrimônio numa data.\n( ) A DRE segue o regime de caixa.\n( ) A DFC mostra as entradas e saídas de dinheiro no período.\n( ) A DRE apura o lucro ou o prejuízo de um período.",
+  "alternativas": {
+   "A": "V, V, F, V.",
+   "B": "F, F, V, V.",
+   "C": "V, F, F, F.",
+   "D": "F, V, V, F.",
+   "E": "V, F, V, V."
+  },
+  "correta": "E",
+  "explicacao": "A DRE segue o regime de competência; a DFC, o de caixa.",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-022"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Fluxo de caixa",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na Demonstração dos Fluxos de Caixa, a compra de um barco para ser usado por vários anos é classificada como atividade:",
+  "alternativas": {
+   "A": "operacional.",
+   "B": "de investimento.",
+   "C": "de financiamento.",
+   "D": "patrimonial.",
+   "E": "extraordinária."
+  },
+  "correta": "B",
+  "explicacao": "Investimento: compra e venda de ativos de longo prazo. Financiamento: empréstimos e capital. Operacional: dia a dia.",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-023"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "DRE",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "Na Demonstração do Resultado do Exercício (DRE), o lucro bruto é obtido:",
+  "alternativas": {
+   "A": "somando à receita bruta as despesas operacionais.",
+   "B": "subtraindo do lucro líquido os tributos sobre o lucro.",
+   "C": "subtraindo da receita líquida o custo das vendas.",
+   "D": "subtraindo da receita bruta as despesas operacionais.",
+   "E": "somando o resultado operacional aos tributos devidos."
+  },
+  "correta": "C",
+  "explicacao": "Receita bruta menos deduções = receita líquida; menos custo das vendas = lucro bruto.",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-024"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Competência x caixa",
+  "tags": [
+   "situação"
+  ],
+  "dificuldade": 3,
+  "texto_base_id": null,
+  "enunciado": "Uma venda a prazo feita em dezembro, para ser recebida em fevereiro, aparece:",
+  "alternativas": {
+   "A": "na DRE de dezembro, pelo regime de competência, e no caixa só quando for recebida.",
+   "B": "no fluxo de caixa de dezembro, pelo regime de competência, e na DRE só em fevereiro.",
+   "C": "apenas no fluxo de caixa de fevereiro, pois a DRE não registra as vendas feitas a prazo.",
+   "D": "na DRE e no fluxo de caixa de dezembro, pois ambos seguem o regime de competência.",
+   "E": "apenas no balanço patrimonial, como passivo circulante, até a data do recebimento."
+  },
+  "correta": "A",
+  "explicacao": "DRE: competência (quando vende). DFC: caixa (quando recebe).",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-025"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "DCASP",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No setor público, a demonstração contábil que faz o papel da DRE é a:",
+  "alternativas": {
+   "A": "demonstração dos fluxos de caixa (DFC).",
+   "B": "demonstração do balanço orçamentário anual.",
+   "C": "demonstração das variações patrimoniais (DVP).",
+   "D": "demonstração do balanço financeiro do exercício.",
+   "E": "demonstração do valor adicionado da entidade."
+  },
+  "correta": "C",
+  "explicacao": "DCASP: balanço orçamentário, financeiro, patrimonial, DVP (papel da DRE) e DFC.",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-026"
+ },
+ {
+  "ficha": "A3",
+  "bloco": "Específicos",
+  "cargo": "301",
+  "assunto": "Balanço patrimonial",
+  "tags": [
+   "conceito"
+  ],
+  "dificuldade": 2,
+  "texto_base_id": null,
+  "enunciado": "No balanço patrimonial, classifica-se como circulante o que é realizável ou exigível:",
+  "alternativas": {
+   "A": "somente após o fim do exercício seguinte.",
+   "B": "em prazo superior a cinco exercícios.",
+   "C": "apenas no próprio dia de encerramento do balanço.",
+   "D": "até o fim do exercício seguinte (12 meses).",
+   "E": "a qualquer tempo, sem prazo definido em norma."
+  },
+  "correta": "D",
+  "explicacao": "Circulante: realizável ou exigível até o fim do exercício seguinte.",
+  "artigo": "Ficha A02 (Drive), item 3",
+  "id": "A3-027"
  }
 ]

@@ -144,20 +144,21 @@
   "cargo": "comum",
   "assunto": "Classificação",
   "tags": [
-   "números"
+   "números",
+   "assertivas"
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Os prazos máximos de restrição de acesso à informação classificada como ultrassecreta, secreta e reservada são, respectivamente:",
+  "enunciado": "De acordo com a Lei nº 12.527/2011 (LAI), analise as assertivas a seguir e assinale a alternativa correta.\nI. Os prazos máximos de restrição das informações ultrassecretas, secretas e reservadas são de 25, 15 e 5 anos.\nII. Informações pessoais relativas à intimidade e à vida privada têm acesso restrito por até 100 anos da data de produção.\nIII. O requerente deve justificar o motivo do pedido de acesso à informação.\nIV. Não sendo possível o acesso imediato, o órgão responde em até 20 dias, prorrogáveis por mais 10, com justificativa.",
   "alternativas": {
-   "A": "100, 50 e 25 anos.",
-   "B": "50, 25 e 10 anos.",
-   "C": "30, 20 e 10 anos.",
-   "D": "25, 10 e 5 anos.",
-   "E": "25, 15 e 5 anos."
+   "A": "Apenas II e IV.",
+   "B": "Apenas I e II.",
+   "C": "Apenas I e IV.",
+   "D": "I, II, III e IV.",
+   "E": "Apenas I, II e IV."
   },
   "correta": "E",
-  "explicacao": "Art. 24, § 1º.",
+  "explicacao": "Gabarito: Apenas I, II e IV. III errada: são vedadas exigências relativas aos motivos determinantes da solicitação.",
   "artigo": "Lei 12.527/2011, art. 24"
  },
  {
@@ -174,7 +175,7 @@
   "enunciado": "A classificação de informação no grau reservado é de competência, entre outros:",
   "alternativas": {
    "A": "das autoridades competentes para ultrassecreto e secreto e dos dirigentes com DAS 101.5 ou superior.",
-   "B": "exclusivamente do Presidente da República e do Vice-Presidente, vedada a delegação.",
+   "B": "exclusivamente do Presidente da República, do Vice-Presidente e dos Ministros de Estado, vedada a delegação.",
    "C": "de qualquer servidor do órgão que tenha acesso à informação a ser classificada.",
    "D": "apenas dos Ministros de Estado e dos Comandantes das Forças Armadas.",
    "E": "somente dos titulares de empresas públicas e de sociedades de economia mista."
@@ -217,7 +218,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "As condutas ilícitas previstas na LAI, quando praticadas por servidor regido pela Lei 8.112/1990, serão consideradas infrações administrativas punidas, no mínimo, com:",
+  "enunciado": "As condutas ilícitas previstas na LAI, quando praticadas por servidor regido pela Lei nº 8.112/1990, serão consideradas infrações administrativas punidas, no mínimo, com:",
   "alternativas": {
    "A": "advertência.",
    "B": "suspensão.",
@@ -388,7 +389,7 @@
   "alternativas": {
    "A": "consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal.",
    "B": "consentimento conjunto de ambos os pais, por escrito e com firma reconhecida em cartório.",
-   "C": "consentimento da própria criança, a partir dos sete anos, acompanhado de ciência dos pais.",
+   "C": "consentimento da própria criança, a partir dos sete anos, acompanhado de ciência dos pais ou do responsável legal.",
    "D": "dispensa de qualquer consentimento, por se tratar de pessoa civilmente incapaz.",
    "E": "autorização prévia do Conselho Tutelar, renovada a cada tratamento realizado."
   },

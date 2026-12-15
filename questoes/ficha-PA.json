@@ -10,9 +10,9 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "A Lei 9.784/1999 aplica-se:",
+  "enunciado": "A Lei nº 9.784/1999 aplica-se:",
   "alternativas": {
-   "A": "a todos os Estados e Municípios, obrigatoriamente, e aos Poderes Legislativo e Judiciário da União, inclusive em sua função típica.",
+   "A": "a todos os Estados e Municípios, obrigatoriamente, e aos Poderes Legislativo e Judiciário da União, inclusive no exercício de suas funções típicas de legislar e julgar.",
    "B": "somente à Administração direta do Poder Executivo federal, excluídas as autarquias, fundações e os demais Poderes da União.",
    "C": "à Administração federal direta e indireta e também aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa.",
    "D": "apenas às autarquias e fundações federais, excluídos os órgãos da Administração direta e os Poderes Legislativo e Judiciário.",
@@ -30,20 +30,21 @@
   "assunto": "Conceitos",
   "tags": [
    "conceito",
-   "comparação"
+   "comparação",
+   "assertivas"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Para a Lei 9.784/1999, \"unidade de atuação dotada de personalidade jurídica\" é o conceito de:",
+  "enunciado": "Considerando a Lei nº 9.784/1999, analise as assertivas a seguir e assinale a alternativa correta.\nI. Entidade é a unidade de atuação dotada de personalidade jurídica.\nII. São capazes, para fins de processo administrativo, os maiores de 18 anos, ressalvada previsão especial.\nIII. A amizade íntima com algum dos interessados é causa de impedimento.\nIV. O servidor que deixa de comunicar o impedimento à autoridade competente comete falta grave.",
   "alternativas": {
-   "A": "órgão.",
-   "B": "entidade.",
-   "C": "autoridade.",
-   "D": "agente público.",
-   "E": "repartição."
+   "A": "Apenas II e IV.",
+   "B": "Apenas I, II e IV.",
+   "C": "I, II, III e IV.",
+   "D": "Apenas I e IV.",
+   "E": "Apenas I e II."
   },
   "correta": "B",
-  "explicacao": "Art. 1º, § 2º: órgão é unidade sem personalidade jurídica; entidade tem personalidade; autoridade é o agente com poder de decisão.",
+  "explicacao": "Gabarito: Apenas I, II e IV. III errada: amizade íntima ou inimizade notória é causa de suspeição.",
   "artigo": "Lei 9.784/1999, art. 1º, § 2º"
  },
  {
@@ -57,7 +58,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "NÃO está entre os princípios expressos no art. 2º da Lei 9.784/1999:",
+  "enunciado": "NÃO está entre os princípios expressos no art. 2º da Lei nº 9.784/1999:",
   "alternativas": {
    "A": "interesse público, que orienta o atendimento a fins de interesse geral.",
    "B": "razoabilidade, que veda medidas superiores às estritamente necessárias.",
@@ -80,10 +81,10 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "É direito do administrado, segundo a Lei 9.784/1999:",
+  "enunciado": "É direito do administrado, segundo a Lei nº 9.784/1999:",
   "alternativas": {
    "A": "fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação por força de lei.",
-   "B": "ser obrigatoriamente representado por advogado em todos os atos do processo administrativo.",
+   "B": "ser obrigatoriamente representado por advogado em todos os atos do processo administrativo, sob pena de nulidade.",
    "C": "deixar de prestar as informações que lhe forem solicitadas, sem qualquer consequência.",
    "D": "ter vista dos autos e obter cópias de documentos apenas após a decisão final.",
    "E": "dispensar a apresentação de documentos e expor os fatos sem compromisso com a verdade."
@@ -103,7 +104,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "São capazes, para fins de processo administrativo na Lei 9.784/1999, os maiores de:",
+  "enunciado": "São capazes, para fins de processo administrativo na Lei nº 9.784/1999, os maiores de:",
   "alternativas": {
    "A": "14 anos, desde que assistidos por seus representantes legais.",
    "B": "16 anos, ressalvada previsão especial em ato normativo próprio.",
@@ -127,7 +128,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "De acordo com a Lei 9.784/1999, NÃO podem ser objeto de delegação:",
+  "enunciado": "De acordo com a Lei nº 9.784/1999, NÃO podem ser objeto de delegação:",
   "alternativas": {
    "A": "a decisão em primeira instância de qualquer matéria, a instrução de processos e a emissão de pareceres técnicos.",
    "B": "a instrução de processos, a emissão de pareceres e a intimação dos interessados, por serem atos de mero expediente.",
@@ -150,7 +151,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A avocação, na Lei 9.784/1999, é:",
+  "enunciado": "A avocação, na Lei nº 9.784/1999, é:",
   "alternativas": {
    "A": "o mesmo que delegação, permitida em caráter permanente para transferir competência a órgão inferior.",
    "B": "sempre proibida, pois a competência é irrenunciável e só pode ser transferida por lei específica.",
@@ -174,11 +175,11 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Pela Lei 9.784/1999, é causa de SUSPEIÇÃO (e não de impedimento):",
+  "enunciado": "Pela Lei nº 9.784/1999, é causa de SUSPEIÇÃO (e não de impedimento):",
   "alternativas": {
    "A": "ter interesse direto ou indireto na matéria.",
    "B": "amizade íntima ou inimizade notória com algum dos interessados.",
-   "C": "ter participado como perito ou testemunha no processo.",
+   "C": "ter participado como perito, testemunha ou representante no processo.",
    "D": "estar litigando judicialmente com o interessado.",
    "E": "ter o cônjuge atuado como representante no processo."
   },
@@ -221,7 +222,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo devem ser praticados, segundo a Lei 9.784/1999, no prazo de:",
+  "enunciado": "Inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo devem ser praticados, segundo a Lei nº 9.784/1999, no prazo de:",
   "alternativas": {
    "A": "30 dias, salvo motivo de força maior, podendo ser dilatado até o dobro mediante comprovada justificação.",
    "B": "10 dias, improrrogáveis, contados da ciência do fato pela autoridade responsável pelo processo.",
@@ -240,20 +241,21 @@
   "cargo": "comum",
   "assunto": "Intimação",
   "tags": [
-   "prazo"
+   "prazo",
+   "V ou F"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "A intimação deve observar antecedência mínima, quanto à data de comparecimento, de:",
+  "enunciado": "Quanto aos prazos da Lei nº 9.784/1999, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) A intimação deve observar antecedência mínima de 3 dias úteis quanto à data de comparecimento.\n( ) Inexistindo disposição específica, os atos devem ser praticados em 5 dias, prazo que pode ser dilatado até o dobro mediante justificação.\n( ) O parecer obrigatório de órgão consultivo deve ser emitido em no máximo 30 dias.\n( ) Salvo disposição específica, o prazo para interpor recurso administrativo é de 10 dias.",
   "alternativas": {
-   "A": "5 dias corridos.",
-   "B": "3 dias úteis.",
-   "C": "10 dias.",
-   "D": "24 horas.",
-   "E": "15 dias."
+   "A": "F, V, F, V.",
+   "B": "V, V, F, V.",
+   "C": "V, F, F, V.",
+   "D": "V, V, F, F.",
+   "E": "V, V, V, V."
   },
   "correta": "B",
-  "explicacao": "Art. 26, § 2º (e art. 41 para provas e diligências).",
+  "explicacao": "Gabarito: V, V, F, V. O parecer obrigatório deve ser emitido em no máximo 15 dias (art. 42).",
   "artigo": "Lei 9.784/1999, art. 26, § 2º"
  },
  {
@@ -310,20 +312,21 @@
   "cargo": "comum",
   "assunto": "Instrução",
   "tags": [
-   "prazo"
+   "prazo",
+   "V ou F"
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Encerrada a instrução, o interessado tem direito de manifestar-se no prazo máximo de:",
+  "enunciado": "Sobre a instrução e a decisão no processo da Lei nº 9.784/1999, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n( ) Encerrada a instrução, o interessado pode manifestar-se em até 10 dias, salvo outro prazo legal.\n( ) Concluída a instrução, a Administração tem até 30 dias para decidir, prorrogáveis por igual período, motivadamente.\n( ) Na contagem dos prazos, inclui-se o dia do começo e exclui-se o do vencimento.\n( ) Têm prioridade na tramitação as pessoas com idade igual ou superior a 65 anos.",
   "alternativas": {
-   "A": "30 dias, salvo se outro prazo for legalmente fixado.",
-   "B": "5 dias, salvo se outro prazo for legalmente fixado.",
-   "C": "15 dias, salvo se outro prazo for legalmente fixado.",
-   "D": "10 dias, salvo se outro prazo for legalmente fixado.",
-   "E": "3 dias úteis, improrrogáveis, em qualquer caso."
+   "A": "V, V, F, V.",
+   "B": "F, V, F, F.",
+   "C": "V, V, V, F.",
+   "D": "V, V, F, F.",
+   "E": "V, F, F, F."
   },
   "correta": "D",
-  "explicacao": "Art. 44.",
+  "explicacao": "Gabarito: V, V, F, F. Exclui-se o dia do começo e inclui-se o do vencimento. A prioridade é a partir de 60 anos.",
   "artigo": "Lei 9.784/1999, art. 44"
  },
  {
@@ -361,7 +364,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Pela Lei 9.784/1999, os atos administrativos devem ser motivados, com indicação dos fatos e fundamentos jurídicos, quando, entre outros casos:",
+  "enunciado": "Pela Lei nº 9.784/1999, os atos administrativos devem ser motivados, com indicação dos fatos e fundamentos jurídicos, quando, entre outros casos:",
   "alternativas": {
    "A": "dispensem ou declarem a inexigibilidade de processo licitatório.",
    "B": "concedam férias a pedido do servidor.",
@@ -408,7 +411,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Segundo a Lei 9.784/1999, a Administração:",
+  "enunciado": "Segundo a Lei nº 9.784/1999, a Administração:",
   "alternativas": {
    "A": "não pode anular os próprios atos eivados de vício de legalidade, competência exclusiva do Poder Judiciário, mas pode revogá-los por conveniência ou oportunidade, ainda que haja direitos adquiridos.",
    "B": "pode anular seus atos por conveniência ou oportunidade e deve revogar os atos eivados de vício de legalidade.",
@@ -432,7 +435,7 @@
   ],
   "dificuldade": 1,
   "texto_base_id": null,
-  "enunciado": "Salvo disposição legal específica, o prazo para interposição de recurso administrativo na Lei 9.784/1999 é de:",
+  "enunciado": "Salvo disposição legal específica, o prazo para interposição de recurso administrativo na Lei nº 9.784/1999 é de:",
   "alternativas": {
    "A": "30 dias, contado a partir da ciência ou divulgação oficial da decisão recorrida.",
    "B": "10 dias, contado a partir da ciência ou divulgação oficial da decisão recorrida.",
@@ -455,7 +458,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Sobre o recurso administrativo na Lei 9.784/1999, analise:\nI. É dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar em 5 dias, o encaminha à autoridade superior.\nII. Tramita no máximo por três instâncias administrativas, salvo disposição legal diversa.\nIII. Em regra, tem efeito suspensivo.\nIV. Deve ser decidido em 30 dias do recebimento dos autos, prorrogável por igual período com justificativa explícita.\nEstão corretas:",
+  "enunciado": "Sobre o recurso administrativo na Lei nº 9.784/1999, analise:\nI. É dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar em 5 dias, o encaminha à autoridade superior.\nII. Tramita no máximo por três instâncias administrativas, salvo disposição legal diversa.\nIII. Em regra, tem efeito suspensivo.\nIV. Deve ser decidido em 30 dias do recebimento dos autos, prorrogável por igual período com justificativa explícita.\nEstão corretas:",
   "alternativas": {
    "A": "Apenas I, II e IV.",
    "B": "Apenas I e III.",
@@ -483,7 +486,7 @@
    "A": "por quem tenha direitos indiretamente afetados pela decisão.",
    "B": "fora do prazo estabelecido em lei para a interposição.",
    "C": "perante órgão incompetente para apreciar a matéria.",
-   "D": "por quem não seja legitimado para recorrer da decisão.",
+   "D": "por quem não seja legitimado para recorrer da decisão administrativa.",
    "E": "após exaurida a esfera administrativa do processo."
   },
   "correta": "A",
@@ -501,7 +504,7 @@
   ],
   "dificuldade": 3,
   "texto_base_id": null,
-  "enunciado": "Se da decisão do recurso puder decorrer gravame à situação do recorrente, a Lei 9.784/1999 determina que:",
+  "enunciado": "Se da decisão do recurso puder decorrer gravame à situação do recorrente, a Lei nº 9.784/1999 determina que:",
   "alternativas": {
    "A": "o processo vá ao Judiciário.",
    "B": "o recurso seja automaticamente arquivado.",
@@ -524,7 +527,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Na contagem dos prazos da Lei 9.784/1999:",
+  "enunciado": "Na contagem dos prazos da Lei nº 9.784/1999:",
   "alternativas": {
    "A": "inclui-se o dia do começo e o do vencimento, e os prazos em dias se suspendem nos feriados.",
    "B": "inclui-se o dia do começo e exclui-se o do vencimento, e os prazos em dias contam-se de modo contínuo.",
@@ -547,7 +550,7 @@
   ],
   "dificuldade": 2,
   "texto_base_id": null,
-  "enunciado": "Têm prioridade na tramitação dos processos administrativos, segundo a Lei 9.784/1999:",
+  "enunciado": "Têm prioridade na tramitação dos processos administrativos, segundo a Lei nº 9.784/1999:",
   "alternativas": {
    "A": "servidores públicos federais, gestantes, lactantes e pessoas com idade igual ou superior a 65 anos, mediante requerimento.",
    "B": "apenas pessoas com idade superior a 65 anos, excluídas as pessoas com deficiência.",
