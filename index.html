@@ -224,6 +224,7 @@ nav.tabs a[aria-current=page]{color:var(--red)}
     <div id="rAc" style="font-size:18px;margin-top:6px"></div>
     <div id="rMeta" style="margin-top:6px;font-weight:700"></div>
     <div class="mute" id="rExtra" style="margin-top:6px"></div>
+    <button class="btn noprint" id="rWidget" style="margin-top:12px" hidden>Copiar para o widget</button>
   </div>
   <div class="row noprint">
     <button class="btn pri" id="rRev">Revisar erros agora</button>
@@ -349,6 +350,7 @@ nav.tabs a[aria-current=page]{color:var(--red)}
     <div id="prAcTxt" style="font-size:18px;margin-top:6px"></div>
     <div id="prMeta" style="margin-top:6px;font-weight:700"></div>
     <div class="mute" id="prExtra" style="margin-top:6px"></div>
+    <button class="btn noprint" id="prWidget" style="margin-top:12px" hidden>Copiar para o widget</button>
   </div>
   <div class="card" id="prElim"></div>
   <div class="card" id="prDia" hidden></div>
@@ -770,6 +772,16 @@ function finalizar() {
   renderResultado();
   ir("resultado");
 }
+/* placar no formato que o widget "Meus Concursos" entende: acertos/total */
+function botaoWidget(sel, ac, n) {
+  const b = $(sel), txt = ac + "/" + n;
+  b.hidden = !n;
+  b.textContent = "Copiar para o widget (" + txt + ")";
+  b.onclick = async () => {
+    try { await navigator.clipboard.writeText(txt); toast("Copiado: " + txt + ". No widget, toque em Anotar e cole."); }
+    catch (e) { toast("Não deu para copiar. No widget, toque em Anotar e digite " + txt + "."); }
+  };
+}
 function renderResultado() {
   const R = ultimoResultado, n = R.itens.length;
   const ac = R.itens.filter(it => it.ok).length;
@@ -786,6 +798,7 @@ function renderResultado() {
   const rever = R.itens.filter(it => !it.ok || it.c);
   $("#rErrTit").hidden = !rever.length;
   $("#rRev").hidden = !rever.length;
+  botaoWidget("#rWidget", ac, n);
   $("#rErros").innerHTML = rever.map(it => cartaoErro(QI[it.id], it.m, it.c && it.ok)).join("") || `<p class="mute">Nenhum erro nem chute. Muito bem!</p>`;
   $("#rRev").onclick = () => iniciarRevisao(rever.map(it => it.id));
 }
@@ -1035,6 +1048,7 @@ function renderProvaRes() {
   }).join("");
   const rever = P.itens.filter(it => !ok(it) || it.c);
   $("#prErrTit").hidden = $("#prRev").hidden = !rever.length;
+  botaoWidget("#prWidget", ac, n);
   $("#prErros").innerHTML = rever.map(it => it.m ? cartaoErro(QI[it.id], it.m, it.c && ok(it), "questão " + (P.itens.indexOf(it) + 1)) : cartaoBranco(QI[it.id], P.itens.indexOf(it) + 1)).join("");
   $("#prRev").onclick = () => iniciarRevisao(rever.map(it => it.id));
   renderDia(P);
